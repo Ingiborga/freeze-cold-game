@@ -20,6 +20,15 @@ public class CameraMovement : MonoBehaviour
     }
     private void CameraMove(float left, float right)
     {
+        float cleanLeft = left > 0.2f ? left : 0f;
+        float cleanRight = right > 0.2f ? right : 0f;
+
+        if (cleanLeft > 0f && cleanRight > 0f)
+        {
+            currentScrollSpeed = Mathf.Lerp(currentScrollSpeed, 0f, Time.deltaTime * smoothSpeed);
+            return;
+        }
+
         float maxIntensity = Mathf.Max(left, right);
         float targetSpeed = Mathf.Lerp(baseScrollSpeed, maxScrollSpeed, maxIntensity);
 
