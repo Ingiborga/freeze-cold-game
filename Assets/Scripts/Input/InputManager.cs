@@ -1,26 +1,23 @@
-using Unity.VisualScripting;
 using UnityEngine;
 
 public class InputManager : MonoBehaviour
 {
-    private IInputStrategy inputStrategy;
-    private static IInputStrategy currentStrategy;
+    //private IInputStrategy inputStrategy;
+    private IInputStrategy currentStrategy;
     public void SetStrategy(InputType type)
     {
         currentStrategy = type switch
         {
             InputType.Keyboard => new KeyboardInput(),
-            //InputType.Touch => GetComponent<TouchSliderInput>(),
-            //InputType.Network => GetComponent<NetworkInput>(),
-            _ => null
+            InputType.Touch => GetComponent<TouchSliderInput>(),
         };
     }
     private void Start()
     {
 #if UNITY_ANDROID && !UNITY_EDITOR
-        SetStrategy(InputType.Touch);
+        currentStrategy = GetComponent<TouchSliderInput>();
 #else
-        SetStrategy(InputType.Keyboard);
+    SetStrategy(InputType.Keyboard);
 #endif
     }
 

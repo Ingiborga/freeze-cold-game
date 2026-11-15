@@ -10,7 +10,7 @@ public class CameraMovement : MonoBehaviour
     [SerializeField] private float maxMove = 8f;
     public float smoothSpeed = 5f;
     private float currentScrollSpeed = 0f;
-    private void OnEnable()
+    private void Start()
     {
         InputSignals.Instance.OnSignalsChanged += CameraMove;
     }

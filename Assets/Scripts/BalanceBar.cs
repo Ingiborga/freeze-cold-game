@@ -6,7 +6,7 @@ public class BalanceBar : MonoBehaviour
     [SerializeField] private float smoothSpeed = 10f;
     [SerializeField] private float activationThreshold = 0.2f;
     private float targetAngle = 0f;
-    private void OnEnable()
+    private void Start()
     {
         InputSignals.Instance.OnSignalsChanged += HandleSignals;
     }
@@ -27,10 +27,9 @@ public class BalanceBar : MonoBehaviour
         targetAngle = -diff * maxAngle;
     }
 
-    // Update is called once per frame
     void FixedUpdate()
     {
-        float currentZ = Mathf.LerpAngle(transform.localEulerAngles.z, targetAngle, Time.deltaTime * smoothSpeed);
+        float currentZ = Mathf.LerpAngle(transform.localEulerAngles.z, targetAngle, Time.fixedDeltaTime * smoothSpeed);
         transform.localRotation = Quaternion.Euler(0, 0, currentZ);
     }
 }
