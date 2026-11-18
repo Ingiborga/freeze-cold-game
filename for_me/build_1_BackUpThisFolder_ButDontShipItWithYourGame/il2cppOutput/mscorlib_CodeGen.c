@@ -6056,6 +6056,12 @@ extern void RuntimeHelpers_TryEnsureSufficientExecutionStack_m1057A00628F4E1EFE1
 extern void RuntimeHelpers_PrepareConstrainedRegions_mE852B0F834DB13A23B1CB04B359F81734FBB592C (void);
 extern void RuntimeHelpers_PrepareMethod_m2BAD22CAD389FC93737F1DD8F61ADD62E9173128 (void);
 extern void RuntimeHelpers_GetUninitializedObject_m7B1EE00B201B4591E2B88AB483BE8069D5DAA17D (void);
+extern void SwitchExpressionException__ctor_m9120BC29A995A777C2C09F178FF953F6CECFAC88 (void);
+extern void SwitchExpressionException__ctor_m50ADC1C47F772EE6934DAA5D3F9056C6F273563E (void);
+extern void SwitchExpressionException__ctor_m9999D5BF2C9BF2E9EE41CAE9536FEA35AC8ACEF6 (void);
+extern void SwitchExpressionException_get_UnmatchedValue_mA1A6811030C6CEEE00CF3E5D94DADDB8E3CED38A (void);
+extern void SwitchExpressionException_GetObjectData_m7992B6239CAA970F6B9864207DCA96B92AA82EE4 (void);
+extern void SwitchExpressionException_get_Message_m7C6169A7B35701117797684EFF1D3205628BD81D (void);
 extern void NeutralResourcesLanguageAttribute__ctor_m915218CDF5F65EA3FC96A9930772958CFBAAB549 (void);
 extern void NeutralResourcesLanguageAttribute_get_CultureName_mF2931BD0B40E2B05C4767610A57EC8060B94001A (void);
 extern void NeutralResourcesLanguageAttribute_get_Location_m61868FABD8B727572EAE584815E555C673662E5E (void);
@@ -8436,7 +8442,7 @@ extern void CStreamWriter_Write_m9074BCE272DB3F2C8CBC3C1F99C12B0A3361ED31 (void)
 extern void CStreamWriter_WriteLine_mA01BC2C9A80D4B4A660C3480FAF8B5F16D77B940 (void);
 extern void U3CPrivateImplementationDetailsU3E_ComputeStringHash_m52370B9D7DEAF095B34C6AE27338067A3A1CF886 (void);
 extern void ThrowStub_ThrowNotSupportedException_m02C318CA8F5812C025CBEDEA07A5DE5D0FDBB25F (void);
-static Il2CppMethodPointer s_methodPointers[9711] = 
+static Il2CppMethodPointer s_methodPointers[9717] = 
 {
 	Interop_GetExceptionForIoErrno_m701F71EF26E8E84C4DB2278B54D7F89BD522C7E7,
 	Interop_GetIOException_m4AEFBBA1E1D56F9C4D69CDD0626267AB8CFC9943,
@@ -15084,6 +15090,12 @@ static Il2CppMethodPointer s_methodPointers[9711] =
 	NULL,
 	NULL,
 	NULL,
+	SwitchExpressionException__ctor_m9120BC29A995A777C2C09F178FF953F6CECFAC88,
+	SwitchExpressionException__ctor_m50ADC1C47F772EE6934DAA5D3F9056C6F273563E,
+	SwitchExpressionException__ctor_m9999D5BF2C9BF2E9EE41CAE9536FEA35AC8ACEF6,
+	SwitchExpressionException_get_UnmatchedValue_mA1A6811030C6CEEE00CF3E5D94DADDB8E3CED38A,
+	SwitchExpressionException_GetObjectData_m7992B6239CAA970F6B9864207DCA96B92AA82EE4,
+	SwitchExpressionException_get_Message_m7C6169A7B35701117797684EFF1D3205628BD81D,
 	NULL,
 	NULL,
 	NeutralResourcesLanguageAttribute__ctor_m915218CDF5F65EA3FC96A9930772958CFBAAB549,
@@ -19034,23 +19046,23 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[444] =
 	{ 0x0600193B, GCHandle_Equals_m27E0A4AD1CA71DA8071F816D6BFCD7556BC3E015_AdjustorThunk },
 	{ 0x0600193C, GCHandle_GetHashCode_m0CC8441CFC3B1DA699B8D77F4CF69BFE88EBA442_AdjustorThunk },
 	{ 0x0600198E, TaskAwaiter_UnsafeOnCompleted_mF1081A8F37EBEA02847BAE72365A1F65DAA932D7_AdjustorThunk },
-	{ 0x06001BD4, CustomAttributeNamedArgument_Equals_mB1743B7F2494519A511010F4CB52FC26DF692151_AdjustorThunk },
-	{ 0x06001BD5, CustomAttributeNamedArgument_GetHashCode_mD8D80A854CDFD86C8B44D327EC991A61543CADDF_AdjustorThunk },
-	{ 0x06001BD8, CustomAttributeNamedArgument_ToString_mA2D4205DA694C3D116D2491821B1CACFE8410E2A_AdjustorThunk },
-	{ 0x06001BDD, CustomAttributeTypedArgument_Equals_m88F54FC46D513F75E9C932B5AB529E7C3895D917_AdjustorThunk },
-	{ 0x06001BDE, CustomAttributeTypedArgument_GetHashCode_m59648CD94D01B7C688B711C3F2D83275D07991CA_AdjustorThunk },
-	{ 0x06001BE1, CustomAttributeTypedArgument_ToString_mC0705FA02D0D7678D5C8EEBF4B4606B20D6CE859_AdjustorThunk },
+	{ 0x06001BDA, CustomAttributeNamedArgument_Equals_mB1743B7F2494519A511010F4CB52FC26DF692151_AdjustorThunk },
+	{ 0x06001BDB, CustomAttributeNamedArgument_GetHashCode_mD8D80A854CDFD86C8B44D327EC991A61543CADDF_AdjustorThunk },
+	{ 0x06001BDE, CustomAttributeNamedArgument_ToString_mA2D4205DA694C3D116D2491821B1CACFE8410E2A_AdjustorThunk },
+	{ 0x06001BE3, CustomAttributeTypedArgument_Equals_m88F54FC46D513F75E9C932B5AB529E7C3895D917_AdjustorThunk },
+	{ 0x06001BE4, CustomAttributeTypedArgument_GetHashCode_m59648CD94D01B7C688B711C3F2D83275D07991CA_AdjustorThunk },
+	{ 0x06001BE7, CustomAttributeTypedArgument_ToString_mC0705FA02D0D7678D5C8EEBF4B4606B20D6CE859_AdjustorThunk },
 };
 static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[2] = 
 {
 	{ 0x06000F23, 49,  (void**)&OSSpecificSynchronizationContext_InvocationEntry_mF93C3CF6DBEC86E377576D840CAF517CB6E4D7E3_RuntimeMethod_var, 0 },
-	{ 0x060020AF, 10,  (void**)&CultureInfo_OnCultureInfoChangedInAppX_m407BCFC1029A4485B7B063BC2F3601968C3BE577_RuntimeMethod_var, 0 },
+	{ 0x060020B5, 10,  (void**)&CultureInfo_OnCultureInfoChangedInAppX_m407BCFC1029A4485B7B063BC2F3601968C3BE577_RuntimeMethod_var, 0 },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_mscorlib_CodeGenModule;
 const Il2CppCodeGenModule g_mscorlib_CodeGenModule = 
 {
 	"mscorlib.dll",
-	9711,
+	9717,
 	s_methodPointers,
 	444,
 	s_adjustorThunks,

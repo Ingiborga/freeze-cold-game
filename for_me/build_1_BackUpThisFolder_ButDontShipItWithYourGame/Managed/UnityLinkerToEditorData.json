@@ -69,21 +69,32 @@
           {
             "name": "AudioBehaviour",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "AudioClip",
-            "scenes": [],
+            "scenes": [
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
+            ],
             "dependencyType": 0,
             "icon": null
           },
           {
             "name": "AudioListener",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -96,8 +107,24 @@
           },
           {
             "name": "AudioResource",
-            "scenes": [],
-            "dependencyType": 1,
+            "scenes": [
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "AudioSource",
+            "scenes": [
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
+            ],
+            "dependencyType": 0,
             "icon": null
           },
           {
@@ -154,7 +181,10 @@
           {
             "name": "Camera",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -174,7 +204,10 @@
           {
             "name": "Cubemap",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -194,7 +227,10 @@
           {
             "name": "EditorExtension",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -208,7 +244,10 @@
           {
             "name": "GameObject",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -240,7 +279,10 @@
           {
             "name": "LevelGameManager",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -248,7 +290,9 @@
           {
             "name": "Light",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -274,7 +318,10 @@
           {
             "name": "LightmapSettings",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -288,7 +335,10 @@
           {
             "name": "Material",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -296,7 +346,10 @@
           {
             "name": "Mesh",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -304,7 +357,10 @@
           {
             "name": "MeshFilter",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -312,7 +368,10 @@
           {
             "name": "MeshRenderer",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -320,7 +379,10 @@
           {
             "name": "MonoBehaviour",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -334,7 +396,10 @@
           {
             "name": "MonoScript",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -342,7 +407,10 @@
           {
             "name": "NamedObject",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -380,7 +448,10 @@
           {
             "name": "RectTransform",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -394,7 +465,10 @@
           {
             "name": "RenderSettings",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -426,7 +500,10 @@
           {
             "name": "Shader",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -452,7 +529,10 @@
           {
             "name": "Sprite",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -465,7 +545,9 @@
           },
           {
             "name": "SpriteRenderer",
-            "scenes": [],
+            "scenes": [
+              "Assets/Scenes/3_lev.unity"
+            ],
             "dependencyType": 0,
             "icon": null
           },
@@ -1085,7 +1167,18 @@
           {
             "name": "BoxCollider",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "CapsuleCollider",
+            "scenes": [
+              "Assets/Scenes/2_lev.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1099,7 +1192,10 @@
           {
             "name": "MeshCollider",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1113,7 +1209,10 @@
           {
             "name": "PhysicsMaterial",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1144,7 +1243,10 @@
           {
             "name": "BoxCollider2D",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1152,7 +1254,10 @@
           {
             "name": "CircleCollider2D",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1178,7 +1283,10 @@
           {
             "name": "PhysicsMaterial2D",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1192,7 +1300,10 @@
           {
             "name": "Rigidbody2D",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1680,7 +1791,10 @@
           {
             "name": "Font",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1757,7 +1871,10 @@
           {
             "name": "Canvas",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1771,7 +1888,10 @@
           {
             "name": "CanvasRenderer",
             "scenes": [
-              "Assets/Scenes/1_lev.unity"
+              "Assets/Scenes/1_lev.unity",
+              "Assets/Scenes/2_lev.unity",
+              "Assets/Scenes/3_lev.unity",
+              "Assets/Scenes/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
