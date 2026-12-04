@@ -449,7 +449,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1902754887811376711, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10.940697
+      value: -18.2
       objectReference: {fileID: 0}
     - target: {fileID: 1902754887811376711, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -498,6 +498,10 @@ PrefabInstance:
     - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: orthographic
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: field of view
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: near clip plane

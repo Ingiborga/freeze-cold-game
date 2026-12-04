@@ -429,7 +429,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1902754887811376711, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -10.940697
+      value: -18.2
       objectReference: {fileID: 0}
     - target: {fileID: 1902754887811376711, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_LocalRotation.w
@@ -464,9 +464,21 @@ PrefabInstance:
       value: Camera
       objectReference: {fileID: 0}
     - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: Loop
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: 66a50ab5e6bb11f41ab074466c1721d7, type: 3}
+    - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: field of view
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 8797128337830149598, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: ball
       value: 
