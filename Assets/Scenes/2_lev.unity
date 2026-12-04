@@ -427,6 +427,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1169168634675507440, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: m_Antialiasing
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1169168634675507440, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: m_RendererIndex
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1169168634675507440, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: m_VolumeLayerMask.m_Bits
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1902754887811376711, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.16
@@ -472,12 +484,28 @@ PrefabInstance:
       value: Camera
       objectReference: {fileID: 0}
     - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: Loop
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_Resource
       value: 
       objectReference: {fileID: 8300000, guid: 3d098feb3f3f39a408e6b4538dc34b77, type: 3}
+    - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: orthographic
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: near clip plane
+      value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
+      propertyPath: m_CullingMask.m_Bits
+      value: 4294967295
       objectReference: {fileID: 0}
     - target: {fileID: 8797128337830149598, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: ball
