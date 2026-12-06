@@ -26,7 +26,15 @@ public class LevelGenerator : MonoBehaviour
     void Update()
     {
         if (player == null || bar == null) return;
-        if (player.position.y< bar.position.y - 5f) SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        if (player.position.y < bar.position.y - 5f) { 
+            if (PlayerPrefs.HasKey("PlayerScore"))
+            {
+                int new_score = PlayerPrefs.GetInt("PlayerScore") +curr_score;
+                PlayerPrefs.SetInt("PlayerScore", new_score);
+            }
+            else PlayerPrefs.SetInt("PlayerScore", curr_score);
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex); 
+        }
         if (player.position.y + spawnDistance > nextSpawn) {
                 SpawnNextSegment();
             curr_score += 1;
