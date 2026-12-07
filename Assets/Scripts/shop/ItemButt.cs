@@ -7,12 +7,13 @@ public class ItemButt : MonoBehaviour
     private Button myButton;
     private string skinName;
     private GameObject skinModel;
+    private int price;
 
-    public void Setup(string name, GameObject model)
+    public void Setup(string name, GameObject model, int price = 0)
     {
         this.skinName = name;
         this.skinModel = model;
-
+        this.price = price;
         myButton = GetComponent<Button>();
         if (myButton != null)
         {
@@ -43,5 +44,6 @@ public class ItemButt : MonoBehaviour
         }
 
         shopInit.UpdateCurrSkin(skinModel);
+        ButtonState.Select(skinName, skinModel, price);
     }
 }

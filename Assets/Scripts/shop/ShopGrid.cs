@@ -6,6 +6,7 @@ public class ShopGrid : MonoBehaviour
 {
     public GameObject itemPrefab;
     public List<GameObject> allSkins = new List<GameObject>();
+    public List<int> prices = new List<int>();
     public int rows = 3;
     public int columns = 3;
 
@@ -19,7 +20,8 @@ public class ShopGrid : MonoBehaviour
             if (btnScript != null)
             {
                 // Передаем данные в кнопку: имя для текста и сам объект скина для превью
-                btnScript.Setup(allSkins[i].name, allSkins[i]);
+                int price = i < prices.Count ? prices[i] : 0;
+                btnScript.Setup(allSkins[i].name, allSkins[i], price);
             }
             TextMeshProUGUI textComponent = newItem.GetComponentInChildren<TextMeshProUGUI>();
             if (textComponent != null)
