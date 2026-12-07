@@ -47,33 +47,34 @@ struct EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC;
 struct EqualityComparer_1_t7EEA023B25B7052AE2FEEAAF21171C6ACEAC64A9;
 struct ICollection_1_tA28439093A1B58E12F2EA33E56FB16F6662457E5;
 struct IEnumerator_1_tAF2CEF3021B9832C7EFB3F8DAE91CB03CC617BBF;
+struct IEqualityComparer_1_t8BA1B25A3FD4AC5D1383126807B59455DA58EC85;
 struct IEqualityComparer_1_t36BAD2AFB80AEAB1438400D5CA15B4A2598DD5C5;
 struct IEqualityComparer_1_t614E2FAD91639EDFBD8DA9DE8D20E5E4E44053D8;
 struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
 struct IEqualityComparer_1_t341DBC625B94A179D2F2C3E3CF45C76E281F4612;
+struct KeyCollection_t9F78658AF6540A0E72EE2D8DC1366E7584671B4B;
 struct KeyCollection_t13C6F7B8E57533A4BAF364D7B1CE6A42FE181B90;
 struct KeyCollection_tA686C666DD38921F09D02EE03406F8E02E3A68DF;
 struct KeyCollection_t001CA9948A9DE06A4DFC3B99AD547F093B746B25;
 struct KeyCollection_t85D7EE0BF2C0CFEF0B29BD162EBF6D7932A18524;
 struct KeyCollection_t86FB9ABF70ABD86F80C23336C50B2D1DA59D9066;
 struct KeyCollection_tF6D68C9DEFB5EE51E16CCE2C8FA4B432F4629265;
-struct KeyCollection_t82697B1463DFD372C74FFA03E2950DD78FC752F3;
 struct KeyCollection_tB792ACBAE0B99278B0B7B0F7440B4788E98F0D55;
+struct ValueCollection_tCC94F2F9AF2C127C35F3419C2D5257FC69003D7C;
 struct ValueCollection_t3607E2E7AFEF80C372170AAEE4791D41159DE317;
 struct ValueCollection_t4519B71E69B00EE1A5D4947313D69EF8DDE194CB;
 struct ValueCollection_tF2157B1F7FA2CEF3720E6E27DB16F09BD3C7BD3F;
 struct ValueCollection_t95D84B4301FFC2CEAA9EBB93DE72CFC9CE2995B2;
 struct ValueCollection_tF77EA4EEA3194CD41BF3651F1845BF6BA8248025;
 struct ValueCollection_tBFB44848CD0102BAD045541C44604965E5A35EA2;
-struct ValueCollection_t76A203F8A3D82C2EA8C5E18FD18600EF66EE0823;
 struct ValueCollection_tC492596681BD51AB34FC76FA76C15C9B3FFB7B40;
+struct EntryU5BU5D_t567A2CAABBD1B65FA81041487B44E526942903C9;
 struct EntryU5BU5D_t30D46D1EF4DAE4996BBE9E2101F11BB4DB61C0CC;
 struct EntryU5BU5D_tF3155BFECA32395BD14F15E0687D13BEE56E8756;
 struct EntryU5BU5D_t440FAF715D67AD5F77850B32A158F5CF937D9EB7;
 struct EntryU5BU5D_t5C6BE3F8D8C9F5DBCDEF6446DF86F557102A5F67;
 struct EntryU5BU5D_t30F1B350811658AB8D433A4BEE7BC314A854DCA8;
 struct EntryU5BU5D_t7F98B69A7E03C7962E8464AC964AF60FAD664681;
-struct EntryU5BU5D_t6BA62A1F51D8FC499DDC3D79A9AAF33B793B6538;
 struct KeyValuePair_2U5BU5D_t8D727BCCAE252FF2508907EBBF423DE3A097B545;
 struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
 struct DictionaryEntryU5BU5D_t410156653E754D17B5E1161CC6CF565103B63533;
@@ -132,6 +133,19 @@ struct ConditionalWeakTable_2_t381B9D0186C0FCC3F83C0696C28C5001468A7858  : publi
 	EphemeronU5BU5D_t4F80428A1142C3102C946127F8190063001742E8* ___data;
 	RuntimeObject* ____lock;
 	int32_t ___size;
+};
+struct Dictionary_2_tE571A93B61DF345CA66ED92D56954883DAE98502  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
+	EntryU5BU5D_t567A2CAABBD1B65FA81041487B44E526942903C9* ____entries;
+	int32_t ____count;
+	int32_t ____freeList;
+	int32_t ____freeCount;
+	int32_t ____version;
+	RuntimeObject* ____comparer;
+	KeyCollection_t9F78658AF6540A0E72EE2D8DC1366E7584671B4B* ____keys;
+	ValueCollection_tCC94F2F9AF2C127C35F3419C2D5257FC69003D7C* ____values;
+	RuntimeObject* ____syncRoot;
 };
 struct Dictionary_2_t31654189884079503F23B56F8ED949AA30E46A52  : public RuntimeObject
 {
@@ -209,19 +223,6 @@ struct Dictionary_2_t9BEC34FFAABF80FD27E35B9955364F9D176F44EA  : public RuntimeO
 	RuntimeObject* ____comparer;
 	KeyCollection_tF6D68C9DEFB5EE51E16CCE2C8FA4B432F4629265* ____keys;
 	ValueCollection_tBFB44848CD0102BAD045541C44604965E5A35EA2* ____values;
-	RuntimeObject* ____syncRoot;
-};
-struct Dictionary_2_t601B772D53060CE4E27F619BDF1F0D0A05D31938  : public RuntimeObject
-{
-	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets;
-	EntryU5BU5D_t6BA62A1F51D8FC499DDC3D79A9AAF33B793B6538* ____entries;
-	int32_t ____count;
-	int32_t ____freeList;
-	int32_t ____freeCount;
-	int32_t ____version;
-	RuntimeObject* ____comparer;
-	KeyCollection_t82697B1463DFD372C74FFA03E2950DD78FC752F3* ____keys;
-	ValueCollection_t76A203F8A3D82C2EA8C5E18FD18600EF66EE0823* ____values;
 	RuntimeObject* ____syncRoot;
 };
 struct EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC  : public RuntimeObject
@@ -736,6 +737,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThrowHelper_ThrowWrongValueTypeArgumentE
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThrowHelper_ThrowWrongKeyTypeArgumentException_m90E5BCE2CB10EEC16F254C237121C6816C4D6982 (RuntimeObject* ___0_key, Type_t* ___1_targetType, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EqualityComparer_1_t7EEA023B25B7052AE2FEEAAF21171C6ACEAC64A9* EqualityComparer_1_CreateComparer_mA60FC38D3E56A44C01D1D92415CB109D8D4912D7 (const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC* EqualityComparer_1_CreateComparer_m432C82F7354C37E610794C1DA866DFA7DAC9C35E (const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 8793
+// Method Definition Index: 8794
+// Method Definition Index: 8795
+// Method Definition Index: 8796
+// Method Definition Index: 8797
+// Method Definition Index: 8798
+// Method Definition Index: 8799
+// Method Definition Index: 8800
+// Method Definition Index: 8801
+// Method Definition Index: 8802
+// Method Definition Index: 8803
+// Method Definition Index: 8804
+// Method Definition Index: 8805
+// Method Definition Index: 8806
+// Method Definition Index: 8807
+// Method Definition Index: 8808
+// Method Definition Index: 8809
+// Method Definition Index: 8810
+// Method Definition Index: 8811
+// Method Definition Index: 8812
+// Method Definition Index: 8813
+// Method Definition Index: 8814
+// Method Definition Index: 8815
+// Method Definition Index: 8816
+// Method Definition Index: 8817
+// Method Definition Index: 8818
+// Method Definition Index: 8819
+// Method Definition Index: 8820
+// Method Definition Index: 8821
+// Method Definition Index: 8822
+// Method Definition Index: 8823
+// Method Definition Index: 8824
+// Method Definition Index: 8825
+// Method Definition Index: 8826
+// Method Definition Index: 8827
+// Method Definition Index: 8828
+// Method Definition Index: 8829
+// Method Definition Index: 8830
+// Method Definition Index: 8831
+// Method Definition Index: 8832
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
 #ifdef __clang__
 #pragma clang diagnostic push
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
@@ -3413,54 +3462,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Dictionary_2_System_Collection
 		return (RuntimeObject*)L_2;
 	}
 }
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 8793
-// Method Definition Index: 8794
-// Method Definition Index: 8795
-// Method Definition Index: 8796
-// Method Definition Index: 8797
-// Method Definition Index: 8798
-// Method Definition Index: 8799
-// Method Definition Index: 8800
-// Method Definition Index: 8801
-// Method Definition Index: 8802
-// Method Definition Index: 8803
-// Method Definition Index: 8804
-// Method Definition Index: 8805
-// Method Definition Index: 8806
-// Method Definition Index: 8807
-// Method Definition Index: 8808
-// Method Definition Index: 8809
-// Method Definition Index: 8810
-// Method Definition Index: 8811
-// Method Definition Index: 8812
-// Method Definition Index: 8813
-// Method Definition Index: 8814
-// Method Definition Index: 8815
-// Method Definition Index: 8816
-// Method Definition Index: 8817
-// Method Definition Index: 8818
-// Method Definition Index: 8819
-// Method Definition Index: 8820
-// Method Definition Index: 8821
-// Method Definition Index: 8822
-// Method Definition Index: 8823
-// Method Definition Index: 8824
-// Method Definition Index: 8825
-// Method Definition Index: 8826
-// Method Definition Index: 8827
-// Method Definition Index: 8828
-// Method Definition Index: 8829
-// Method Definition Index: 8830
-// Method Definition Index: 8831
-// Method Definition Index: 8832
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif

@@ -971,7 +971,7 @@ inline intptr_t MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObjec
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59052
+// Method Definition Index: 59232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mD50EDB45C2BD1341CE17CCD54C941B38289493DE (EmbeddedAttribute_t8699F6EAAA89B447EB924AA41DC56DF3D901750E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -988,7 +988,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mD50EDB45C2BD134
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59053
+// Method Definition Index: 59233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m6C121C8417F440E71F1B112D983BFE8FCEFE50F6 (RefSafetyRulesAttribute_t6DB58FFF11114B7CAACE6B26D09F9B7EDB6C43F3* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1007,7 +1007,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m6C121C841
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59054
+// Method Definition Index: 59234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap__ctor_mF9DA909125B9F00CC0015DD384DAD589121AC169 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* __this, Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* ___0_tilemap, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1017,9 +1017,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap__ctor_mF9DA909125B9F00CC0015DD3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:23>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:25>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_0 = ___0_tilemap;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -1030,6 +1031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap__ctor_mF9DA909125B9F00CC0015DD3
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:26>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1CF5D098DDF3ED8F5D47B347D6EEB04B02D4BB9F)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ITilemap__ctor_mF9DA909125B9F00CC0015DD384DAD589121AC169_RuntimeMethod_var)));
@@ -1037,13 +1039,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap__ctor_mF9DA909125B9F00CC0015DD3
 
 IL_001a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:27>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_3 = ___0_tilemap;
 		__this->___m_Tilemap = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Tilemap), (void*)L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:28>
 		return;
 	}
 }
-// Method Definition Index: 59055
+// Method Definition Index: 59235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RefreshTileList_m021A85A28D3CC3BC1A9D81AA851446BC1121E3D7 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1054,11 +1058,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RefreshTileList_m021A85A28D3CC3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:85>
 		int32_t L_0 = __this->___m_RefreshCount;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF* L_1 = (NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF*)(&__this->___m_RefreshPos);
 		int32_t L_2;
@@ -1069,25 +1073,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RefreshTileList_m021A85A28D3CC3
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:87>
 		int32_t L_3 = __this->___m_RefreshCount;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_4;
 		L_4 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(1, ((int32_t)(L_3<<1)), NULL);
 		NativeArray_1__ctor_m29DAD3F6139353D219E363E2C63BC183CBC778E2((&V_0), L_4, 2, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:88>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_5 = __this->___m_RefreshPos;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_6 = V_0;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF* L_7 = (NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF*)(&__this->___m_RefreshPos);
 		int32_t L_8;
 		L_8 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_7)->___m_Length);
 		NativeArray_1_Copy_m4515C6A6B64476716833B9C22AAE07185976AF24(L_5, L_6, L_8, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:89>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF* L_9 = (NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF*)(&__this->___m_RefreshPos);
 		NativeArray_1_Dispose_mAB8B3AE6332BF29F21711643D4FFE57E30E1E055(L_9, NativeArray_1_Dispose_mAB8B3AE6332BF29F21711643D4FFE57E30E1E055_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:90>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_10 = V_0;
 		__this->___m_RefreshPos = L_10;
 	}
 
 IL_0053:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:92>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF* L_11 = (NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF*)(&__this->___m_RefreshPos);
 		int32_t L_12 = __this->___m_RefreshCount;
 		V_1 = L_12;
@@ -1096,14 +1105,15 @@ IL_0053:
 		int32_t L_14 = V_1;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_15 = ___0_position;
 		IL2CPP_NATIVEARRAY_SET_ITEM(Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, (L_11)->___m_Buffer, L_14, (L_15));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:93>
 		return;
 	}
 }
-// Method Definition Index: 59056
+// Method Definition Index: 59236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RefreshTile_m4C4B0A062A13E986BD20AA87F056982D67FAF69D (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:111>
 		bool L_0 = __this->___m_AddToList;
 		if (!L_0)
 		{
@@ -1111,6 +1121,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RefreshTile_m4C4B0A062A13E986BD
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:113>
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_1 = ___0_position;
 		VirtualActionInvoker1< Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 >::Invoke(4, __this, L_1);
 		return;
@@ -1118,14 +1129,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RefreshTile_m4C4B0A062A13E986BD
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:116>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_2 = __this->___m_Tilemap;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_3 = ___0_position;
 		NullCheck(L_2);
 		Tilemap_RefreshTile_mEF4F94212FD9B311431DFFAFE092A4A6EBA580DF(L_2, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:117>
 		return;
 	}
 }
-// Method Definition Index: 59057
+// Method Definition Index: 59237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RegisterCreateITilemapFunc_mB90FC9B5F4B5465C70E369DBE313E4B6885BC7CC (Func_2_t9D55E35382809A0F4043F1A4FE1AB95307E51F60* ___0_func, int32_t ___1_priority, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1134,8 +1147,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RegisterCreateITilemapFunc_mB90
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:149>
 		int32_t L_0 = ___1_priority;
 		int32_t L_1 = ((ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_StaticFields*)il2cpp_codegen_static_fields_for(ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var))->___createITilemapPriority;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -1144,20 +1157,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_RegisterCreateITilemapFunc_mB90
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:150>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:152>
 		Func_2_t9D55E35382809A0F4043F1A4FE1AB95307E51F60* L_2 = ___0_func;
 		((ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_StaticFields*)il2cpp_codegen_static_fields_for(ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var))->___createITilemap = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&((ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_StaticFields*)il2cpp_codegen_static_fields_for(ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var))->___createITilemap), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:153>
 		int32_t L_3 = ___1_priority;
 		((ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_StaticFields*)il2cpp_codegen_static_fields_for(ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var))->___createITilemapPriority = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:154>
 		return;
 	}
 }
-// Method Definition Index: 59058
+// Method Definition Index: 59238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ITilemap_CreateInstanceFromTilemap_m8B3F102A6AE35B67FDA2B0C0948A7E1C69E961A3 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* ___0_tilemap, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1166,9 +1183,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:159>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_0 = ___0_tilemap;
 		NullCheck(L_0);
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_1;
@@ -1179,7 +1196,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:161>
 		V_0 = (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:162>
 		Func_2_t9D55E35382809A0F4043F1A4FE1AB95307E51F60* L_2 = ((ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_StaticFields*)il2cpp_codegen_static_fields_for(ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var))->___createITilemap;
 		if (L_2)
 		{
@@ -1187,6 +1206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:164>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_3 = ___0_tilemap;
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_4 = (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164*)il2cpp_codegen_object_new(ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var);
 		ITilemap__ctor_mF9DA909125B9F00CC0015DD384DAD589121AC169(L_4, L_3, NULL);
@@ -1196,6 +1216,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A0
 
 IL_001a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:168>
 		Func_2_t9D55E35382809A0F4043F1A4FE1AB95307E51F60* L_5 = ((ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_StaticFields*)il2cpp_codegen_static_fields_for(ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164_il2cpp_TypeInfo_var))->___createITilemap;
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_6 = ___0_tilemap;
 		NullCheck(L_5);
@@ -1206,6 +1227,7 @@ IL_001a:
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:170>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_8 = ___0_tilemap;
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_9 = V_0;
 		NullCheck(L_8);
@@ -1214,6 +1236,7 @@ IL_0026:
 
 IL_002d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:172>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_10 = ___0_tilemap;
 		NullCheck(L_10);
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_11;
@@ -1221,11 +1244,11 @@ IL_002d:
 		return L_11;
 	}
 }
-// Method Definition Index: 59059
+// Method Definition Index: 59239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ITilemap_GetInstanceFromTilemap_m2E28AF82FDB0DA192C408551047A9C74FD77FA1F (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* ___0_tilemap, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:178>
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_0 = ___0_tilemap;
 		NullCheck(L_0);
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_1;
@@ -1233,7 +1256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A0
 		return L_1;
 	}
 }
-// Method Definition Index: 59060
+// Method Definition Index: 59240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_HandleRefreshPositions_m993BB5FE5A68A0178A6FB53735BC04AABCAE0763 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* __this, int32_t ___0_count, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___1_usedTileIds, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___2_oldTilesIds, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___3_newTilesIds, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF ___4_positions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1244,7 +1267,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_HandleRefreshPositions_m993BB5F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -1253,6 +1275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_HandleRefreshPositions_m993BB5F
 	Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:187>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_0 = __this->___m_RefreshPos;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF* L_1 = (NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF*)(&__this->___m_RefreshPos);
 		bool L_2;
@@ -1275,6 +1298,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_HandleRefreshPositions_m993BB5F
 
 IL_0022:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:188>
 		int32_t L_6 = ___0_count;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_7;
@@ -1287,26 +1311,33 @@ IL_0022:
 
 IL_0037:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:189>
 		__this->___m_RefreshCount = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:190>
 		__this->___m_NeedSort = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:192>
 		V_0 = 0;
 		goto IL_00a6;
 	}
 
 IL_0049:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:194>
 		int32_t L_9 = V_0;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_10;
 		L_10 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&___2_oldTilesIds))->___m_Buffer, L_9);
 		V_1 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:195>
 		int32_t L_11 = V_0;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_12;
 		L_12 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&___3_newTilesIds))->___m_Buffer, L_11);
 		V_2 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:196>
 		int32_t L_13 = V_0;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_14;
 		L_14 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ((&___4_positions))->___m_Buffer, L_13);
 		V_3 = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:197>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_15 = V_1;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_16;
 		L_16 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
@@ -1318,9 +1349,11 @@ IL_0049:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:199>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_18 = V_1;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_19;
 		L_19 = Resources_EntityIdToObject_m4F01E04BA6CCEE4F56172C135C489F90AFF7054C(L_18, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:200>
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_20 = V_3;
 		NullCheck(((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)CastclassClass((RuntimeObject*)L_19, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)));
 		VirtualActionInvoker2< Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* >::Invoke(6, ((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)CastclassClass((RuntimeObject*)L_19, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)), L_20, __this);
@@ -1328,6 +1361,7 @@ IL_0049:
 
 IL_0083:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:202>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_21 = V_2;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_22;
 		L_22 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
@@ -1339,9 +1373,11 @@ IL_0083:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:204>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_24 = V_2;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_25;
 		L_25 = Resources_EntityIdToObject_m4F01E04BA6CCEE4F56172C135C489F90AFF7054C(L_24, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:205>
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_26 = V_3;
 		NullCheck(((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)CastclassClass((RuntimeObject*)L_25, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)));
 		VirtualActionInvoker2< Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* >::Invoke(6, ((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)CastclassClass((RuntimeObject*)L_25, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)), L_26, __this);
@@ -1349,12 +1385,14 @@ IL_0083:
 
 IL_00a2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:192>
 		int32_t L_27 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_00a6:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:192>
 		int32_t L_28 = V_0;
 		int32_t L_29 = ___0_count;
 		if ((((int32_t)L_28) < ((int32_t)L_29)))
@@ -1363,10 +1401,11 @@ IL_00a6:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:208>
 		return;
 	}
 }
-// Method Definition Index: 59061
+// Method Definition Index: 59241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_FindAllRefreshPositions_mDC7FB28AE68144CBFC5D0FEB7113AA16F570A3FE (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___0_tilemap, int32_t ___1_usedTileCount, intptr_t ___2_usedTilesIntPtr, int32_t ___3_count, intptr_t ___4_oldTilesIntPtr, intptr_t ___5_newTilesIntPtr, intptr_t ___6_positionsIntPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1375,7 +1414,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_FindAllRefreshPositions_mDC7FB2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_mAB8B3AE6332BF29F21711643D4FFE57E30E1E055_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	void* V_1 = NULL;
 	void* V_2 = NULL;
@@ -1388,42 +1426,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_FindAllRefreshPositions_mDC7FB2
 	NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:219>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_0 = ___0_tilemap;
 		NullCheck(L_0);
 		L_0->___m_AddToList = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:221>
 		void* L_1;
 		L_1 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___2_usedTilesIntPtr), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:222>
 		void* L_2;
 		L_2 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___4_oldTilesIntPtr), NULL);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:223>
 		void* L_3;
 		L_3 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___5_newTilesIntPtr), NULL);
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:224>
 		void* L_4;
 		L_4 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___6_positionsIntPtr), NULL);
 		V_2 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:226>
 		int32_t L_5 = ___1_usedTileCount;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_6;
 		L_6 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_1, L_5, 0, NULL);
 		V_3 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:227>
 		void* L_7 = V_0;
 		int32_t L_8 = ___3_count;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_9;
 		L_9 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_7, L_8, 0, NULL);
 		V_4 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:228>
 		void* L_10 = V_1;
 		int32_t L_11 = ___3_count;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_12;
 		L_12 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_10, L_11, 0, NULL);
 		V_5 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:229>
 		void* L_13 = V_2;
 		int32_t L_14 = ___3_count;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_15;
 		L_15 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisVector3Int_t65CB06F557251D18A37BD71F3655BA836A357376_m68CCE7D85BD452D727A41279CA4D553EE8B627FF(L_13, L_14, 0, NULL);
 		V_6 = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:238>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_16 = ___0_tilemap;
 		NullCheck(L_16);
 		L_16->___m_NeedSort = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:240>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_17 = ___0_tilemap;
 		int32_t L_18 = ___3_count;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_19 = V_3;
@@ -1432,6 +1481,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_FindAllRefreshPositions_mDC7FB2
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_22 = V_6;
 		NullCheck(L_17);
 		VirtualActionInvoker5< int32_t, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF >::Invoke(5, L_17, L_18, L_19, L_20, L_21, L_22);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:242>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_23 = ___0_tilemap;
 		NullCheck(L_23);
 		Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* L_24 = L_23->___m_Tilemap;
@@ -1447,20 +1497,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_FindAllRefreshPositions_mDC7FB2
 		bool L_31 = L_30->___m_NeedSort;
 		NullCheck(L_24);
 		Tilemap_RefreshTilesNative_m41910B001068E9FD45A18CB06132B6F2AFA95C9A(L_24, L_27, L_29, L_31, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:243>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_32 = ___0_tilemap;
 		NullCheck(L_32);
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF* L_33 = (NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF*)(&L_32->___m_RefreshPos);
 		NativeArray_1_Dispose_mAB8B3AE6332BF29F21711643D4FFE57E30E1E055(L_33, NativeArray_1_Dispose_mAB8B3AE6332BF29F21711643D4FFE57E30E1E055_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:244>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_34 = ___0_tilemap;
 		NullCheck(L_34);
 		L_34->___m_AddToList = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:245>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_35 = ___0_tilemap;
 		NullCheck(L_35);
 		L_35->___m_NeedSort = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:250>
 		return;
 	}
 }
-// Method Definition Index: 59062
+// Method Definition Index: 59242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_HandleAllTilesOnEnable_m54C5FE8BB9649EAF6D0180D185B7F1FEA70A5DB3 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___0_tilemap, int32_t ___1_usedTileCount, intptr_t ___2_usedTilesIntPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1471,7 +1525,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_HandleAllTilesOnEnable_m54C5FE8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -1479,22 +1532,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_HandleAllTilesOnEnable_m54C5FE8
 	memset((&V_2), 0, sizeof(V_2));
 	TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* V_3 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:262>
 		void* L_0;
 		L_0 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___2_usedTilesIntPtr), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:263>
 		int32_t L_1 = ___1_usedTileCount;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_2;
 		L_2 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_0, L_1, 0, NULL);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:270>
 		V_1 = 0;
 		goto IL_004e;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:272>
 		int32_t L_3 = V_1;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&V_0))->___m_Buffer, L_3);
 		V_2 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:273>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_5 = V_2;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6;
 		L_6 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
@@ -1506,10 +1564,12 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:275>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_8 = V_2;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_9;
 		L_9 = Resources_EntityIdToObject_m4F01E04BA6CCEE4F56172C135C489F90AFF7054C(L_8, NULL);
 		V_3 = ((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)IsInstClass((RuntimeObject*)L_9, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:276>
 		TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* L_10 = V_3;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_11;
@@ -1520,9 +1580,11 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:278>
 		TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* L_12 = V_3;
 		NullCheck(L_12);
 		VirtualActionInvoker0::Invoke(5, L_12);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:279>
 		TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* L_13 = V_3;
 		NullCheck(L_13);
 		VirtualActionInvoker0::Invoke(4, L_13);
@@ -1530,12 +1592,14 @@ IL_0013:
 
 IL_004a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:270>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_004e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:270>
 		int32_t L_15 = V_1;
 		int32_t L_16 = ___1_usedTileCount;
 		if ((((int32_t)L_15) < ((int32_t)L_16)))
@@ -1544,10 +1608,11 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:287>
 		return;
 	}
 }
-// Method Definition Index: 59063
+// Method Definition Index: 59243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ITilemap_HandleGetAllTileData_m16652510E6F0C3E158CA44824830BA8F3BCF8F06 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* __this, int32_t ___0_usedTileCount, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___1_usedTilesIds, int32_t ___2_count, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___3_tileIds, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF ___4_positions, NativeArray_1_t1520D9CD4959D9455C36ED19E490DBDC32B6EF5C ___5_tileDataArray, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1558,7 +1623,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -1568,20 +1632,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:296>
 		V_0 = 0;
 		goto IL_0053;
 	}
 
 IL_0004:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:298>
 		int32_t L_0 = V_0;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&___3_tileIds))->___m_Buffer, L_0);
 		V_1 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:299>
 		int32_t L_2 = V_0;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ((&___4_positions))->___m_Buffer, L_2);
 		V_2 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:300>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_4 = V_1;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_5;
 		L_5 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
@@ -1593,6 +1661,7 @@ IL_0004:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:302>
 		NativeArray_1_t1520D9CD4959D9455C36ED19E490DBDC32B6EF5C L_7 = ___5_tileDataArray;
 		void* L_8;
 		L_8 = NativeArrayUnsafeUtility_GetUnsafePtr_TisTileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_mE48D9F4DD8A7C60202ED5593585012E44ECA6621_inline(L_7, NULL);
@@ -1600,13 +1669,16 @@ IL_0004:
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_10;
 		L_10 = UnsafeUtility_ArrayElementAsRef_TisTileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_mA5DDA5569C1AB3A1182D7F0AAF5ACCB93020DBFD_inline(L_8, L_9, NULL);
 		V_3 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:303>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_11 = V_3;
 		CHECKED_LOCAL_INIT(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_StaticInit,(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F L_12 = ((TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_StaticFields*)il2cpp_codegen_static_fields_for(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_il2cpp_TypeInfo_var))->___Default;
 		*(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F*)L_11 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:304>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_13 = V_1;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_14;
 		L_14 = Resources_EntityIdToObject_m4F01E04BA6CCEE4F56172C135C489F90AFF7054C(L_13, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:305>
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_15 = V_2;
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_16 = V_3;
 		NullCheck(((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)IsInstClass((RuntimeObject*)L_14, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)));
@@ -1615,12 +1687,14 @@ IL_0004:
 
 IL_004f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:296>
 		int32_t L_17 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
 IL_0053:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:296>
 		int32_t L_18 = V_0;
 		int32_t L_19 = ___2_count;
 		if ((((int32_t)L_18) < ((int32_t)L_19)))
@@ -1629,15 +1703,15 @@ IL_0053:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:308>
 		il2cpp_codegen_initobj((&V_4), sizeof(JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08));
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_20 = V_4;
 		return L_20;
 	}
 }
-// Method Definition Index: 59064
+// Method Definition Index: 59244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_GetAllTileData_mD124BA30D0CBCCF6360DB013D4F3A68E8B2F2F37 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___0_tilemap, int32_t ___1_usedTileCount, intptr_t ___2_usedTilesIntPtr, int32_t ___3_count, intptr_t ___4_tilesIntPtr, intptr_t ___5_positionsIntPtr, intptr_t ___6_outTileDataIntPtr, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08* ___7_jobHandle, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	void* V_1 = NULL;
 	void* V_2 = NULL;
@@ -1650,36 +1724,45 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_GetAllTileData_mD124BA30D0CBCCF
 	NativeArray_1_t1520D9CD4959D9455C36ED19E490DBDC32B6EF5C V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:321>
 		void* L_0;
 		L_0 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___2_usedTilesIntPtr), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:322>
 		void* L_1;
 		L_1 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___4_tilesIntPtr), NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:323>
 		void* L_2;
 		L_2 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___5_positionsIntPtr), NULL);
 		V_1 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:324>
 		void* L_3;
 		L_3 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___6_outTileDataIntPtr), NULL);
 		V_2 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:326>
 		int32_t L_4 = ___1_usedTileCount;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_5;
 		L_5 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_0, L_4, 0, NULL);
 		V_3 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:327>
 		void* L_6 = V_0;
 		int32_t L_7 = ___3_count;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_8;
 		L_8 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_6, L_7, 0, NULL);
 		V_4 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:328>
 		void* L_9 = V_1;
 		int32_t L_10 = ___3_count;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_11;
 		L_11 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisVector3Int_t65CB06F557251D18A37BD71F3655BA836A357376_m68CCE7D85BD452D727A41279CA4D553EE8B627FF(L_9, L_10, 0, NULL);
 		V_5 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:329>
 		void* L_12 = V_2;
 		int32_t L_13 = ___3_count;
 		NativeArray_1_t1520D9CD4959D9455C36ED19E490DBDC32B6EF5C L_14;
 		L_14 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisTileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_mD61DE9D9D0F7E928CED8EA63A59BD8BE1276D07C(L_12, L_13, 0, NULL);
 		V_6 = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:340>
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08* L_15 = ___7_jobHandle;
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_16 = ___0_tilemap;
 		int32_t L_17 = ___1_usedTileCount;
@@ -1692,10 +1775,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_GetAllTileData_mD124BA30D0CBCCF
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_23;
 		L_23 = VirtualFuncInvoker6< JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08, int32_t, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, int32_t, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF, NativeArray_1_t1520D9CD4959D9455C36ED19E490DBDC32B6EF5C >::Invoke(6, L_16, L_17, L_18, L_19, L_20, L_21, L_22);
 		*(JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08*)L_15 = L_23;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:346>
 		return;
 	}
 }
-// Method Definition Index: 59065
+// Method Definition Index: 59245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ITilemap_HandleGetAllTileAnimation_m090E7AA54A019D142A61ED51E7A20E69D484C46F (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* __this, int32_t ___0_usedTileCount, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___1_usedTilesIds, NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB ___2_usedTileHasAnimation, int32_t ___3_count, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___4_tileIds, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF ___5_positions, NativeArray_1_t8F7B4167FD25789BBF2196B004CD4762B5C47FDD ___6_tileAnimationDataArray, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1704,7 +1788,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -1714,16 +1797,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:356>
 		V_0 = 0;
 		goto IL_0089;
 	}
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:358>
 		int32_t L_0 = V_0;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&___4_tileIds))->___m_Buffer, L_0);
 		V_1 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:359>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2 = V_1;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_3;
 		L_3 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
@@ -1735,12 +1821,14 @@ IL_0007:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:361>
 		V_2 = 0;
 		goto IL_0081;
 	}
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:363>
 		int32_t L_5 = V_2;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_6;
 		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&___1_usedTilesIds))->___m_Buffer, L_5);
@@ -1753,6 +1841,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:365>
 		int32_t L_9 = V_2;
 		bool L_10;
 		L_10 = IL2CPP_NATIVEARRAY_GET_ITEM(bool, ((&___2_usedTileHasAnimation))->___m_Buffer, L_9);
@@ -1762,38 +1851,47 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:367>
 		int32_t L_11 = V_0;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_12;
 		L_12 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ((&___5_positions))->___m_Buffer, L_11);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:368>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_13 = V_1;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_14;
 		L_14 = Resources_EntityIdToObject_m4F01E04BA6CCEE4F56172C135C489F90AFF7054C(L_13, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:369>
 		il2cpp_codegen_initobj((&V_3), sizeof(TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:370>
 		int32_t L_15 = V_0;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_16;
 		L_16 = IL2CPP_NATIVEARRAY_GET_ITEM(Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ((&___5_positions))->___m_Buffer, L_15);
 		NullCheck(((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)IsInstClass((RuntimeObject*)L_14, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)));
 		bool L_17;
 		L_17 = VirtualFuncInvoker3< bool, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164*, TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* >::Invoke(8, ((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)IsInstClass((RuntimeObject*)L_14, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)), L_16, __this, (&V_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:371>
 		NativeArray_1_t8F7B4167FD25789BBF2196B004CD4762B5C47FDD L_18 = ___6_tileAnimationDataArray;
 		void* L_19;
 		L_19 = NativeArrayUnsafeUtility_GetUnsafePtr_TisTileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D_m0F44EA02D9768A8B117B4030576154479E2D1C48_inline(L_18, NULL);
 		int32_t L_20 = V_0;
 		TileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D* L_21;
 		L_21 = UnsafeUtility_ArrayElementAsRef_TisTileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D_m7A951EB07E43DBFF2C7A8B10F3D49510F20600CC_inline(L_19, L_20, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:372>
 		TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149 L_22 = V_3;
 		TileAnimationEntityIdData_CopyFrom_mF0C69B090E504430F0B7E485FA84281548C660C9(L_21, L_22, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:374>
 		goto IL_0085;
 	}
 
 IL_007d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:361>
 		int32_t L_23 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_0081:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:361>
 		int32_t L_24 = V_2;
 		int32_t L_25 = ___0_usedTileCount;
 		if ((((int32_t)L_24) < ((int32_t)L_25)))
@@ -1804,12 +1902,14 @@ IL_0081:
 
 IL_0085:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:356>
 		int32_t L_26 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0089:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:356>
 		int32_t L_27 = V_0;
 		int32_t L_28 = ___3_count;
 		if ((((int32_t)L_27) < ((int32_t)L_28)))
@@ -1818,15 +1918,15 @@ IL_0089:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:379>
 		il2cpp_codegen_initobj((&V_4), sizeof(JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08));
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_29 = V_4;
 		return L_29;
 	}
 }
-// Method Definition Index: 59066
+// Method Definition Index: 59246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_GetAllTileAnimationData_m5CCA4606C7AE5B4B7F4A96C683B7A56F853FA36B (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___0_tilemap, int32_t ___1_usedTileCount, intptr_t ___2_usedTilesIntPtr, intptr_t ___3_usedTileHasAnimationIntPtr, int32_t ___4_count, intptr_t ___5_tilesIntPtr, intptr_t ___6_positionsIntPtr, intptr_t ___7_outTileAnimationDataIntPtr, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08* ___8_jobHandle, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	void* V_1 = NULL;
 	void* V_2 = NULL;
@@ -1842,44 +1942,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_GetAllTileAnimationData_m5CCA46
 	NativeArray_1_t8F7B4167FD25789BBF2196B004CD4762B5C47FDD V_8;
 	memset((&V_8), 0, sizeof(V_8));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:393>
 		void* L_0;
 		L_0 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___2_usedTilesIntPtr), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:394>
 		void* L_1;
 		L_1 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___3_usedTileHasAnimationIntPtr), NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:395>
 		void* L_2;
 		L_2 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___5_tilesIntPtr), NULL);
 		V_1 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:396>
 		void* L_3;
 		L_3 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___6_positionsIntPtr), NULL);
 		V_2 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:397>
 		void* L_4;
 		L_4 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___7_outTileAnimationDataIntPtr), NULL);
 		V_3 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:399>
 		int32_t L_5 = ___1_usedTileCount;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_6;
 		L_6 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_0, L_5, 0, NULL);
 		V_4 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:400>
 		void* L_7 = V_0;
 		int32_t L_8 = ___1_usedTileCount;
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_9;
 		L_9 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m755CEF37289774CA34DDEC968D5BB1DA8D14E87F(L_7, L_8, 0, NULL);
 		V_5 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:401>
 		void* L_10 = V_1;
 		int32_t L_11 = ___4_count;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_12;
 		L_12 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_10, L_11, 0, NULL);
 		V_6 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:402>
 		void* L_13 = V_2;
 		int32_t L_14 = ___4_count;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_15;
 		L_15 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisVector3Int_t65CB06F557251D18A37BD71F3655BA836A357376_m68CCE7D85BD452D727A41279CA4D553EE8B627FF(L_13, L_14, 0, NULL);
 		V_7 = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:403>
 		void* L_16 = V_3;
 		int32_t L_17 = ___4_count;
 		NativeArray_1_t8F7B4167FD25789BBF2196B004CD4762B5C47FDD L_18;
 		L_18 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisTileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D_m207DD029EF16FFC4446F13782706C2D50206A41D(L_16, L_17, 0, NULL);
 		V_8 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:415>
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08* L_19 = ___8_jobHandle;
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_20 = ___0_tilemap;
 		int32_t L_21 = ___1_usedTileCount;
@@ -1893,10 +2004,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_GetAllTileAnimationData_m5CCA46
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_28;
 		L_28 = VirtualFuncInvoker7< JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08, int32_t, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB, int32_t, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF, NativeArray_1_t8F7B4167FD25789BBF2196B004CD4762B5C47FDD >::Invoke(7, L_20, L_21, L_22, L_23, L_24, L_25, L_26, L_27);
 		*(JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08*)L_19 = L_28;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:421>
 		return;
 	}
 }
-// Method Definition Index: 59067
+// Method Definition Index: 59247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ITilemap_HandleAllTileStartUp_m02AA1A9F6E6642E249B63D93F93BD771F6F84954 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* __this, int32_t ___0_usedTileCount, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___1_usedTilesIds, NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB ___2_usedTileHasStartUp, int32_t ___3_count, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___4_tileIds, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___5_tileGameObjectIds, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF ___6_positions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1906,7 +2018,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* V_0 = NULL;
 	Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376* V_1 = NULL;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* V_2 = NULL;
@@ -1922,31 +2033,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_9;
 	memset((&V_9), 0, sizeof(V_9));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:431>
 		V_0 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:432>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_0 = ___6_positions;
 		void* L_1;
 		L_1 = NativeArrayUnsafeUtility_GetUnsafePtr_TisVector3Int_t65CB06F557251D18A37BD71F3655BA836A357376_m107087D4E0D8586A740888780C09EB3202EADD4F_inline(L_0, NULL);
 		V_1 = (Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376*)L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:433>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_2 = ___4_tileIds;
 		void* L_3;
 		L_3 = NativeArrayUnsafeUtility_GetUnsafePtr_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m646BE2D9499BAEE69F9932D21ABEA46CB925425B_inline(L_2, NULL);
 		V_2 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:434>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_4 = ___5_tileGameObjectIds;
 		void* L_5;
 		L_5 = NativeArrayUnsafeUtility_GetUnsafePtr_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m646BE2D9499BAEE69F9932D21ABEA46CB925425B_inline(L_4, NULL);
 		V_3 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:435>
 		V_4 = 0;
 		goto IL_00d7;
 	}
 
 IL_0022:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:437>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_6 = V_2;
 		int32_t L_7 = V_4;
 		intptr_t L_8 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_7,NULL));
 		uint32_t L_9 = sizeof(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8);
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_10 = (*(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)((EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)il2cpp_codegen_add((intptr_t)L_6, ((intptr_t)il2cpp_codegen_multiply(L_8, (int32_t)L_9)))));
 		V_5 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:438>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_11 = V_5;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_12;
 		L_12 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
@@ -1958,12 +2076,14 @@ IL_0022:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:440>
 		V_6 = 0;
 		goto IL_00c9;
 	}
 
 IL_004b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:442>
 		int32_t L_14 = V_6;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_15;
 		L_15 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&___1_usedTilesIds))->___m_Buffer, L_14);
@@ -1976,6 +2096,7 @@ IL_004b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:444>
 		int32_t L_18 = V_6;
 		bool L_19;
 		L_19 = IL2CPP_NATIVEARRAY_GET_ITEM(bool, ((&___2_usedTileHasStartUp))->___m_Buffer, L_18);
@@ -1985,19 +2106,23 @@ IL_004b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:446>
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376* L_20 = V_1;
 		int32_t L_21 = V_4;
 		intptr_t L_22 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_21,NULL));
 		uint32_t L_23 = sizeof(Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376);
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_24 = (*(Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376*)((Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376*)il2cpp_codegen_add((intptr_t)L_20, ((intptr_t)il2cpp_codegen_multiply(L_22, (int32_t)L_23)))));
 		V_7 = L_24;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:447>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_25 = V_3;
 		int32_t L_26 = V_4;
 		intptr_t L_27 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_26,NULL));
 		uint32_t L_28 = sizeof(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8);
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_29 = (*(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)((EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)il2cpp_codegen_add((intptr_t)L_25, ((intptr_t)il2cpp_codegen_multiply(L_27, (int32_t)L_28)))));
 		V_8 = L_29;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:448>
 		V_0 = (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:449>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_30 = V_8;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_31;
 		L_31 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
@@ -2009,6 +2134,7 @@ IL_004b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:450>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_33 = V_8;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_34;
 		L_34 = Resources_EntityIdToObject_m4F01E04BA6CCEE4F56172C135C489F90AFF7054C(L_33, NULL);
@@ -2017,25 +2143,30 @@ IL_004b:
 
 IL_00ab:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:451>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_35 = V_5;
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_36;
 		L_36 = Resources_EntityIdToObject_m4F01E04BA6CCEE4F56172C135C489F90AFF7054C(L_35, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:452>
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_37 = V_7;
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_38 = V_0;
 		NullCheck(((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)IsInstClass((RuntimeObject*)L_36, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)));
 		bool L_39;
 		L_39 = VirtualFuncInvoker3< bool, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* >::Invoke(9, ((TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9*)IsInstClass((RuntimeObject*)L_36, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9_il2cpp_TypeInfo_var)), L_37, __this, L_38);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:454>
 		goto IL_00d1;
 	}
 
 IL_00c3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:440>
 		int32_t L_40 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_00c9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:440>
 		int32_t L_41 = V_6;
 		int32_t L_42 = ___0_usedTileCount;
 		if ((((int32_t)L_41) < ((int32_t)L_42)))
@@ -2046,12 +2177,14 @@ IL_00c9:
 
 IL_00d1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:435>
 		int32_t L_43 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_43, 1));
 	}
 
 IL_00d7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:435>
 		int32_t L_44 = V_4;
 		int32_t L_45 = ___3_count;
 		if ((((int32_t)L_44) < ((int32_t)L_45)))
@@ -2060,15 +2193,15 @@ IL_00d7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:459>
 		il2cpp_codegen_initobj((&V_9), sizeof(JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08));
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_46 = V_9;
 		return L_46;
 	}
 }
-// Method Definition Index: 59068
+// Method Definition Index: 59248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_DoAllTileStartUp_m6C05E9EB817BAE77F9749FA7E3838A389D1F4A00 (ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___0_tilemap, int32_t ___1_usedTileCount, intptr_t ___2_usedTilesIntPtr, intptr_t ___3_usedTileHasStartUpIntPtr, int32_t ___4_count, intptr_t ___5_tilesIntPtr, intptr_t ___6_gameObjectsIntPtr, intptr_t ___7_positionsIntPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	void* V_1 = NULL;
 	void* V_2 = NULL;
@@ -2086,44 +2219,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_DoAllTileStartUp_m6C05E9EB817BA
 	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_9;
 	memset((&V_9), 0, sizeof(V_9));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:472>
 		void* L_0;
 		L_0 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___2_usedTilesIntPtr), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:473>
 		void* L_1;
 		L_1 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___3_usedTileHasStartUpIntPtr), NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:474>
 		void* L_2;
 		L_2 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___5_tilesIntPtr), NULL);
 		V_1 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:475>
 		void* L_3;
 		L_3 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___6_gameObjectsIntPtr), NULL);
 		V_2 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:476>
 		void* L_4;
 		L_4 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___7_positionsIntPtr), NULL);
 		V_3 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:478>
 		int32_t L_5 = ___1_usedTileCount;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_6;
 		L_6 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_0, L_5, 0, NULL);
 		V_4 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:479>
 		void* L_7 = V_0;
 		int32_t L_8 = ___1_usedTileCount;
 		NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB L_9;
 		L_9 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m755CEF37289774CA34DDEC968D5BB1DA8D14E87F(L_7, L_8, 0, NULL);
 		V_5 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:480>
 		void* L_10 = V_1;
 		int32_t L_11 = ___4_count;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_12;
 		L_12 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_10, L_11, 0, NULL);
 		V_6 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:481>
 		void* L_13 = V_2;
 		int32_t L_14 = ___4_count;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_15;
 		L_15 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m1C9C6EB3CA730F7910703C11AF98A41FDEFB3541(L_13, L_14, 0, NULL);
 		V_7 = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:482>
 		void* L_16 = V_3;
 		int32_t L_17 = ___4_count;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_18;
 		L_18 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisVector3Int_t65CB06F557251D18A37BD71F3655BA836A357376_m68CCE7D85BD452D727A41279CA4D553EE8B627FF(L_16, L_17, 0, NULL);
 		V_8 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:493>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_19 = ___0_tilemap;
 		int32_t L_20 = ___1_usedTileCount;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_21 = V_4;
@@ -2136,7 +2280,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_DoAllTileStartUp_m6C05E9EB817BA
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_27;
 		L_27 = VirtualFuncInvoker7< JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08, int32_t, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t107C57D0357BCF9956A60495CD8FAADDF1D26AFB, int32_t, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF >::Invoke(8, L_19, L_20, L_21, L_22, L_23, L_24, L_25, L_26);
 		V_9 = L_27;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:494>
 		JobHandle_Complete_mDCED35A125AAB37EDDAB2E31C805B4904B614A4A((&V_9), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/ITilemap.cs:499>
 		return;
 	}
 }
@@ -2148,16 +2294,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ITilemap_DoAllTileStartUp_m6C05E9EB817BA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59069
+// Method Definition Index: 59249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* Tile_get_sprite_m3324CBA00505C3C95DA57FC3A6F8B0D5FA2EF553 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:15>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_Sprite;
 		return L_0;
 	}
 }
-// Method Definition Index: 59070
+// Method Definition Index: 59250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_sprite_mD9F351775FDFDFFA0FCC40121B4C54D566052D18 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2167,16 +2313,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_sprite_mD9F351775FDFDFFA0FCC401
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B2_0 = NULL;
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B1_0 = NULL;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B3_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:18>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = ___0_value;
 		__this->___m_Sprite = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Sprite), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:19>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_1 = __this->___m_Sprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -2210,57 +2357,60 @@ IL_0028:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___m_SpriteEntityId = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:20>
 		return;
 	}
 }
-// Method Definition Index: 59071
+// Method Definition Index: 59251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Tile_get_color_mD50E790F486A1E64757E9471D48BA42FC9ECCE4C (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:22>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = __this->___m_Color;
 		return L_0;
 	}
 }
-// Method Definition Index: 59072
+// Method Definition Index: 59252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_color_m9D76C21865CA89F39FF56C112CB13AFD45CD8B69 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:22>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = ___0_value;
 		__this->___m_Color = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:22>
 		return;
 	}
 }
-// Method Definition Index: 59073
+// Method Definition Index: 59253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Tile_get_transform_mFA119A0C353E4E75C92C8BE829C6BDFA40F17643 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:23>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = __this->___m_Transform;
 		return L_0;
 	}
 }
-// Method Definition Index: 59074
+// Method Definition Index: 59254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_transform_m2E46927D29823DBDC3B7B36E013845006075EB02 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:23>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = ___0_value;
 		__this->___m_Transform = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:23>
 		return;
 	}
 }
-// Method Definition Index: 59075
+// Method Definition Index: 59255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Tile_get_gameObject_m8B1B09FD1B6B5A0402D63D3AFF139C6078754077 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:26>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___m_InstancedGameObject;
 		return L_0;
 	}
 }
-// Method Definition Index: 59076
+// Method Definition Index: 59256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_gameObject_mD4C82AFCA4B96D44BE5549CFF9E0F36218A4ECE9 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2270,16 +2420,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_gameObject_mD4C82AFCA4B96D44BE5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B2_0 = NULL;
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B1_0 = NULL;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B3_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:29>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = ___0_value;
 		__this->___m_InstancedGameObject = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_InstancedGameObject), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:30>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___m_InstancedGameObject;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2;
@@ -2313,48 +2464,51 @@ IL_0028:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___m_InstancedGameObjectEntityId = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 59077
+// Method Definition Index: 59257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tile_get_flags_m4AC2E9F8CF43DB83E9F8389EFDF7E6111E5A9806 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:33>
 		int32_t L_0 = __this->___m_Flags;
 		return L_0;
 	}
 }
-// Method Definition Index: 59078
+// Method Definition Index: 59258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_flags_mE221D85F2B767EC5C3D473266CB7AABD66674DEA (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:33>
 		int32_t L_0 = ___0_value;
 		__this->___m_Flags = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 59079
+// Method Definition Index: 59259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tile_get_colliderType_mDB7A2E3BEF055617F6AC198841938B79C289E967 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:34>
 		int32_t L_0 = __this->___m_ColliderType;
 		return L_0;
 	}
 }
-// Method Definition Index: 59080
+// Method Definition Index: 59260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_set_colliderType_m21E434F55E4CC8AEB867E7FCF88821EFFC9CEB3F (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:34>
 		int32_t L_0 = ___0_value;
 		__this->___m_ColliderType = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:34>
 		return;
 	}
 }
-// Method Definition Index: 59081
+// Method Definition Index: 59261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_OnEnable_m602D367FBEE997C4A24D1ADE0FB9246B3A9E3CE7 (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2364,7 +2518,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_OnEnable_m602D367FBEE997C4A24D1ADE0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B2_0 = NULL;
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B1_0 = NULL;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 G_B3_0;
@@ -2376,7 +2529,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_OnEnable_m602D367FBEE997C4A24D1ADE0
 	memset((&G_B6_0), 0, sizeof(G_B6_0));
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B6_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:53>
 		TileBase_OnEnable_mA0A00846CDF3A3C87E2AF545349690E458ECB610(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:55>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_Sprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -2410,6 +2565,7 @@ IL_0027:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___m_SpriteEntityId = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:56>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___m_InstancedGameObject;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -2443,10 +2599,11 @@ IL_004d:
 	{
 		NullCheck(G_B6_1);
 		G_B6_1->___m_InstancedGameObjectEntityId = G_B6_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 59082
+// Method Definition Index: 59262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_OnValidate_mD457444A5C27E4FDB90E1CA1B760C327A75A6A2A (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2456,7 +2613,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_OnValidate_mD457444A5C27E4FDB90E1CA
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B2_0 = NULL;
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B1_0 = NULL;
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 G_B3_0;
@@ -2468,6 +2624,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_OnValidate_mD457444A5C27E4FDB90E1CA
 	memset((&G_B6_0), 0, sizeof(G_B6_0));
 	Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* G_B6_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:61>
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_0 = __this->___m_Sprite;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -2501,6 +2658,7 @@ IL_0021:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___m_SpriteEntityId = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:62>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___m_InstancedGameObject;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -2534,10 +2692,11 @@ IL_0047:
 	{
 		NullCheck(G_B6_1);
 		G_B6_1->___m_InstancedGameObjectEntityId = G_B6_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:63>
 		return;
 	}
 }
-// Method Definition Index: 59083
+// Method Definition Index: 59263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_GetTileData_m187B4A0A655AAB70CC8EC203F78E4777ABB96D4E (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* ___2_tileData, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2547,42 +2706,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile_GetTileData_m187B4A0A655AAB70CC8EC2
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:67>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_0 = ___2_tileData;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_1 = __this->___m_SpriteEntityId;
 		CHECKED_LOCAL_INIT(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_StaticInit,(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TileData_set_spriteEntityId_m5BFCE5014EC29E75AD08DAE549537223B00B4724_inline(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:68>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_2 = ___2_tileData;
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_3 = __this->___m_Color;
 		TileData_set_color_m5E759823878243A226EF46419FAD7C0CC3D5F40A_inline(L_2, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:69>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_4 = ___2_tileData;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_5 = __this->___m_Transform;
 		TileData_set_transform_m71074A780C066292F940002A7165658E9CC01F9F_inline(L_4, L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:70>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_6 = ___2_tileData;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_7 = __this->___m_InstancedGameObjectEntityId;
 		TileData_set_gameObjectEntityId_m8612ECD815D16E7A4193275860BF9E3073888849_inline(L_6, L_7, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:71>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_8 = ___2_tileData;
 		int32_t L_9 = __this->___m_Flags;
 		TileData_set_flags_mEB46B1364D6DB7F77C2E1E43AFD31381B291BD30_inline(L_8, L_9, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:72>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_10 = ___2_tileData;
 		int32_t L_11 = __this->___m_ColliderType;
 		TileData_set_colliderType_mE12359ADEF5F42CC0B635DCBAEC3035F0526FA96_inline(L_10, L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:73>
 		return;
 	}
 }
-// Method Definition Index: 59084
+// Method Definition Index: 59264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile__ctor_m1680C25E80E5ACCB156133C14199BD5BFE00EA5E (Tile_t33119F106CFC3DC767E7D9306A958AAE12133490* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:39>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		L_0 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		__this->___m_Color = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:41>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_1;
 		L_1 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
 		__this->___m_Transform = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:45>
 		__this->___m_Flags = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tile.cs:47>
 		__this->___m_ColliderType = 1;
 		TileBase__ctor_mBFD0A0ACF9DB1F08783B9F3F35D4E61C9205D4A2(__this, NULL);
 		return;
@@ -2604,86 +2772,90 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tile__ctor_m1680C25E80E5ACCB156133C14199
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59085
+// Method Definition Index: 59265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 TileBase_get_cachedEntityId_mBEB961CD9BCF911932BCAE40A2FC676F65788F63 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:10>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0 = __this->___m_CachedEntityId;
 		return L_0;
 	}
 }
-// Method Definition Index: 59086
+// Method Definition Index: 59266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_OnEnable_mA0A00846CDF3A3C87E2AF545349690E458ECB610 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:14>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0;
 		L_0 = Object_GetEntityId_mA47FDD98E6DEC141206BD6B02F31B6436C6EF1D7(__this, NULL);
 		__this->___m_CachedEntityId = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 59087
+// Method Definition Index: 59267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_OnDisable_m1DE74F07363AF130DC889D4DD3CBD68C2D6A757F (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:16>
 		return;
 	}
 }
-// Method Definition Index: 59088
+// Method Definition Index: 59268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_RefreshTile_m7302220B588658247D635871B92DBFF7708E2224 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:19>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_0 = ___1_tilemap;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_1 = ___0_position;
 		NullCheck(L_0);
 		ITilemap_RefreshTile_m4C4B0A062A13E986BD20AA87F056982D67FAF69D(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:19>
 		return;
 	}
 }
-// Method Definition Index: 59089
+// Method Definition Index: 59269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_GetTileData_m04B3B474F4DBF88997FF29ABA115A2FFB91BAF81 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* ___2_tileData, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:22>
 		return;
 	}
 }
-// Method Definition Index: 59090
+// Method Definition Index: 59270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F TileBase_GetTileDataNoRef_m657510B6853906E397D8FC7E6F1A8B2DC4B34397 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:25>
 		il2cpp_codegen_initobj((&V_0), sizeof(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:26>
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_0 = ___0_position;
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_1 = ___1_tilemap;
 		VirtualActionInvoker3< Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164*, TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* >::Invoke(7, __this, L_0, L_1, (&V_0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:27>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 59091
+// Method Definition Index: 59271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TileBase_GetTileAnimationData_m8E1C84B8BC0B38E978ECEE6C7AD50D7D8BF810FE (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* ___2_tileAnimationData, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:30>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 59092
+// Method Definition Index: 59272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_GetTileAnimationDataRef_mDF269D1788B3A2ACBE346D6F57955FAB16147E52 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B** ___2_tileAnimationData_AnimatedSprites, float* ___3_tileAnimationData_AnimationSpeed, float* ___4_tileAnimationData_AnimationStartTime, int32_t* ___5_tileAnimationData_Flags, bool* ___6_hasAnimation, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:35>
 		il2cpp_codegen_initobj((&V_1), sizeof(TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149));
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B** L_0 = ___2_tileAnimationData_AnimatedSprites;
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_1 = *(L_0);
@@ -2699,45 +2871,51 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_GetTileAnimationDataRef_mDF269D
 		TileAnimationData_set_flags_m5C1157264844D313EB81E33FFD5CB7EAE165603D_inline((&V_1), L_7, NULL);
 		TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149 L_8 = V_1;
 		V_0 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:43>
 		bool* L_9 = ___6_hasAnimation;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_10 = ___0_position;
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_11 = ___1_tilemap;
 		bool L_12;
 		L_12 = VirtualFuncInvoker3< bool, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164*, TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* >::Invoke(8, __this, L_10, L_11, (&V_0));
 		*(((int8_t*)L_9)) = ((int8_t)L_12);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:45>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B** L_13 = ___2_tileAnimationData_AnimatedSprites;
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_14;
 		L_14 = TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9_inline((&V_0), NULL);
 		*(((RuntimeObject**)L_13)) = ((RuntimeObject*)L_14);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_13), (void*)((RuntimeObject*)L_14));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:46>
 		float* L_15 = ___3_tileAnimationData_AnimationSpeed;
 		float L_16;
 		L_16 = TileAnimationData_get_animationSpeed_m7CCE976FA4FEEF7A55669ABB426EF94DAE97F032_inline((&V_0), NULL);
 		*(L_15) = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:47>
 		float* L_17 = ___4_tileAnimationData_AnimationStartTime;
 		float L_18;
 		L_18 = TileAnimationData_get_animationStartTime_mCA202FBC945C9514558C4618CB5A3D209A03D8D5_inline((&V_0), NULL);
 		*(L_17) = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:48>
 		int32_t* L_19 = ___5_tileAnimationData_Flags;
 		int32_t L_20;
 		L_20 = TileAnimationData_get_flags_mF2A55E6A4868FAC4FC1BF9BAE41BA3D0CCCE2E15_inline((&V_0), NULL);
 		*(L_19) = ((int32_t)L_20);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 59093
+// Method Definition Index: 59273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TileBase_StartUp_mBAF37DBB4DCC7BDB384352D93AB609CEB0E2E78B (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___2_go, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:52>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 59094
+// Method Definition Index: 59274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_StartUpRef_mB00DB38868F87645811DE4784F57278388FAEEF9 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___1_tilemap, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___2_go, bool* ___3_startUpInvokedByUser, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:55>
 		bool* L_0 = ___3_startUpInvokedByUser;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_1 = ___0_position;
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_2 = ___1_tilemap;
@@ -2745,10 +2923,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase_StartUpRef_mB00DB38868F87645811
 		bool L_4;
 		L_4 = VirtualFuncInvoker3< bool, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164*, GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* >::Invoke(9, __this, L_1, L_2, L_3);
 		*(((int8_t*)L_0)) = ((int8_t)L_4);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/TileBase.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 59095
+// Method Definition Index: 59275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase__ctor_mBFD0A0ACF9DB1F08783B9F3F35D4E61C9205D4A2 (TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2765,36 +2944,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileBase__ctor_mBFD0A0ACF9DB1F08783B9F3F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59096
+// Method Definition Index: 59276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tilemap_get_bufferSyncTile_m5506F240CC262FD454CFF9B547F16530F9506B1D (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:18>
 		bool L_0 = __this->___m_BufferSyncTile;
 		return L_0;
 	}
 }
-// Method Definition Index: 59097
+// Method Definition Index: 59277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* Tilemap_get_iTilemap_m0A99F7FF455641E647EBF43218BCB1BDEDCA417F (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:31>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_0 = __this->___m_ITilemap;
 		return L_0;
 	}
 }
-// Method Definition Index: 59098
+// Method Definition Index: 59278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_set_iTilemap_m1217A666B12FA76466A17B5E32C6C6FF56606645 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:34>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_0 = ___0_value;
 		__this->___m_ITilemap = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ITilemap), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:35>
 		return;
 	}
 }
-// Method Definition Index: 59099
+// Method Definition Index: 59279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tilemap_HasLoopEndedForTileAnimationCallback_m6A4AA954E8521E7BFC71B0A44B60DFDE7F7F51BD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2803,19 +2983,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tilemap_HasLoopEndedForTileAnimationCall
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:40>
 		Action_2_tC05151F65CF4D95A1C7A5EE21DFEE184110056B2* L_0 = ((Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_StaticFields*)il2cpp_codegen_static_fields_for(Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var))->___loopEndedForTileAnimation;
 		return (bool)((!(((RuntimeObject*)(Action_2_tC05151F65CF4D95A1C7A5EE21DFEE184110056B2*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 59100
+// Method Definition Index: 59280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_HandleLoopEndedForTileAnimationCallback_m7BA8FF295BA812311BF3854DB2978EAE03B2F9C1 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, int32_t ___0_count, intptr_t ___1_positionsIntPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:45>
 		bool L_0;
 		L_0 = Tilemap_HasLoopEndedForTileAnimationCallback_m6A4AA954E8521E7BFC71B0A44B60DFDE7F7F51BD(NULL);
 		if (L_0)
@@ -2824,23 +3004,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_HandleLoopEndedForTileAnimationC
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:46>
 		return;
 	}
 
 IL_0008:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:48>
 		void* L_1;
 		L_1 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___1_positionsIntPtr), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:49>
 		int32_t L_2 = ___0_count;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_3;
 		L_3 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisVector3Int_t65CB06F557251D18A37BD71F3655BA836A357376_m68CCE7D85BD452D727A41279CA4D553EE8B627FF(L_1, L_2, 0, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:55>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_4 = V_0;
 		Tilemap_SendLoopEndedForTileAnimationCallback_m8D1E624097F94B218E9675EC3AA121C0F22CB6BA(__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 59101
+// Method Definition Index: 59281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendLoopEndedForTileAnimationCallback_m8D1E624097F94B218E9675EC3AA121C0F22CB6BA (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF ___0_positions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2850,14 +3035,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendLoopEndedForTileAnimationCal
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:67>
 		Action_2_tC05151F65CF4D95A1C7A5EE21DFEE184110056B2* L_0 = ((Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_StaticFields*)il2cpp_codegen_static_fields_for(Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var))->___loopEndedForTileAnimation;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_1 = ___0_positions;
 		NullCheck(L_0);
 		Action_2_Invoke_m63AB8CDF184F8712FFDF64CD49CFAFF2FC9DF03D_inline(L_0, __this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:68>
 		goto IL_0016;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -2873,18 +3059,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendLoopEndedForTileAnimationCal
 CATCH_000e:
 	{
 		Exception_t* L_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:72>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogException_mD4CF3A9C64D8D4BA0570D529E705D134A9A5E498(L_2, __this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:73>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0016;
 	}
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 59102
+// Method Definition Index: 59282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tilemap_HasSyncTileCallback_m522AE13C1DEBDDA7EBC7C9BAF1302EB75EF3A0EB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2893,13 +3082,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tilemap_HasSyncTileCallback_m522AE13C1DE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:78>
 		Action_2_t2E142A840461CBB0D9C4B088F1310607E995A8A1* L_0 = ((Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_StaticFields*)il2cpp_codegen_static_fields_for(Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var))->___tilemapTileChanged;
 		return (bool)((!(((RuntimeObject*)(Action_2_t2E142A840461CBB0D9C4B088F1310607E995A8A1*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 59103
+// Method Definition Index: 59283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tilemap_HasPositionsChangedCallback_mD02A9A567086C4F60CA7B4733EAFD173289857FF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2908,13 +3097,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tilemap_HasPositionsChangedCallback_mD02
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:83>
 		Action_2_tC05151F65CF4D95A1C7A5EE21DFEE184110056B2* L_0 = ((Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_StaticFields*)il2cpp_codegen_static_fields_for(Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var))->___tilemapPositionsChanged;
 		return (bool)((!(((RuntimeObject*)(Action_2_tC05151F65CF4D95A1C7A5EE21DFEE184110056B2*)L_0) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
 	}
 }
-// Method Definition Index: 59104
+// Method Definition Index: 59284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_HandleSyncTileCallback_mF1D8059E6F8ED90041313259D5DCFC3DBEB8750A (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* ___0_syncTiles, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2923,8 +3112,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_HandleSyncTileCallback_mF1D8059E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:88>
 		Action_2_t2E142A840461CBB0D9C4B088F1310607E995A8A1* L_0 = ((Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_StaticFields*)il2cpp_codegen_static_fields_for(Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var))->___tilemapTileChanged;
 		if (L_0)
 		{
@@ -2932,23 +3121,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_HandleSyncTileCallback_mF1D8059E
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:89>
 		return;
 	}
 
 IL_0008:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:91>
 		SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* L_1 = ___0_syncTiles;
 		Tilemap_SendTilemapTileChangedCallback_m66E5D12B134C48E57EF4C1B29658CD61B75366EF(__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:92>
 		return;
 	}
 }
-// Method Definition Index: 59105
+// Method Definition Index: 59285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_HandlePositionsChangedCallback_mCEC3B01A5328F6C83163C25CE9EDCD87E5895CD0 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, int32_t ___0_count, intptr_t ___1_positionsIntPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:96>
 		bool L_0;
 		L_0 = Tilemap_HasPositionsChangedCallback_mD02A9A567086C4F60CA7B4733EAFD173289857FF(NULL);
 		if (L_0)
@@ -2957,23 +3149,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_HandlePositionsChangedCallback_m
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:97>
 		return;
 	}
 
 IL_0008:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:99>
 		void* L_1;
 		L_1 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline((&___1_positionsIntPtr), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:100>
 		int32_t L_2 = ___0_count;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_3;
 		L_3 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_TisVector3Int_t65CB06F557251D18A37BD71F3655BA836A357376_m68CCE7D85BD452D727A41279CA4D553EE8B627FF(L_1, L_2, 0, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:106>
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_4 = V_0;
 		Tilemap_SendTilemapPositionsChangedCallback_m8F1D0E0F18A797349A83465F5E68DF01972D75D4(__this, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:112>
 		return;
 	}
 }
-// Method Definition Index: 59106
+// Method Definition Index: 59286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendTilemapTileChangedCallback_m66E5D12B134C48E57EF4C1B29658CD61B75366EF (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* ___0_syncTiles, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2983,14 +3180,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendTilemapTileChangedCallback_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:118>
 		Action_2_t2E142A840461CBB0D9C4B088F1310607E995A8A1* L_0 = ((Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_StaticFields*)il2cpp_codegen_static_fields_for(Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var))->___tilemapTileChanged;
 		SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* L_1 = ___0_syncTiles;
 		NullCheck(L_0);
 		Action_2_Invoke_m66A9645921ABEA3CFC0BB0DB828D756440BDF41D_inline(L_0, __this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:119>
 		goto IL_0016;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -3006,18 +3204,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendTilemapTileChangedCallback_m
 CATCH_000e:
 	{
 		Exception_t* L_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:123>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogException_mD4CF3A9C64D8D4BA0570D529E705D134A9A5E498(L_2, __this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:124>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0016;
 	}
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:125>
 		return;
 	}
 }
-// Method Definition Index: 59107
+// Method Definition Index: 59287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendTilemapPositionsChangedCallback_m8F1D0E0F18A797349A83465F5E68DF01972D75D4 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF ___0_positions, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3027,14 +3228,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendTilemapPositionsChangedCallb
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:131>
 		Action_2_tC05151F65CF4D95A1C7A5EE21DFEE184110056B2* L_0 = ((Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_StaticFields*)il2cpp_codegen_static_fields_for(Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751_il2cpp_TypeInfo_var))->___tilemapPositionsChanged;
 		NativeArray_1_t245D7224A42D1A32B87C64E49B7B434585EC91EF L_1 = ___0_positions;
 		NullCheck(L_0);
 		Action_2_Invoke_m63AB8CDF184F8712FFDF64CD49CFAFF2FC9DF03D_inline(L_0, __this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:132>
 		goto IL_0016;
 	}
 	catch(Il2CppExceptionWrapper& e)
@@ -3050,18 +3252,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_SendTilemapPositionsChangedCallb
 CATCH_000e:
 	{
 		Exception_t* L_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:136>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogException_mD4CF3A9C64D8D4BA0570D529E705D134A9A5E498(L_2, __this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:137>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0016;
 	}
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:138>
 		return;
 	}
 }
-// Method Definition Index: 59108
+// Method Definition Index: 59288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_RefreshTile_mEF4F94212FD9B311431DFFAFE092A4A6EBA580DF (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___0_position, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3091,7 +3296,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 59109
+// Method Definition Index: 59289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_RefreshTilesNative_m41910B001068E9FD45A18CB06132B6F2AFA95C9A (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, void* ___0_positions, int32_t ___1_count, bool ___2_needSortRemoveDup, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3124,81 +3329,88 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 59110
+// Method Definition Index: 59290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* Tilemap_GetITilemapProxy_m1F3D33210444A186C95D5F641D2265A15FF3925C (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:460>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_0;
 		L_0 = ITilemap_CreateInstanceFromTilemap_m8B3F102A6AE35B67FDA2B0C0948A7E1C69E961A3(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 59111
+// Method Definition Index: 59291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_GetLoopEndedForTileAnimationCallbackSettings_mB19F0933D4E0BCBD4EC9BE836B064D25997FDDC8 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, bool* ___0_hasEndLoopForTileAnimationCallback, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:466>
 		bool* L_0 = ___0_hasEndLoopForTileAnimationCallback;
 		bool L_1;
 		L_1 = Tilemap_HasLoopEndedForTileAnimationCallback_m6A4AA954E8521E7BFC71B0A44B60DFDE7F7F51BD(NULL);
 		*(((int8_t*)L_0)) = ((int8_t)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:467>
 		return;
 	}
 }
-// Method Definition Index: 59112
+// Method Definition Index: 59292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_DoLoopEndedForTileAnimationCallback_m30B429EAB1964CD0CD09E3043AA926DE715B2763 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, int32_t ___0_count, intptr_t ___1_positionsIntPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:472>
 		int32_t L_0 = ___0_count;
 		intptr_t L_1 = ___1_positionsIntPtr;
 		Tilemap_HandleLoopEndedForTileAnimationCallback_m7BA8FF295BA812311BF3854DB2978EAE03B2F9C1(__this, L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:473>
 		return;
 	}
 }
-// Method Definition Index: 59113
+// Method Definition Index: 59293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_GetSyncTileCallbackSettings_m1630BBFA37F85D2E29E73EA92DB13C700CC86B29 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, SyncTileCallbackSettings_tBBB8B7336BDE6E578C7A7B1D322A9B1273A76CDA* ___0_settings, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:517>
 		SyncTileCallbackSettings_tBBB8B7336BDE6E578C7A7B1D322A9B1273A76CDA* L_0 = ___0_settings;
 		bool L_1;
 		L_1 = Tilemap_HasSyncTileCallback_m522AE13C1DEBDDA7EBC7C9BAF1302EB75EF3A0EB(NULL);
 		L_0->___hasSyncTileCallback = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:518>
 		SyncTileCallbackSettings_tBBB8B7336BDE6E578C7A7B1D322A9B1273A76CDA* L_2 = ___0_settings;
 		bool L_3;
 		L_3 = Tilemap_HasPositionsChangedCallback_mD02A9A567086C4F60CA7B4733EAFD173289857FF(NULL);
 		L_2->___hasPositionsChangedCallback = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:519>
 		SyncTileCallbackSettings_tBBB8B7336BDE6E578C7A7B1D322A9B1273A76CDA* L_4 = ___0_settings;
 		bool L_5;
 		L_5 = Tilemap_get_bufferSyncTile_m5506F240CC262FD454CFF9B547F16530F9506B1D_inline(__this, NULL);
 		L_4->___isBufferSyncTile = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:520>
 		return;
 	}
 }
-// Method Definition Index: 59114
+// Method Definition Index: 59294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_DoSyncTileCallback_m7BF07E7C678E7A55BDF116FA7C5BEF29963402A2 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* ___0_syncTiles, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:527>
 		SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* L_0 = ___0_syncTiles;
 		Tilemap_HandleSyncTileCallback_mF1D8059E6F8ED90041313259D5DCFC3DBEB8750A(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:528>
 		return;
 	}
 }
-// Method Definition Index: 59115
+// Method Definition Index: 59295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_DoPositionsChangedCallback_mCD3C79A37783BB7DD22454981E0B51394B7990F4 (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, int32_t ___0_count, intptr_t ___1_positionsIntPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:533>
 		int32_t L_0 = ___0_count;
 		intptr_t L_1 = ___1_positionsIntPtr;
 		Tilemap_HandlePositionsChangedCallback_mCEC3B01A5328F6C83163C25CE9EDCD87E5895CD0(__this, L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:534>
 		return;
 	}
 }
-// Method Definition Index: 59116
+// Method Definition Index: 59296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_RefreshTile_Injected_m9EF6875C16B8F425284A6E681CD466C09B753643 (intptr_t ___0__unity_self, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376* ___1_position, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3208,7 +3420,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_RefreshTile_Injected_m9EF6875C16
 	_il2cpp_icall_func = (Tilemap_RefreshTile_Injected_m9EF6875C16B8F425284A6E681CD466C09B753643_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.Tilemaps.Tilemap::RefreshTile_Injected(System.IntPtr,UnityEngine.Vector3Int&)");
 	_il2cpp_icall_func(___0__unity_self, ___1_position);
 }
-// Method Definition Index: 59117
+// Method Definition Index: 59297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tilemap_RefreshTilesNative_Injected_m2A4E6F3D461FED890CBE7D23A5188187DDCAF0F0 (intptr_t ___0__unity_self, void* ___1_positions, int32_t ___2_count, bool ___3_needSortRemoveDup, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3276,23 +3488,27 @@ IL2CPP_EXTERN_C void SyncTile_t0F06ED3A2623F91411C6F4773D87AB58EAD4EC2C_marshal_
 IL2CPP_EXTERN_C void SyncTile_t0F06ED3A2623F91411C6F4773D87AB58EAD4EC2C_marshal_com_cleanup(SyncTile_t0F06ED3A2623F91411C6F4773D87AB58EAD4EC2C_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59118
+// Method Definition Index: 59298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SyncTile_ReconstructArrayElementRaw_mAB83B74E4956BDB26A6B4D70589D1AC9F136DF9E (SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* ___0_array, int32_t ___1_index, TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* ___2_tile, Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 ___3_position, TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F ___4_tileData, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:500>
 		SyncTileU5BU5D_t9B4B242D002401F11525388BC75BDAB6A45714FF* L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		NullCheck(L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:501>
 		SyncTile_t0F06ED3A2623F91411C6F4773D87AB58EAD4EC2C* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
 		TileBase_t07019BD771D35E8EA68118157D6EEE4C770CF0F9* L_3 = ___2_tile;
 		L_2->___m_Tile = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&L_2->___m_Tile), (void*)L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:502>
 		SyncTile_t0F06ED3A2623F91411C6F4773D87AB58EAD4EC2C* L_4 = L_2;
 		Vector3Int_t65CB06F557251D18A37BD71F3655BA836A357376 L_5 = ___3_position;
 		L_4->___m_Position = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:503>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F L_6 = ___4_tileData;
 		L_4->___m_TileData = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:504>
 		return;
 	}
 }
@@ -3354,11 +3570,11 @@ IL2CPP_EXTERN_C void SyncTileCallbackSettings_tBBB8B7336BDE6E578C7A7B1D322A9B127
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59119
+// Method Definition Index: 59299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapBuffer_Dispose_mB03811D59A6F26BE5368C04F59237F90BD486621 (TilemapBuffer_t4A8A7E7C56F1129D6E11C87A2DB28D9F780BCF6D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:597>
 		int32_t L_0 = __this->___m_Length;
 		if (L_0)
 		{
@@ -3366,11 +3582,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapBuffer_Dispose_mB03811D59A6F26BE5
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:598>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:601>
 		int32_t L_1 = __this->___m_Allocator;
 		if ((((int32_t)L_1) == ((int32_t)1)))
 		{
@@ -3378,6 +3596,7 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:602>
 		intptr_t* L_2 = (intptr_t*)(&__this->___m_Buffer);
 		void* L_3;
 		L_3 = IntPtr_ToPointer_m1A0612EED3A1C8B8850BE2943CFC42523064B4F6_inline(L_2, NULL);
@@ -3387,9 +3606,13 @@ IL_0009:
 
 IL_0028:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:604>
 		__this->___m_Buffer = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:605>
 		__this->___m_Length = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:606>
 		__this->___m_Allocator = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:607>
 		return;
 	}
 }
@@ -3423,7 +3646,7 @@ IL2CPP_EXTERN_C  void TilemapBuffer_Dispose_mB03811D59A6F26BE5368C04F59237F90BD4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59120
+// Method Definition Index: 59300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapRenderer_RegisterSpriteAtlasRegistered_m5D7676A05B0B16ABCCF4CEE57BA9E28FA4D171BC (TilemapRenderer_t1A45FD335E86172CFBB77D657E1D6705A477A6CB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3433,15 +3656,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapRenderer_RegisterSpriteAtlasRegis
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TilemapRenderer_OnSpriteAtlasRegistered_m4348D78754045C8B10CEA76195A313790F412ED1_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1066>
 		Action_1_tE96F2DDA71AE56E61CEEC5974B6503D38835E57D* L_0 = (Action_1_tE96F2DDA71AE56E61CEEC5974B6503D38835E57D*)il2cpp_codegen_object_new(Action_1_tE96F2DDA71AE56E61CEEC5974B6503D38835E57D_il2cpp_TypeInfo_var);
 		Action_1__ctor_mDAEB7161DF624FDF6A3DA3C6BE40319FFC05A2E3(L_0, __this, (intptr_t)((void*)TilemapRenderer_OnSpriteAtlasRegistered_m4348D78754045C8B10CEA76195A313790F412ED1_RuntimeMethod_var), NULL);
 		SpriteAtlasManager_add_atlasRegistered_mA46A6A347F25B2E03DB4FD8044B93B4FD8ED50A5(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1067>
 		return;
 	}
 }
-// Method Definition Index: 59121
+// Method Definition Index: 59301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapRenderer_UnregisterSpriteAtlasRegistered_mFE33C972CF738A50A631203D0DD7E325AADFCB08 (TilemapRenderer_t1A45FD335E86172CFBB77D657E1D6705A477A6CB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3451,15 +3675,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapRenderer_UnregisterSpriteAtlasReg
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TilemapRenderer_OnSpriteAtlasRegistered_m4348D78754045C8B10CEA76195A313790F412ED1_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1072>
 		Action_1_tE96F2DDA71AE56E61CEEC5974B6503D38835E57D* L_0 = (Action_1_tE96F2DDA71AE56E61CEEC5974B6503D38835E57D*)il2cpp_codegen_object_new(Action_1_tE96F2DDA71AE56E61CEEC5974B6503D38835E57D_il2cpp_TypeInfo_var);
 		Action_1__ctor_mDAEB7161DF624FDF6A3DA3C6BE40319FFC05A2E3(L_0, __this, (intptr_t)((void*)TilemapRenderer_OnSpriteAtlasRegistered_m4348D78754045C8B10CEA76195A313790F412ED1_RuntimeMethod_var), NULL);
 		SpriteAtlasManager_remove_atlasRegistered_m67E745D3503463E3DB9CC12C157ABB4F469ABE79(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1073>
 		return;
 	}
 }
-// Method Definition Index: 59122
+// Method Definition Index: 59302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapRenderer_OnSpriteAtlasRegistered_m4348D78754045C8B10CEA76195A313790F412ED1 (TilemapRenderer_t1A45FD335E86172CFBB77D657E1D6705A477A6CB* __this, SpriteAtlas_t7B9620FBFBE1CCB781F2ED24A3B2DD37734F66A8* ___0_atlas, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3492,7 +3717,7 @@ IL_000f:
 		return;
 	}
 }
-// Method Definition Index: 59123
+// Method Definition Index: 59303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapRenderer_OnSpriteAtlasRegistered_Injected_mEA941D5042FADDC2E5457247D2DF55324C143D9A (intptr_t ___0__unity_self, intptr_t ___1_atlas, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3510,93 +3735,104 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TilemapRenderer_OnSpriteAtlasRegistered_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59124
+// Method Definition Index: 59304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData_set_spriteEntityId_m5BFCE5014EC29E75AD08DAE549537223B00B4724 (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1089>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0 = ___0_value;
 		__this->___m_Sprite = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59125
+// Method Definition Index: 59305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData_set_color_m5E759823878243A226EF46419FAD7C0CC3D5F40A (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1090>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = ___0_value;
 		__this->___m_Color = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1090>
 		return;
 	}
 }
-// Method Definition Index: 59126
+// Method Definition Index: 59306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData_set_transform_m71074A780C066292F940002A7165658E9CC01F9F (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1091>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = ___0_value;
 		__this->___m_Transform = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1091>
 		return;
 	}
 }
-// Method Definition Index: 59127
+// Method Definition Index: 59307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData_set_gameObjectEntityId_m8612ECD815D16E7A4193275860BF9E3073888849 (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1093>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0 = ___0_value;
 		__this->___m_GameObject = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59128
+// Method Definition Index: 59308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData_set_flags_mEB46B1364D6DB7F77C2E1E43AFD31381B291BD30 (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1094>
 		int32_t L_0 = ___0_value;
 		__this->___m_Flags = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1094>
 		return;
 	}
 }
-// Method Definition Index: 59129
+// Method Definition Index: 59309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData_set_colliderType_mE12359ADEF5F42CC0B635DCBAEC3035F0526FA96 (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1095>
 		int32_t L_0 = ___0_value;
 		__this->___m_ColliderType = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1095>
 		return;
 	}
 }
-// Method Definition Index: 59130
+// Method Definition Index: 59310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F TileData_CreateDefault_m13A39001A47B60635B10FFD06AD65082CBB7D12D (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1107>
 		il2cpp_codegen_initobj((&V_0), sizeof(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1108>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0;
 		L_0 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
 		(&V_0)->___m_Sprite = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1109>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_1;
 		L_1 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		(&V_0)->___m_Color = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1110>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_2;
 		L_2 = Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline(NULL);
 		(&V_0)->___m_Transform = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1111>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_3;
 		L_3 = EntityId_get_None_mD09599DF1A9CD1DA879B59F1512CDFD4DAFCB39B(NULL);
 		(&V_0)->___m_GameObject = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1112>
 		(&V_0)->___m_Flags = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1113>
 		(&V_0)->___m_ColliderType = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1114>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 59131
+// Method Definition Index: 59311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData__cctor_mE2F5A802075C68DE978E46092DC8BF465182934A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3605,8 +3841,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileData__cctor_mE2F5A802075C68DE978E460
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1104>
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F L_0;
 		L_0 = TileData_CreateDefault_m13A39001A47B60635B10FFD06AD65082CBB7D12D(NULL);
 		((TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_StaticFields*)il2cpp_codegen_static_fields_for(TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_il2cpp_TypeInfo_var))->___Default = L_0;
@@ -3757,80 +3993,84 @@ IL2CPP_EXTERN_C void TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149
 IL2CPP_EXTERN_C void TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149_marshal_com_cleanup(TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59132
+// Method Definition Index: 59312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9 (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1152>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_0 = __this->___m_AnimatedSprites;
 		return L_0;
 	}
 }
-// Method Definition Index: 59133
+// Method Definition Index: 59313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationData_set_animatedSprites_m315FE8DAB5071E1FA594AEA74B1B66BBF6A5C3E1 (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1152>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_0 = ___0_value;
 		__this->___m_AnimatedSprites = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AnimatedSprites), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1152>
 		return;
 	}
 }
-// Method Definition Index: 59134
+// Method Definition Index: 59314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TileAnimationData_get_animationSpeed_m7CCE976FA4FEEF7A55669ABB426EF94DAE97F032 (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1153>
 		float L_0 = __this->___m_AnimationSpeed;
 		return L_0;
 	}
 }
-// Method Definition Index: 59135
+// Method Definition Index: 59315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationData_set_animationSpeed_mE1DB382A9D7F0385D70248A93B998405890D4611 (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1153>
 		float L_0 = ___0_value;
 		__this->___m_AnimationSpeed = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1153>
 		return;
 	}
 }
-// Method Definition Index: 59136
+// Method Definition Index: 59316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float TileAnimationData_get_animationStartTime_mCA202FBC945C9514558C4618CB5A3D209A03D8D5 (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1154>
 		float L_0 = __this->___m_AnimationStartTime;
 		return L_0;
 	}
 }
-// Method Definition Index: 59137
+// Method Definition Index: 59317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationData_set_animationStartTime_mBC2F61289403253C6B43C12576A98654B94A9B40 (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1154>
 		float L_0 = ___0_value;
 		__this->___m_AnimationStartTime = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1154>
 		return;
 	}
 }
-// Method Definition Index: 59138
+// Method Definition Index: 59318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TileAnimationData_get_flags_mF2A55E6A4868FAC4FC1BF9BAE41BA3D0CCCE2E15 (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1155>
 		int32_t L_0 = __this->___m_Flags;
 		return L_0;
 	}
 }
-// Method Definition Index: 59139
+// Method Definition Index: 59319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationData_set_flags_m5C1157264844D313EB81E33FFD5CB7EAE165603D (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1155>
 		int32_t L_0 = ___0_value;
 		__this->___m_Flags = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1155>
 		return;
 	}
 }
@@ -3842,11 +4082,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationData_set_flags_m5C115726484
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59140
+// Method Definition Index: 59320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationEntityIdData_set_animatedSpritesEntityIds_m792A8DCCFA03256A4938778F901427D81F4DFE9C (TileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D* __this, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1172>
 		bool L_0;
 		L_0 = NativeArray_1_get_IsCreated_mF45AF946BF1A943882C91E39709196064D35062C_inline((&___0_value), NULL);
 		if (L_0)
@@ -3855,24 +4095,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationEntityIdData_set_animatedSp
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1173>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1176>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_1 = ___0_value;
 		void* L_2;
 		L_2 = NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_m26765E97DA56F8287990A09BA0B758BD386078A4_inline(L_1, NULL);
 		intptr_t L_3;
 		L_3 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(L_2, NULL);
 		__this->___m_AnimatedSpritesEntityIdPtr = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1177>
 		int32_t L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_value))->___m_Length);
 		__this->___m_Count = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1179>
 		return;
 	}
 }
-// Method Definition Index: 59141
+// Method Definition Index: 59321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationEntityIdData_CopyFrom_mF0C69B090E504430F0B7E485FA84281548C660C9 (TileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D* __this, TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149 ___0_other, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3882,7 +4126,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationEntityIdData_CopyFrom_mF0C6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
-	//<source_info:<no-source>:1>
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -3896,8 +4139,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationEntityIdData_CopyFrom_mF0C6
 	int32_t G_B6_1 = 0;
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* G_B6_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1196>
 		__this->___m_AnimatedSpritesEntityIdPtr = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1197>
 		__this->___m_Count = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1198>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_0;
 		L_0 = TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9_inline((&___0_other), NULL);
 		if (!L_0)
@@ -3915,17 +4161,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TileAnimationEntityIdData_CopyFrom_mF0C6
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1200>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_2;
 		L_2 = TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9_inline((&___0_other), NULL);
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
 		NativeArray_1__ctor_mF0B1F9B7EBBAEFD0684E1EC622110B2C0D5FC6E5((&V_0), L_3, 2, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1201>
 		V_1 = 0;
 		goto IL_0067;
 	}
 
 IL_003b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1203>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_4;
 		L_4 = TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9_inline((&___0_other), NULL);
 		int32_t L_5 = V_1;
@@ -3933,6 +4182,7 @@ IL_003b:
 		int32_t L_6 = L_5;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
 		V_2 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1204>
 		int32_t L_8 = V_1;
 		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_9 = V_2;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3970,12 +4220,14 @@ IL_0058:
 IL_005e:
 	{
 		IL2CPP_NATIVEARRAY_SET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, (G_B6_2)->___m_Buffer, G_B6_1, (G_B6_0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1201>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0067:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1201>
 		int32_t L_15 = V_1;
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_16;
 		L_16 = TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9_inline((&___0_other), NULL);
@@ -3987,8 +4239,10 @@ IL_0067:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1206>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_18 = V_0;
 		TileAnimationEntityIdData_set_animatedSpritesEntityIds_m792A8DCCFA03256A4938778F901427D81F4DFE9C(__this, L_18, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1207>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_19;
 		L_19 = TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9_inline((&___0_other), NULL);
 		NullCheck(L_19);
@@ -3998,38 +4252,43 @@ IL_0067:
 
 IL_0089:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1209>
 		float L_21;
 		L_21 = TileAnimationData_get_animationSpeed_m7CCE976FA4FEEF7A55669ABB426EF94DAE97F032_inline((&___0_other), NULL);
 		__this->___m_AnimationSpeed = L_21;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1210>
 		float L_22;
 		L_22 = TileAnimationData_get_animationStartTime_mCA202FBC945C9514558C4618CB5A3D209A03D8D5_inline((&___0_other), NULL);
 		__this->___m_AnimationStartTime = L_22;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1211>
 		int32_t L_23;
 		L_23 = TileAnimationData_get_flags_mF2A55E6A4868FAC4FC1BF9BAE41BA3D0CCCE2E15_inline((&___0_other), NULL);
 		__this->___m_Flags = L_23;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1212>
 		return;
 	}
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 59097
+// Method Definition Index: 59277
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* Tilemap_get_iTilemap_m0A99F7FF455641E647EBF43218BCB1BDEDCA417F_inline (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:31>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_0 = __this->___m_ITilemap;
 		return L_0;
 	}
 }
-// Method Definition Index: 59098
+// Method Definition Index: 59278
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Tilemap_set_iTilemap_m1217A666B12FA76466A17B5E32C6C6FF56606645_inline (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:34>
 		ITilemap_tCD8B9C2D6A80DB1DFE9C934D91EACE6B8A018164* L_0 = ___0_value;
 		__this->___m_ITilemap = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ITilemap), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:35>
 		return;
 	}
 }
@@ -4042,168 +4301,176 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* IntPtr_ToPointer_m1A0612EED
 		return (void*)(L_0);
 	}
 }
-// Method Definition Index: 59124
+// Method Definition Index: 59304
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileData_set_spriteEntityId_m5BFCE5014EC29E75AD08DAE549537223B00B4724_inline (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1089>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0 = ___0_value;
 		__this->___m_Sprite = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59125
+// Method Definition Index: 59305
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileData_set_color_m5E759823878243A226EF46419FAD7C0CC3D5F40A_inline (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1090>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = ___0_value;
 		__this->___m_Color = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1090>
 		return;
 	}
 }
-// Method Definition Index: 59126
+// Method Definition Index: 59306
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileData_set_transform_m71074A780C066292F940002A7165658E9CC01F9F_inline (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1091>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = ___0_value;
 		__this->___m_Transform = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1091>
 		return;
 	}
 }
-// Method Definition Index: 59127
+// Method Definition Index: 59307
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileData_set_gameObjectEntityId_m8612ECD815D16E7A4193275860BF9E3073888849_inline (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1093>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0 = ___0_value;
 		__this->___m_GameObject = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59128
+// Method Definition Index: 59308
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileData_set_flags_mEB46B1364D6DB7F77C2E1E43AFD31381B291BD30_inline (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1094>
 		int32_t L_0 = ___0_value;
 		__this->___m_Flags = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1094>
 		return;
 	}
 }
-// Method Definition Index: 59129
+// Method Definition Index: 59309
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileData_set_colliderType_mE12359ADEF5F42CC0B635DCBAEC3035F0526FA96_inline (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1095>
 		int32_t L_0 = ___0_value;
 		__this->___m_ColliderType = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1095>
 		return;
 	}
 }
-// Method Definition Index: 33732
+// Method Definition Index: 33768
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:1029>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (1.0f), (1.0f), (1.0f), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 33822
+// Method Definition Index: 33858
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_get_identity_m6568A73831F3E2D587420D20FF423959D7D8AB56_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:587>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_0 = ((Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_StaticFields*)il2cpp_codegen_static_fields_for(Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6_il2cpp_TypeInfo_var))->___identityMatrix;
 		return L_0;
 	}
 }
-// Method Definition Index: 59133
+// Method Definition Index: 59313
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileAnimationData_set_animatedSprites_m315FE8DAB5071E1FA594AEA74B1B66BBF6A5C3E1_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1152>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_0 = ___0_value;
 		__this->___m_AnimatedSprites = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_AnimatedSprites), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1152>
 		return;
 	}
 }
-// Method Definition Index: 59135
+// Method Definition Index: 59315
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileAnimationData_set_animationSpeed_mE1DB382A9D7F0385D70248A93B998405890D4611_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1153>
 		float L_0 = ___0_value;
 		__this->___m_AnimationSpeed = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1153>
 		return;
 	}
 }
-// Method Definition Index: 59137
+// Method Definition Index: 59317
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileAnimationData_set_animationStartTime_mBC2F61289403253C6B43C12576A98654B94A9B40_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1154>
 		float L_0 = ___0_value;
 		__this->___m_AnimationStartTime = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1154>
 		return;
 	}
 }
-// Method Definition Index: 59139
+// Method Definition Index: 59319
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TileAnimationData_set_flags_m5C1157264844D313EB81E33FFD5CB7EAE165603D_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1155>
 		int32_t L_0 = ___0_value;
 		__this->___m_Flags = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1155>
 		return;
 	}
 }
-// Method Definition Index: 59132
+// Method Definition Index: 59312
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* TileAnimationData_get_animatedSprites_mCC6863CFDF838099D42DA46F66D2A9E5224AB0D9_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1152>
 		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_0 = __this->___m_AnimatedSprites;
 		return L_0;
 	}
 }
-// Method Definition Index: 59134
+// Method Definition Index: 59314
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TileAnimationData_get_animationSpeed_m7CCE976FA4FEEF7A55669ABB426EF94DAE97F032_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1153>
 		float L_0 = __this->___m_AnimationSpeed;
 		return L_0;
 	}
 }
-// Method Definition Index: 59136
+// Method Definition Index: 59316
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TileAnimationData_get_animationStartTime_mCA202FBC945C9514558C4618CB5A3D209A03D8D5_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1154>
 		float L_0 = __this->___m_AnimationStartTime;
 		return L_0;
 	}
 }
-// Method Definition Index: 59138
+// Method Definition Index: 59318
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TileAnimationData_get_flags_mF2A55E6A4868FAC4FC1BF9BAE41BA3D0CCCE2E15_inline (TileAnimationData_tB7419BC111545576349DD19CAB0DEFD240CAF149* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/ScriptBindings/Tilemap.bindings.cs:1155>
 		int32_t L_0 = __this->___m_Flags;
 		return L_0;
 	}
 }
-// Method Definition Index: 59096
+// Method Definition Index: 59276
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Tilemap_get_bufferSyncTile_m5506F240CC262FD454CFF9B547F16530F9506B1D_inline (Tilemap_t18C4166D0AC702D5BFC0C411FA73C4B61D9D1751* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Tilemap/Managed/Tilemap.cs:18>
 		bool L_0 = __this->___m_BufferSyncTile;
 		return L_0;
 	}
@@ -4215,31 +4482,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Func_2
 	typedef Il2CppSharedGenericObject* (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 31663
+// Method Definition Index: 31696
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m527A2C3B75C25BFF29D1D9EA88C81172FF4F5A5A_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:241>
 		void* L_0 = __this->___m_Buffer;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 31769
+// Method Definition Index: 31802
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisIl2CppFullySharedGenericStruct_m4AB802D5B1B296D0F976C1E7631699B0C4A4D00F_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1204>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 31821
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* UnsafeUtility_ArrayElementAsRef_TisTileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_mA5DDA5569C1AB3A1182D7F0AAF5ACCB93020DBFD_inline (void* ___0_ptr, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:102>
 		void* L_0 = ___0_ptr;
 		int32_t L_1 = ___1_index;
 		TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* L_2;
@@ -4247,11 +4514,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TileData_tFB814629D010ABD175127C0
 		return L_2;
 	}
 }
-// Method Definition Index: 31821
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D* UnsafeUtility_ArrayElementAsRef_TisTileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D_m7A951EB07E43DBFF2C7A8B10F3D49510F20600CC_inline (void* ___0_ptr, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:102>
 		void* L_0 = ___0_ptr;
 		int32_t L_1 = ___1_index;
 		TileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D* L_2;
@@ -4273,22 +4540,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_2_Invoke_mDD1D2A12580
 	typedef void (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_arg1, ___1_arg2, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 34653
+// Method Definition Index: 34734
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1097>
 		Il2CppSharedGenericObject* L_0 = ___0_obj;
 		NullCheck(L_0);
 		intptr_t L_1 = ((Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)L_0)->___m_CachedPtr;
 		return L_1;
 	}
 }
-// Method Definition Index: 34652
+// Method Definition Index: 34733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_Marshal_TisIl2CppSharedGenericObject_m35CB06885EF5600EDBB840B54EDAF3A806896DBB_gshared_inline (Il2CppSharedGenericObject* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1083>
 		Il2CppSharedGenericObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -4296,48 +4563,54 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t MarshalledUnityObject_Ma
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1084>
 		return 0;
 	}
 
 IL_000e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Scripting/UnityEngineObject.bindings.cs:1085>
 		Il2CppSharedGenericObject* L_1 = ___0_obj;
 		intptr_t L_2;
 		L_2 = MarshalledUnityObject_MarshalNotNull_TisIl2CppSharedGenericObject_mCE897EC9A79983B4B1E6E2C8342452256309044A_inline(L_1, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 31771
+// Method Definition Index: 31804
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisIl2CppFullySharedGenericStruct_m0BC1578CE50C348FF9B616BD602021A69F647803_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1225>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 33702
+// Method Definition Index: 33738
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_0 = ___0_r;
 		__this->___r = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_1 = ___1_g;
 		__this->___g = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_2 = ___2_b;
 		__this->___b = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_3 = ___3_a;
 		__this->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 58778
+// Method Definition Index: 58952
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F* UnsafeUtilityInternal_ArrayElementAsRef_TisTileData_tFB814629D010ABD175127C0BE96FD96EA606E00F_mC722757C205ADEBB723283C75EE762A98160305F_inline (void* ___0_ptr, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:146>
 		void* L_0 = ___0_ptr;
 		int32_t L_1 = ___1_index;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
@@ -4347,11 +4620,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TileData_tFB814629D010ABD175127C0
 		return (TileData_tFB814629D010ABD175127C0BE96FD96EA606E00F*)(((void*)il2cpp_codegen_add((intptr_t)L_0, L_5)));
 	}
 }
-// Method Definition Index: 58778
+// Method Definition Index: 58952
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D* UnsafeUtilityInternal_ArrayElementAsRef_TisTileAnimationEntityIdData_t167D5D62289EB4EDFE19B374BF7E079DFE94677D_mC827CAC279A9661EA67B8D2F658828D9B3A49451_inline (void* ___0_ptr, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:146>
 		void* L_0 = ___0_ptr;
 		int32_t L_1 = ___1_index;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));

@@ -529,7 +529,7 @@ extern void U3CU3Ec__DisplayClass2_0__ctor_mBB12C34A06DB19BE3C8FE47CAE19F07E94F6
 extern void U3CU3Ec__DisplayClass2_0_U3CWriteRenderTextureU3Eb__0_m568AD6C7C0FC51665DAEC74B75F68DEB111C0091 (void);
 extern void __JobReflectionRegistrationOutput__4373703915155920805_CreateJobReflectionData_mF3D2480D9BF9EAA645F061D05A59AF0F6A1D9D24 (void);
 extern void __JobReflectionRegistrationOutput__4373703915155920805_EarlyInit_mC3E7B3C10A6AF9451B6DF5CD775F1B560A71A8BB (void);
-static Il2CppMethodPointer s_methodPointers[546] = 
+static Il2CppMethodPointer s_methodPointers[547] = 
 {
 	ProbePostProcessor_Prepare_m6027C08FAC0F32DB6E66E91C9160DB338C0965DE,
 	ProbePostProcessor_ConvolveRadianceToIrradiance_mD351D3F46C92786685F05A757EE10144E376606D,
@@ -691,6 +691,7 @@ static Il2CppMethodPointer s_methodPointers[546] =
 	EnvironmentImportanceSampling_ComputeCDFBuffers_m70A291B05915526105456DD15758436DE8E8DD6E,
 	EnvironmentImportanceSampling_GetSkyboxCDF_m67A2634C231DB2A0BC5FB6AB19B05181915314D1,
 	EnvironmentImportanceSampling_Dispose_m9C68125C3550DFBB849F0BAA86BB4995F17C31BB,
+	NULL,
 	NULL,
 	NULL,
 	NULL,
@@ -1088,20 +1089,20 @@ extern void UVFallbackBufferKey_GetHashCode_m8CBEC5825936A6A7863FFDA034060AC22B0
 extern void MeshChartIdentificationJob_Execute_m1D38D1343F46B1CBA78AEEE081E1A883DA75A3A4_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[8] = 
 {
-	{ 0x060000AE, LightFalloffDesc_GetHashCode_m09D73E8CAAA137D756176290B3EC004E7CBE6488_AdjustorThunk },
-	{ 0x06000170, PTLight_GetHashCode_mB131A9741FED30EFC78975F605FCF5BA8CE3A0A0_AdjustorThunk },
-	{ 0x0600018C, LodIdentifier_GetHashCode_m0E636C81267B6B4F1A3A8DD01BD0FF9870C82ACE_AdjustorThunk },
-	{ 0x0600018D, LodIdentifier_Equals_mF6BD5752E8A0D0D6A59D6393EF265524C4D10FE2_AdjustorThunk },
-	{ 0x060001EE, UVFallbackBufferKey_Equals_m323A60CFF00B9FEB05A2A28300C1F458C5676CB3_AdjustorThunk },
-	{ 0x060001EF, UVFallbackBufferKey_Equals_mE83B63255515FEBC6FA5C73F5AE611FB47F8AA6D_AdjustorThunk },
-	{ 0x060001F0, UVFallbackBufferKey_GetHashCode_m8CBEC5825936A6A7863FFDA034060AC22B0B5166_AdjustorThunk },
-	{ 0x060001FF, MeshChartIdentificationJob_Execute_m1D38D1343F46B1CBA78AEEE081E1A883DA75A3A4_AdjustorThunk },
+	{ 0x060000AF, LightFalloffDesc_GetHashCode_m09D73E8CAAA137D756176290B3EC004E7CBE6488_AdjustorThunk },
+	{ 0x06000171, PTLight_GetHashCode_mB131A9741FED30EFC78975F605FCF5BA8CE3A0A0_AdjustorThunk },
+	{ 0x0600018D, LodIdentifier_GetHashCode_m0E636C81267B6B4F1A3A8DD01BD0FF9870C82ACE_AdjustorThunk },
+	{ 0x0600018E, LodIdentifier_Equals_mF6BD5752E8A0D0D6A59D6393EF265524C4D10FE2_AdjustorThunk },
+	{ 0x060001EF, UVFallbackBufferKey_Equals_m323A60CFF00B9FEB05A2A28300C1F458C5676CB3_AdjustorThunk },
+	{ 0x060001F0, UVFallbackBufferKey_Equals_mE83B63255515FEBC6FA5C73F5AE611FB47F8AA6D_AdjustorThunk },
+	{ 0x060001F1, UVFallbackBufferKey_GetHashCode_m8CBEC5825936A6A7863FFDA034060AC22B0B5166_AdjustorThunk },
+	{ 0x06000200, MeshChartIdentificationJob_Execute_m1D38D1343F46B1CBA78AEEE081E1A883DA75A3A4_AdjustorThunk },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Unity_PathTracing_Runtime_CodeGenModule;
 const Il2CppCodeGenModule g_Unity_PathTracing_Runtime_CodeGenModule = 
 {
 	"Unity.PathTracing.Runtime.dll",
-	546,
+	547,
 	s_methodPointers,
 	8,
 	s_adjustorThunks,

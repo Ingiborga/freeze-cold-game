@@ -2993,7 +2993,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 45824
+// Method Definition Index: 45955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshPro_GenerateTextMesh_m92A3D91D20D8BB4E46C2E9E305EE4207B1B2A1DD (TextMeshPro_t4560AB28A3EAF503895A781A9C625273D833270E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3049,7 +3049,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshPro_GenerateTextMesh_m92A3D91D20
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	CHECKED_LOCAL(TMP_MeshInfo_t320C52212E9D672EBB5F5C18C3E0700AA33DD76B_StaticInit);
 	CHECKED_LOCAL(TMP_Math_t37914ACC164B07E2FE801992D237D9FE4E4D1A52_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -3498,6 +3497,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshPro_GenerateTextMesh_m92A3D91D20
 	Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1* G_B886_0 = NULL;
 	Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1* G_B885_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2172>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_0 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontAsset;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -3520,6 +3520,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TextMeshPro_GenerateTextMesh_m92A3D91D20
 
 IL_001b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2174>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_4;
 		L_4 = Object_GetEntityId_mA47FDD98E6DEC141206BD6B02F31B6436C6EF1D7(__this, NULL);
 		V_62 = L_4;
@@ -3529,12 +3530,15 @@ IL_001b:
 		L_6 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral205DE2CB7E86A79B6B3940AFB5A0EC8F490142CE, L_5, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(L_6, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2175>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_IsAutoSizePointSizeSet = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2177>
 		return;
 	}
 
 IL_0047:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2181>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_7 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		if (!L_7)
 		{
@@ -3542,6 +3546,7 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2182>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_8 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_8);
 		TMP_TextInfo_Clear_m288FFE54C6744C369E9B2BA903A634F461721D70(L_8, NULL);
@@ -3549,6 +3554,7 @@ IL_0047:
 
 IL_005a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2185>
 		TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113* L_9 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_TextProcessingArray;
 		if (!L_9)
 		{
@@ -3575,24 +3581,34 @@ IL_005a:
 
 IL_007e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2188>
 		VirtualActionInvoker1< bool >::Invoke(130, __this, (bool)1);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2190>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_preferredWidth = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2191>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_preferredHeight = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2194>
 		CHECKED_LOCAL_INIT(TMPro_EventManager_t0234DB5BF625FC164B395C5C3B6F2CB8C89A3BA9_StaticInit,(TMPro_EventManager_t0234DB5BF625FC164B395C5C3B6F2CB8C89A3BA9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TMPro_EventManager_ON_TEXT_CHANGED_mC933ED67F225E90E2F7B5F0D176D62D3A560BFAE(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2195>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_IsAutoSizePointSizeSet = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2197>
 		return;
 	}
 
 IL_00a9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2200>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_13 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontAsset;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset = L_13;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset), (void*)L_13);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2201>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_14 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_sharedMaterial;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterial = L_14;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterial), (void*)L_14);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2202>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2203>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_15 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex;
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_16 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
@@ -3602,9 +3618,11 @@ IL_00a9:
 		memset((&L_19), 0, sizeof(L_19));
 		MaterialReference__ctor_m022ED9858AAD1DCEC25CBC4C304797F4539D87E7((&L_19), L_15, L_16, (TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39*)NULL, L_17, L_18, NULL);
 		TMP_TextProcessingStack_1_SetDefault_m7CE06332FBA28EFF7BD420B215587317648C1EB8((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_materialReferenceStack), L_19, TMP_TextProcessingStack_1_SetDefault_m7CE06332FBA28EFF7BD420B215587317648C1EB8_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2205>
 		TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* L_20 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_spriteAsset;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentSpriteAsset = L_20;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentSpriteAsset), (void*)L_20);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2208>
 		TMP_SpriteAnimator_t2E0F016A61CA343E3222FF51E7CF0E53F9F256E4* L_21 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_spriteAnimator;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_22;
@@ -3615,6 +3633,7 @@ IL_00a9:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2209>
 		TMP_SpriteAnimator_t2E0F016A61CA343E3222FF51E7CF0E53F9F256E4* L_23 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_spriteAnimator;
 		NullCheck(L_23);
 		TMP_SpriteAnimator_StopAllAnimations_m0531CA658CF1A4E5A18BC73234FE5CC8318F64F1(L_23, NULL);
@@ -3622,8 +3641,10 @@ IL_00a9:
 
 IL_0115:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2212>
 		int32_t L_24 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_totalCharacterCount;
 		V_0 = L_24;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2216>
 		bool L_25 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isOrthographic;
 		if (L_25)
 		{
@@ -3643,6 +3664,7 @@ IL_012b:
 IL_0130:
 	{
 		V_1 = G_B14_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2217>
 		float L_26 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_27 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontAsset;
 		NullCheck(L_27);
@@ -3656,21 +3678,30 @@ IL_0130:
 		L_32 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline(L_31, NULL);
 		float L_33 = V_1;
 		V_2 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(L_26/L_29)), L_32)), L_33));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2218>
 		float L_34 = V_2;
 		V_3 = L_34;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2219>
 		float L_35 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_36 = V_1;
 		V_4 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_35, (0.00999999978f))), L_36));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2220>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontScaleMultiplier = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2222>
 		float L_37 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize = L_37;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2223>
 		TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9* L_38 = (TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_sizeStack);
 		float L_39 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize;
 		TMP_TextProcessingStack_1_SetDefault_mE117EC83B0E0DD13A62A2ACAE4FD90DDDE520C24(L_38, L_39, TMP_TextProcessingStack_1_SetDefault_mE117EC83B0E0DD13A62A2ACAE4FD90DDDE520C24_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2224>
 		V_5 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2226>
 		V_6 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2228>
 		int32_t L_40 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontStyle;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontStyleInternal = L_40;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2229>
 		int32_t L_41 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontStyleInternal;
 		if ((((int32_t)((int32_t)((int32_t)L_41&1))) == ((int32_t)1)))
 		{
@@ -3696,60 +3727,84 @@ IL_01c5:
 	{
 		NullCheck(G_B17_1);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)G_B17_1)->___m_FontWeightInternal = G_B17_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2230>
 		TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4* L_43 = (TMP_TextProcessingStack_1_tA5C8CED87DD9E73F6359E23B334FFB5B6F813FD4*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontWeightStack);
 		int32_t L_44 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontWeightInternal;
 		TMP_TextProcessingStack_1_SetDefault_mD74F2EC88853554B15ED9D90188D88B23C2F52A3(L_43, L_44, TMP_TextProcessingStack_1_SetDefault_mD74F2EC88853554B15ED9D90188D88B23C2F52A3_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2231>
 		TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC* L_45 = (TMP_FontStyleStack_t52885F172FADBC21346C835B5302167BDA8020DC*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontStyleStack);
 		TMP_FontStyleStack_Clear_m49B787473D053AE4AB61D0A89BE3022B6D39B15D(L_45, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2233>
 		int32_t L_46 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_HorizontalAlignment;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineJustification = L_46;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2234>
 		TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0* L_47 = (TMP_TextProcessingStack_1_t243EA1B5D7FD2295D6533B953F0BBE8F52EFB8A0*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineJustificationStack);
 		int32_t L_48 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineJustification;
 		TMP_TextProcessingStack_1_SetDefault_m698E3FC65D297F210EA10D014AE2D836708A420C(L_47, L_48, TMP_TextProcessingStack_1_SetDefault_m698E3FC65D297F210EA10D014AE2D836708A420C_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2236>
 		V_7 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2238>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_baselineOffset = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2239>
 		TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9* L_49 = (TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_baselineOffsetStack);
 		TMP_TextProcessingStack_1_Clear_m3763CBE15B699BDEAB58FD4D6FEA4BF708F9B60D(L_49, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2242>
 		V_8 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2243>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50;
 		L_50 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_9 = L_50;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2244>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51;
 		L_51 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_10 = L_51;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2247>
 		V_11 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2248>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52;
 		L_52 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_12 = L_52;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2249>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53;
 		L_53 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_13 = L_53;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2252>
 		V_14 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2253>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54;
 		L_54 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_15 = L_54;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2254>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55;
 		L_55 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_16 = L_55;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2256>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_56 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontColor;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_57;
 		L_57 = Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70_inline(L_56, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontColor32 = L_57;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2257>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_58 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontColor32;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor = L_58;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2258>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_59 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_underlineColor = L_59;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2259>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_60 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_strikethroughColor = L_60;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2261>
 		TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3* L_61 = (TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_colorStack);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_62 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		TMP_TextProcessingStack_1_SetDefault_m7036F607A98F61A71185CAD716D4FA1B1C817A5F(L_61, L_62, TMP_TextProcessingStack_1_SetDefault_m7036F607A98F61A71185CAD716D4FA1B1C817A5F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2262>
 		TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3* L_63 = (TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_underlineColorStack);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_64 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		TMP_TextProcessingStack_1_SetDefault_m7036F607A98F61A71185CAD716D4FA1B1C817A5F(L_63, L_64, TMP_TextProcessingStack_1_SetDefault_m7036F607A98F61A71185CAD716D4FA1B1C817A5F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2263>
 		TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3* L_65 = (TMP_TextProcessingStack_1_tF2CD5BE59E5EB22EA9E3EE3043A004EA918C4BB3*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_strikethroughColorStack);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_66 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		TMP_TextProcessingStack_1_SetDefault_m7036F607A98F61A71185CAD716D4FA1B1C817A5F(L_65, L_66, TMP_TextProcessingStack_1_SetDefault_m7036F607A98F61A71185CAD716D4FA1B1C817A5F_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2264>
 		TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D* L_67 = (TMP_TextProcessingStack_1_t57AECDCC936A7FF1D6CF66CA11560B28A675648D*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_HighlightStateStack);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_68 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		CHECKED_LOCAL_INIT(TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6_StaticInit,(TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3759,27 +3814,37 @@ IL_01c5:
 		memset((&L_70), 0, sizeof(L_70));
 		HighlightState__ctor_m25791146FF94DD76C2FAAAF47C1735C01D9F47B2((&L_70), L_68, L_69, NULL);
 		TMP_TextProcessingStack_1_SetDefault_m697D0294F53275DE9999CE525CCF61209A4FCFC4(L_67, L_70, TMP_TextProcessingStack_1_SetDefault_m697D0294F53275DE9999CE525CCF61209A4FCFC4_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2266>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_colorGradientPreset = (TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_colorGradientPreset), (void*)(TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB*)NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2267>
 		TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C* L_71 = (TMP_TextProcessingStack_1_tC8FAEB17246D3B171EFD11165A5761AE39B40D0C*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_colorGradientStack);
 		TMP_TextProcessingStack_1_SetDefault_mC334C7D21FC5F30EAA55F85FB34687D759167AA2(L_71, (TMP_ColorGradient_t17B51752B4E9499A1FF7D875DCEC1D15A0F4AEBB*)NULL, TMP_TextProcessingStack_1_SetDefault_mC334C7D21FC5F30EAA55F85FB34687D759167AA2_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2269>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_72 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_72);
 		uint8_t L_73 = L_72->___italicStyle;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ItalicAngle = (int32_t)L_73;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2270>
 		TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C* L_74 = (TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ItalicAngleStack);
 		int32_t L_75 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ItalicAngle;
 		TMP_TextProcessingStack_1_SetDefault_m9CBD96A57980313DBBDDBE95432C5CC2419E2A8C(L_74, L_75, TMP_TextProcessingStack_1_SetDefault_m9CBD96A57980313DBBDDBE95432C5CC2419E2A8C_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2276>
 		TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C* L_76 = (TMP_TextProcessingStack_1_tFBA719426D68CE1F2B5849D97AF5E5D65846290C*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_actionStack);
 		TMP_TextProcessingStack_1_Clear_mF21F020170BA01428CDDB51FD040A0F4A1926235(L_76, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2278>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_77;
 		L_77 = Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline(NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FXScale = L_77;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2279>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_78;
 		L_78 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FXRotation = L_78;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2281>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2282>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineHeight = (-32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2283>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_79 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_79);
 		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* L_80 = (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756*)(&((TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969*)L_79)->___m_FaceInfo);
@@ -3796,47 +3861,75 @@ IL_01c5:
 		float L_87;
 		L_87 = FaceInfo_get_descentLine_m811A243C9B328B0C546BF9927A010A05DF172BD3_inline(L_86, NULL);
 		V_17 = ((float)il2cpp_codegen_subtract(L_81, ((float)il2cpp_codegen_subtract(L_84, L_87))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2285>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cSpacing = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2286>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_monoSpacing = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2287>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2289>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___tag_LineIndent = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2290>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___tag_Indent = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2291>
 		TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9* L_88 = (TMP_TextProcessingStack_1_t138EC06BE7F101AA0A3C8D2DC951E55AACE085E9*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_indentStack);
 		TMP_TextProcessingStack_1_SetDefault_mE117EC83B0E0DD13A62A2ACAE4FD90DDDE520C24(L_88, (0.0f), TMP_TextProcessingStack_1_SetDefault_mE117EC83B0E0DD13A62A2ACAE4FD90DDDE520C24_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2292>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___tag_NoParsing = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2295>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2298>
 		int32_t L_89 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstVisibleCharacter;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine = L_89;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2299>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lastCharacterOfLine = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2300>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstVisibleCharacterOfLine = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2301>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lastVisibleCharacterOfLine = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2302>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender = (-32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2303>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender = (32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2304>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2305>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_startOfLineAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2306>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_startOfLineDescender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2307>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleCharacterCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2308>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleSpaceCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2309>
 		V_18 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2310>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_IsDrivenLineSpacing = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2311>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstOverflowCharacterIndex = (-1);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2312>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_LastBaseGlyphIndex = ((int32_t)-2147483648LL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2314>
 		List_1_t3A076A19AF26E22A128C32B5C19804DDD2877607* L_90 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ActiveFontFeatures;
 		NullCheck(L_90);
 		bool L_91;
 		L_91 = List_1_Contains_mCFB3272A9B6EB019803647AD25B7F5265CB08D00(L_90, ((int32_t)1801810542), List_1_Contains_mCFB3272A9B6EB019803647AD25B7F5265CB08D00_RuntimeMethod_var);
 		V_19 = L_91;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2315>
 		List_1_t3A076A19AF26E22A128C32B5C19804DDD2877607* L_92 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ActiveFontFeatures;
 		NullCheck(L_92);
 		bool L_93;
 		L_93 = List_1_Contains_mCFB3272A9B6EB019803647AD25B7F5265CB08D00(L_92, ((int32_t)1835102827), List_1_Contains_mCFB3272A9B6EB019803647AD25B7F5265CB08D00_RuntimeMethod_var);
 		V_20 = L_93;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2316>
 		List_1_t3A076A19AF26E22A128C32B5C19804DDD2877607* L_94 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ActiveFontFeatures;
 		NullCheck(L_94);
 		bool L_95;
 		L_95 = List_1_Contains_mCFB3272A9B6EB019803647AD25B7F5265CB08D00(L_94, ((int32_t)1835756907), List_1_Contains_mCFB3272A9B6EB019803647AD25B7F5265CB08D00_RuntimeMethod_var);
 		V_21 = L_95;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2318>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2319>
 		int32_t L_96 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageToDisplay;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_97 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_97);
@@ -3846,11 +3939,14 @@ IL_01c5:
 		int32_t L_100;
 		L_100 = Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline(((int32_t)il2cpp_codegen_subtract(L_96, 1)), 0, ((int32_t)il2cpp_codegen_subtract(L_99, 1)), NULL);
 		V_22 = L_100;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2320>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_101 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_101);
 		TMP_TextInfo_ClearPageInfo_mD479D3067FC68407924FF28A468D68EA8B0680AE(L_101, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2322>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_102 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_margin;
 		V_23 = L_102;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2323>
 		float L_103 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginWidth;
 		if ((((float)L_103) > ((float)(0.0f))))
 		{
@@ -3871,6 +3967,7 @@ IL_04cc:
 IL_04d2:
 	{
 		V_24 = G_B20_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2324>
 		float L_105 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginHeight;
 		if ((((float)L_105) > ((float)(0.0f))))
 		{
@@ -3891,54 +3988,84 @@ IL_04e8:
 IL_04ee:
 	{
 		V_25 = G_B23_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2325>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginLeft = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2326>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginRight = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2327>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_width = (-1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2328>
 		float L_107 = V_24;
 		float L_108 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginLeft;
 		float L_109 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginRight;
 		V_26 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_107, (9.99999975E-05f))), L_108)), L_109));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2331>
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_110 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_111 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___k_LargePositiveVector2;
 		L_110->___min = L_111;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2332>
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_112 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_113 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___k_LargeNegativeVector2;
 		L_112->___max = L_113;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2335>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_114 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_114);
 		TMP_TextInfo_ClearLineInfo_m055901C815B31D3996CA828A79D73DAE576A1037(L_114, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2338>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxCapHeight = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2339>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2340>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ElementDescender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2341>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_PageAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2342>
 		V_27 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2343>
 		V_28 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2344>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNewPage = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2347>
 		V_29 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2348>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNonBreakingSpace = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2349>
 		V_30 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2350>
 		V_31 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2352>
 		CharacterSubstitution__ctor_m5727A2342B980E68CA8CA895437F82280B5E4378((&V_32), (-1), 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2353>
 		V_33 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2356>
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedWordWrapState), (-1), (-1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2357>
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLineState), (-1), (-1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2358>
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState), (-1), (-1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2359>
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLastValidState), (-1), (-1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2360>
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedSoftLineBreakState), (-1), (-1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2362>
 		TMP_TextProcessingStack_1_Clear_mB6D2711ABE083BD5136541A63C96408BCF802D74((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2365>
 		V_34 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2370>
 		V_63 = 0;
 		goto IL_40e7;
 	}
 
 IL_0603:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2372>
 		TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113* L_115 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_TextProcessingArray;
 		int32_t L_116 = V_63;
 		NullCheck(L_115);
 		uint32_t L_117 = ((L_115)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_116)))->___unicode;
 		V_6 = L_117;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2374>
 		int32_t L_118 = V_34;
 		if ((((int32_t)L_118) <= ((int32_t)5)))
 		{
@@ -3946,6 +4073,7 @@ IL_0603:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2376>
 		String_t* L_119;
 		L_119 = UInt32_ToString_mB6FA6D2459C82ADCF285C55363491D9669A80154((&V_6), NULL);
 		String_t* L_120;
@@ -3954,13 +4082,16 @@ IL_0603:
 		L_121 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(_stringLiteral41BB69D2BDF9A4541A716BE07E74D1ED0DEADD05, L_119, _stringLiteral94B946B03625197025E6D70053ADE0256BC25DD1, L_120, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(L_121, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2377>
 		int32_t L_122 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = L_122;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2378>
 		(&V_32)->___unicode = 3;
 	}
 
 IL_0653:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2382>
 		uint32_t L_123 = V_6;
 		if ((((int32_t)L_123) == ((int32_t)((int32_t)26))))
 		{
@@ -3968,6 +4099,7 @@ IL_0653:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2387>
 		bool L_124 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRichText;
 		if (!L_124)
 		{
@@ -3982,8 +4114,11 @@ IL_0653:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2391>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextLayoutPhase = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2392>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2396>
 		TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113* L_126 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_TextProcessingArray;
 		int32_t L_127 = V_63;
 		bool L_128;
@@ -3994,8 +4129,10 @@ IL_0653:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2398>
 		int32_t L_129 = V_92;
 		V_63 = L_129;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2401>
 		int32_t L_130 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (L_130)
 		{
@@ -4003,11 +4140,13 @@ IL_0653:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2404>
 		goto IL_40e1;
 	}
 
 IL_069d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2411>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_131 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_131);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_132 = L_131->___characterInfo;
@@ -4015,6 +4154,7 @@ IL_069d:
 		NullCheck(L_132);
 		int32_t L_134 = ((L_132)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_133)))->___elementType;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType = L_134;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2412>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_135 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_135);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_136 = L_135->___characterInfo;
@@ -4022,6 +4162,7 @@ IL_069d:
 		NullCheck(L_136);
 		int32_t L_138 = ((L_136)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_137)))->___materialReferenceIndex;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex = L_138;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2413>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_139 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_139);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_140 = L_139->___characterInfo;
@@ -4034,8 +4175,10 @@ IL_069d:
 
 IL_0700:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2417>
 		int32_t L_143 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex;
 		V_64 = L_143;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2418>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_144 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_144);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_145 = L_144->___characterInfo;
@@ -4043,8 +4186,11 @@ IL_0700:
 		NullCheck(L_145);
 		bool L_147 = ((L_145)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_146)))->___isUsingAlternateTypeface;
 		V_65 = L_147;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2420>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextLayoutPhase = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2424>
 		V_66 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2426>
 		CharacterSubstitution_t1F95CD37050627A0EFDC0F0F25FD04EA70015403 L_148 = V_32;
 		int32_t L_149 = L_148.___index;
 		int32_t L_150 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
@@ -4054,10 +4200,13 @@ IL_0700:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2428>
 		CharacterSubstitution_t1F95CD37050627A0EFDC0F0F25FD04EA70015403 L_151 = V_32;
 		uint32_t L_152 = L_151.___unicode;
 		V_6 = L_152;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2429>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2430>
 		V_66 = (bool)1;
 		uint32_t L_153 = V_6;
 		if ((((int32_t)L_153) == ((int32_t)3)))
@@ -4085,6 +4234,7 @@ IL_0700:
 
 IL_0770:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2435>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_156 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_156);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_157 = L_156->___characterInfo;
@@ -4099,12 +4249,15 @@ IL_0770:
 		L_161 = Dictionary_2_get_Item_m43EA32FD1DAA3D907704A2F5B20845722C30849E(L_160, 3, Dictionary_2_get_Item_m43EA32FD1DAA3D907704A2F5B20845722C30849E_RuntimeMethod_var);
 		((L_157)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_158)))->___textElement = L_161;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_157)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_158)))->___textElement), (void*)L_161);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2436>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextTruncated = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2437>
 		goto IL_0990;
 	}
 
 IL_07a8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2442>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_162 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_162);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_163 = L_162->___characterInfo;
@@ -4114,12 +4267,14 @@ IL_07a8:
 		TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* L_166 = L_165->___character;
 		((L_163)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_164)))->___textElement = L_166;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_163)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_164)))->___textElement), (void*)L_166);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2443>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_167 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_167);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_168 = L_167->___characterInfo;
 		int32_t L_169 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_168);
 		((L_168)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_169)))->___elementType = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2444>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_170 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_170);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_171 = L_170->___characterInfo;
@@ -4129,6 +4284,7 @@ IL_07a8:
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_174 = L_173->___fontAsset;
 		((L_171)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_172)))->___fontAsset = L_174;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_171)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_172)))->___fontAsset), (void*)L_174);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2445>
 		SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777* L_175 = (SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_Ellipsis);
 		int32_t L_176 = L_175->___materialIndex;
 		V_93 = L_176;
@@ -4137,12 +4293,17 @@ IL_07a8:
 
 IL_081f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2456>
 		int32_t L_177 = V_93;
 		V_93 = ((int32_t)il2cpp_codegen_add(L_177, 1));
 	}
 
 IL_0825:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2452>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2453>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2454>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2455>
 		int32_t L_178 = V_93;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_179 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_179);
@@ -4196,6 +4357,9 @@ IL_0825:
 
 IL_088a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2460>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2461>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2462>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* L_194 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_materialReferences;
 		int32_t L_195 = V_93;
@@ -4237,6 +4401,7 @@ IL_088a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2464>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_207 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_207);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_208 = L_207->___characterInfo;
@@ -4249,6 +4414,7 @@ IL_088a:
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_212 = ((L_210)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_211)))->___material;
 		((L_208)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_209)))->___material = L_212;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_208)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_209)))->___material), (void*)L_212);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2465>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_213 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_213);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_214 = L_213->___characterInfo;
@@ -4256,6 +4422,7 @@ IL_088a:
 		NullCheck(L_214);
 		int32_t L_216 = V_93;
 		((L_214)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_215)))->___materialReferenceIndex = L_216;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2467>
 		MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* L_217 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_materialReferences;
 		int32_t L_218 = V_93;
 		NullCheck(L_217);
@@ -4268,7 +4435,9 @@ IL_088a:
 
 IL_0942:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2470>
 		V_6 = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2471>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_222 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_222);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_223 = L_222->___characterInfo;
@@ -4288,14 +4457,18 @@ IL_0942:
 
 IL_0972:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2475>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextTruncated = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2478>
 		int32_t L_229 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = ((int32_t)il2cpp_codegen_add(L_229, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2479>
 		(&V_32)->___unicode = 3;
 	}
 
 IL_0990:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2488>
 		int32_t L_230 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		int32_t L_231 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstVisibleCharacter;
 		if ((((int32_t)L_230) >= ((int32_t)L_231)))
@@ -4311,32 +4484,39 @@ IL_0990:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2490>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_233 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_233);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_234 = L_233->___characterInfo;
 		int32_t L_235 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_234);
 		((L_234)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_235)))->___isVisible = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2491>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_236 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_236);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_237 = L_236->___characterInfo;
 		int32_t L_238 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_237);
 		((L_237)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_238)))->___character = ((int32_t)8203);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2492>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_239 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_239);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_240 = L_239->___characterInfo;
 		int32_t L_241 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_240);
 		((L_240)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_241)))->___lineNumber = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2493>
 		int32_t L_242 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_add(L_242, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2494>
 		goto IL_40e1;
 	}
 
 IL_0a0e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2502>
 		V_67 = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2504>
 		int32_t L_243 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (L_243)
 		{
@@ -4344,6 +4524,7 @@ IL_0a0e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2506>
 		int32_t L_244 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontStyleInternal;
 		if ((!(((uint32_t)((int32_t)((int32_t)L_244&((int32_t)16)))) == ((uint32_t)((int32_t)16)))))
 		{
@@ -4351,6 +4532,7 @@ IL_0a0e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2509>
 		uint32_t L_245 = V_6;
 		uint16_t L_246 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_245,NULL));
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4362,6 +4544,7 @@ IL_0a0e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2510>
 		uint32_t L_248 = V_6;
 		uint16_t L_249 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_248,NULL));
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4373,6 +4556,7 @@ IL_0a0e:
 
 IL_0a40:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2513>
 		int32_t L_251 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontStyleInternal;
 		if ((!(((uint32_t)((int32_t)((int32_t)L_251&8))) == ((uint32_t)8))))
 		{
@@ -4380,6 +4564,7 @@ IL_0a40:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2516>
 		uint32_t L_252 = V_6;
 		uint16_t L_253 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_252,NULL));
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4391,6 +4576,7 @@ IL_0a40:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2517>
 		uint32_t L_255 = V_6;
 		uint16_t L_256 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_255,NULL));
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4402,6 +4588,7 @@ IL_0a40:
 
 IL_0a61:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2519>
 		int32_t L_258 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontStyleInternal;
 		if ((!(((uint32_t)((int32_t)((int32_t)L_258&((int32_t)32)))) == ((uint32_t)((int32_t)32)))))
 		{
@@ -4409,6 +4596,7 @@ IL_0a61:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2521>
 		uint32_t L_259 = V_6;
 		uint16_t L_260 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_259,NULL));
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4420,7 +4608,9 @@ IL_0a61:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2523>
 		V_67 = (0.800000012f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2524>
 		uint32_t L_262 = V_6;
 		uint16_t L_263 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_262,NULL));
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4431,13 +4621,18 @@ IL_0a61:
 
 IL_0a89:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2535>
 		V_68 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2536>
 		V_69 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2537>
 		V_70 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2539>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_265 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_265);
 		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756 L_266 = ((TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969*)L_265)->___m_FaceInfo;
 		V_71 = L_266;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2541>
 		int32_t L_267 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if ((!(((uint32_t)L_267) == ((uint32_t)1))))
 		{
@@ -4445,6 +4640,7 @@ IL_0a89:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2544>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_268;
 		L_268 = TMP_Text_get_textInfo_mA24C606B8EA51436E4AA3B9D6DCDFA7A8995E10E(__this, NULL);
 		NullCheck(L_268);
@@ -4453,6 +4649,7 @@ IL_0a89:
 		NullCheck(L_269);
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_271 = ((L_269)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_270)))->___textElement;
 		V_94 = ((TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E*)CastclassClass((RuntimeObject*)L_271, TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E_il2cpp_TypeInfo_var));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2545>
 		TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E* L_272 = V_94;
 		if (!L_272)
 		{
@@ -4460,17 +4657,20 @@ IL_0a89:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2551>
 		TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E* L_273 = V_94;
 		NullCheck(L_273);
 		TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969* L_274;
 		L_274 = TMP_TextElement_get_textAsset_m3FFA01E6D0068D1F8F578CBF2590A752683A61EA_inline(L_273, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentSpriteAsset = ((TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39*)IsInstClass((RuntimeObject*)L_274, TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39_il2cpp_TypeInfo_var));
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentSpriteAsset), (void*)((TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39*)IsInstClass((RuntimeObject*)L_274, TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39_il2cpp_TypeInfo_var)));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2552>
 		TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E* L_275 = V_94;
 		NullCheck(L_275);
 		uint32_t L_276;
 		L_276 = TMP_TextElement_get_glyphIndex_m149D0BB0350CFC7D3C46CA011669295DC8CF8E9E_inline(L_275, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_spriteIndex = (int32_t)L_276;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2555>
 		uint32_t L_277 = V_6;
 		if ((!(((uint32_t)L_277) == ((uint32_t)((int32_t)60)))))
 		{
@@ -4478,6 +4678,7 @@ IL_0a89:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2556>
 		int32_t L_278 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_spriteIndex;
 		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)57344), L_278));
 		goto IL_0b20;
@@ -4485,6 +4686,7 @@ IL_0a89:
 
 IL_0b15:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2558>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_279 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___s_colorWhite;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_spriteColor = L_279;
@@ -4492,6 +4694,7 @@ IL_0b15:
 
 IL_0b20:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2560>
 		float L_280 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize;
 		float L_281;
 		L_281 = FaceInfo_get_pointSize_mDCB57F74233408806DF4F658751ECEE9A66C003E_inline((&V_71), NULL);
@@ -4499,10 +4702,12 @@ IL_0b20:
 		L_282 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline((&V_71), NULL);
 		float L_283 = V_1;
 		V_95 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(L_280/L_281)), L_282)), L_283));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2561>
 		TMP_SpriteAsset_t81F779E6F705CE190DC0D1F93A954CB8B1774B39* L_284 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentSpriteAsset;
 		NullCheck(L_284);
 		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756 L_285 = ((TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969*)L_284)->___m_FaceInfo;
 		V_96 = L_285;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2564>
 		float L_286;
 		L_286 = FaceInfo_get_pointSize_mDCB57F74233408806DF4F658751ECEE9A66C003E_inline((&V_96), NULL);
 		if ((!(((float)L_286) > ((float)(0.0f)))))
@@ -4511,6 +4716,7 @@ IL_0b20:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2566>
 		float L_287 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize;
 		float L_288;
 		L_288 = FaceInfo_get_pointSize_mDCB57F74233408806DF4F658751ECEE9A66C003E_inline((&V_96), NULL);
@@ -4518,6 +4724,7 @@ IL_0b20:
 		L_289 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline((&V_96), NULL);
 		float L_290 = V_1;
 		V_97 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(L_287/L_288)), L_289)), L_290));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2567>
 		TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E* L_291 = V_94;
 		NullCheck(L_291);
 		float L_292 = ((TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5*)L_291)->___m_Scale;
@@ -4529,9 +4736,11 @@ IL_0b20:
 		L_295 = Glyph_get_scale_m3ED738CBB032247526DB38161E180759B2D06F29_inline(L_294, NULL);
 		float L_296 = V_97;
 		V_3 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_292, L_295)), L_296));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2568>
 		float L_297;
 		L_297 = FaceInfo_get_ascentLine_m193755D649428EC24A7E433A1728F11DA7547ABD_inline((&V_96), NULL);
 		V_69 = L_297;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2569>
 		float L_298;
 		L_298 = FaceInfo_get_baseline_m934B597D3E0080FEF98CBDD091C457B497179C3A_inline((&V_96), NULL);
 		float L_299 = V_95;
@@ -4539,6 +4748,7 @@ IL_0b20:
 		float L_301;
 		L_301 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline((&V_96), NULL);
 		V_68 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_298, L_299)), L_300)), L_301));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2570>
 		float L_302;
 		L_302 = FaceInfo_get_descentLine_m811A243C9B328B0C546BF9927A010A05DF172BD3_inline((&V_96), NULL);
 		V_70 = L_302;
@@ -4547,6 +4757,7 @@ IL_0b20:
 
 IL_0bb9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2574>
 		float L_303 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize;
 		float L_304;
 		L_304 = FaceInfo_get_pointSize_mDCB57F74233408806DF4F658751ECEE9A66C003E_inline((&V_71), NULL);
@@ -4554,6 +4765,7 @@ IL_0bb9:
 		L_305 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline((&V_71), NULL);
 		float L_306 = V_1;
 		V_98 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(L_303/L_304)), L_305)), L_306));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2575>
 		float L_307;
 		L_307 = FaceInfo_get_ascentLine_m193755D649428EC24A7E433A1728F11DA7547ABD_inline((&V_71), NULL);
 		TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E* L_308 = V_94;
@@ -4576,6 +4788,7 @@ IL_0bb9:
 		L_316 = Glyph_get_scale_m3ED738CBB032247526DB38161E180759B2D06F29_inline(L_315, NULL);
 		float L_317 = V_98;
 		V_3 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(L_307/L_311)), L_313)), L_316)), L_317));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2576>
 		float L_318 = V_3;
 		if ((!(((float)L_318) == ((float)(0.0f)))))
 		{
@@ -4597,10 +4810,12 @@ IL_0c18:
 IL_0c1c:
 	{
 		V_99 = G_B74_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2577>
 		float L_321;
 		L_321 = FaceInfo_get_ascentLine_m193755D649428EC24A7E433A1728F11DA7547ABD_inline((&V_71), NULL);
 		float L_322 = V_99;
 		V_69 = ((float)il2cpp_codegen_multiply(L_321, L_322));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2578>
 		float L_323;
 		L_323 = FaceInfo_get_baseline_m934B597D3E0080FEF98CBDD091C457B497179C3A_inline((&V_71), NULL);
 		float L_324 = V_95;
@@ -4608,6 +4823,7 @@ IL_0c1c:
 		float L_326;
 		L_326 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline((&V_71), NULL);
 		V_68 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_323, L_324)), L_325)), L_326));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2579>
 		float L_327;
 		L_327 = FaceInfo_get_descentLine_m811A243C9B328B0C546BF9927A010A05DF172BD3_inline((&V_71), NULL);
 		float L_328 = V_99;
@@ -4616,15 +4832,18 @@ IL_0c1c:
 
 IL_0c51:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2582>
 		TMP_SpriteCharacter_t98295D0A81320909AC4AD5F2602DD69EACBB449E* L_329 = V_94;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement = L_329;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement), (void*)L_329);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2584>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_330 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_330);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_331 = L_330->___characterInfo;
 		int32_t L_332 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_331);
 		((L_331)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_332)))->___elementType = 1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2585>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_333 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_333);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_334 = L_333->___characterInfo;
@@ -4632,6 +4851,7 @@ IL_0c51:
 		NullCheck(L_334);
 		float L_336 = V_3;
 		((L_334)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_335)))->___scale = L_336;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2586>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_337 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_337);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_338 = L_337->___characterInfo;
@@ -4640,6 +4860,7 @@ IL_0c51:
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_340 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		((L_338)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_339)))->___fontAsset = L_340;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_338)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_339)))->___fontAsset), (void*)L_340);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2587>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_341 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_341);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_342 = L_341->___characterInfo;
@@ -4647,14 +4868,17 @@ IL_0c51:
 		NullCheck(L_342);
 		int32_t L_344 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex;
 		((L_342)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_343)))->___materialReferenceIndex = L_344;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2589>
 		int32_t L_345 = V_64;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex = L_345;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2591>
 		V_7 = (0.0f);
 		goto IL_0ed6;
 	}
 
 IL_0ce7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2593>
 		int32_t L_346 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (L_346)
 		{
@@ -4662,6 +4886,7 @@ IL_0ce7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2595>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_347 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_347);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_348 = L_347->___characterInfo;
@@ -4670,6 +4895,7 @@ IL_0ce7:
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_350 = ((L_348)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_349)))->___textElement;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement = L_350;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement), (void*)L_350);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2596>
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_351 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement;
 		if (!L_351)
 		{
@@ -4677,6 +4903,7 @@ IL_0ce7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2602>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_352 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_352);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_353 = L_352->___characterInfo;
@@ -4685,6 +4912,7 @@ IL_0ce7:
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_355 = ((L_353)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_354)))->___fontAsset;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset = L_355;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset), (void*)L_355);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2603>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_356 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_356);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_357 = L_356->___characterInfo;
@@ -4693,6 +4921,7 @@ IL_0ce7:
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_359 = ((L_357)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_358)))->___material;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterial = L_359;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterial), (void*)L_359);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2604>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_360 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_360);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_361 = L_360->___characterInfo;
@@ -4700,10 +4929,12 @@ IL_0ce7:
 		NullCheck(L_361);
 		int32_t L_363 = ((L_361)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_362)))->___materialReferenceIndex;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex = L_363;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2607>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_364 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_364);
 		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756 L_365 = ((TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969*)L_364)->___m_FaceInfo;
 		V_71 = L_365;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2611>
 		bool L_366 = V_66;
 		if (!L_366)
 		{
@@ -4729,6 +4960,7 @@ IL_0ce7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2612>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_372 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_372);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_373 = L_372->___characterInfo;
@@ -4747,6 +4979,7 @@ IL_0ce7:
 
 IL_0dec:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2614>
 		float L_380 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize;
 		float L_381 = V_67;
 		float L_382;
@@ -4759,6 +4992,7 @@ IL_0dec:
 
 IL_0e09:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2617>
 		bool L_385 = V_66;
 		if (!L_385)
 		{
@@ -4773,16 +5007,20 @@ IL_0e09:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2619>
 		V_69 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2620>
 		V_70 = (0.0f);
 		goto IL_0e38;
 	}
 
 IL_0e26:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2624>
 		float L_387;
 		L_387 = FaceInfo_get_ascentLine_m193755D649428EC24A7E433A1728F11DA7547ABD_inline((&V_71), NULL);
 		V_69 = L_387;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2625>
 		float L_388;
 		L_388 = FaceInfo_get_descentLine_m811A243C9B328B0C546BF9927A010A05DF172BD3_inline((&V_71), NULL);
 		V_70 = L_388;
@@ -4790,6 +5028,7 @@ IL_0e26:
 
 IL_0e38:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2628>
 		float L_389 = V_101;
 		float L_390 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontScaleMultiplier;
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_391 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement;
@@ -4802,6 +5041,7 @@ IL_0e38:
 		float L_395;
 		L_395 = Glyph_get_scale_m3ED738CBB032247526DB38161E180759B2D06F29_inline(L_394, NULL);
 		V_3 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_389, L_390)), L_392)), L_395));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2629>
 		float L_396;
 		L_396 = FaceInfo_get_baseline_m934B597D3E0080FEF98CBDD091C457B497179C3A_inline((&V_71), NULL);
 		float L_397 = V_101;
@@ -4809,12 +5049,14 @@ IL_0e38:
 		float L_399;
 		L_399 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline((&V_71), NULL);
 		V_68 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_396, L_397)), L_398)), L_399));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2631>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_400 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_400);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_401 = L_400->___characterInfo;
 		int32_t L_402 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_401);
 		((L_401)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_402)))->___elementType = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2632>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_403 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_403);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_404 = L_403->___characterInfo;
@@ -4822,6 +5064,7 @@ IL_0e38:
 		NullCheck(L_404);
 		float L_406 = V_3;
 		((L_404)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_405)))->___scale = L_406;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2634>
 		int32_t L_407 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterialIndex;
 		if (!L_407)
 		{
@@ -4854,8 +5097,10 @@ IL_0ed4:
 
 IL_0ed6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2642>
 		float L_414 = V_3;
 		V_72 = L_414;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2643>
 		uint32_t L_415 = V_6;
 		if ((((int32_t)L_415) == ((int32_t)((int32_t)173))))
 		{
@@ -4872,11 +5117,13 @@ IL_0ed6:
 
 IL_0ee7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2644>
 		V_3 = (0.0f);
 	}
 
 IL_0eed:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2649>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_417 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_417);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_418 = L_417->___characterInfo;
@@ -4885,6 +5132,7 @@ IL_0eed:
 		uint32_t L_420 = V_6;
 		uint16_t L_421 = (il2cpp_codegen_conv<uint16_t,uint32_t,int32_t,false,false>(L_420,NULL));
 		((L_418)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_419)))->___character = L_421;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2650>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_422 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_422);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_423 = L_422->___characterInfo;
@@ -4892,6 +5140,7 @@ IL_0eed:
 		NullCheck(L_423);
 		float L_425 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize;
 		((L_423)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_424)))->___pointSize = L_425;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2651>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_426 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_426);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_427 = L_426->___characterInfo;
@@ -4899,6 +5148,7 @@ IL_0eed:
 		NullCheck(L_427);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_429 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		((L_427)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_428)))->___color = L_429;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2652>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_430 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_430);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_431 = L_430->___characterInfo;
@@ -4906,6 +5156,7 @@ IL_0eed:
 		NullCheck(L_431);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_433 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_underlineColor;
 		((L_431)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_432)))->___underlineColor = L_433;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2653>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_434 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_434);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_435 = L_434->___characterInfo;
@@ -4913,6 +5164,7 @@ IL_0eed:
 		NullCheck(L_435);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_437 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_strikethroughColor;
 		((L_435)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_436)))->___strikethroughColor = L_437;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2654>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_438 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_438);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_439 = L_438->___characterInfo;
@@ -4920,6 +5172,7 @@ IL_0eed:
 		NullCheck(L_439);
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_441 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_HighlightState;
 		((L_439)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_440)))->___highlightState = L_441;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2655>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_442 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_442);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_443 = L_442->___characterInfo;
@@ -4927,6 +5180,7 @@ IL_0eed:
 		NullCheck(L_443);
 		int32_t L_445 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FontStyleInternal;
 		((L_443)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_444)))->___style = L_445;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2658>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_446 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_446);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_447 = L_446->___characterInfo;
@@ -4934,6 +5188,7 @@ IL_0eed:
 		NullCheck(L_447);
 		Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* L_449 = ((L_447)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_448)))->___alternativeGlyph;
 		V_73 = L_449;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2659>
 		Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* L_450 = V_73;
 		if (!L_450)
 		{
@@ -4963,6 +5218,7 @@ IL_0ffb:
 IL_100b:
 	{
 		V_74 = G_B97_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2662>
 		uint32_t L_456 = V_6;
 		if ((!(((uint32_t)L_456) <= ((uint32_t)((int32_t)65535)))))
 		{
@@ -4987,9 +5243,12 @@ IL_1020:
 IL_1021:
 	{
 		V_75 = (bool)G_B100_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2666>
 		il2cpp_codegen_initobj((&V_76), sizeof(GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2667>
 		float L_460 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterSpacing;
 		V_77 = L_460;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2668>
 		bool L_461 = V_19;
 		if (!L_461)
 		{
@@ -5004,10 +5263,12 @@ IL_1021:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2673>
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_463 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement;
 		NullCheck(L_463);
 		uint32_t L_464 = L_463->___m_GlyphIndex;
 		V_103 = L_464;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2675>
 		int32_t L_465 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		int32_t L_466 = V_0;
 		if ((((int32_t)L_465) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_466, 1)))))
@@ -5028,6 +5289,7 @@ IL_1021:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2677>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_471 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_471);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_472 = L_471->___characterInfo;
@@ -5036,8 +5298,10 @@ IL_1021:
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_474 = ((L_472)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_473, 1)))))->___textElement;
 		NullCheck(L_474);
 		uint32_t L_475 = L_474->___m_GlyphIndex;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2678>
 		uint32_t L_476 = V_103;
 		V_104 = ((int32_t)(((int32_t)((int32_t)L_475<<((int32_t)16)))|(int32_t)L_476));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2680>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_477 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_477);
 		TMP_FontFeatureTable_t726A09E64FDF682A8FFE294BB6CFE7747F6C40EA* L_478 = L_477->___m_FontFeatureTable;
@@ -5053,12 +5317,14 @@ IL_1021:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2682>
 		GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7 L_482;
 		L_482 = GlyphPairAdjustmentRecord_get_firstAdjustmentRecord_m867469548F17B298F893B78EE2F93D34E4A6C39C_inline((&V_102), NULL);
 		V_105 = L_482;
 		GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E L_483;
 		L_483 = GlyphAdjustmentRecord_get_glyphValueRecord_m83866DCE07A22F903D4BA417476E64114625BDD7_inline((&V_105), NULL);
 		V_76 = L_483;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2683>
 		int32_t L_484;
 		L_484 = GlyphPairAdjustmentRecord_get_featureLookupFlags_m08DA76766FDE949068B881DBEA29955C9C43E8A9_inline((&V_102), NULL);
 		if ((((int32_t)((int32_t)((int32_t)L_484&((int32_t)256)))) == ((int32_t)((int32_t)256))))
@@ -5084,6 +5350,7 @@ IL_10f3:
 
 IL_10f5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2687>
 		int32_t L_486 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		if ((((int32_t)L_486) < ((int32_t)1)))
 		{
@@ -5091,6 +5358,7 @@ IL_10f5:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2689>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_487 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_487);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_488 = L_487->___characterInfo;
@@ -5100,9 +5368,11 @@ IL_10f5:
 		NullCheck(L_490);
 		uint32_t L_491 = L_490->___m_GlyphIndex;
 		V_106 = L_491;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2690>
 		uint32_t L_492 = V_103;
 		uint32_t L_493 = V_106;
 		V_107 = ((int32_t)(((int32_t)((int32_t)L_492<<((int32_t)16)))|(int32_t)L_493));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2692>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_494;
 		L_494 = TMP_Text_get_textInfo_mA24C606B8EA51436E4AA3B9D6DCDFA7A8995E10E(__this, NULL);
 		NullCheck(L_494);
@@ -5131,6 +5401,7 @@ IL_10f5:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2694>
 		GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E L_503 = V_76;
 		GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7 L_504;
 		L_504 = GlyphPairAdjustmentRecord_get_secondAdjustmentRecord_mFDFECB1F7A38E22BD2388FFE9C71E732F6B44D91_inline((&V_102), NULL);
@@ -5140,6 +5411,7 @@ IL_10f5:
 		GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E L_506;
 		L_506 = GlyphValueRecord_op_Addition_mF26165B4CE61A5409AEFF24B0D1727804E13602B(L_503, L_505, NULL);
 		V_76 = L_506;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2695>
 		int32_t L_507;
 		L_507 = GlyphPairAdjustmentRecord_get_featureLookupFlags_m08DA76766FDE949068B881DBEA29955C9C43E8A9_inline((&V_102), NULL);
 		if ((((int32_t)((int32_t)((int32_t)L_507&((int32_t)256)))) == ((int32_t)((int32_t)256))))
@@ -5165,6 +5437,7 @@ IL_119f:
 
 IL_11a1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2702>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_509 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_509);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_510 = L_509->___characterInfo;
@@ -5173,11 +5446,13 @@ IL_11a1:
 		float L_512;
 		L_512 = GlyphValueRecord_get_xAdvance_m6C392027FA91E0705C1585C5EF40D984AAA0013E_inline((&V_76), NULL);
 		((L_510)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_511)))->___adjustedHorizontalAdvance = L_512;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2708>
 		uint32_t L_513 = V_6;
 		CHECKED_LOCAL_INIT(TMP_TextParsingUtilities_tF6AF6ED06ADFB8C71F4C1D713D677D821A1AB6FA_StaticInit,(TMP_TextParsingUtilities_tF6AF6ED06ADFB8C71F4C1D713D677D821A1AB6FA_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_514;
 		L_514 = TMP_TextParsingUtilities_IsBaseGlyph_mB834269DBBAA4556C0082CC35C415408504FB667(L_513, NULL);
 		V_78 = L_514;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2710>
 		bool L_515 = V_78;
 		if (!L_515)
 		{
@@ -5185,12 +5460,14 @@ IL_11a1:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2711>
 		int32_t L_516 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_LastBaseGlyphIndex = L_516;
 	}
 
 IL_11dc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2713>
 		int32_t L_517 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		if ((((int32_t)L_517) <= ((int32_t)0)))
 		{
@@ -5205,6 +5482,7 @@ IL_11dc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2716>
 		bool L_519 = V_20;
 		if (!L_519)
 		{
@@ -5227,6 +5505,7 @@ IL_11dc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2718>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_523 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_523);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_524 = L_523->___characterInfo;
@@ -5236,16 +5515,20 @@ IL_11dc:
 		NullCheck(L_526);
 		Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* L_527;
 		L_527 = TMP_TextElement_get_glyph_mB86D5107DDF4ADB051309056E876FEAE843E3D07_inline(L_526, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2719>
 		NullCheck(L_527);
 		uint32_t L_528;
 		L_528 = Glyph_get_index_mCFBBCF85E7F3434B7A595EEE3411EFFB78E5675B_inline(L_527, NULL);
 		V_108 = L_528;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2720>
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_529 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement;
 		NullCheck(L_529);
 		uint32_t L_530;
 		L_530 = TMP_TextElement_get_glyphIndex_m149D0BB0350CFC7D3C46CA011669295DC8CF8E9E_inline(L_529, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2721>
 		uint32_t L_531 = V_108;
 		V_109 = ((int32_t)(((int32_t)((int32_t)L_530<<((int32_t)16)))|(int32_t)L_531));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2723>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_532 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_532);
 		TMP_FontFeatureTable_t726A09E64FDF682A8FFE294BB6CFE7747F6C40EA* L_533;
@@ -5262,6 +5545,7 @@ IL_11dc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2725>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_537 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_537);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_538 = L_537->___characterInfo;
@@ -5271,6 +5555,7 @@ IL_11dc:
 		float L_541 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_542 = V_3;
 		V_111 = ((float)(((float)il2cpp_codegen_subtract(L_540, L_541))/L_542));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2727>
 		float L_543 = V_111;
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_544;
 		L_544 = MarkToBaseAdjustmentRecord_get_baseGlyphAnchorPoint_mFECF1D5AFAC10D1DBB0C5147325AE5D6D9083E31_inline((&V_110), NULL);
@@ -5283,6 +5568,7 @@ IL_11dc:
 		float L_547;
 		L_547 = MarkPositionAdjustment_get_xPositionAdjustment_m20DA20230B832D18BD7AE7A715981046917833F3_inline((&V_113), NULL);
 		GlyphValueRecord_set_xPlacement_m79F92029922BDE50ED63A6A03EBE478869F1CCFC_inline((&V_76), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_543, L_545)), L_547)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2728>
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_548;
 		L_548 = MarkToBaseAdjustmentRecord_get_baseGlyphAnchorPoint_mFECF1D5AFAC10D1DBB0C5147325AE5D6D9083E31_inline((&V_110), NULL);
 		V_112 = L_548;
@@ -5294,13 +5580,16 @@ IL_11dc:
 		float L_551;
 		L_551 = MarkPositionAdjustment_get_yPositionAdjustment_m0D9AA5E5D5AFFF371CBFE74D2133B47364CD238A_inline((&V_113), NULL);
 		GlyphValueRecord_set_yPlacement_m04DA300FAB827A708CB291DA3B2EA3128279CA2B_inline((&V_76), ((float)il2cpp_codegen_subtract(L_549, L_551)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2730>
 		V_77 = (0.0f);
 		goto IL_1525;
 	}
 
 IL_12f6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2736>
 		V_114 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2739>
 		bool L_552 = V_21;
 		if (!L_552)
 		{
@@ -5308,6 +5597,7 @@ IL_12f6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2741>
 		int32_t L_553 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		V_115 = ((int32_t)il2cpp_codegen_subtract(L_553, 1));
 		goto IL_141d;
@@ -5315,6 +5605,7 @@ IL_12f6:
 
 IL_130f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2744>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_554 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_554);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_555 = L_554->___characterInfo;
@@ -5324,16 +5615,20 @@ IL_130f:
 		NullCheck(L_557);
 		Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* L_558;
 		L_558 = TMP_TextElement_get_glyph_mB86D5107DDF4ADB051309056E876FEAE843E3D07_inline(L_557, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2745>
 		NullCheck(L_558);
 		uint32_t L_559;
 		L_559 = Glyph_get_index_mCFBBCF85E7F3434B7A595EEE3411EFFB78E5675B_inline(L_558, NULL);
 		V_116 = L_559;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2746>
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_560 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement;
 		NullCheck(L_560);
 		uint32_t L_561;
 		L_561 = TMP_TextElement_get_glyphIndex_m149D0BB0350CFC7D3C46CA011669295DC8CF8E9E_inline(L_560, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2747>
 		uint32_t L_562 = V_116;
 		V_117 = ((int32_t)(((int32_t)((int32_t)L_561<<((int32_t)16)))|(int32_t)L_562));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2749>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_563 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_563);
 		TMP_FontFeatureTable_t726A09E64FDF682A8FFE294BB6CFE7747F6C40EA* L_564;
@@ -5350,6 +5645,7 @@ IL_130f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2751>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_568 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_568);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_569 = L_568->___characterInfo;
@@ -5359,10 +5655,12 @@ IL_130f:
 		float L_572 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_573 = V_3;
 		V_119 = ((float)(((float)il2cpp_codegen_subtract(L_571, L_572))/L_573));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2752>
 		float L_574 = V_68;
 		float L_575 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		float L_576 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_baselineOffset;
 		V_120 = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_574, L_575)), L_576));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2753>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_577 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_577);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_578 = L_577->___characterInfo;
@@ -5372,6 +5670,7 @@ IL_130f:
 		float L_581 = V_120;
 		float L_582 = V_3;
 		V_121 = ((float)(((float)il2cpp_codegen_subtract(L_580, L_581))/L_582));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2755>
 		float L_583 = V_119;
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_584;
 		L_584 = MarkToMarkAdjustmentRecord_get_baseMarkGlyphAnchorPoint_mA5B70EE56DD3ACAA43B0B8F517F99D6EBE8B6D4F_inline((&V_118), NULL);
@@ -5384,6 +5683,7 @@ IL_130f:
 		float L_587;
 		L_587 = MarkPositionAdjustment_get_xPositionAdjustment_m20DA20230B832D18BD7AE7A715981046917833F3_inline((&V_113), NULL);
 		GlyphValueRecord_set_xPlacement_m79F92029922BDE50ED63A6A03EBE478869F1CCFC_inline((&V_76), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_583, L_585)), L_587)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2756>
 		float L_588 = V_121;
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_589;
 		L_589 = MarkToMarkAdjustmentRecord_get_baseMarkGlyphAnchorPoint_mA5B70EE56DD3ACAA43B0B8F517F99D6EBE8B6D4F_inline((&V_118), NULL);
@@ -5396,19 +5696,24 @@ IL_130f:
 		float L_592;
 		L_592 = MarkPositionAdjustment_get_yPositionAdjustment_m0D9AA5E5D5AFFF371CBFE74D2133B47364CD238A_inline((&V_113), NULL);
 		GlyphValueRecord_set_yPlacement_m04DA300FAB827A708CB291DA3B2EA3128279CA2B_inline((&V_76), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_588, L_590)), L_592)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2758>
 		V_77 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2759>
 		V_114 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2760>
 		goto IL_142f;
 	}
 
 IL_1417:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2741>
 		int32_t L_593 = V_115;
 		V_115 = ((int32_t)il2cpp_codegen_subtract(L_593, 1));
 	}
 
 IL_141d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2741>
 		int32_t L_594 = V_115;
 		if ((((int32_t)L_594) < ((int32_t)0)))
 		{
@@ -5426,6 +5731,7 @@ IL_141d:
 
 IL_142f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2766>
 		bool L_597 = V_20;
 		if (!L_597)
 		{
@@ -5447,6 +5753,7 @@ IL_142f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2769>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_600 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_600);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_601 = L_600->___characterInfo;
@@ -5456,16 +5763,20 @@ IL_142f:
 		NullCheck(L_603);
 		Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* L_604;
 		L_604 = TMP_TextElement_get_glyph_mB86D5107DDF4ADB051309056E876FEAE843E3D07_inline(L_603, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2770>
 		NullCheck(L_604);
 		uint32_t L_605;
 		L_605 = Glyph_get_index_mCFBBCF85E7F3434B7A595EEE3411EFFB78E5675B_inline(L_604, NULL);
 		V_122 = L_605;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2771>
 		TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* L_606 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_cached_TextElement;
 		NullCheck(L_606);
 		uint32_t L_607;
 		L_607 = TMP_TextElement_get_glyphIndex_m149D0BB0350CFC7D3C46CA011669295DC8CF8E9E_inline(L_606, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2772>
 		uint32_t L_608 = V_122;
 		V_123 = ((int32_t)(((int32_t)((int32_t)L_607<<((int32_t)16)))|(int32_t)L_608));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2774>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_609 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_609);
 		TMP_FontFeatureTable_t726A09E64FDF682A8FFE294BB6CFE7747F6C40EA* L_610;
@@ -5482,6 +5793,7 @@ IL_142f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2776>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_614 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_614);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_615 = L_614->___characterInfo;
@@ -5491,6 +5803,7 @@ IL_142f:
 		float L_618 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_619 = V_3;
 		V_125 = ((float)(((float)il2cpp_codegen_subtract(L_617, L_618))/L_619));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2778>
 		float L_620 = V_125;
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_621;
 		L_621 = MarkToBaseAdjustmentRecord_get_baseGlyphAnchorPoint_mFECF1D5AFAC10D1DBB0C5147325AE5D6D9083E31_inline((&V_124), NULL);
@@ -5503,6 +5816,7 @@ IL_142f:
 		float L_624;
 		L_624 = MarkPositionAdjustment_get_xPositionAdjustment_m20DA20230B832D18BD7AE7A715981046917833F3_inline((&V_113), NULL);
 		GlyphValueRecord_set_xPlacement_m79F92029922BDE50ED63A6A03EBE478869F1CCFC_inline((&V_76), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_620, L_622)), L_624)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2779>
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_625;
 		L_625 = MarkToBaseAdjustmentRecord_get_baseGlyphAnchorPoint_mFECF1D5AFAC10D1DBB0C5147325AE5D6D9083E31_inline((&V_124), NULL);
 		V_112 = L_625;
@@ -5514,19 +5828,23 @@ IL_142f:
 		float L_628;
 		L_628 = MarkPositionAdjustment_get_yPositionAdjustment_m0D9AA5E5D5AFFF371CBFE74D2133B47364CD238A_inline((&V_113), NULL);
 		GlyphValueRecord_set_yPlacement_m04DA300FAB827A708CB291DA3B2EA3128279CA2B_inline((&V_76), ((float)il2cpp_codegen_subtract(L_626, L_628)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2781>
 		V_77 = (0.0f);
 	}
 
 IL_1525:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2788>
 		float L_629 = V_69;
 		float L_630;
 		L_630 = GlyphValueRecord_get_yPlacement_mB6303F8800305F6F96ECCD0CD9AA70A1A30A15DA_inline((&V_76), NULL);
 		V_69 = ((float)il2cpp_codegen_add(L_629, L_630));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2789>
 		float L_631 = V_70;
 		float L_632;
 		L_632 = GlyphValueRecord_get_yPlacement_mB6303F8800305F6F96ECCD0CD9AA70A1A30A15DA_inline((&V_76), NULL);
 		V_70 = ((float)il2cpp_codegen_add(L_631, L_632));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2795>
 		bool L_633 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (!L_633)
 		{
@@ -5534,6 +5852,7 @@ IL_1525:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2797>
 		float L_634 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_635;
 		L_635 = GlyphMetrics_get_horizontalAdvance_m110E66C340A19E672FB1C26DFB875AB6900AFFF1_inline((&V_74), NULL);
@@ -5541,6 +5860,7 @@ IL_1525:
 		float L_637 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		float L_638 = V_3;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_subtract(L_634, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_635, ((float)il2cpp_codegen_subtract((1.0f), L_636)))), L_637)), L_638))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2799>
 		bool L_639 = V_75;
 		if (L_639)
 		{
@@ -5557,6 +5877,7 @@ IL_1525:
 
 IL_157c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2800>
 		float L_641 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_642 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_wordSpacing;
 		float L_643 = V_4;
@@ -5565,7 +5886,9 @@ IL_157c:
 
 IL_1592:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2807>
 		V_79 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2808>
 		float L_644 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_monoSpacing;
 		if ((((float)L_644) == ((float)(0.0f))))
 		{
@@ -5573,6 +5896,7 @@ IL_1592:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2810>
 		bool L_645 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_duoSpace;
 		if (!L_645)
 		{
@@ -5603,6 +5927,7 @@ IL_1592:
 
 IL_15c3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2811>
 		float L_649 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_monoSpacing;
 		float L_650;
 		L_650 = GlyphMetrics_get_width_m0F9F391E3A98984167E8001D4101BE1CE9354D13_inline((&V_74), NULL);
@@ -5617,6 +5942,7 @@ IL_15c3:
 
 IL_15ff:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2813>
 		float L_655 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_monoSpacing;
 		float L_656;
 		L_656 = GlyphMetrics_get_width_m0F9F391E3A98984167E8001D4101BE1CE9354D13_inline((&V_74), NULL);
@@ -5630,6 +5956,7 @@ IL_15ff:
 
 IL_1639:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2815>
 		float L_661 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_662 = V_79;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_add(L_661, L_662));
@@ -5637,8 +5964,11 @@ IL_1639:
 
 IL_1648:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2822>
 		V_80 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2823>
 		V_81 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2825>
 		int32_t L_663 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (L_663)
 		{
@@ -5646,6 +5976,7 @@ IL_1648:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2827>
 		bool L_664 = V_65;
 		if (L_664)
 		{
@@ -5666,6 +5997,7 @@ IL_1672:
 IL_1673:
 	{
 		V_126 = (bool)G_B153_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2828>
 		bool L_666 = V_126;
 		if (L_666)
 		{
@@ -5688,6 +6020,7 @@ IL_1680:
 IL_168b:
 	{
 		V_80 = G_B156_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2830>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_669 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterial;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_670;
@@ -5722,6 +6055,7 @@ IL_168b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2832>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_677 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterial;
 		CHECKED_LOCAL_INIT(ShaderUtilities_t9BE0345DF949745FC0EB9A1119E204F2F129298F_StaticInit,(ShaderUtilities_t9BE0345DF949745FC0EB9A1119E204F2F129298F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_678 = ((ShaderUtilities_t9BE0345DF949745FC0EB9A1119E204F2F129298F_StaticFields*)il2cpp_codegen_static_fields_for(ShaderUtilities_t9BE0345DF949745FC0EB9A1119E204F2F129298F_il2cpp_TypeInfo_var))->___ID_GradientScale;
@@ -5729,12 +6063,14 @@ IL_168b:
 		float L_679;
 		L_679 = Material_GetFloat_m52462F4AEDE20758BFB592B11DE83A79D2774932(L_677, L_678, NULL);
 		V_127 = L_679;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2833>
 		Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* L_680 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentMaterial;
 		int32_t L_681 = ((ShaderUtilities_t9BE0345DF949745FC0EB9A1119E204F2F129298F_StaticFields*)il2cpp_codegen_static_fields_for(ShaderUtilities_t9BE0345DF949745FC0EB9A1119E204F2F129298F_il2cpp_TypeInfo_var))->___ID_ScaleRatio_A;
 		NullCheck(L_680);
 		float L_682;
 		L_682 = Material_GetFloat_m52462F4AEDE20758BFB592B11DE83A79D2774932(L_680, L_681, NULL);
 		V_128 = L_682;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2834>
 		bool L_683 = V_126;
 		if (L_683)
 		{
@@ -5759,9 +6095,11 @@ IL_16f7:
 
 IL_1702:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2836>
 		float L_688 = V_127;
 		float L_689 = V_128;
 		V_81 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(G_B162_0, (0.25f))), L_688)), L_689));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2839>
 		float L_690 = V_81;
 		float L_691 = V_7;
 		float L_692 = V_127;
@@ -5771,6 +6109,7 @@ IL_1702:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2840>
 		float L_693 = V_127;
 		float L_694 = V_81;
 		V_7 = ((float)il2cpp_codegen_subtract(L_693, L_694));
@@ -5778,6 +6117,7 @@ IL_1702:
 
 IL_1720:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2850>
 		float L_695 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_696;
 		L_696 = GlyphMetrics_get_horizontalBearingX_m9C39B5E6D27FF34B706649AE47EE9390B5D76D6F_inline((&V_74), NULL);
@@ -5791,6 +6131,7 @@ IL_1720:
 		float L_703 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_704 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		(&V_82)->___x = ((float)il2cpp_codegen_add(L_695, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_696, L_698)), L_699)), L_700)), L_701)), L_702)), ((float)il2cpp_codegen_subtract((1.0f), L_703)))), L_704))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2851>
 		float L_705 = V_68;
 		float L_706;
 		L_706 = GlyphMetrics_get_horizontalBearingY_mD316BDD38A32258256994D6A2BCF0FC051D9B223_inline((&V_74), NULL);
@@ -5801,10 +6142,13 @@ IL_1720:
 		float L_710 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		float L_711 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_baselineOffset;
 		(&V_82)->___y = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_705, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_706, L_707)), L_708)), L_709)))), L_710)), L_711));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2852>
 		(&V_82)->___z = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2855>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_712 = V_82;
 		float L_713 = L_712.___x;
 		(&V_83)->___x = L_713;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2856>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_714 = V_82;
 		float L_715 = L_714.___y;
 		float L_716;
@@ -5812,7 +6156,9 @@ IL_1720:
 		float L_717 = V_7;
 		float L_718 = V_3;
 		(&V_83)->___y = ((float)il2cpp_codegen_subtract(L_715, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_716, ((float)il2cpp_codegen_multiply(L_717, (2.0f))))), L_718))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2857>
 		(&V_83)->___z = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2860>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_719 = V_83;
 		float L_720 = L_719.___x;
 		float L_721;
@@ -5825,17 +6171,23 @@ IL_1720:
 		float L_727 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_728 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		(&V_84)->___x = ((float)il2cpp_codegen_add(L_720, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_721, L_723)), ((float)il2cpp_codegen_multiply(L_724, (2.0f))))), ((float)il2cpp_codegen_multiply(L_725, (2.0f))))), L_726)), ((float)il2cpp_codegen_subtract((1.0f), L_727)))), L_728))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2861>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_729 = V_82;
 		float L_730 = L_729.___y;
 		(&V_84)->___y = L_730;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2862>
 		(&V_84)->___z = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2865>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_731 = V_84;
 		float L_732 = L_731.___x;
 		(&V_85)->___x = L_732;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2866>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_733 = V_83;
 		float L_734 = L_733.___y;
 		(&V_85)->___y = L_734;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2867>
 		(&V_85)->___z = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2875>
 		int32_t L_735 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (L_735)
 		{
@@ -5857,9 +6209,11 @@ IL_1720:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2878>
 		int32_t L_738 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ItalicAngle;
 		float L_739 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_738,NULL));
 		V_129 = ((float)il2cpp_codegen_multiply(L_739, (0.00999999978f)));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2879>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_740 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_740);
 		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* L_741 = (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756*)(&((TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969*)L_740)->___m_FaceInfo);
@@ -5878,6 +6232,7 @@ IL_1720:
 		float L_750;
 		L_750 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline(L_749, NULL);
 		V_130 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(((float)il2cpp_codegen_subtract(L_742, ((float)il2cpp_codegen_add(L_745, L_746))))/(2.0f))), L_747)), L_750));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2880>
 		float L_751 = V_129;
 		float L_752;
 		L_752 = GlyphMetrics_get_horizontalBearingY_mD316BDD38A32258256994D6A2BCF0FC051D9B223_inline((&V_74), NULL);
@@ -5886,6 +6241,7 @@ IL_1720:
 		float L_755 = V_130;
 		float L_756 = V_3;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_131), ((float)il2cpp_codegen_multiply(L_751, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_752, L_753)), L_754)), L_755)), L_756)))), (0.0f), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2881>
 		float L_757 = V_129;
 		float L_758;
 		L_758 = GlyphMetrics_get_horizontalBearingY_mD316BDD38A32258256994D6A2BCF0FC051D9B223_inline((&V_74), NULL);
@@ -5896,21 +6252,25 @@ IL_1720:
 		float L_762 = V_130;
 		float L_763 = V_3;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_132), ((float)il2cpp_codegen_multiply(L_757, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_subtract(L_758, L_759)), L_760)), L_761)), L_762)), L_763)))), (0.0f), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2883>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_764 = V_82;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_765 = V_131;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_766;
 		L_766 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_764, L_765, NULL);
 		V_82 = L_766;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2884>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_767 = V_83;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_768 = V_132;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_769;
 		L_769 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_767, L_768, NULL);
 		V_83 = L_769;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2885>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_770 = V_84;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_771 = V_131;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_772;
 		L_772 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_770, L_771, NULL);
 		V_84 = L_772;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2886>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_773 = V_85;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_774 = V_132;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_775;
@@ -5920,6 +6280,7 @@ IL_1720:
 
 IL_195b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2893>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_776 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FXRotation;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_777;
 		L_777 = Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline(NULL);
@@ -5931,10 +6292,12 @@ IL_195b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2895>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_779 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_FXRotation;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_780;
 		L_780 = Matrix4x4_Rotate_m015442530DFF5651458BBFDFB3CBC9180FC09D9E_inline(L_779, NULL);
 		V_133 = L_780;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2896>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_781 = V_84;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_782 = V_83;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_783;
@@ -5942,6 +6305,7 @@ IL_195b:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_784;
 		L_784 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_783, (2.0f), NULL);
 		V_134 = L_784;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2898>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_785 = V_82;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_786 = V_134;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_787;
@@ -5952,6 +6316,7 @@ IL_195b:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_790;
 		L_790 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_788, L_789, NULL);
 		V_82 = L_790;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2899>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_791 = V_83;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_792 = V_134;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_793;
@@ -5962,6 +6327,7 @@ IL_195b:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_796;
 		L_796 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_794, L_795, NULL);
 		V_83 = L_796;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2900>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_797 = V_84;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_798 = V_134;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_799;
@@ -5972,6 +6338,7 @@ IL_195b:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_802;
 		L_802 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_800, L_801, NULL);
 		V_84 = L_802;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2901>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_803 = V_85;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_804 = V_134;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_805;
@@ -5986,6 +6353,7 @@ IL_195b:
 
 IL_19f6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2907>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_809 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_809);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_810 = L_809->___characterInfo;
@@ -5993,6 +6361,7 @@ IL_19f6:
 		NullCheck(L_810);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_812 = V_83;
 		((L_810)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_811)))->___bottomLeft = L_812;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2908>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_813 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_813);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_814 = L_813->___characterInfo;
@@ -6000,6 +6369,7 @@ IL_19f6:
 		NullCheck(L_814);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_816 = V_82;
 		((L_814)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_815)))->___topLeft = L_816;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2909>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_817 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_817);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_818 = L_817->___characterInfo;
@@ -6007,6 +6377,7 @@ IL_19f6:
 		NullCheck(L_818);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_820 = V_84;
 		((L_818)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_819)))->___topRight = L_820;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2910>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_821 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_821);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_822 = L_821->___characterInfo;
@@ -6014,6 +6385,7 @@ IL_19f6:
 		NullCheck(L_822);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_824 = V_85;
 		((L_822)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_823)))->___bottomRight = L_824;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2912>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_825 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_825);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_826 = L_825->___characterInfo;
@@ -6024,6 +6396,7 @@ IL_19f6:
 		L_829 = GlyphValueRecord_get_xPlacement_m5E2B8B05A5DF57B2DC4B3795E71330CDDE1761C8_inline((&V_76), NULL);
 		float L_830 = V_3;
 		((L_826)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_827)))->___origin = ((float)il2cpp_codegen_add(L_828, ((float)il2cpp_codegen_multiply(L_829, L_830))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2913>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_831 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_831);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_832 = L_831->___characterInfo;
@@ -6036,6 +6409,7 @@ IL_19f6:
 		L_837 = GlyphValueRecord_get_yPlacement_mB6303F8800305F6F96ECCD0CD9AA70A1A30A15DA_inline((&V_76), NULL);
 		float L_838 = V_3;
 		((L_832)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_833)))->___baseLine = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_834, L_835)), L_836)), ((float)il2cpp_codegen_multiply(L_837, L_838))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2914>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_839 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_839);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_840 = L_839->___characterInfo;
@@ -6050,6 +6424,9 @@ IL_19f6:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_848 = V_83;
 		float L_849 = L_848.___y;
 		((L_840)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_841)))->___aspectRatio = ((float)(((float)il2cpp_codegen_subtract(L_843, L_845))/((float)il2cpp_codegen_subtract(L_847, L_849))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2921>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2922>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2923>
 		int32_t L_850 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (!L_850)
 		{
@@ -6076,6 +6453,9 @@ IL_1b19:
 IL_1b27:
 	{
 		V_86 = G_B173_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2926>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2927>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2928>
 		int32_t L_858 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (!L_858)
 		{
@@ -6102,13 +6482,17 @@ IL_1b3e:
 IL_1b4c:
 	{
 		V_87 = G_B176_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2930>
 		float L_866 = V_86;
 		V_88 = L_866;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2931>
 		float L_867 = V_87;
 		V_89 = L_867;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2934>
 		int32_t L_868 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		int32_t L_869 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine;
 		V_90 = (bool)((((int32_t)L_868) == ((int32_t)L_869))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2935>
 		bool L_870 = V_90;
 		if (L_870)
 		{
@@ -6125,6 +6509,7 @@ IL_1b4c:
 
 IL_1b6e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2938>
 		float L_872 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_baselineOffset;
 		if ((((float)L_872) == ((float)(0.0f))))
 		{
@@ -6132,6 +6517,7 @@ IL_1b6e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2940>
 		float L_873 = V_86;
 		float L_874 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_baselineOffset;
 		float L_875 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontScaleMultiplier;
@@ -6139,6 +6525,7 @@ IL_1b6e:
 		float L_877;
 		L_877 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(((float)il2cpp_codegen_subtract(L_873, L_874))/L_875)), L_876, NULL);
 		V_88 = L_877;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2941>
 		float L_878 = V_87;
 		float L_879 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_baselineOffset;
 		float L_880 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontScaleMultiplier;
@@ -6150,11 +6537,13 @@ IL_1b6e:
 
 IL_1bad:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2944>
 		float L_883 = V_88;
 		float L_884 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender;
 		float L_885;
 		L_885 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_883, L_884, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender = L_885;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2945>
 		float L_886 = V_89;
 		float L_887 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		float L_888;
@@ -6164,6 +6553,7 @@ IL_1bad:
 
 IL_1bd3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2949>
 		bool L_889 = V_90;
 		if (L_889)
 		{
@@ -6180,6 +6570,7 @@ IL_1bd3:
 
 IL_1bde:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2951>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_891 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_891);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_892 = L_891->___characterInfo;
@@ -6187,6 +6578,7 @@ IL_1bde:
 		NullCheck(L_892);
 		float L_894 = V_88;
 		((L_892)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_893)))->___adjustedAscender = L_894;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2952>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_895 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_895);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_896 = L_895->___characterInfo;
@@ -6194,6 +6586,7 @@ IL_1bde:
 		NullCheck(L_896);
 		float L_898 = V_89;
 		((L_896)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_897)))->___adjustedDescender = L_898;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2954>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_899 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_899);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_900 = L_899->___characterInfo;
@@ -6206,6 +6599,7 @@ IL_1bde:
 		((L_900)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_901)))->___ascender = L_904;
 		float L_905 = V_135;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ElementAscender = L_905;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2955>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_906 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_906);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_907 = L_906->___characterInfo;
@@ -6223,6 +6617,7 @@ IL_1bde:
 
 IL_1c7b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2959>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_913 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_913);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_914 = L_913->___characterInfo;
@@ -6230,6 +6625,7 @@ IL_1c7b:
 		NullCheck(L_914);
 		float L_916 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender;
 		((L_914)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_915)))->___adjustedAscender = L_916;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2960>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_917 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_917);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_918 = L_917->___characterInfo;
@@ -6237,6 +6633,7 @@ IL_1c7b:
 		NullCheck(L_918);
 		float L_920 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		((L_918)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_919)))->___adjustedDescender = L_920;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2962>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_921 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_921);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_922 = L_921->___characterInfo;
@@ -6249,6 +6646,7 @@ IL_1c7b:
 		((L_922)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_923)))->___ascender = L_926;
 		float L_927 = V_135;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ElementAscender = L_927;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2963>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_928 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_928);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_929 = L_928->___characterInfo;
@@ -6265,6 +6663,7 @@ IL_1c7b:
 
 IL_1d23:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2967>
 		int32_t L_935 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		if (!L_935)
 		{
@@ -6281,6 +6680,7 @@ IL_1d23:
 
 IL_1d33:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2969>
 		bool L_937 = V_90;
 		if (L_937)
 		{
@@ -6297,8 +6697,10 @@ IL_1d33:
 
 IL_1d3b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2971>
 		float L_939 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender = L_939;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2972>
 		float L_940 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxCapHeight;
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_941 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_941);
@@ -6314,6 +6716,7 @@ IL_1d3b:
 
 IL_1d6d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2977>
 		float L_947 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		if ((!(((float)L_947) == ((float)(0.0f)))))
 		{
@@ -6321,6 +6724,7 @@ IL_1d6d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2979>
 		bool L_948 = V_90;
 		if (L_948)
 		{
@@ -6337,6 +6741,7 @@ IL_1d6d:
 
 IL_1d82:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2980>
 		float L_950 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_PageAscender;
 		float L_951 = V_86;
 		if ((((float)L_950) > ((float)L_951)))
@@ -6368,12 +6773,14 @@ IL_1d97:
 
 IL_1d9c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2987>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_954 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_954);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_955 = L_954->___characterInfo;
 		int32_t L_956 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_955);
 		((L_955)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_956)))->___isVisible = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2989>
 		int32_t L_957 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineJustification;
 		if ((((int32_t)((int32_t)((int32_t)L_957&((int32_t)16)))) == ((int32_t)((int32_t)16))))
 		{
@@ -6394,6 +6801,7 @@ IL_1dd2:
 IL_1dd3:
 	{
 		V_91 = (bool)G_B200_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2993>
 		uint32_t L_959 = V_6;
 		if ((((int32_t)L_959) == ((int32_t)((int32_t)9))))
 		{
@@ -6488,16 +6896,20 @@ IL_1e22:
 
 IL_1e2e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2997>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_971 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_971);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_972 = L_971->___characterInfo;
 		int32_t L_973 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_972);
 		((L_972)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_973)))->___isVisible = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3034>
 		float L_974 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginLeft;
 		V_136 = L_974;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3035>
 		float L_975 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginRight;
 		V_137 = L_975;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3038>
 		bool L_976 = V_66;
 		if (!L_976)
 		{
@@ -6505,6 +6917,7 @@ IL_1e2e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3040>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_977 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_977);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_978 = L_977->___lineInfo;
@@ -6512,6 +6925,7 @@ IL_1e2e:
 		NullCheck(L_978);
 		float L_980 = ((L_978)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_979)))->___marginLeft;
 		V_136 = L_980;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3041>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_981 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_981);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_982 = L_981->___lineInfo;
@@ -6523,6 +6937,7 @@ IL_1e2e:
 
 IL_1e98:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3044>
 		float L_985 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_width;
 		if ((!(((float)L_985) == ((float)(-1.0f)))))
 		{
@@ -6551,6 +6966,7 @@ IL_1eb5:
 IL_1ece:
 	{
 		V_26 = G_B217_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3047>
 		float L_994 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_995;
 		L_995 = fabsf(L_994);
@@ -6609,6 +7025,7 @@ IL_1f11:
 IL_1f13:
 	{
 		V_138 = ((float)il2cpp_codegen_add(G_B223_2, ((float)il2cpp_codegen_multiply(G_B223_1, G_B223_0))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3048>
 		float L_1003 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender;
 		float L_1004 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		float L_1005 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
@@ -6648,8 +7065,10 @@ IL_1f47:
 IL_1f54:
 	{
 		V_139 = ((float)il2cpp_codegen_add(G_B227_1, G_B227_0));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3050>
 		int32_t L_1010 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		V_140 = L_1010;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3054>
 		float L_1011 = V_139;
 		float L_1012 = V_25;
 		if ((!(((float)L_1011) > ((float)((float)il2cpp_codegen_add(L_1012, (9.99999975E-05f)))))))
@@ -6658,6 +7077,7 @@ IL_1f54:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3059>
 		int32_t L_1013 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstOverflowCharacterIndex;
 		if ((!(((uint32_t)L_1013) == ((uint32_t)(-1)))))
 		{
@@ -6665,12 +7085,14 @@ IL_1f54:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3060>
 		int32_t L_1014 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstOverflowCharacterIndex = L_1014;
 	}
 
 IL_1f83:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3063>
 		bool L_1015 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_enableAutoSizing;
 		if (!L_1015)
 		{
@@ -6678,6 +7100,7 @@ IL_1f83:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3067>
 		float L_1016 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingDelta;
 		float L_1017 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingMax;
 		if ((!(((float)L_1016) > ((float)L_1017))))
@@ -6701,11 +7124,13 @@ IL_1f83:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3069>
 		float L_1021 = V_25;
 		float L_1022 = V_139;
 		int32_t L_1023 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		float L_1024 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1023,NULL));
 		V_141 = ((float)(((float)il2cpp_codegen_subtract(L_1021, L_1022))/L_1024));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3071>
 		float L_1025 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingDelta;
 		float L_1026 = V_141;
 		float L_1027 = V_2;
@@ -6713,11 +7138,13 @@ IL_1f83:
 		float L_1029;
 		L_1029 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)il2cpp_codegen_add(L_1025, ((float)(L_1026/L_1027)))), L_1028, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingDelta = L_1029;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3078>
 		return;
 	}
 
 IL_1fe3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3085>
 		float L_1030 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1031 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSizeMin;
 		if ((!(((float)L_1030) > ((float)L_1031))))
@@ -6734,16 +7161,20 @@ IL_1fe3:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3087>
 		float L_1034 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxFontSize = L_1034;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3089>
 		float L_1035 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1036 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_minFontSize;
 		float L_1037;
 		L_1037 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(((float)il2cpp_codegen_subtract(L_1035, L_1036))/(2.0f))), (0.0500000007f), NULL);
 		V_142 = L_1037;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3090>
 		float L_1038 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1039 = V_142;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = ((float)il2cpp_codegen_subtract(L_1038, L_1039));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3091>
 		float L_1040 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		int32_t L_1041 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1040, (20.0f))), (0.5f))),NULL));
 		float L_1042 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1041,NULL));
@@ -6751,11 +7182,13 @@ IL_1fe3:
 		float L_1044;
 		L_1044 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(L_1042/(20.0f))), L_1043, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = L_1044;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3098>
 		return;
 	}
 
 IL_2065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3104>
 		int32_t L_1045 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		V_144 = L_1045;
 		int32_t L_1046 = V_144;
@@ -6797,18 +7230,23 @@ IL_2065:
 
 IL_2095:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3113>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1047;
 		L_1047 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLastValidState), NULL);
 		V_63 = L_1047;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3115>
 		int32_t L_1048 = V_140;
 		(&V_32)->___index = L_1048;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3116>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3119>
 		goto IL_40e1;
 	}
 
 IL_20b8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3122>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1049;
 		L_1049 = TMP_TextProcessingStack_1_get_Count_m9EAE0A093640CEAA2DB049AD6E89747865404C3A_inline((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
@@ -6818,41 +7256,57 @@ IL_20b8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3124>
 		V_63 = (-1);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3125>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3126>
 		(&V_32)->___index = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3127>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3128>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3131>
 		goto IL_40e1;
 	}
 
 IL_20ea:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3134>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A L_1050;
 		L_1050 = TMP_TextProcessingStack_1_Pop_m86F5023CF5AFB9A7D810221367C63FA084F0EBE7((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
 		V_143 = L_1050;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3135>
 		int32_t L_1051;
 		L_1051 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&V_143), NULL);
 		V_63 = L_1051;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3137>
 		int32_t L_1052 = V_63;
 		V_63 = ((int32_t)il2cpp_codegen_subtract(L_1052, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3138>
 		int32_t L_1053 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_subtract(L_1053, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3139>
 		int32_t L_1054 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = L_1054;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3140>
 		(&V_32)->___unicode = ((int32_t)8230);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3142>
 		int32_t L_1055 = V_34;
 		V_34 = ((int32_t)il2cpp_codegen_add(L_1055, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3145>
 		goto IL_40e1;
 	}
 
 IL_2138:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3148>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1056;
 		L_1056 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLastValidState), NULL);
 		V_63 = L_1056;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3150>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1057 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1058;
@@ -6863,35 +7317,44 @@ IL_2138:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3152>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1059 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		String_t* L_1060;
 		L_1060 = VirtualFuncInvoker0< String_t* >::Invoke(63, __this);
 		NullCheck(L_1059);
 		VirtualActionInvoker1< String_t* >::Invoke(64, L_1059, L_1060);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3153>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1061 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1062 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_inputSource;
 		NullCheck(L_1061);
 		L_1061->___m_inputSource = L_1062;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3154>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1063 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1064 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_1063);
 		TMP_Text_set_firstVisibleCharacter_m343804C8FF610EB13CCB14E8D54C889BC356AD53(L_1063, L_1064, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3155>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1065 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		NullCheck(L_1065);
 		VirtualActionInvoker2< bool, bool >::Invoke(106, L_1065, (bool)0, (bool)0);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3157>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextTruncated = (bool)1;
 	}
 
 IL_219a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3161>
 		int32_t L_1066 = V_140;
 		(&V_32)->___index = L_1066;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3162>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3165>
 		goto IL_40e1;
 	}
 
 IL_21b0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3169>
 		int32_t L_1067 = V_63;
 		if ((((int32_t)L_1067) < ((int32_t)0)))
 		{
@@ -6908,15 +7371,21 @@ IL_21b0:
 
 IL_21b9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3171>
 		V_63 = (-1);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3172>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3173>
 		(&V_32)->___index = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3174>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3177>
 		goto IL_40e1;
 	}
 
 IL_21d8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3179>
 		float L_1069 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender;
 		float L_1070 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		float L_1071 = V_25;
@@ -6926,42 +7395,60 @@ IL_21d8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3183>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1072;
 		L_1072 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLineState), NULL);
 		V_63 = L_1072;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3185>
 		int32_t L_1073 = V_140;
 		(&V_32)->___index = L_1073;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3186>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3189>
 		goto IL_40e1;
 	}
 
 IL_2212:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3193>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1074;
 		L_1074 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLineState), NULL);
 		V_63 = L_1074;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3195>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNewPage = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3196>
 		int32_t L_1075 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine = L_1075;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3197>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender = (-32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3198>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender = (32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3199>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_startOfLineAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3201>
 		float L_1076 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___tag_Indent;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_add((0.0f), L_1076));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3202>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3203>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3204>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_PageAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3205>
 		int32_t L_1077 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber = ((int32_t)il2cpp_codegen_add(L_1077, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3206>
 		int32_t L_1078 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber = ((int32_t)il2cpp_codegen_add(L_1078, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3211>
 		goto IL_40e1;
 	}
 
 IL_22a7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3221>
 		bool L_1079 = V_78;
 		if (!L_1079)
 		{
@@ -7003,6 +7490,7 @@ IL_22c2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3226>
 		int32_t L_1083 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_TextWrappingMode;
 		if (!L_1083)
 		{
@@ -7025,11 +7513,14 @@ IL_22c2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3229>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1087;
 		L_1087 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedWordWrapState), NULL);
 		V_63 = L_1087;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3232>
 		V_145 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3233>
 		float L_1088 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineHeight;
 		if ((!(((float)L_1088) == ((float)(-32767.0f)))))
 		{
@@ -7037,6 +7528,7 @@ IL_22c2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3235>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1089 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1089);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1090 = L_1089->___characterInfo;
@@ -7044,6 +7536,7 @@ IL_22c2:
 		NullCheck(L_1090);
 		float L_1092 = ((L_1090)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1091)))->___adjustedAscender;
 		V_148 = L_1092;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3236>
 		float L_1093 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		if ((!(((float)L_1093) > ((float)(0.0f)))))
 		{
@@ -7086,15 +7579,18 @@ IL_2357:
 
 IL_237b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3240>
 		float L_1104 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineHeight;
 		float L_1105 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacing;
 		float L_1106 = V_4;
 		V_145 = ((float)il2cpp_codegen_add(L_1104, ((float)il2cpp_codegen_multiply(L_1105, L_1106))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3241>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_IsDrivenLineSpacing = (bool)1;
 	}
 
 IL_2394:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3245>
 		float L_1107 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender;
 		float L_1108 = V_145;
 		float L_1109 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
@@ -7105,6 +7601,7 @@ IL_2394:
 		NullCheck(L_1111);
 		float L_1113 = ((L_1111)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1112)))->___adjustedDescender;
 		V_146 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_1107, L_1108)), L_1109)), L_1113));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3249>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1114 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1114);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1115 = L_1114->___characterInfo;
@@ -7124,6 +7621,7 @@ IL_2394:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3252>
 		int32_t L_1119 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		if (!L_1119)
 		{
@@ -7141,19 +7639,26 @@ IL_2394:
 
 IL_23fe:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3254>
 		int32_t L_1122 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = ((int32_t)il2cpp_codegen_subtract(L_1122, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3255>
 		(&V_32)->___unicode = ((int32_t)45);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3257>
 		int32_t L_1123 = V_63;
 		V_63 = ((int32_t)il2cpp_codegen_subtract(L_1123, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3258>
 		int32_t L_1124 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_subtract(L_1124, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3261>
 		goto IL_40e1;
 	}
 
 IL_242f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3265>
 		V_33 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3268>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1125 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1125);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1126 = L_1125->___characterInfo;
@@ -7166,12 +7671,15 @@ IL_242f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3270>
 		V_33 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3273>
 		goto IL_40e1;
 	}
 
 IL_245c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3278>
 		bool L_1129 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_enableAutoSizing;
 		bool L_1130 = V_29;
 		if (!((int32_t)((int32_t)L_1129&(int32_t)L_1130)))
@@ -7180,6 +7688,7 @@ IL_245c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3282>
 		float L_1131 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1132 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthMaxAdj;
 		if ((!(((float)L_1131) < ((float)((float)(L_1132/(100.0f)))))))
@@ -7196,8 +7705,10 @@ IL_245c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3284>
 		float L_1135 = V_138;
 		V_149 = L_1135;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3287>
 		float L_1136 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		if ((!(((float)L_1136) > ((float)(0.0f)))))
 		{
@@ -7205,6 +7716,7 @@ IL_245c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3288>
 		float L_1137 = V_149;
 		float L_1138 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		V_149 = ((float)(L_1137/((float)il2cpp_codegen_subtract((1.0f), L_1138))));
@@ -7212,6 +7724,7 @@ IL_245c:
 
 IL_24ae:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3290>
 		float L_1139 = V_138;
 		float L_1140 = V_26;
 		bool L_1141 = V_91;
@@ -7241,20 +7754,24 @@ IL_24c3:
 IL_24c8:
 	{
 		V_150 = ((float)il2cpp_codegen_subtract(G_B283_2, ((float)il2cpp_codegen_multiply(G_B283_1, G_B283_0))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3291>
 		float L_1142 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1143 = V_150;
 		float L_1144 = V_149;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta = ((float)il2cpp_codegen_add(L_1142, ((float)(L_1143/L_1144))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3292>
 		float L_1145 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1146 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthMaxAdj;
 		float L_1147;
 		L_1147 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_1145, ((float)(L_1146/(100.0f))), NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta = L_1147;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3299>
 		return;
 	}
 
 IL_24fc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3305>
 		float L_1148 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1149 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSizeMin;
 		if ((!(((float)L_1148) > ((float)L_1149))))
@@ -7271,16 +7788,20 @@ IL_24fc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3307>
 		float L_1152 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxFontSize = L_1152;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3309>
 		float L_1153 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1154 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_minFontSize;
 		float L_1155;
 		L_1155 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(((float)il2cpp_codegen_subtract(L_1153, L_1154))/(2.0f))), (0.0500000007f), NULL);
 		V_151 = L_1155;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3310>
 		float L_1156 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1157 = V_151;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = ((float)il2cpp_codegen_subtract(L_1156, L_1157));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3311>
 		float L_1158 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		int32_t L_1159 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1158, (20.0f))), (0.5f))),NULL));
 		float L_1160 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1159,NULL));
@@ -7288,14 +7809,17 @@ IL_24fc:
 		float L_1162;
 		L_1162 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(L_1160/(20.0f))), L_1161, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = L_1162;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3318>
 		return;
 	}
 
 IL_257e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3325>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1163 = (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedSoftLineBreakState)->___previous_WordBreak;
 		V_147 = L_1163;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3326>
 		bool L_1164 = V_29;
 		if (!L_1164)
 		{
@@ -7310,6 +7834,7 @@ IL_257e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3328>
 		int32_t L_1166 = V_147;
 		int32_t L_1167 = V_31;
 		if ((((int32_t)L_1166) == ((int32_t)L_1167)))
@@ -7318,12 +7843,15 @@ IL_257e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3330>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1168;
 		L_1168 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedSoftLineBreakState), NULL);
 		V_63 = L_1168;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3331>
 		int32_t L_1169 = V_147;
 		V_31 = L_1169;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3334>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1170 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1170);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1171 = L_1170->___characterInfo;
@@ -7336,18 +7864,24 @@ IL_257e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3336>
 		int32_t L_1174 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = ((int32_t)il2cpp_codegen_subtract(L_1174, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3337>
 		(&V_32)->___unicode = ((int32_t)45);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3339>
 		int32_t L_1175 = V_63;
 		V_63 = ((int32_t)il2cpp_codegen_subtract(L_1175, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3340>
 		int32_t L_1176 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_subtract(L_1176, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3343>
 		goto IL_40e1;
 	}
 
 IL_25ff:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3349>
 		float L_1177 = V_146;
 		float L_1178 = V_25;
 		if ((!(((float)L_1177) > ((float)((float)il2cpp_codegen_add(L_1178, (9.99999975E-05f)))))))
@@ -7356,6 +7890,7 @@ IL_25ff:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3354>
 		int32_t L_1179 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstOverflowCharacterIndex;
 		if ((!(((uint32_t)L_1179) == ((uint32_t)(-1)))))
 		{
@@ -7363,12 +7898,14 @@ IL_25ff:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3355>
 		int32_t L_1180 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstOverflowCharacterIndex = L_1180;
 	}
 
 IL_2623:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3358>
 		bool L_1181 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_enableAutoSizing;
 		if (!L_1181)
 		{
@@ -7376,6 +7913,7 @@ IL_2623:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3362>
 		float L_1182 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingDelta;
 		float L_1183 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingMax;
 		if ((!(((float)L_1182) > ((float)L_1183))))
@@ -7392,11 +7930,13 @@ IL_2623:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3364>
 		float L_1186 = V_25;
 		float L_1187 = V_146;
 		int32_t L_1188 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		float L_1189 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_add(L_1188, 1)),NULL));
 		V_152 = ((float)(((float)il2cpp_codegen_subtract(L_1186, L_1187))/L_1189));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3366>
 		float L_1190 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingDelta;
 		float L_1191 = V_152;
 		float L_1192 = V_2;
@@ -7404,11 +7944,13 @@ IL_2623:
 		float L_1194;
 		L_1194 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)il2cpp_codegen_add(L_1190, ((float)(L_1191/L_1192)))), L_1193, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacingDelta = L_1194;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3374>
 		return;
 	}
 
 IL_2678:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3380>
 		float L_1195 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1196 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthMaxAdj;
 		if ((!(((float)L_1195) < ((float)((float)(L_1196/(100.0f)))))))
@@ -7425,8 +7967,10 @@ IL_2678:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3382>
 		float L_1199 = V_138;
 		V_153 = L_1199;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3385>
 		float L_1200 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		if ((!(((float)L_1200) > ((float)(0.0f)))))
 		{
@@ -7434,6 +7978,7 @@ IL_2678:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3386>
 		float L_1201 = V_153;
 		float L_1202 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		V_153 = ((float)(L_1201/((float)il2cpp_codegen_subtract((1.0f), L_1202))));
@@ -7441,6 +7986,7 @@ IL_2678:
 
 IL_26bc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3388>
 		float L_1203 = V_138;
 		float L_1204 = V_26;
 		bool L_1205 = V_91;
@@ -7470,20 +8016,24 @@ IL_26d1:
 IL_26d6:
 	{
 		V_154 = ((float)il2cpp_codegen_subtract(G_B306_2, ((float)il2cpp_codegen_multiply(G_B306_1, G_B306_0))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3389>
 		float L_1206 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1207 = V_154;
 		float L_1208 = V_153;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta = ((float)il2cpp_codegen_add(L_1206, ((float)(L_1207/L_1208))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3390>
 		float L_1209 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1210 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthMaxAdj;
 		float L_1211;
 		L_1211 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_1209, ((float)(L_1210/(100.0f))), NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta = L_1211;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3398>
 		return;
 	}
 
 IL_270a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3404>
 		float L_1212 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1213 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSizeMin;
 		if ((!(((float)L_1212) > ((float)L_1213))))
@@ -7500,16 +8050,20 @@ IL_270a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3406>
 		float L_1216 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxFontSize = L_1216;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3408>
 		float L_1217 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1218 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_minFontSize;
 		float L_1219;
 		L_1219 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(((float)il2cpp_codegen_subtract(L_1217, L_1218))/(2.0f))), (0.0500000007f), NULL);
 		V_155 = L_1219;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3409>
 		float L_1220 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1221 = V_155;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = ((float)il2cpp_codegen_subtract(L_1220, L_1221));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3410>
 		float L_1222 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		int32_t L_1223 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1222, (20.0f))), (0.5f))),NULL));
 		float L_1224 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1223,NULL));
@@ -7517,11 +8071,13 @@ IL_270a:
 		float L_1226;
 		L_1226 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(L_1224/(20.0f))), L_1225, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = L_1226;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3418>
 		return;
 	}
 
 IL_278c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3424>
 		int32_t L_1227 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		V_144 = L_1227;
 		int32_t L_1228 = V_144;
@@ -7563,6 +8119,7 @@ IL_278c:
 
 IL_27bc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3429>
 		int32_t L_1229 = V_63;
 		float L_1230 = V_2;
 		float L_1231 = V_3;
@@ -7572,25 +8129,33 @@ IL_27bc:
 		float L_1235 = V_26;
 		float L_1236 = V_17;
 		TMP_Text_InsertNewLine_m3C525A59DCC1B7DADC9402946B20B082EC3DC594(__this, L_1229, L_1230, L_1231, L_1232, L_1233, L_1234, L_1235, L_1236, (&V_28), (&V_27), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3430>
 		V_18 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3431>
 		V_29 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3435>
 		goto IL_40e1;
 	}
 
 IL_27df:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3438>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1237;
 		L_1237 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLastValidState), NULL);
 		V_63 = L_1237;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3440>
 		int32_t L_1238 = V_140;
 		(&V_32)->___index = L_1238;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3441>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3445>
 		goto IL_40e1;
 	}
 
 IL_2802:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3448>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1239;
 		L_1239 = TMP_TextProcessingStack_1_get_Count_m9EAE0A093640CEAA2DB049AD6E89747865404C3A_inline((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
@@ -7600,37 +8165,52 @@ IL_2802:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3450>
 		V_63 = (-1);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3451>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3452>
 		(&V_32)->___index = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3453>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3454>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3458>
 		goto IL_40e1;
 	}
 
 IL_2834:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3461>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A L_1240;
 		L_1240 = TMP_TextProcessingStack_1_Pop_m86F5023CF5AFB9A7D810221367C63FA084F0EBE7((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
 		V_156 = L_1240;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3462>
 		int32_t L_1241;
 		L_1241 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&V_156), NULL);
 		V_63 = L_1241;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3464>
 		int32_t L_1242 = V_63;
 		V_63 = ((int32_t)il2cpp_codegen_subtract(L_1242, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3465>
 		int32_t L_1243 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_subtract(L_1243, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3466>
 		int32_t L_1244 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = L_1244;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3467>
 		(&V_32)->___unicode = ((int32_t)8230);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3469>
 		int32_t L_1245 = V_34;
 		V_34 = ((int32_t)il2cpp_codegen_add(L_1245, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3473>
 		goto IL_40e1;
 	}
 
 IL_2882:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3476>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1246 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1247;
@@ -7641,36 +8221,46 @@ IL_2882:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3478>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1248 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		String_t* L_1249;
 		L_1249 = VirtualFuncInvoker0< String_t* >::Invoke(63, __this);
 		NullCheck(L_1248);
 		VirtualActionInvoker1< String_t* >::Invoke(64, L_1248, L_1249);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3479>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1250 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1251 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_inputSource;
 		NullCheck(L_1250);
 		L_1250->___m_inputSource = L_1251;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3480>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1252 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1253 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_1252);
 		TMP_Text_set_firstVisibleCharacter_m343804C8FF610EB13CCB14E8D54C889BC356AD53(L_1252, L_1253, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3481>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1254 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		NullCheck(L_1254);
 		VirtualActionInvoker2< bool, bool >::Invoke(106, L_1254, (bool)0, (bool)0);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3483>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextTruncated = (bool)1;
 	}
 
 IL_28d7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3487>
 		int32_t L_1255 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = L_1255;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3488>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3492>
 		goto IL_40e1;
 	}
 
 IL_28f1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3496>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNewPage = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3498>
 		int32_t L_1256 = V_63;
 		float L_1257 = V_2;
 		float L_1258 = V_3;
@@ -7680,19 +8270,28 @@ IL_28f1:
 		float L_1262 = V_26;
 		float L_1263 = V_17;
 		TMP_Text_InsertNewLine_m3C525A59DCC1B7DADC9402946B20B082EC3DC594(__this, L_1256, L_1257, L_1258, L_1259, L_1260, L_1261, L_1262, L_1263, (&V_28), (&V_27), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3500>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_startOfLineAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3501>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3502>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3503>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_PageAscender = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3504>
 		int32_t L_1264 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber = ((int32_t)il2cpp_codegen_add(L_1264, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3506>
 		V_18 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3507>
 		V_29 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3511>
 		goto IL_40e1;
 	}
 
 IL_2955:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3542>
 		int32_t L_1265 = V_63;
 		float L_1266 = V_2;
 		float L_1267 = V_3;
@@ -7702,13 +8301,17 @@ IL_2955:
 		float L_1271 = V_26;
 		float L_1272 = V_17;
 		TMP_Text_InsertNewLine_m3C525A59DCC1B7DADC9402946B20B082EC3DC594(__this, L_1265, L_1266, L_1267, L_1268, L_1269, L_1270, L_1271, L_1272, (&V_28), (&V_27), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3543>
 		V_18 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3544>
 		V_29 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3547>
 		goto IL_40e1;
 	}
 
 IL_2978:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3552>
 		bool L_1273 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_enableAutoSizing;
 		if (!L_1273)
 		{
@@ -7724,6 +8327,7 @@ IL_2978:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3556>
 		float L_1276 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1277 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthMaxAdj;
 		if ((!(((float)L_1276) < ((float)((float)(L_1277/(100.0f)))))))
@@ -7732,8 +8336,10 @@ IL_2978:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3558>
 		float L_1278 = V_138;
 		V_157 = L_1278;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3561>
 		float L_1279 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		if ((!(((float)L_1279) > ((float)(0.0f)))))
 		{
@@ -7741,6 +8347,7 @@ IL_2978:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3562>
 		float L_1280 = V_157;
 		float L_1281 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		V_157 = ((float)(L_1280/((float)il2cpp_codegen_subtract((1.0f), L_1281))));
@@ -7748,6 +8355,7 @@ IL_2978:
 
 IL_29ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3564>
 		float L_1282 = V_138;
 		float L_1283 = V_26;
 		bool L_1284 = V_91;
@@ -7777,20 +8385,24 @@ IL_29df:
 IL_29e4:
 	{
 		V_158 = ((float)il2cpp_codegen_subtract(G_B330_2, ((float)il2cpp_codegen_multiply(G_B330_1, G_B330_0))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3565>
 		float L_1285 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1286 = V_158;
 		float L_1287 = V_157;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta = ((float)il2cpp_codegen_add(L_1285, ((float)(L_1286/L_1287))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3566>
 		float L_1288 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1289 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthMaxAdj;
 		float L_1290;
 		L_1290 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_1288, ((float)(L_1289/(100.0f))), NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta = L_1290;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3573>
 		return;
 	}
 
 IL_2a18:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3579>
 		float L_1291 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1292 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSizeMin;
 		if ((!(((float)L_1291) > ((float)L_1292))))
@@ -7799,16 +8411,20 @@ IL_2a18:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3585>
 		float L_1293 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxFontSize = L_1293;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3587>
 		float L_1294 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1295 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_minFontSize;
 		float L_1296;
 		L_1296 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(((float)il2cpp_codegen_subtract(L_1294, L_1295))/(2.0f))), (0.0500000007f), NULL);
 		V_159 = L_1296;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3588>
 		float L_1297 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_1298 = V_159;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = ((float)il2cpp_codegen_subtract(L_1297, L_1298));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3589>
 		float L_1299 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		int32_t L_1300 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1299, (20.0f))), (0.5f))),NULL));
 		float L_1301 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_1300,NULL));
@@ -7816,11 +8432,13 @@ IL_2a18:
 		float L_1303;
 		L_1303 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(L_1301/(20.0f))), L_1302, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = L_1303;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3596>
 		return;
 	}
 
 IL_2a8c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3603>
 		int32_t L_1304 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		V_144 = L_1304;
 		int32_t L_1305 = V_144;
@@ -7862,18 +8480,23 @@ IL_2a8c:
 
 IL_2abc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3612>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1306;
 		L_1306 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedWordWrapState), NULL);
 		V_63 = L_1306;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3614>
 		int32_t L_1307 = V_140;
 		(&V_32)->___index = L_1307;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3615>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3618>
 		goto IL_40e1;
 	}
 
 IL_2adf:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3621>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1308;
 		L_1308 = TMP_TextProcessingStack_1_get_Count_m9EAE0A093640CEAA2DB049AD6E89747865404C3A_inline((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
@@ -7883,41 +8506,57 @@ IL_2adf:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3623>
 		V_63 = (-1);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3624>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3625>
 		(&V_32)->___index = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3626>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3627>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3630>
 		goto IL_40e1;
 	}
 
 IL_2b11:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3633>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A L_1309;
 		L_1309 = TMP_TextProcessingStack_1_Pop_m86F5023CF5AFB9A7D810221367C63FA084F0EBE7((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
 		V_160 = L_1309;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3634>
 		int32_t L_1310;
 		L_1310 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&V_160), NULL);
 		V_63 = L_1310;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3636>
 		int32_t L_1311 = V_63;
 		V_63 = ((int32_t)il2cpp_codegen_subtract(L_1311, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3637>
 		int32_t L_1312 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_subtract(L_1312, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3638>
 		int32_t L_1313 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = L_1313;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3639>
 		(&V_32)->___unicode = ((int32_t)8230);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3641>
 		int32_t L_1314 = V_34;
 		V_34 = ((int32_t)il2cpp_codegen_add(L_1314, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3644>
 		goto IL_40e1;
 	}
 
 IL_2b5f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3647>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1315;
 		L_1315 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedWordWrapState), NULL);
 		V_63 = L_1315;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3649>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1316 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1317;
@@ -7928,35 +8567,44 @@ IL_2b5f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3651>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1318 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		String_t* L_1319;
 		L_1319 = VirtualFuncInvoker0< String_t* >::Invoke(63, __this);
 		NullCheck(L_1318);
 		VirtualActionInvoker1< String_t* >::Invoke(64, L_1318, L_1319);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3652>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1320 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1321 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_inputSource;
 		NullCheck(L_1320);
 		L_1320->___m_inputSource = L_1321;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3653>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1322 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1323 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_1322);
 		TMP_Text_set_firstVisibleCharacter_m343804C8FF610EB13CCB14E8D54C889BC356AD53(L_1322, L_1323, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3654>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1324 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		NullCheck(L_1324);
 		VirtualActionInvoker2< bool, bool >::Invoke(106, L_1324, (bool)0, (bool)0);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3656>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextTruncated = (bool)1;
 	}
 
 IL_2bc1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3660>
 		int32_t L_1325 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		(&V_32)->___index = L_1325;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3661>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3664>
 		goto IL_40e1;
 	}
 
 IL_2bdb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3675>
 		bool L_1326 = V_75;
 		if (!L_1326)
 		{
@@ -7964,14 +8612,17 @@ IL_2bdb:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3677>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1327 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1327);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1328 = L_1327->___characterInfo;
 		int32_t L_1329 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_1328);
 		((L_1328)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1329)))->___isVisible = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3678>
 		int32_t L_1330 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lastVisibleCharacterOfLine = L_1330;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3679>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1331 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1331);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1332 = L_1331->___lineInfo;
@@ -7985,6 +8636,7 @@ IL_2bdb:
 		*(L_1335) = L_1337;
 		int32_t L_1338 = V_161;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleSpaceCount = L_1338;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3680>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1339 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1339);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1340 = L_1339->___lineInfo;
@@ -7992,6 +8644,7 @@ IL_2bdb:
 		NullCheck(L_1340);
 		float L_1342 = V_136;
 		((L_1340)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1341)))->___marginLeft = L_1342;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3681>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1343 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1343);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1344 = L_1343->___lineInfo;
@@ -7999,12 +8652,14 @@ IL_2bdb:
 		NullCheck(L_1344);
 		float L_1346 = V_137;
 		((L_1344)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1345)))->___marginRight = L_1346;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3682>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1347 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1348 = L_1347;
 		NullCheck(L_1348);
 		int32_t L_1349 = L_1348->___spaceCount;
 		NullCheck(L_1348);
 		L_1348->___spaceCount = ((int32_t)il2cpp_codegen_add(L_1349, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3684>
 		uint32_t L_1350 = V_6;
 		if ((!(((uint32_t)L_1350) == ((uint32_t)((int32_t)160)))))
 		{
@@ -8012,6 +8667,7 @@ IL_2bdb:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3685>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1351 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1351);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1352 = L_1351->___lineInfo;
@@ -8026,6 +8682,7 @@ IL_2bdb:
 
 IL_2cb3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3687>
 		uint32_t L_1357 = V_6;
 		if ((!(((uint32_t)L_1357) == ((uint32_t)((int32_t)173)))))
 		{
@@ -8033,6 +8690,7 @@ IL_2cb3:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3689>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1358 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1358);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1359 = L_1358->___characterInfo;
@@ -8044,6 +8702,7 @@ IL_2cb3:
 
 IL_2cdd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3695>
 		bool L_1361 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overrideHtmlColors;
 		if (!L_1361)
 		{
@@ -8051,6 +8710,7 @@ IL_2cdd:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3696>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_1362 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontColor32;
 		V_162 = L_1362;
 		goto IL_2cf7;
@@ -8058,12 +8718,14 @@ IL_2cdd:
 
 IL_2cef:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3698>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_1363 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_htmlColor;
 		V_162 = L_1363;
 	}
 
 IL_2cf7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3702>
 		int32_t L_1364 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if (L_1364)
 		{
@@ -8071,6 +8733,7 @@ IL_2cf7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3705>
 		float L_1365 = V_7;
 		float L_1366 = V_81;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_1367 = V_162;
@@ -8080,6 +8743,7 @@ IL_2cf7:
 
 IL_2d0d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3707>
 		int32_t L_1368 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textElementType;
 		if ((!(((uint32_t)L_1368) == ((uint32_t)1))))
 		{
@@ -8087,12 +8751,14 @@ IL_2d0d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3709>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_1369 = V_162;
 		VirtualActionInvoker1< Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B >::Invoke(121, __this, L_1369);
 	}
 
 IL_2d1e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3713>
 		bool L_1370 = V_18;
 		if (!L_1370)
 		{
@@ -8100,17 +8766,22 @@ IL_2d1e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3715>
 		V_18 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3716>
 		int32_t L_1371 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstVisibleCharacterOfLine = L_1371;
 	}
 
 IL_2d31:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3719>
 		int32_t L_1372 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleCharacterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleCharacterCount = ((int32_t)il2cpp_codegen_add(L_1372, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3720>
 		int32_t L_1373 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lastVisibleCharacterOfLine = L_1373;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3721>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1374 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1374);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1375 = L_1374->___lineInfo;
@@ -8118,6 +8789,7 @@ IL_2d31:
 		NullCheck(L_1375);
 		float L_1377 = V_136;
 		((L_1375)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1376)))->___marginLeft = L_1377;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3722>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1378 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1378);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1379 = L_1378->___lineInfo;
@@ -8130,6 +8802,7 @@ IL_2d31:
 
 IL_2d8a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3733>
 		int32_t L_1382 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		if ((!(((uint32_t)L_1382) == ((uint32_t)6))))
 		{
@@ -8153,6 +8826,7 @@ IL_2d8a:
 
 IL_2da5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3735>
 		float L_1385 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender;
 		float L_1386 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		float L_1387 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
@@ -8191,8 +8865,10 @@ IL_2dd5:
 
 IL_2de2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3737>
 		int32_t L_1392 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		V_163 = L_1392;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3739>
 		float L_1393 = V_25;
 		if ((!(((float)((float)il2cpp_codegen_add(G_B364_1, G_B364_0))) > ((float)((float)il2cpp_codegen_add(L_1393, (9.99999975E-05f)))))))
 		{
@@ -8200,6 +8876,7 @@ IL_2de2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3742>
 		int32_t L_1394 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstOverflowCharacterIndex;
 		if ((!(((uint32_t)L_1394) == ((uint32_t)(-1)))))
 		{
@@ -8207,16 +8884,19 @@ IL_2de2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3743>
 		int32_t L_1395 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstOverflowCharacterIndex = L_1395;
 	}
 
 IL_2e0d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3745>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1396;
 		L_1396 = TMP_Text_RestoreWordWrappingState_mB126C83C447A92E11F6AC19C2BBBD923C74D8FCA(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLastValidState), NULL);
 		V_63 = L_1396;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3747>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1397 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1398;
@@ -8227,35 +8907,44 @@ IL_2e0d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3749>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1399 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		String_t* L_1400;
 		L_1400 = VirtualFuncInvoker0< String_t* >::Invoke(63, __this);
 		NullCheck(L_1399);
 		VirtualActionInvoker1< String_t* >::Invoke(64, L_1399, L_1400);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3750>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1401 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1402 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_inputSource;
 		NullCheck(L_1401);
 		L_1401->___m_inputSource = L_1402;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3751>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1403 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		int32_t L_1404 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_1403);
 		TMP_Text_set_firstVisibleCharacter_m343804C8FF610EB13CCB14E8D54C889BC356AD53(L_1403, L_1404, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3752>
 		TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* L_1405 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_linkedTextComponent;
 		NullCheck(L_1405);
 		VirtualActionInvoker2< bool, bool >::Invoke(106, L_1405, (bool)0, (bool)0);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3754>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isTextTruncated = (bool)1;
 	}
 
 IL_2e6f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3758>
 		int32_t L_1406 = V_163;
 		(&V_32)->___index = L_1406;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3759>
 		(&V_32)->___unicode = 3;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3761>
 		goto IL_40e1;
 	}
 
 IL_2e85:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3767>
 		uint32_t L_1407 = V_6;
 		if ((((int32_t)L_1407) == ((int32_t)((int32_t)10))))
 		{
@@ -8332,6 +9021,7 @@ IL_2ebf:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3769>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1419 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1419);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1420 = L_1419->___lineInfo;
@@ -8341,6 +9031,7 @@ IL_2ebf:
 		int32_t* L_1423 = L_1422;
 		int32_t L_1424 = *(L_1423);
 		*(L_1423) = ((int32_t)il2cpp_codegen_add(L_1424, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3770>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1425 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1426 = L_1425;
 		NullCheck(L_1426);
@@ -8351,6 +9042,7 @@ IL_2ebf:
 
 IL_2f0d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3774>
 		uint32_t L_1428 = V_6;
 		if ((!(((uint32_t)L_1428) == ((uint32_t)((int32_t)160)))))
 		{
@@ -8358,6 +9050,7 @@ IL_2f0d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3775>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1429 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1429);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1430 = L_1429->___lineInfo;
@@ -8371,6 +9064,7 @@ IL_2f0d:
 
 IL_2f36:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3784>
 		int32_t L_1435 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		if ((!(((uint32_t)L_1435) == ((uint32_t)1))))
 		{
@@ -8394,6 +9088,7 @@ IL_2f36:
 
 IL_2f4f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3786>
 		float L_1438 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontSize;
 		SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777* L_1439 = (SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_Ellipsis);
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_1440 = L_1439->___fontAsset;
@@ -8408,6 +9103,7 @@ IL_2f4f:
 		float L_1446;
 		L_1446 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline(L_1445, NULL);
 		float L_1447 = V_1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3787>
 		float L_1448 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontScaleMultiplier;
 		SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777* L_1449 = (SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_Ellipsis);
 		TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* L_1450 = L_1449->___character;
@@ -8421,10 +9117,13 @@ IL_2f4f:
 		float L_1455;
 		L_1455 = Glyph_get_scale_m3ED738CBB032247526DB38161E180759B2D06F29_inline(L_1454, NULL);
 		V_164 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(L_1438/L_1442)), L_1446)), L_1447)), L_1448)), L_1451)), L_1455));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3788>
 		float L_1456 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginLeft;
 		V_165 = L_1456;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3789>
 		float L_1457 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_marginRight;
 		V_166 = L_1457;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3792>
 		uint32_t L_1458 = V_6;
 		if ((!(((uint32_t)L_1458) == ((uint32_t)((int32_t)10)))))
 		{
@@ -8440,6 +9139,7 @@ IL_2f4f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3794>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1461 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1461);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1462 = L_1461->___characterInfo;
@@ -8459,6 +9159,7 @@ IL_2f4f:
 		float L_1472;
 		L_1472 = FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline(L_1471, NULL);
 		float L_1473 = V_1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3795>
 		float L_1474 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontScaleMultiplier;
 		SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777* L_1475 = (SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_Ellipsis);
 		TMP_Character_t7D37A55EF1A9FF6D0BFE6D50E86A00F80E7FAF35* L_1476 = L_1475->___character;
@@ -8472,6 +9173,7 @@ IL_2f4f:
 		float L_1481;
 		L_1481 = Glyph_get_scale_m3ED738CBB032247526DB38161E180759B2D06F29_inline(L_1480, NULL);
 		V_164 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)(L_1464/L_1468)), L_1472)), L_1473)), L_1474)), L_1477)), L_1481));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3796>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1482 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1482);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1483 = L_1482->___lineInfo;
@@ -8479,6 +9181,7 @@ IL_2f4f:
 		NullCheck(L_1483);
 		float L_1485 = ((L_1483)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1484)))->___marginLeft;
 		V_165 = L_1485;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3797>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1486 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1486);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1487 = L_1486->___lineInfo;
@@ -8490,6 +9193,7 @@ IL_2f4f:
 
 IL_3092:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3800>
 		float L_1490 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxTextAscender;
 		float L_1491 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		float L_1492 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
@@ -8529,6 +9233,7 @@ IL_30c2:
 IL_30cf:
 	{
 		V_167 = ((float)il2cpp_codegen_add(G_B393_1, G_B393_0));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3801>
 		float L_1497 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1498;
 		L_1498 = fabsf(L_1497);
@@ -8567,6 +9272,7 @@ IL_310a:
 		float L_1505 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1506 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		float L_1507 = V_164;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3802>
 		float L_1508 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_width;
 		if ((!(((float)L_1508) == ((float)(-1.0f)))))
 		{
@@ -8599,6 +9305,7 @@ IL_313f:
 IL_3158:
 	{
 		V_168 = G_B399_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3804>
 		float L_1517 = V_168;
 		bool L_1518 = V_91;
 		if (L_1518)
@@ -8640,16 +9347,19 @@ IL_316c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3806>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1521 = V_63;
 		int32_t L_1522 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState), L_1521, L_1522, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3807>
 		WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A L_1523 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState;
 		TMP_TextProcessingStack_1_Push_m63F37445718C865947D1BCBD1E67978F717F2E2A((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), L_1523, TMP_TextProcessingStack_1_Push_m63F37445718C865947D1BCBD1E67978F717F2E2A_RuntimeMethod_var);
 	}
 
 IL_319d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3815>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1524 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1524);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1525 = L_1524->___characterInfo;
@@ -8657,6 +9367,7 @@ IL_319d:
 		NullCheck(L_1525);
 		int32_t L_1527 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		((L_1525)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1526)))->___lineNumber = L_1527;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3816>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1528 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1528);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1529 = L_1528->___characterInfo;
@@ -8664,6 +9375,7 @@ IL_319d:
 		NullCheck(L_1529);
 		int32_t L_1531 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber;
 		((L_1529)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1530)))->___pageNumber = L_1531;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3818>
 		uint32_t L_1532 = V_6;
 		if ((((int32_t)L_1532) == ((int32_t)((int32_t)10))))
 		{
@@ -8708,6 +9420,7 @@ IL_31f5:
 
 IL_3213:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3819>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1540 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1540);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1541 = L_1540->___lineInfo;
@@ -8719,6 +9432,7 @@ IL_3213:
 
 IL_3234:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3826>
 		uint32_t L_1544 = V_6;
 		if ((!(((uint32_t)L_1544) == ((uint32_t)((int32_t)9)))))
 		{
@@ -8726,6 +9440,7 @@ IL_3234:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3828>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_1545 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_1545);
 		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* L_1546 = (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756*)(&((TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969*)L_1545)->___m_FaceInfo);
@@ -8737,6 +9452,7 @@ IL_3234:
 		float L_1550 = (il2cpp_codegen_conv<float,uint8_t,int32_t,false,false>(L_1549,NULL));
 		float L_1551 = V_3;
 		V_169 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_1547, L_1550)), L_1551));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3830>
 		bool L_1552 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (!L_1552)
 		{
@@ -8744,12 +9460,14 @@ IL_3234:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3832>
 		float L_1553 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1554 = V_169;
 		float L_1555;
 		L_1555 = floorf(((float)(L_1553/L_1554)));
 		float L_1556 = V_169;
 		V_170 = ((float)il2cpp_codegen_multiply(L_1555, L_1556));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3833>
 		float L_1557 = V_170;
 		float L_1558 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		if ((((float)L_1557) < ((float)L_1558)))
@@ -8783,12 +9501,14 @@ IL_3291:
 
 IL_329b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3837>
 		float L_1562 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1563 = V_169;
 		float L_1564;
 		L_1564 = ceilf(((float)(L_1562/L_1563)));
 		float L_1565 = V_169;
 		V_171 = ((float)il2cpp_codegen_multiply(L_1564, L_1565));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3838>
 		float L_1566 = V_171;
 		float L_1567 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		if ((((float)L_1566) > ((float)L_1567)))
@@ -8822,6 +9542,7 @@ IL_32c6:
 
 IL_32d0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3841>
 		float L_1571 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_monoSpacing;
 		if ((((float)L_1571) == ((float)(0.0f))))
 		{
@@ -8829,6 +9550,7 @@ IL_32d0:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3844>
 		bool L_1572 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_duoSpace;
 		if (!L_1572)
 		{
@@ -8859,6 +9581,7 @@ IL_32d0:
 
 IL_32fa:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3845>
 		float L_1576 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_monoSpacing;
 		float L_1577 = V_79;
 		V_172 = ((float)il2cpp_codegen_subtract(((float)(L_1576/(2.0f))), L_1577));
@@ -8867,6 +9590,7 @@ IL_32fa:
 
 IL_330d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3847>
 		float L_1578 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_monoSpacing;
 		float L_1579 = V_79;
 		V_172 = ((float)il2cpp_codegen_subtract(L_1578, L_1579));
@@ -8874,6 +9598,7 @@ IL_330d:
 
 IL_3318:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3849>
 		float L_1580 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1581 = V_172;
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_1582 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
@@ -8885,6 +9610,7 @@ IL_3318:
 		float L_1587 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1588 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_add(L_1580, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_1581, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_1583, L_1584)), L_1585)))), L_1586)), ((float)il2cpp_codegen_subtract((1.0f), L_1587)))), L_1588))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3851>
 		bool L_1589 = V_75;
 		if (L_1589)
 		{
@@ -8901,6 +9627,7 @@ IL_3318:
 
 IL_3364:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3852>
 		float L_1591 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1592 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_wordSpacing;
 		float L_1593 = V_4;
@@ -8910,6 +9637,7 @@ IL_3364:
 
 IL_337f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3854>
 		bool L_1594 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (!L_1594)
 		{
@@ -8917,6 +9645,7 @@ IL_337f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3856>
 		float L_1595 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1596;
 		L_1596 = GlyphValueRecord_get_xAdvance_m6C392027FA91E0705C1585C5EF40D984AAA0013E_inline((&V_76), NULL);
@@ -8931,6 +9660,7 @@ IL_337f:
 		float L_1604 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1605 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_subtract(L_1595, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1596, L_1597)), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_1599, L_1600)), L_1601)), L_1602)))), L_1603)), ((float)il2cpp_codegen_subtract((1.0f), L_1604)))), L_1605))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3858>
 		bool L_1606 = V_75;
 		if (L_1606)
 		{
@@ -8947,6 +9677,7 @@ IL_337f:
 
 IL_33dd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3859>
 		float L_1608 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1609 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_wordSpacing;
 		float L_1610 = V_4;
@@ -8956,6 +9687,7 @@ IL_33dd:
 
 IL_33f5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3863>
 		float L_1611 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1612;
 		L_1612 = GlyphMetrics_get_horizontalAdvance_m110E66C340A19E672FB1C26DFB875AB6900AFFF1_inline((&V_74), NULL);
@@ -8974,6 +9706,7 @@ IL_33f5:
 		float L_1623 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1624 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_add(L_1611, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1612, L_1614)), L_1615)), L_1616)), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_1618, L_1619)), L_1620)), L_1621)))), L_1622)), ((float)il2cpp_codegen_subtract((1.0f), L_1623)))), L_1624))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3865>
 		bool L_1625 = V_75;
 		if (L_1625)
 		{
@@ -8990,6 +9723,7 @@ IL_33f5:
 
 IL_345c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3866>
 		float L_1627 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		float L_1628 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_wordSpacing;
 		float L_1629 = V_4;
@@ -8998,6 +9732,7 @@ IL_345c:
 
 IL_3472:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3870>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1630 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1630);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1631 = L_1630->___characterInfo;
@@ -9005,6 +9740,7 @@ IL_3472:
 		NullCheck(L_1631);
 		float L_1633 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance;
 		((L_1631)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1632)))->___xAdvance = L_1633;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3877>
 		uint32_t L_1634 = V_6;
 		if ((!(((uint32_t)L_1634) == ((uint32_t)((int32_t)13)))))
 		{
@@ -9012,12 +9748,14 @@ IL_3472:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3880>
 		float L_1635 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___tag_Indent;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_add((0.0f), L_1635));
 	}
 
 IL_34ab:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3889>
 		int32_t L_1636 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		if ((!(((uint32_t)L_1636) == ((uint32_t)5))))
 		{
@@ -9060,6 +9798,7 @@ IL_34ab:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3892>
 		int32_t L_1642 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1643 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1643);
@@ -9072,6 +9811,7 @@ IL_34ab:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3893>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1646 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1646);
 		TMP_PageInfoU5BU5D_tE3DAAA8E2E9147F97C424A9034F677A516E8DAF9** L_1647 = (TMP_PageInfoU5BU5D_tE3DAAA8E2E9147F97C424A9034F677A516E8DAF9**)(&L_1646->___pageInfo);
@@ -9082,6 +9822,7 @@ IL_34ab:
 
 IL_351a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3895>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1649 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1649);
 		TMP_PageInfoU5BU5D_tE3DAAA8E2E9147F97C424A9034F677A516E8DAF9* L_1650 = L_1649->___pageInfo;
@@ -9089,6 +9830,9 @@ IL_351a:
 		NullCheck(L_1650);
 		float L_1652 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_PageAscender;
 		((L_1650)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1651)))->___ascender = L_1652;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3896>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3897>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3898>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1653 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1653);
 		TMP_PageInfoU5BU5D_tE3DAAA8E2E9147F97C424A9034F677A516E8DAF9* L_1654 = L_1653->___pageInfo;
@@ -9130,6 +9874,7 @@ IL_3591:
 IL_3597:
 	{
 		G_B451_1->___descender = G_B451_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3900>
 		bool L_1666 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNewPage;
 		if (!L_1666)
 		{
@@ -9137,7 +9882,9 @@ IL_3597:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3902>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNewPage = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3903>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1667 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1667);
 		TMP_PageInfoU5BU5D_tE3DAAA8E2E9147F97C424A9034F677A516E8DAF9* L_1668 = L_1667->___pageInfo;
@@ -9149,6 +9896,7 @@ IL_3597:
 
 IL_35cc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3907>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1671 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1671);
 		TMP_PageInfoU5BU5D_tE3DAAA8E2E9147F97C424A9034F677A516E8DAF9* L_1672 = L_1671->___pageInfo;
@@ -9160,6 +9908,7 @@ IL_35cc:
 
 IL_35ed:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3915>
 		uint32_t L_1675 = V_6;
 		if ((((int32_t)L_1675) == ((int32_t)((int32_t)10))))
 		{
@@ -9213,9 +9962,11 @@ IL_35ed:
 
 IL_3629:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3920>
 		float L_1684 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender;
 		float L_1685 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_startOfLineAscender;
 		V_173 = ((float)il2cpp_codegen_subtract(L_1684, L_1685));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3921>
 		float L_1686 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		if ((!(((float)L_1686) > ((float)(0.0f)))))
 		{
@@ -9247,16 +9998,20 @@ IL_3629:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3924>
 		int32_t L_1691 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine;
 		int32_t L_1692 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		float L_1693 = V_173;
 		TMP_Text_AdjustLineOffset_m52F6B152C307D094A146CA506C23704DD425218D(__this, L_1691, L_1692, L_1693, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3925>
 		float L_1694 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ElementDescender;
 		float L_1695 = V_173;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ElementDescender = ((float)il2cpp_codegen_subtract(L_1694, L_1695));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3926>
 		float L_1696 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		float L_1697 = V_173;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset = ((float)il2cpp_codegen_add(L_1696, L_1697));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3929>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1698 = (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState)->___lineNumber;
 		int32_t L_1699 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
@@ -9266,6 +10021,7 @@ IL_3629:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3931>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A L_1700;
 		L_1700 = TMP_TextProcessingStack_1_Pop_m86F5023CF5AFB9A7D810221367C63FA084F0EBE7((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), NULL);
@@ -9340,29 +10096,36 @@ IL_3629:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState))->___currentMaterial), (void*)NULL);
 		#endif
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3932>
 		float* L_1701 = (float*)(&(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState)->___startOfLineAscender);
 		float* L_1702 = L_1701;
 		float L_1703 = *(L_1702);
 		float L_1704 = V_173;
 		*(L_1702) = ((float)il2cpp_codegen_add(L_1703, L_1704));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3933>
 		float* L_1705 = (float*)(&(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState)->___lineOffset);
 		float* L_1706 = L_1705;
 		float L_1707 = *(L_1706);
 		float L_1708 = V_173;
 		*(L_1706) = ((float)il2cpp_codegen_add(L_1707, L_1708));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3934>
 		WordWrapState_t80F67D8CAA9B1A0A3D5266521E23A9F3100EDD0A L_1709 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedEllipsisState;
 		TMP_TextProcessingStack_1_Push_m63F37445718C865947D1BCBD1E67978F717F2E2A((&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_EllipsisInsertionCandidateStack), L_1709, TMP_TextProcessingStack_1_Push_m63F37445718C865947D1BCBD1E67978F717F2E2A_RuntimeMethod_var);
 	}
 
 IL_36f1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3937>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNewPage = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3940>
 		float L_1710 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender;
 		float L_1711 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		V_174 = ((float)il2cpp_codegen_subtract(L_1710, L_1711));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3941>
 		float L_1712 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		float L_1713 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		V_175 = ((float)il2cpp_codegen_subtract(L_1712, L_1713));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3944>
 		float L_1714 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ElementDescender;
 		float L_1715 = V_175;
 		if ((((float)L_1714) < ((float)L_1715)))
@@ -9390,6 +10153,7 @@ IL_372b:
 	{
 		NullCheck(G_B470_1);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)G_B470_1)->___m_ElementDescender = G_B470_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3945>
 		bool L_1718 = V_28;
 		if (L_1718)
 		{
@@ -9397,12 +10161,14 @@ IL_372b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3946>
 		float L_1719 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ElementDescender;
 		V_27 = L_1719;
 	}
 
 IL_373c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3948>
 		bool L_1720 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_useMaxVisibleDescender;
 		if (!L_1720)
 		{
@@ -9428,11 +10194,13 @@ IL_373c:
 
 IL_3760:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3949>
 		V_28 = (bool)1;
 	}
 
 IL_3763:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3952>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1725 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1725);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1726 = L_1725->___lineInfo;
@@ -9440,6 +10208,7 @@ IL_3763:
 		NullCheck(L_1726);
 		int32_t L_1728 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine;
 		((L_1726)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1727)))->___firstCharacterIndex = L_1728;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3953>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1729 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1729);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1730 = L_1729->___lineInfo;
@@ -9480,6 +10249,7 @@ IL_37b7:
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)G_B479_1)->___m_firstVisibleCharacterOfLine = L_1736;
 		int32_t L_1737 = V_161;
 		G_B479_2->___firstVisibleCharacterIndex = L_1737;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3954>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1738 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1738);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1739 = L_1738->___lineInfo;
@@ -9491,6 +10261,7 @@ IL_37b7:
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lastCharacterOfLine = L_1742;
 		int32_t L_1743 = V_161;
 		((L_1739)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1740)))->___lastCharacterIndex = L_1743;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3955>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1744 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1744);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1745 = L_1744->___lineInfo;
@@ -9531,6 +10302,7 @@ IL_3825:
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)G_B482_1)->___m_lastVisibleCharacterOfLine = L_1751;
 		int32_t L_1752 = V_161;
 		G_B482_2->___lastVisibleCharacterIndex = L_1752;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3957>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1753 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1753);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1754 = L_1753->___lineInfo;
@@ -9549,6 +10321,7 @@ IL_3825:
 		NullCheck(L_1761);
 		int32_t L_1763 = ((L_1761)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1762)))->___firstCharacterIndex;
 		((L_1754)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1755)))->___characterCount = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_1759, L_1763)), 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3958>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1764 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1764);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1765 = L_1764->___lineInfo;
@@ -9556,6 +10329,7 @@ IL_3825:
 		NullCheck(L_1765);
 		int32_t L_1767 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleCharacterCount;
 		((L_1765)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1766)))->___visibleCharacterCount = L_1767;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3959>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1768 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1768);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1769 = L_1768->___lineInfo;
@@ -9575,6 +10349,7 @@ IL_3825:
 		int32_t L_1778 = ((L_1776)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1777)))->___firstCharacterIndex;
 		int32_t L_1779 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleCharacterCount;
 		((L_1769)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1770)))->___visibleSpaceCount = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_1774, 1)), L_1778)), L_1779));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3960>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1780 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1780);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1781 = L_1780->___lineInfo;
@@ -9593,6 +10368,7 @@ IL_3825:
 		memset((&L_1790), 0, sizeof(L_1790));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_1790), L_1788, L_1789, NULL);
 		L_1783->___min = L_1790;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3961>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1791 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1791);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1792 = L_1791->___lineInfo;
@@ -9611,6 +10387,7 @@ IL_3825:
 		memset((&L_1801), 0, sizeof(L_1801));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_1801), L_1799, L_1800, NULL);
 		L_1794->___max = L_1801;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3962>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1802 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1802);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1803 = L_1802->___lineInfo;
@@ -9627,6 +10404,7 @@ IL_3825:
 		float L_1811 = V_7;
 		float L_1812 = V_3;
 		((L_1803)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1804)))->___length = ((float)il2cpp_codegen_subtract(L_1810, ((float)il2cpp_codegen_multiply(L_1811, L_1812))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3963>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1813 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1813);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1814 = L_1813->___lineInfo;
@@ -9634,6 +10412,7 @@ IL_3825:
 		NullCheck(L_1814);
 		float L_1816 = V_26;
 		((L_1814)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1815)))->___width = L_1816;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3965>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1817 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1817);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1818 = L_1817->___lineInfo;
@@ -9646,6 +10425,7 @@ IL_3825:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3966>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1821 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1821);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1822 = L_1821->___lineInfo;
@@ -9657,6 +10437,7 @@ IL_3825:
 
 IL_3a33:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3968>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_1825 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_currentFontAsset;
 		NullCheck(L_1825);
 		float L_1826 = L_1825->___normalSpacingOffset;
@@ -9667,6 +10448,7 @@ IL_3a33:
 		float L_1831 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_1832 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		V_176 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(L_1826, L_1827)), L_1828)), L_1829)), L_1830)), ((float)il2cpp_codegen_subtract((1.0f), L_1831)))), L_1832));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3969>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1833 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1833);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1834 = L_1833->___characterInfo;
@@ -9679,6 +10461,7 @@ IL_3a33:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3970>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1837 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1837);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1838 = L_1837->___lineInfo;
@@ -9724,6 +10507,7 @@ IL_3ac1:
 
 IL_3ac9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3972>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1847 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1847);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1848 = L_1847->___lineInfo;
@@ -9768,6 +10552,7 @@ IL_3b09:
 
 IL_3b0f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3974>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1857 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1857);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1858 = L_1857->___lineInfo;
@@ -9775,6 +10560,7 @@ IL_3b0f:
 		NullCheck(L_1858);
 		float L_1860 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		((L_1858)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1859)))->___baseline = ((float)il2cpp_codegen_subtract((0.0f), L_1860));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3975>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1861 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1861);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1862 = L_1861->___lineInfo;
@@ -9782,6 +10568,7 @@ IL_3b0f:
 		NullCheck(L_1862);
 		float L_1864 = V_174;
 		((L_1862)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1863)))->___ascender = L_1864;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3976>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1865 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1865);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1866 = L_1865->___lineInfo;
@@ -9789,6 +10576,7 @@ IL_3b0f:
 		NullCheck(L_1866);
 		float L_1868 = V_175;
 		((L_1866)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1867)))->___descender = L_1868;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3977>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1869 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1869);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_1870 = L_1869->___lineInfo;
@@ -9799,6 +10587,7 @@ IL_3b0f:
 		float L_1874 = V_17;
 		float L_1875 = V_2;
 		((L_1870)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1871)))->___lineHeight = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_1872, L_1873)), ((float)il2cpp_codegen_multiply(L_1874, L_1875))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3980>
 		uint32_t L_1876 = V_6;
 		if ((((int32_t)L_1876) == ((int32_t)((int32_t)10))))
 		{
@@ -9837,19 +10626,28 @@ IL_3b0f:
 
 IL_3bc1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3983>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1882 = V_63;
 		int32_t L_1883 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLineState), L_1882, L_1883, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3985>
 		int32_t L_1884 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber = ((int32_t)il2cpp_codegen_add(L_1884, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3986>
 		V_18 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3987>
 		V_30 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3988>
 		V_29 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3990>
 		int32_t L_1885 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_firstCharacterOfLine = ((int32_t)il2cpp_codegen_add(L_1885, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3991>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleCharacterCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3992>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineVisibleSpaceCount = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3995>
 		int32_t L_1886 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1887 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1887);
@@ -9862,12 +10660,14 @@ IL_3bc1:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3996>
 		int32_t L_1890 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineNumber;
 		TMP_Text_ResizeLineExtents_mD9792BED7C93557CF2A93C604497729729CCBC66(__this, L_1890, NULL);
 	}
 
 IL_3c28:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:3998>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1891 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1891);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1892 = L_1891->___characterInfo;
@@ -9875,6 +10675,7 @@ IL_3c28:
 		NullCheck(L_1892);
 		float L_1894 = ((L_1892)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1893)))->___adjustedAscender;
 		V_177 = L_1894;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4001>
 		float L_1895 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineHeight;
 		if ((!(((float)L_1895) == ((float)(-32767.0f)))))
 		{
@@ -9882,6 +10683,7 @@ IL_3c28:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4003>
 		float L_1896 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender;
 		float L_1897 = V_177;
 		float L_1898 = V_17;
@@ -9928,15 +10730,18 @@ IL_3c8f:
 	{
 		float L_1905 = V_4;
 		V_178 = ((float)il2cpp_codegen_add(G_B505_2, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(G_B505_1, G_B505_0)), L_1905))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4004>
 		float L_1906 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		float L_1907 = V_178;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset = ((float)il2cpp_codegen_add(L_1906, L_1907));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4005>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_IsDrivenLineSpacing = (bool)0;
 		goto IL_3cef;
 	}
 
 IL_3cae:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4009>
 		float L_1908 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineOffset;
 		float L_1909 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineHeight;
 		float L_1910 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_lineSpacing;
@@ -9993,32 +10798,42 @@ IL_3cdd:
 		float L_1914 = V_4;
 		NullCheck(G_B510_4);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)G_B510_4)->___m_lineOffset = ((float)il2cpp_codegen_add(G_B510_3, ((float)il2cpp_codegen_add(G_B510_2, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(G_B510_1, G_B510_0)), L_1914))))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4010>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_IsDrivenLineSpacing = (bool)1;
 	}
 
 IL_3cef:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4013>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineAscender = (-32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4014>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxLineDescender = (32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4015>
 		float L_1915 = V_177;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_startOfLineAscender = L_1915;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4017>
 		float L_1916 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___tag_LineIndent;
 		float L_1917 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___tag_Indent;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_xAdvance = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add((0.0f), L_1916)), L_1917));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4019>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1918 = V_63;
 		int32_t L_1919 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedWordWrapState), L_1918, L_1919, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4020>
 		int32_t L_1920 = V_63;
 		int32_t L_1921 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLastValidState), L_1920, L_1921, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4022>
 		int32_t L_1922 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_add(L_1922, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4026>
 		goto IL_40e1;
 	}
 
 IL_3d5f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4030>
 		uint32_t L_1923 = V_6;
 		if ((!(((uint32_t)L_1923) == ((uint32_t)3))))
 		{
@@ -10026,6 +10841,7 @@ IL_3d5f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4031>
 		TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113* L_1924 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_TextProcessingArray;
 		NullCheck(L_1924);
 		int32_t L_1925 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1924)->max_length),NULL));
@@ -10034,6 +10850,7 @@ IL_3d5f:
 
 IL_3d6e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4042>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_1926 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_1926);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_1927 = L_1926->___characterInfo;
@@ -10046,6 +10863,7 @@ IL_3d6e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4044>
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1930 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1931 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_1930->___min);
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1932 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
@@ -10061,6 +10879,7 @@ IL_3d6e:
 		float L_1940;
 		L_1940 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_1934, L_1939, NULL);
 		L_1931->___x = L_1940;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4045>
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1941 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1942 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_1941->___min);
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1943 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
@@ -10076,6 +10895,7 @@ IL_3d6e:
 		float L_1951;
 		L_1951 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_1945, L_1950, NULL);
 		L_1942->___y = L_1951;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4047>
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1952 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1953 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_1952->___max);
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1954 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
@@ -10091,6 +10911,7 @@ IL_3d6e:
 		float L_1962;
 		L_1962 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_1956, L_1961, NULL);
 		L_1953->___x = L_1962;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4048>
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1963 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1964 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_1963->___max);
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8* L_1965 = (Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_meshExtents);
@@ -10110,6 +10931,7 @@ IL_3d6e:
 
 IL_3ea2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4059>
 		int32_t L_1974 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_TextWrappingMode;
 		if (!L_1974)
 		{
@@ -10149,8 +10971,11 @@ IL_3eb3:
 
 IL_3ed1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4063>
 		V_179 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4064>
 		V_180 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4065>
 		int32_t L_1979 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		int32_t L_1980 = V_0;
 		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_1979, 1))) < ((int32_t)L_1980)))
@@ -10177,6 +11002,7 @@ IL_3ee5:
 IL_3f02:
 	{
 		V_181 = G_B524_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4067>
 		bool L_1985 = V_75;
 		if (L_1985)
 		{
@@ -10287,8 +11113,11 @@ IL_3f72:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4069>
 		V_29 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4070>
 		V_179 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4073>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedSoftLineBreakState)->___previous_WordBreak = (-1);
 		goto IL_4092;
@@ -10296,6 +11125,7 @@ IL_3f72:
 
 IL_3fc3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4076>
 		bool L_2007 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNonBreakingSpace;
 		if (L_2007)
 		{
@@ -10335,6 +11165,7 @@ IL_3fdb:
 
 IL_3fe4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4078>
 		LineBreakingTable_t8F7C67DC8CF3D46115EB50409E5C0E32B5ADC531* L_2013;
 		L_2013 = TMP_Settings_get_linebreakingRules_m9128A20C31E5CBB0D06E0A1537E40617640FCBB2(NULL);
 		NullCheck(L_2013);
@@ -10343,6 +11174,7 @@ IL_3fe4:
 		NullCheck(L_2014);
 		bool L_2016;
 		L_2016 = HashSet_1_Contains_m02385B663B65E53485251FFFD116D0F26BA172B9(L_2014, L_2015, HashSet_1_Contains_m02385B663B65E53485251FFFD116D0F26BA172B9_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4079>
 		int32_t L_2017 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		int32_t L_2018 = V_0;
 		if ((((int32_t)L_2017) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_2018, 1)))))
@@ -10375,12 +11207,14 @@ IL_4013:
 IL_4014:
 	{
 		V_182 = (bool)G_B545_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4081>
 		if (G_B545_1)
 		{
 			goto IL_4032;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4083>
 		bool L_2023 = V_182;
 		if (L_2023)
 		{
@@ -10388,12 +11222,15 @@ IL_4014:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4085>
 		V_29 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4086>
 		V_179 = (bool)1;
 	}
 
 IL_4022:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4089>
 		bool L_2024 = V_29;
 		if (!L_2024)
 		{
@@ -10401,6 +11238,7 @@ IL_4022:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4092>
 		bool L_2025 = V_75;
 		if (!L_2025)
 		{
@@ -10408,17 +11246,20 @@ IL_4022:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4093>
 		V_180 = (bool)1;
 	}
 
 IL_402d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4095>
 		V_179 = (bool)1;
 		goto IL_4092;
 	}
 
 IL_4032:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4100>
 		bool L_2026 = V_29;
 		bool L_2027 = V_90;
 		if (!((int32_t)((int32_t)L_2026&(int32_t)L_2027)))
@@ -10427,6 +11268,7 @@ IL_4032:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4103>
 		bool L_2028 = V_75;
 		if (!L_2028)
 		{
@@ -10434,17 +11276,20 @@ IL_4032:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4104>
 		V_180 = (bool)1;
 	}
 
 IL_4040:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4106>
 		V_179 = (bool)1;
 		goto IL_4092;
 	}
 
 IL_4045:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4111>
 		bool L_2029 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isNonBreakingSpace;
 		if (L_2029)
 		{
@@ -10476,12 +11321,14 @@ IL_4045:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4113>
 		V_179 = (bool)1;
 		goto IL_4092;
 	}
 
 IL_406e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4115>
 		bool L_2036 = V_29;
 		if (!L_2036)
 		{
@@ -10489,6 +11336,7 @@ IL_406e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4118>
 		bool L_2037 = V_75;
 		if (!L_2037)
 		{
@@ -10521,16 +11369,19 @@ IL_407f:
 
 IL_408c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4119>
 		V_180 = (bool)1;
 	}
 
 IL_408f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4121>
 		V_179 = (bool)1;
 	}
 
 IL_4092:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4125>
 		bool L_2041 = V_179;
 		if (!L_2041)
 		{
@@ -10538,6 +11389,7 @@ IL_4092:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4126>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_2042 = V_63;
 		int32_t L_2043 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
@@ -10546,6 +11398,7 @@ IL_4092:
 
 IL_40a9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4129>
 		bool L_2044 = V_180;
 		if (!L_2044)
 		{
@@ -10553,6 +11406,7 @@ IL_40a9:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4130>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_2045 = V_63;
 		int32_t L_2046 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
@@ -10561,22 +11415,26 @@ IL_40a9:
 
 IL_40c0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4137>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_2047 = V_63;
 		int32_t L_2048 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		TMP_Text_SaveWordWrappingState_m89FFAEE3796170C90F8EDBA696E4A14884A56650(__this, (&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_SavedLastValidState), L_2047, L_2048, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4139>
 		int32_t L_2049 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount = ((int32_t)il2cpp_codegen_add(L_2049, 1));
 	}
 
 IL_40e1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2370>
 		int32_t L_2050 = V_63;
 		V_63 = ((int32_t)il2cpp_codegen_add(L_2050, 1));
 	}
 
 IL_40e7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:2370>
 		int32_t L_2051 = V_63;
 		TextProcessingElementU5BU5D_tC3E97D1672C8DB6E1F91DB2C0987D0ED9A2E7113* L_2052 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_TextProcessingArray;
 		NullCheck(L_2052);
@@ -10599,9 +11457,11 @@ IL_40e7:
 
 IL_410a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4144>
 		float L_2057 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxFontSize;
 		float L_2058 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_minFontSize;
 		V_5 = ((float)il2cpp_codegen_subtract(L_2057, L_2058));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4145>
 		bool L_2059 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_enableAutoSizing;
 		if (!L_2059)
 		{
@@ -10632,6 +11492,7 @@ IL_410a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4148>
 		float L_2065 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_2066 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthMaxAdj;
 		if ((!(((float)L_2065) < ((float)((float)(L_2066/(100.0f)))))))
@@ -10640,21 +11501,26 @@ IL_410a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4149>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta = (0.0f);
 	}
 
 IL_4171:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4151>
 		float L_2067 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_minFontSize = L_2067;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4153>
 		float L_2068 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxFontSize;
 		float L_2069 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_2070;
 		L_2070 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(((float)(((float)il2cpp_codegen_subtract(L_2068, L_2069))/(2.0f))), (0.0500000007f), NULL);
 		V_183 = L_2070;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4154>
 		float L_2071 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		float L_2072 = V_183;
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = ((float)il2cpp_codegen_add(L_2071, L_2072));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4155>
 		float L_2073 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize;
 		int32_t L_2074 = (il2cpp_codegen_conv<int32_t,float,float,false,false>(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_2073, (20.0f))), (0.5f))),NULL));
 		float L_2075 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_2074,NULL));
@@ -10662,12 +11528,15 @@ IL_4171:
 		float L_2077;
 		L_2077 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(((float)(L_2075/(20.0f))), L_2076, NULL);
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_fontSize = L_2077;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4160>
 		return;
 	}
 
 IL_41d7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4164>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_IsAutoSizePointSizeSet = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4166>
 		int32_t L_2078 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_AutoSizeIterationCount;
 		int32_t L_2079 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_AutoSizeMaxIterationCount;
 		if ((((int32_t)L_2078) < ((int32_t)L_2079)))
@@ -10676,6 +11545,7 @@ IL_41d7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4167>
 		int32_t* L_2080 = (int32_t*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_AutoSizeIterationCount);
 		String_t* L_2081;
 		L_2081 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_2080, NULL);
@@ -10690,6 +11560,7 @@ IL_41d7:
 
 IL_4216:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4170>
 		int32_t L_2085 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		if (!L_2085)
 		{
@@ -10713,14 +11584,18 @@ IL_4216:
 
 IL_422c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4172>
 		VirtualActionInvoker1< bool >::Invoke(130, __this, (bool)1);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4175>
 		CHECKED_LOCAL_INIT(TMPro_EventManager_t0234DB5BF625FC164B395C5C3B6F2CB8C89A3BA9_StaticInit,(TMPro_EventManager_t0234DB5BF625FC164B395C5C3B6F2CB8C89A3BA9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TMPro_EventManager_ON_TEXT_CHANGED_mC933ED67F225E90E2F7B5F0D176D62D3A560BFAE(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4178>
 		return;
 	}
 
 IL_423a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4186>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		MaterialReferenceU5BU5D_t7491D335AB3E3E13CE9C0F5E931F396F6A02E1F2* L_2088 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___m_materialReferences;
 		SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777* L_2089 = (SpecialCharacter_t6C1DBE8C490706D1620899BAB7F0B8091AD26777*)(&((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_Underline);
@@ -10728,17 +11603,21 @@ IL_423a:
 		NullCheck(L_2088);
 		int32_t L_2091 = ((L_2088)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2090)))->___referenceCount;
 		V_35 = ((int32_t)il2cpp_codegen_multiply(L_2091, 4));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4189>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_2092 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_2092);
 		TMP_MeshInfoU5BU5D_t3549EA3B9F542558E0DB1EDFAB98C612FE4231D7* L_2093 = L_2092->___meshInfo;
 		NullCheck(L_2093);
 		CHECKED_LOCAL_INIT(TMP_MeshInfo_t320C52212E9D672EBB5F5C18C3E0700AA33DD76B_StaticInit,(TMP_MeshInfo_t320C52212E9D672EBB5F5C18C3E0700AA33DD76B_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TMP_MeshInfo_Clear_m28C815908490A64459F38D5EC110C6823B813888(((L_2093)->GetAddressAt(static_cast<il2cpp_array_size_t>(0))), (bool)0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4193>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2094;
 		L_2094 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_36 = L_2094;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4194>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2095 = __this->___m_RectTransformCorners;
 		V_37 = L_2095;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4197>
 		int32_t L_2096 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_VerticalAlignment;
 		V_184 = L_2096;
 		int32_t L_2097 = V_184;
@@ -10800,6 +11679,7 @@ IL_42b5:
 
 IL_42de:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4201>
 		int32_t L_2104 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		if ((((int32_t)L_2104) == ((int32_t)5)))
 		{
@@ -10807,6 +11687,7 @@ IL_42de:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4202>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2105 = V_37;
 		NullCheck(L_2105);
 		int32_t L_2106 = 1;
@@ -10827,6 +11708,7 @@ IL_42de:
 
 IL_4326:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4204>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2115 = V_37;
 		NullCheck(L_2115);
 		int32_t L_2116 = 1;
@@ -10847,11 +11729,13 @@ IL_4326:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2127;
 		L_2127 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2117, L_2126, NULL);
 		V_36 = L_2127;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4205>
 		goto IL_4629;
 	}
 
 IL_4376:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4209>
 		int32_t L_2128 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		if ((((int32_t)L_2128) == ((int32_t)5)))
 		{
@@ -10859,6 +11743,7 @@ IL_4376:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4210>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2129 = V_37;
 		NullCheck(L_2129);
 		int32_t L_2130 = 0;
@@ -10890,6 +11775,7 @@ IL_4376:
 
 IL_43e6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4212>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2147 = V_37;
 		NullCheck(L_2147);
 		int32_t L_2148 = 0;
@@ -10926,11 +11812,13 @@ IL_43e6:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2170;
 		L_2170 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2154, L_2169, NULL);
 		V_36 = L_2170;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4213>
 		goto IL_4629;
 	}
 
 IL_4473:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4217>
 		int32_t L_2171 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_overflowMode;
 		if ((((int32_t)L_2171) == ((int32_t)5)))
 		{
@@ -10938,6 +11826,7 @@ IL_4473:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4218>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2172 = V_37;
 		NullCheck(L_2172);
 		int32_t L_2173 = 0;
@@ -10958,6 +11847,7 @@ IL_4473:
 
 IL_44b7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4220>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2182 = V_37;
 		NullCheck(L_2182);
 		int32_t L_2183 = 0;
@@ -10978,11 +11868,13 @@ IL_44b7:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2194;
 		L_2194 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2184, L_2193, NULL);
 		V_36 = L_2194;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4221>
 		goto IL_4629;
 	}
 
 IL_4507:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4225>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2195 = V_37;
 		NullCheck(L_2195);
 		int32_t L_2196 = 0;
@@ -11003,11 +11895,13 @@ IL_4507:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2206;
 		L_2206 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2202, L_2205, NULL);
 		V_36 = L_2206;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4226>
 		goto IL_4629;
 	}
 
 IL_454e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4230>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2207 = V_37;
 		NullCheck(L_2207);
 		int32_t L_2208 = 0;
@@ -11038,11 +11932,13 @@ IL_454e:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2228;
 		L_2228 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2214, L_2227, NULL);
 		V_36 = L_2228;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4231>
 		goto IL_4629;
 	}
 
 IL_45ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4235>
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_2229 = V_37;
 		NullCheck(L_2229);
 		int32_t L_2230 = 0;
@@ -11072,19 +11968,29 @@ IL_45ca:
 
 IL_4629:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4241>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2246;
 		L_2246 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_38 = L_2246;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4242>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2247;
 		L_2247 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		V_39 = L_2247;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4246>
 		V_40 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4247>
 		V_41 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4248>
 		V_42 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4249>
 		V_43 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4251>
 		V_44 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4252>
 		V_45 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4253>
 		V_46 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4256>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2248;
 		L_2248 = TextMeshPro_get_transform_m750148EC362B176A0E80D6F4ABAC1062E5281E11(__this, NULL);
 		NullCheck(L_2248);
@@ -11096,16 +12002,19 @@ IL_4629:
 		__this->___m_previousLossyScaleY = L_2251;
 		float L_2252 = V_135;
 		V_47 = L_2252;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4258>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2253;
 		L_2253 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_2254;
 		L_2254 = Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70_inline(L_2253, NULL);
 		V_48 = L_2254;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4259>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_2255;
 		L_2255 = Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline(NULL);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_2256;
 		L_2256 = Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70_inline(L_2255, NULL);
 		V_49 = L_2256;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4260>
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_2257;
 		memset((&L_2257), 0, sizeof(L_2257));
 		Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline((&L_2257), (uint8_t)((int32_t)255), (uint8_t)((int32_t)255), (uint8_t)0, (uint8_t)((int32_t)64), NULL);
@@ -11113,46 +12022,63 @@ IL_4629:
 		TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6 L_2258;
 		L_2258 = TMP_Offset_get_zero_m8D8E8D2E46EAB0DFFED647AC5EEB41A5B2AA2339_inline(NULL);
 		HighlightState__ctor_m25791146FF94DD76C2FAAAF47C1735C01D9F47B2((&V_50), L_2257, L_2258, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4261>
 		V_51 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4262>
 		V_52 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4263>
 		V_53 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4264>
 		V_54 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4265>
 		V_55 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4266>
 		V_56 = (32767.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4267>
 		V_57 = 0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4269>
 		V_58 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4270>
 		V_59 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4271>
 		V_60 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4273>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_2259 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_2259);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2260 = L_2259->___characterInfo;
 		V_61 = L_2260;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4275>
 		V_185 = 0;
 		goto IL_7176;
 	}
 
 IL_46f6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4277>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2261 = V_61;
 		int32_t L_2262 = V_185;
 		NullCheck(L_2261);
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_2263 = ((L_2261)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2262)))->___fontAsset;
 		V_186 = L_2263;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4279>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2264 = V_61;
 		int32_t L_2265 = V_185;
 		NullCheck(L_2264);
 		Il2CppChar L_2266 = ((L_2264)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2265)))->___character;
 		V_187 = L_2266;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4280>
 		Il2CppChar L_2267 = V_187;
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2268;
 		L_2268 = Char_IsWhiteSpace_m02AEC6EA19513CAFC6882CFCA54C45794D2B5924(L_2267, NULL);
 		V_188 = L_2268;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4282>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2269 = V_61;
 		int32_t L_2270 = V_185;
 		NullCheck(L_2269);
 		int32_t L_2271 = ((L_2269)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2270)))->___lineNumber;
 		V_189 = L_2271;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4283>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_2272 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_2272);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_2273 = L_2272->___lineInfo;
@@ -11161,8 +12087,10 @@ IL_46f6:
 		int32_t L_2275 = L_2274;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2276 = (L_2273)->GetAt(static_cast<il2cpp_array_size_t>(L_2275));
 		V_190 = L_2276;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4284>
 		int32_t L_2277 = V_189;
 		V_41 = ((int32_t)il2cpp_codegen_add(L_2277, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4286>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2278 = V_190;
 		int32_t L_2279 = L_2278.___alignment;
 		V_191 = L_2279;
@@ -11226,6 +12154,7 @@ IL_477d:
 
 IL_4794:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4293>
 		bool L_2285 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (L_2285)
 		{
@@ -11233,6 +12162,7 @@ IL_4794:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4294>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2286 = V_190;
 		float L_2287 = L_2286.___marginLeft;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_38), ((float)il2cpp_codegen_add((0.0f), L_2287)), (0.0f), (0.0f), NULL);
@@ -11241,14 +12171,17 @@ IL_4794:
 
 IL_47bf:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4296>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2288 = V_190;
 		float L_2289 = L_2288.___maxAdvance;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_38), ((float)il2cpp_codegen_subtract((0.0f), L_2289)), (0.0f), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4297>
 		goto IL_4b48;
 	}
 
 IL_47e2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4300>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2290 = V_190;
 		float L_2291 = L_2290.___marginLeft;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2292 = V_190;
@@ -11256,11 +12189,13 @@ IL_47e2:
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2294 = V_190;
 		float L_2295 = L_2294.___maxAdvance;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_38), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2291, ((float)(L_2293/(2.0f))))), ((float)(L_2295/(2.0f))))), (0.0f), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4301>
 		goto IL_4b48;
 	}
 
 IL_481b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4304>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2296 = V_190;
 		float L_2297 = L_2296.___marginLeft;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2298 = V_190;
@@ -11274,11 +12209,13 @@ IL_481b:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2306 = L_2305.___max;
 		float L_2307 = L_2306.___x;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_38), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2297, ((float)(L_2299/(2.0f))))), ((float)(((float)il2cpp_codegen_add(L_2303, L_2307))/(2.0f))))), (0.0f), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4305>
 		goto IL_4b48;
 	}
 
 IL_4870:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4308>
 		bool L_2308 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (L_2308)
 		{
@@ -11286,6 +12223,7 @@ IL_4870:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4309>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2309 = V_190;
 		float L_2310 = L_2309.___marginLeft;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2311 = V_190;
@@ -11298,16 +12236,19 @@ IL_4870:
 
 IL_48a5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4311>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2315 = V_190;
 		float L_2316 = L_2315.___marginLeft;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2317 = V_190;
 		float L_2318 = L_2317.___width;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_38), ((float)il2cpp_codegen_add(L_2316, L_2318)), (0.0f), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4312>
 		goto IL_4b48;
 	}
 
 IL_48ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4317>
 		int32_t L_2319 = V_185;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2320 = V_190;
 		int32_t L_2321 = L_2320.___lastVisibleCharacterIndex;
@@ -11352,13 +12293,16 @@ IL_48ca:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4319>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2327 = V_61;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2328 = V_190;
 		int32_t L_2329 = L_2328.___lastCharacterIndex;
 		NullCheck(L_2327);
 		Il2CppChar L_2330 = ((L_2327)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2329)))->___character;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4321>
 		int32_t L_2331 = V_191;
 		V_194 = (bool)((((int32_t)((int32_t)((int32_t)L_2331&((int32_t)16)))) == ((int32_t)((int32_t)16)))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4325>
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2332;
 		L_2332 = Char_IsControl_m133C10360BE82B7580E4D3ECE3C881A6C82B3F7F(L_2330, NULL);
@@ -11400,6 +12344,7 @@ IL_493f:
 
 IL_4957:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4328>
 		int32_t L_2340 = V_189;
 		int32_t L_2341 = V_42;
 		if ((!(((uint32_t)L_2340) == ((uint32_t)L_2341))))
@@ -11425,6 +12370,7 @@ IL_4957:
 
 IL_496b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4330>
 		bool L_2345 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (L_2345)
 		{
@@ -11432,6 +12378,7 @@ IL_496b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4331>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2346 = V_190;
 		float L_2347 = L_2346.___marginLeft;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_38), L_2347, (0.0f), (0.0f), NULL);
@@ -11440,6 +12387,7 @@ IL_496b:
 
 IL_498d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4333>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2348 = V_190;
 		float L_2349 = L_2348.___marginLeft;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2350 = V_190;
@@ -11449,6 +12397,7 @@ IL_498d:
 
 IL_49ad:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4335>
 		Il2CppChar L_2352 = V_187;
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_2353;
@@ -11459,18 +12408,21 @@ IL_49ad:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4336>
 		V_43 = (bool)1;
 		goto IL_4b48;
 	}
 
 IL_49be:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4338>
 		V_43 = (bool)0;
 		goto IL_4b48;
 	}
 
 IL_49c6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4342>
 		bool L_2354 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (!L_2354)
 		{
@@ -11498,16 +12450,19 @@ IL_49df:
 IL_49ee:
 	{
 		V_195 = G_B648_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4343>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2363 = V_190;
 		int32_t L_2364 = L_2363.___visibleCharacterCount;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2365 = V_190;
 		int32_t L_2366 = L_2365.___controlCharacterCount;
 		V_196 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_2364, 1)), L_2366));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4344>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2367 = V_190;
 		int32_t L_2368 = L_2367.___visibleSpaceCount;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2369 = V_190;
 		int32_t L_2370 = L_2369.___controlCharacterCount;
 		V_197 = ((int32_t)il2cpp_codegen_subtract(L_2368, L_2370));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4346>
 		bool L_2371 = V_43;
 		if (!L_2371)
 		{
@@ -11515,14 +12470,17 @@ IL_49ee:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4346>
 		int32_t L_2372 = V_197;
 		V_197 = ((int32_t)il2cpp_codegen_subtract(L_2372, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4346>
 		int32_t L_2373 = V_196;
 		V_196 = ((int32_t)il2cpp_codegen_add(L_2373, 1));
 	}
 
 IL_4a24:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4348>
 		int32_t L_2374 = V_197;
 		if ((((int32_t)L_2374) > ((int32_t)0)))
 		{
@@ -11543,6 +12501,7 @@ IL_4a30:
 IL_4a36:
 	{
 		V_198 = G_B653_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4350>
 		int32_t L_2376 = V_197;
 		if ((((int32_t)L_2376) >= ((int32_t)1)))
 		{
@@ -11550,11 +12509,13 @@ IL_4a36:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4350>
 		V_197 = 1;
 	}
 
 IL_4a40:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4352>
 		Il2CppChar L_2377 = V_187;
 		if ((((int32_t)L_2377) == ((int32_t)((int32_t)160))))
 		{
@@ -11581,6 +12542,7 @@ IL_4a40:
 
 IL_4a58:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4354>
 		bool L_2381 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (L_2381)
 		{
@@ -11588,6 +12550,7 @@ IL_4a58:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4355>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2382 = V_38;
 		float L_2383 = V_195;
 		float L_2384 = V_198;
@@ -11604,6 +12567,7 @@ IL_4a58:
 
 IL_4a8c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4357>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2389 = V_38;
 		float L_2390 = V_195;
 		float L_2391 = V_198;
@@ -11620,6 +12584,7 @@ IL_4a8c:
 
 IL_4ab8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4361>
 		bool L_2396 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (L_2396)
 		{
@@ -11627,6 +12592,7 @@ IL_4ab8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4362>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2397 = V_38;
 		float L_2398 = V_195;
 		float L_2399 = V_198;
@@ -11643,6 +12609,7 @@ IL_4ab8:
 
 IL_4ae3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4364>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2404 = V_38;
 		float L_2405 = V_195;
 		float L_2406 = V_198;
@@ -11659,6 +12626,7 @@ IL_4ae3:
 
 IL_4b06:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4370>
 		bool L_2411 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_isRightToLeft;
 		if (L_2411)
 		{
@@ -11666,6 +12634,7 @@ IL_4b06:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4371>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2412 = V_190;
 		float L_2413 = L_2412.___marginLeft;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_38), L_2413, (0.0f), (0.0f), NULL);
@@ -11674,6 +12643,7 @@ IL_4b06:
 
 IL_4b28:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4373>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2414 = V_190;
 		float L_2415 = L_2414.___marginLeft;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2416 = V_190;
@@ -11683,16 +12653,19 @@ IL_4b28:
 
 IL_4b48:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4380>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2418 = V_36;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2419 = V_38;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2420;
 		L_2420 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_2418, L_2419, NULL);
 		V_39 = L_2420;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4384>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2421 = V_61;
 		int32_t L_2422 = V_185;
 		NullCheck(L_2421);
 		bool L_2423 = ((L_2421)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2422)))->___isVisible;
 		V_192 = L_2423;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4385>
 		bool L_2424 = V_192;
 		if (!L_2424)
 		{
@@ -11700,6 +12673,7 @@ IL_4b48:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4387>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2425 = V_61;
 		int32_t L_2426 = V_185;
 		NullCheck(L_2425);
@@ -11724,13 +12698,16 @@ IL_4b48:
 
 IL_4b8b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4392>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2430 = V_190;
 		Extents_tA2D2F95811D0A18CB7AC3570D2D8F8CD3AF4C4A8 L_2431 = L_2430.___lineExtents;
 		V_200 = L_2431;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4393>
 		float L_2432 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_uvLineOffset;
 		int32_t L_2433 = V_189;
 		float L_2434 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_2433,NULL));
 		V_201 = (fmodf(((float)il2cpp_codegen_multiply(L_2432, L_2434)), (1.0f)));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4397>
 		int32_t L_2435 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_horizontalMapping;
 		V_203 = L_2435;
 		int32_t L_2436 = V_203;
@@ -11760,35 +12737,41 @@ IL_4b8b:
 
 IL_4bca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4400>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2437 = V_61;
 		int32_t L_2438 = V_185;
 		NullCheck(L_2437);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2439 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2437)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2438)))->___vertex_BL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2440 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2439->___uv2);
 		L_2440->___x = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4401>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2441 = V_61;
 		int32_t L_2442 = V_185;
 		NullCheck(L_2441);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2443 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2441)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2442)))->___vertex_TL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2444 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2443->___uv2);
 		L_2444->___x = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4402>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2445 = V_61;
 		int32_t L_2446 = V_185;
 		NullCheck(L_2445);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2447 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2445)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2446)))->___vertex_TR);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2448 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2447->___uv2);
 		L_2448->___x = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4403>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2449 = V_61;
 		int32_t L_2450 = V_185;
 		NullCheck(L_2449);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2451 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2449)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2450)))->___vertex_BR);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2452 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2451->___uv2);
 		L_2452->___x = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4404>
 		goto IL_5560;
 	}
 
 IL_4c43:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4407>
 		int32_t L_2453 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textAlignment;
 		if ((((int32_t)L_2453) == ((int32_t)((int32_t)520))))
 		{
@@ -11796,6 +12779,7 @@ IL_4c43:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4409>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2454 = V_61;
 		int32_t L_2455 = V_185;
 		NullCheck(L_2454);
@@ -11818,6 +12802,7 @@ IL_4c43:
 		float L_2471 = L_2470.___x;
 		float L_2472 = V_201;
 		L_2457->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2462, L_2465))/((float)il2cpp_codegen_subtract(L_2468, L_2471)))), L_2472));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4410>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2473 = V_61;
 		int32_t L_2474 = V_185;
 		NullCheck(L_2473);
@@ -11840,6 +12825,7 @@ IL_4c43:
 		float L_2490 = L_2489.___x;
 		float L_2491 = V_201;
 		L_2476->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2481, L_2484))/((float)il2cpp_codegen_subtract(L_2487, L_2490)))), L_2491));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4411>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2492 = V_61;
 		int32_t L_2493 = V_185;
 		NullCheck(L_2492);
@@ -11862,6 +12848,7 @@ IL_4c43:
 		float L_2509 = L_2508.___x;
 		float L_2510 = V_201;
 		L_2495->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2500, L_2503))/((float)il2cpp_codegen_subtract(L_2506, L_2509)))), L_2510));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4412>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2511 = V_61;
 		int32_t L_2512 = V_185;
 		NullCheck(L_2511);
@@ -11884,11 +12871,13 @@ IL_4c43:
 		float L_2528 = L_2527.___x;
 		float L_2529 = V_201;
 		L_2514->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2519, L_2522))/((float)il2cpp_codegen_subtract(L_2525, L_2528)))), L_2529));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4413>
 		goto IL_5560;
 	}
 
 IL_4dc0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4417>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2530 = V_61;
 		int32_t L_2531 = V_185;
 		NullCheck(L_2530);
@@ -11913,6 +12902,7 @@ IL_4dc0:
 		float L_2549 = L_2548->___x;
 		float L_2550 = V_201;
 		L_2533->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2538, L_2540)), L_2543))/((float)il2cpp_codegen_subtract(L_2546, L_2549)))), L_2550));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4418>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2551 = V_61;
 		int32_t L_2552 = V_185;
 		NullCheck(L_2551);
@@ -11937,6 +12927,7 @@ IL_4dc0:
 		float L_2570 = L_2569->___x;
 		float L_2571 = V_201;
 		L_2554->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2559, L_2561)), L_2564))/((float)il2cpp_codegen_subtract(L_2567, L_2570)))), L_2571));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4419>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2572 = V_61;
 		int32_t L_2573 = V_185;
 		NullCheck(L_2572);
@@ -11961,6 +12952,7 @@ IL_4dc0:
 		float L_2591 = L_2590->___x;
 		float L_2592 = V_201;
 		L_2575->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2580, L_2582)), L_2585))/((float)il2cpp_codegen_subtract(L_2588, L_2591)))), L_2592));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4420>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2593 = V_61;
 		int32_t L_2594 = V_185;
 		NullCheck(L_2593);
@@ -11985,11 +12977,13 @@ IL_4dc0:
 		float L_2612 = L_2611->___x;
 		float L_2613 = V_201;
 		L_2596->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2601, L_2603)), L_2606))/((float)il2cpp_codegen_subtract(L_2609, L_2612)))), L_2613));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4421>
 		goto IL_5560;
 	}
 
 IL_4f7d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4425>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2614 = V_61;
 		int32_t L_2615 = V_185;
 		NullCheck(L_2614);
@@ -12014,6 +13008,7 @@ IL_4f7d:
 		float L_2633 = L_2632->___x;
 		float L_2634 = V_201;
 		L_2617->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2622, L_2624)), L_2627))/((float)il2cpp_codegen_subtract(L_2630, L_2633)))), L_2634));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4426>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2635 = V_61;
 		int32_t L_2636 = V_185;
 		NullCheck(L_2635);
@@ -12038,6 +13033,7 @@ IL_4f7d:
 		float L_2654 = L_2653->___x;
 		float L_2655 = V_201;
 		L_2638->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2643, L_2645)), L_2648))/((float)il2cpp_codegen_subtract(L_2651, L_2654)))), L_2655));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4427>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2656 = V_61;
 		int32_t L_2657 = V_185;
 		NullCheck(L_2656);
@@ -12062,6 +13058,7 @@ IL_4f7d:
 		float L_2675 = L_2674->___x;
 		float L_2676 = V_201;
 		L_2659->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2664, L_2666)), L_2669))/((float)il2cpp_codegen_subtract(L_2672, L_2675)))), L_2676));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4428>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2677 = V_61;
 		int32_t L_2678 = V_185;
 		NullCheck(L_2677);
@@ -12086,11 +13083,13 @@ IL_4f7d:
 		float L_2696 = L_2695->___x;
 		float L_2697 = V_201;
 		L_2680->___x = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(L_2685, L_2687)), L_2690))/((float)il2cpp_codegen_subtract(L_2693, L_2696)))), L_2697));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4429>
 		goto IL_5560;
 	}
 
 IL_513a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4433>
 		int32_t L_2698 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_verticalMapping;
 		V_204 = L_2698;
 		int32_t L_2699 = V_204;
@@ -12120,35 +13119,41 @@ IL_513a:
 
 IL_515e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4436>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2700 = V_61;
 		int32_t L_2701 = V_185;
 		NullCheck(L_2700);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2702 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2700)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2701)))->___vertex_BL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2703 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2702->___uv2);
 		L_2703->___y = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4437>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2704 = V_61;
 		int32_t L_2705 = V_185;
 		NullCheck(L_2704);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2706 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2704)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2705)))->___vertex_TL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2707 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2706->___uv2);
 		L_2707->___y = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4438>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2708 = V_61;
 		int32_t L_2709 = V_185;
 		NullCheck(L_2708);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2710 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2708)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2709)))->___vertex_TR);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2711 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2710->___uv2);
 		L_2711->___y = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4439>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2712 = V_61;
 		int32_t L_2713 = V_185;
 		NullCheck(L_2712);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2714 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2712)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2713)))->___vertex_BR);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2715 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2714->___uv2);
 		L_2715->___y = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4440>
 		goto IL_5428;
 	}
 
 IL_51d7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4443>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2716 = V_61;
 		int32_t L_2717 = V_185;
 		NullCheck(L_2716);
@@ -12171,6 +13176,7 @@ IL_51d7:
 		float L_2733 = L_2732.___y;
 		float L_2734 = V_201;
 		L_2719->___y = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2724, L_2727))/((float)il2cpp_codegen_subtract(L_2730, L_2733)))), L_2734));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4444>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2735 = V_61;
 		int32_t L_2736 = V_185;
 		NullCheck(L_2735);
@@ -12193,6 +13199,7 @@ IL_51d7:
 		float L_2752 = L_2751.___y;
 		float L_2753 = V_201;
 		L_2738->___y = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2743, L_2746))/((float)il2cpp_codegen_subtract(L_2749, L_2752)))), L_2753));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4445>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2754 = V_61;
 		int32_t L_2755 = V_185;
 		NullCheck(L_2754);
@@ -12205,6 +13212,7 @@ IL_51d7:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2761 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2760->___uv2);
 		float L_2762 = L_2761->___y;
 		L_2757->___y = L_2762;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4446>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2763 = V_61;
 		int32_t L_2764 = V_185;
 		NullCheck(L_2763);
@@ -12217,11 +13225,13 @@ IL_51d7:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2770 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2769->___uv2);
 		float L_2771 = L_2770->___y;
 		L_2766->___y = L_2771;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4447>
 		goto IL_5428;
 	}
 
 IL_52f0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4450>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2772 = V_61;
 		int32_t L_2773 = V_185;
 		NullCheck(L_2772);
@@ -12244,6 +13254,7 @@ IL_52f0:
 		float L_2789 = L_2788->___y;
 		float L_2790 = V_201;
 		L_2775->___y = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2780, L_2783))/((float)il2cpp_codegen_subtract(L_2786, L_2789)))), L_2790));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4451>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2791 = V_61;
 		int32_t L_2792 = V_185;
 		NullCheck(L_2791);
@@ -12266,6 +13277,7 @@ IL_52f0:
 		float L_2808 = L_2807->___y;
 		float L_2809 = V_201;
 		L_2794->___y = ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_subtract(L_2799, L_2802))/((float)il2cpp_codegen_subtract(L_2805, L_2808)))), L_2809));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4452>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2810 = V_61;
 		int32_t L_2811 = V_185;
 		NullCheck(L_2810);
@@ -12278,6 +13290,7 @@ IL_52f0:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2817 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2816->___uv2);
 		float L_2818 = L_2817->___y;
 		L_2813->___y = L_2818;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4453>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2819 = V_61;
 		int32_t L_2820 = V_185;
 		NullCheck(L_2819);
@@ -12290,17 +13303,20 @@ IL_52f0:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2826 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2825->___uv2);
 		float L_2827 = L_2826->___y;
 		L_2822->___y = L_2827;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4454>
 		goto IL_5428;
 	}
 
 IL_541e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4457>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralAFB91D1DF3A99213A5F62F37EB0B31E6121411C4, NULL);
 	}
 
 IL_5428:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4462>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2828 = V_61;
 		int32_t L_2829 = V_185;
 		NullCheck(L_2828);
@@ -12318,6 +13334,7 @@ IL_5428:
 		NullCheck(L_2838);
 		float L_2840 = ((L_2838)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2839)))->___aspectRatio;
 		V_202 = ((float)(((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_2832, L_2837)), L_2840))))/(2.0f)));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4464>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2841 = V_61;
 		int32_t L_2842 = V_185;
 		NullCheck(L_2841);
@@ -12336,6 +13353,7 @@ IL_5428:
 		float L_2853 = V_202;
 		float L_2854 = V_201;
 		L_2844->___x = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_2849, L_2852)), L_2853)), L_2854));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4465>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2855 = V_61;
 		int32_t L_2856 = V_185;
 		NullCheck(L_2855);
@@ -12348,6 +13366,7 @@ IL_5428:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2862 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2861->___uv2);
 		float L_2863 = L_2862->___x;
 		L_2858->___x = L_2863;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4466>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2864 = V_61;
 		int32_t L_2865 = V_185;
 		NullCheck(L_2864);
@@ -12366,6 +13385,7 @@ IL_5428:
 		float L_2876 = V_202;
 		float L_2877 = V_201;
 		L_2867->___x = ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_2872, L_2875)), L_2876)), L_2877));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4467>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2878 = V_61;
 		int32_t L_2879 = V_185;
 		NullCheck(L_2878);
@@ -12382,6 +13402,7 @@ IL_5428:
 
 IL_5560:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4471>
 		int32_t L_2887 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_verticalMapping;
 		V_203 = L_2887;
 		int32_t L_2888 = V_203;
@@ -12411,35 +13432,41 @@ IL_5560:
 
 IL_5584:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4474>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2889 = V_61;
 		int32_t L_2890 = V_185;
 		NullCheck(L_2889);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2891 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2889)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2890)))->___vertex_BL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2892 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2891->___uv2);
 		L_2892->___y = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4475>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2893 = V_61;
 		int32_t L_2894 = V_185;
 		NullCheck(L_2893);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2895 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2893)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2894)))->___vertex_TL);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2896 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2895->___uv2);
 		L_2896->___y = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4476>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2897 = V_61;
 		int32_t L_2898 = V_185;
 		NullCheck(L_2897);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2899 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2897)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2898)))->___vertex_TR);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2900 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2899->___uv2);
 		L_2900->___y = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4477>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2901 = V_61;
 		int32_t L_2902 = V_185;
 		NullCheck(L_2901);
 		TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A* L_2903 = (TMP_Vertex_t0FD80AE2515219689310A8F619A265667B530E1A*)(&((L_2901)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_2902)))->___vertex_BR);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2904 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2903->___uv2);
 		L_2904->___y = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4478>
 		goto IL_594f;
 	}
 
 IL_55fd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4481>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2905 = V_61;
 		int32_t L_2906 = V_185;
 		NullCheck(L_2905);
@@ -12458,6 +13485,7 @@ IL_55fd:
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2918 = V_190;
 		float L_2919 = L_2918.___descender;
 		L_2908->___y = ((float)(((float)il2cpp_codegen_subtract(L_2913, L_2915))/((float)il2cpp_codegen_subtract(L_2917, L_2919))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4482>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2920 = V_61;
 		int32_t L_2921 = V_185;
 		NullCheck(L_2920);
@@ -12476,6 +13504,7 @@ IL_55fd:
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_2933 = V_190;
 		float L_2934 = L_2933.___descender;
 		L_2923->___y = ((float)(((float)il2cpp_codegen_subtract(L_2928, L_2930))/((float)il2cpp_codegen_subtract(L_2932, L_2934))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4483>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2935 = V_61;
 		int32_t L_2936 = V_185;
 		NullCheck(L_2935);
@@ -12488,6 +13517,7 @@ IL_55fd:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2942 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2941->___uv2);
 		float L_2943 = L_2942->___y;
 		L_2938->___y = L_2943;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4484>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2944 = V_61;
 		int32_t L_2945 = V_185;
 		NullCheck(L_2944);
@@ -12500,11 +13530,13 @@ IL_55fd:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2951 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2950->___uv2);
 		float L_2952 = L_2951->___y;
 		L_2947->___y = L_2952;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4485>
 		goto IL_594f;
 	}
 
 IL_56f2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4488>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2953 = V_61;
 		int32_t L_2954 = V_185;
 		NullCheck(L_2953);
@@ -12526,6 +13558,7 @@ IL_56f2:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2969 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2968->___min);
 		float L_2970 = L_2969->___y;
 		L_2956->___y = ((float)(((float)il2cpp_codegen_subtract(L_2961, L_2964))/((float)il2cpp_codegen_subtract(L_2967, L_2970))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4489>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2971 = V_61;
 		int32_t L_2972 = V_185;
 		NullCheck(L_2971);
@@ -12547,6 +13580,7 @@ IL_56f2:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2987 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2986->___min);
 		float L_2988 = L_2987->___y;
 		L_2974->___y = ((float)(((float)il2cpp_codegen_subtract(L_2979, L_2982))/((float)il2cpp_codegen_subtract(L_2985, L_2988))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4490>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2989 = V_61;
 		int32_t L_2990 = V_185;
 		NullCheck(L_2989);
@@ -12559,6 +13593,7 @@ IL_56f2:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2996 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_2995->___uv2);
 		float L_2997 = L_2996->___y;
 		L_2992->___y = L_2997;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4491>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_2998 = V_61;
 		int32_t L_2999 = V_185;
 		NullCheck(L_2998);
@@ -12571,11 +13606,13 @@ IL_56f2:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_3005 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_3004->___uv2);
 		float L_3006 = L_3005->___y;
 		L_3001->___y = L_3006;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4492>
 		goto IL_594f;
 	}
 
 IL_581d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4495>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3007 = V_61;
 		int32_t L_3008 = V_185;
 		NullCheck(L_3007);
@@ -12593,6 +13630,7 @@ IL_581d:
 		NullCheck(L_3017);
 		float L_3019 = ((L_3017)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3018)))->___aspectRatio;
 		V_205 = ((float)(((float)il2cpp_codegen_subtract((1.0f), ((float)(((float)il2cpp_codegen_add(L_3011, L_3016))/L_3019))))/(2.0f)));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4497>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3020 = V_61;
 		int32_t L_3021 = V_185;
 		NullCheck(L_3020);
@@ -12610,6 +13648,7 @@ IL_581d:
 		NullCheck(L_3030);
 		float L_3032 = ((L_3030)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3031)))->___aspectRatio;
 		L_3023->___y = ((float)il2cpp_codegen_add(L_3024, ((float)(L_3029/L_3032))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4498>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3033 = V_61;
 		int32_t L_3034 = V_185;
 		NullCheck(L_3033);
@@ -12627,6 +13666,7 @@ IL_581d:
 		NullCheck(L_3043);
 		float L_3045 = ((L_3043)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3044)))->___aspectRatio;
 		L_3036->___y = ((float)il2cpp_codegen_add(L_3037, ((float)(L_3042/L_3045))));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4499>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3046 = V_61;
 		int32_t L_3047 = V_185;
 		NullCheck(L_3046);
@@ -12639,6 +13679,7 @@ IL_581d:
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_3053 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&L_3052->___uv2);
 		float L_3054 = L_3053->___y;
 		L_3049->___y = L_3054;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4500>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3055 = V_61;
 		int32_t L_3056 = V_185;
 		NullCheck(L_3055);
@@ -12655,6 +13696,7 @@ IL_581d:
 
 IL_594f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4507>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3064 = V_61;
 		int32_t L_3065 = V_185;
 		NullCheck(L_3064);
@@ -12665,6 +13707,7 @@ IL_594f:
 		float L_3069 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_charWidthAdjDelta;
 		float L_3070 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterHorizontalScale;
 		V_51 = ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_3066, L_3068)), ((float)il2cpp_codegen_subtract((1.0f), L_3069)))), L_3070));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4508>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3071 = V_61;
 		int32_t L_3072 = V_185;
 		NullCheck(L_3071);
@@ -12685,12 +13728,14 @@ IL_594f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4508>
 		float L_3077 = V_51;
 		V_51 = ((float)il2cpp_codegen_multiply(L_3077, (-1.0f)));
 	}
 
 IL_59a8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4511>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3078 = V_61;
 		int32_t L_3079 = V_185;
 		NullCheck(L_3078);
@@ -12698,6 +13743,7 @@ IL_59a8:
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_3081 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_3080->___uv);
 		float L_3082 = V_51;
 		L_3081->___w = L_3082;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4512>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3083 = V_61;
 		int32_t L_3084 = V_185;
 		NullCheck(L_3083);
@@ -12705,6 +13751,7 @@ IL_59a8:
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_3086 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_3085->___uv);
 		float L_3087 = V_51;
 		L_3086->___w = L_3087;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4513>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3088 = V_61;
 		int32_t L_3089 = V_185;
 		NullCheck(L_3088);
@@ -12712,6 +13759,7 @@ IL_59a8:
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3* L_3091 = (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3*)(&L_3090->___uv);
 		float L_3092 = V_51;
 		L_3091->___w = L_3092;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4514>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3093 = V_61;
 		int32_t L_3094 = V_185;
 		NullCheck(L_3093);
@@ -12723,6 +13771,7 @@ IL_59a8:
 
 IL_5a10:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4526>
 		int32_t L_3098 = V_185;
 		int32_t L_3099 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxVisibleCharacters;
 		if ((((int32_t)L_3098) >= ((int32_t)L_3099)))
@@ -12754,6 +13803,7 @@ IL_5a10:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4528>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3105 = V_61;
 		int32_t L_3106 = V_185;
 		NullCheck(L_3105);
@@ -12765,6 +13815,7 @@ IL_5a10:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3112;
 		L_3112 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3110, L_3111, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3109 = L_3112;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4529>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3113 = V_61;
 		int32_t L_3114 = V_185;
 		NullCheck(L_3113);
@@ -12776,6 +13827,7 @@ IL_5a10:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3120;
 		L_3120 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3118, L_3119, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3117 = L_3120;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4530>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3121 = V_61;
 		int32_t L_3122 = V_185;
 		NullCheck(L_3121);
@@ -12787,6 +13839,7 @@ IL_5a10:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3128;
 		L_3128 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3126, L_3127, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3125 = L_3128;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4531>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3129 = V_61;
 		int32_t L_3130 = V_185;
 		NullCheck(L_3129);
@@ -12803,6 +13856,7 @@ IL_5a10:
 
 IL_5adc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4533>
 		int32_t L_3137 = V_185;
 		int32_t L_3138 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxVisibleCharacters;
 		if ((((int32_t)L_3137) >= ((int32_t)L_3138)))
@@ -12845,6 +13899,7 @@ IL_5adc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4535>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3148 = V_61;
 		int32_t L_3149 = V_185;
 		NullCheck(L_3148);
@@ -12856,6 +13911,7 @@ IL_5adc:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3155;
 		L_3155 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3153, L_3154, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3152 = L_3155;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4536>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3156 = V_61;
 		int32_t L_3157 = V_185;
 		NullCheck(L_3156);
@@ -12867,6 +13923,7 @@ IL_5adc:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3163;
 		L_3163 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3161, L_3162, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3160 = L_3163;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4537>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3164 = V_61;
 		int32_t L_3165 = V_185;
 		NullCheck(L_3164);
@@ -12878,6 +13935,7 @@ IL_5adc:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3171;
 		L_3171 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3169, L_3170, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3168 = L_3171;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4538>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3172 = V_61;
 		int32_t L_3173 = V_185;
 		NullCheck(L_3172);
@@ -12894,6 +13952,7 @@ IL_5adc:
 
 IL_5bba:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4542>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3180 = V_61;
 		int32_t L_3181 = V_185;
 		NullCheck(L_3180);
@@ -12901,6 +13960,7 @@ IL_5bba:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3183;
 		L_3183 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		L_3182->___position = L_3183;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4543>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3184 = V_61;
 		int32_t L_3185 = V_185;
 		NullCheck(L_3184);
@@ -12908,6 +13968,7 @@ IL_5bba:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3187;
 		L_3187 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		L_3186->___position = L_3187;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4544>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3188 = V_61;
 		int32_t L_3189 = V_185;
 		NullCheck(L_3188);
@@ -12915,6 +13976,7 @@ IL_5bba:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3191;
 		L_3191 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		L_3190->___position = L_3191;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4545>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3192 = V_61;
 		int32_t L_3193 = V_185;
 		NullCheck(L_3192);
@@ -12922,6 +13984,7 @@ IL_5bba:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3195;
 		L_3195 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		L_3194->___position = L_3195;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4546>
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3196 = V_61;
 		int32_t L_3197 = V_185;
 		NullCheck(L_3196);
@@ -12930,6 +13993,7 @@ IL_5bba:
 
 IL_5c29:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4550>
 		int32_t L_3198;
 		L_3198 = QualitySettings_get_activeColorSpace_m4F47784E7B0FE0A5497C8BAB9CA86BD576FB92F9(NULL);
 		if ((!(((uint32_t)L_3198) == ((uint32_t)1))))
@@ -12938,17 +14002,20 @@ IL_5c29:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4551>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ConvertToLinearSpace = (bool)1;
 		goto IL_5c41;
 	}
 
 IL_5c3a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4553>
 		((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_ConvertToLinearSpace = (bool)0;
 	}
 
 IL_5c41:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4556>
 		int32_t L_3199 = V_199;
 		if (L_3199)
 		{
@@ -12956,6 +14023,7 @@ IL_5c41:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4558>
 		int32_t L_3200 = V_185;
 		VirtualActionInvoker1< int32_t >::Invoke(122, __this, L_3200);
 		goto IL_5c5c;
@@ -12963,6 +14031,7 @@ IL_5c41:
 
 IL_5c4f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4560>
 		int32_t L_3201 = V_199;
 		if ((!(((uint32_t)L_3201) == ((uint32_t)1))))
 		{
@@ -12970,12 +14039,14 @@ IL_5c4f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4562>
 		int32_t L_3202 = V_185;
 		VirtualActionInvoker1< int32_t >::Invoke(124, __this, L_3202);
 	}
 
 IL_5c5c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4568>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3203 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3203);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3204 = L_3203->___characterInfo;
@@ -12988,6 +14059,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3210;
 		L_3210 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3208, L_3209, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3207 = L_3210;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4569>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3211 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3211);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3212 = L_3211->___characterInfo;
@@ -13000,6 +14072,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3218;
 		L_3218 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3216, L_3217, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3215 = L_3218;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4570>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3219 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3219);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3220 = L_3219->___characterInfo;
@@ -13012,6 +14085,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3226;
 		L_3226 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3224, L_3225, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3223 = L_3226;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4571>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3227 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3227);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3228 = L_3227->___characterInfo;
@@ -13024,6 +14098,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3234;
 		L_3234 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3232, L_3233, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_3231 = L_3234;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4573>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3235 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3235);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3236 = L_3235->___characterInfo;
@@ -13035,6 +14110,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3241 = V_39;
 		float L_3242 = L_3241.___x;
 		*(L_3239) = ((float)il2cpp_codegen_add(L_3240, L_3242));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4574>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3243 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3243);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3244 = L_3243->___characterInfo;
@@ -13046,6 +14122,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3249 = V_39;
 		float L_3250 = L_3249.___x;
 		*(L_3247) = ((float)il2cpp_codegen_add(L_3248, L_3250));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4576>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3251 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3251);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3252 = L_3251->___characterInfo;
@@ -13057,6 +14134,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3257 = V_39;
 		float L_3258 = L_3257.___y;
 		*(L_3255) = ((float)il2cpp_codegen_add(L_3256, L_3258));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4577>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3259 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3259);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3260 = L_3259->___characterInfo;
@@ -13068,6 +14146,7 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3265 = V_39;
 		float L_3266 = L_3265.___y;
 		*(L_3263) = ((float)il2cpp_codegen_add(L_3264, L_3266));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4578>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3267 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3267);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3268 = L_3267->___characterInfo;
@@ -13079,7 +14158,9 @@ IL_5c5c:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3273 = V_39;
 		float L_3274 = L_3273.___y;
 		*(L_3271) = ((float)il2cpp_codegen_add(L_3272, L_3274));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4581>
 		bool L_3275 = V_192;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4589>
 		int32_t L_3276 = V_189;
 		int32_t L_3277 = V_42;
 		if ((!(((uint32_t)L_3276) == ((uint32_t)L_3277))))
@@ -13098,6 +14179,7 @@ IL_5c5c:
 
 IL_5dc2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4592>
 		int32_t L_3280 = V_189;
 		int32_t L_3281 = V_42;
 		if ((((int32_t)L_3280) == ((int32_t)L_3281)))
@@ -13106,6 +14188,7 @@ IL_5dc2:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4594>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3282 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3282);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3283 = L_3282->___lineInfo;
@@ -13117,6 +14200,7 @@ IL_5dc2:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3288 = V_39;
 		float L_3289 = L_3288.___y;
 		*(L_3286) = ((float)il2cpp_codegen_add(L_3287, L_3289));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4595>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3290 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3290);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3291 = L_3290->___lineInfo;
@@ -13128,6 +14212,7 @@ IL_5dc2:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3296 = V_39;
 		float L_3297 = L_3296.___y;
 		*(L_3294) = ((float)il2cpp_codegen_add(L_3295, L_3297));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4596>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3298 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3298);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3299 = L_3298->___lineInfo;
@@ -13139,6 +14224,7 @@ IL_5dc2:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3304 = V_39;
 		float L_3305 = L_3304.___y;
 		*(L_3302) = ((float)il2cpp_codegen_add(L_3303, L_3305));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4598>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3306 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3306);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3307 = L_3306->___lineInfo;
@@ -13150,6 +14236,7 @@ IL_5dc2:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3312 = V_39;
 		float L_3313 = L_3312.___x;
 		*(L_3310) = ((float)il2cpp_codegen_add(L_3311, L_3313));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4600>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3314 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3314);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3315 = L_3314->___lineInfo;
@@ -13178,6 +14265,7 @@ IL_5dc2:
 		memset((&L_3330), 0, sizeof(L_3330));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_3330), L_3325, L_3329, NULL);
 		L_3317->___min = L_3330;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4601>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3331 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3331);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3332 = L_3331->___lineInfo;
@@ -13210,6 +14298,7 @@ IL_5dc2:
 
 IL_5f25:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4605>
 		int32_t L_3348 = V_185;
 		int32_t L_3349 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		if ((!(((uint32_t)L_3348) == ((uint32_t)((int32_t)il2cpp_codegen_subtract(L_3349, 1))))))
@@ -13218,6 +14307,7 @@ IL_5f25:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4607>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3350 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3350);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3351 = L_3350->___lineInfo;
@@ -13229,6 +14319,7 @@ IL_5f25:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3356 = V_39;
 		float L_3357 = L_3356.___y;
 		*(L_3354) = ((float)il2cpp_codegen_add(L_3355, L_3357));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4608>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3358 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3358);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3359 = L_3358->___lineInfo;
@@ -13240,6 +14331,7 @@ IL_5f25:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3364 = V_39;
 		float L_3365 = L_3364.___y;
 		*(L_3362) = ((float)il2cpp_codegen_add(L_3363, L_3365));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4609>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3366 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3366);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3367 = L_3366->___lineInfo;
@@ -13251,6 +14343,7 @@ IL_5f25:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3372 = V_39;
 		float L_3373 = L_3372.___y;
 		*(L_3370) = ((float)il2cpp_codegen_add(L_3371, L_3373));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4611>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3374 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3374);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3375 = L_3374->___lineInfo;
@@ -13262,6 +14355,7 @@ IL_5f25:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3380 = V_39;
 		float L_3381 = L_3380.___x;
 		*(L_3378) = ((float)il2cpp_codegen_add(L_3379, L_3381));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4613>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3382 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3382);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3383 = L_3382->___lineInfo;
@@ -13290,6 +14384,7 @@ IL_5f25:
 		memset((&L_3398), 0, sizeof(L_3398));
 		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_3398), L_3393, L_3397, NULL);
 		L_3385->___min = L_3398;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4614>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3399 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3399);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3400 = L_3399->___lineInfo;
@@ -13322,6 +14417,7 @@ IL_5f25:
 
 IL_608e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4622>
 		Il2CppChar L_3416 = V_187;
 		CHECKED_LOCAL_INIT(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_StaticInit,(Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3417;
@@ -13362,6 +14458,7 @@ IL_608e:
 
 IL_60bb:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4624>
 		bool L_3422 = V_44;
 		if (L_3422)
 		{
@@ -13369,13 +14466,16 @@ IL_60bb:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4626>
 		V_44 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4627>
 		int32_t L_3423 = V_185;
 		V_45 = L_3423;
 	}
 
 IL_60c6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4631>
 		bool L_3424 = V_44;
 		if (!L_3424)
 		{
@@ -13391,16 +14491,19 @@ IL_60c6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4633>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3427 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3427);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3428 = L_3427->___wordInfo;
 		NullCheck(L_3428);
 		int32_t L_3429 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_3428)->max_length),NULL));
 		V_206 = L_3429;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4634>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3430 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3430);
 		int32_t L_3431 = L_3430->___wordCount;
 		V_207 = L_3431;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4636>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3432 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3432);
 		int32_t L_3433 = L_3432->___wordCount;
@@ -13411,6 +14514,7 @@ IL_60c6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4637>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3435 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3435);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC** L_3436 = (TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC**)(&L_3435->___wordInfo);
@@ -13421,8 +14525,10 @@ IL_60c6:
 
 IL_611d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4639>
 		int32_t L_3438 = V_185;
 		V_46 = L_3438;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4641>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3439 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3439);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3440 = L_3439->___wordInfo;
@@ -13430,6 +14536,7 @@ IL_611d:
 		NullCheck(L_3440);
 		int32_t L_3442 = V_45;
 		((L_3440)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3441)))->___firstCharacterIndex = L_3442;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4642>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3443 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3443);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3444 = L_3443->___wordInfo;
@@ -13437,6 +14544,7 @@ IL_611d:
 		NullCheck(L_3444);
 		int32_t L_3446 = V_46;
 		((L_3444)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3445)))->___lastCharacterIndex = L_3446;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4643>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3447 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3447);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3448 = L_3447->___wordInfo;
@@ -13445,6 +14553,7 @@ IL_611d:
 		int32_t L_3450 = V_46;
 		int32_t L_3451 = V_45;
 		((L_3448)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3449)))->___characterCount = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_3450, L_3451)), 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4644>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3452 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3452);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3453 = L_3452->___wordInfo;
@@ -13452,14 +14561,17 @@ IL_611d:
 		NullCheck(L_3453);
 		((L_3453)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3454)))->___textComponent = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_3453)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3454)))->___textComponent), (void*)__this);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4646>
 		int32_t L_3455 = V_40;
 		V_40 = ((int32_t)il2cpp_codegen_add(L_3455, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4647>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3456 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3457 = L_3456;
 		NullCheck(L_3457);
 		int32_t L_3458 = L_3457->___wordCount;
 		NullCheck(L_3457);
 		L_3457->___wordCount = ((int32_t)il2cpp_codegen_add(L_3458, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4648>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3459 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3459);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3460 = L_3459->___lineInfo;
@@ -13474,6 +14586,7 @@ IL_611d:
 
 IL_61c3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4651>
 		bool L_3465 = V_44;
 		if (L_3465)
 		{
@@ -13516,6 +14629,7 @@ IL_61c3:
 
 IL_61f5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4653>
 		int32_t L_3473 = V_185;
 		if ((((int32_t)L_3473) <= ((int32_t)0)))
 		{
@@ -13585,6 +14699,7 @@ IL_621d:
 
 IL_624e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4659>
 		int32_t L_3489 = V_185;
 		int32_t L_3490 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		if ((!(((uint32_t)L_3489) == ((uint32_t)((int32_t)il2cpp_codegen_subtract(L_3490, 1))))))
@@ -13619,17 +14734,21 @@ IL_6269:
 IL_626b:
 	{
 		V_46 = G_B748_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4660>
 		V_44 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4662>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3495 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3495);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3496 = L_3495->___wordInfo;
 		NullCheck(L_3496);
 		int32_t L_3497 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_3496)->max_length),NULL));
 		V_208 = L_3497;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4663>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3498 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3498);
 		int32_t L_3499 = L_3498->___wordCount;
 		V_209 = L_3499;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4665>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3500 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3500);
 		int32_t L_3501 = L_3500->___wordCount;
@@ -13640,6 +14759,7 @@ IL_626b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4666>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3503 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3503);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC** L_3504 = (TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC**)(&L_3503->___wordInfo);
@@ -13650,6 +14770,7 @@ IL_626b:
 
 IL_62b1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4668>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3506 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3506);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3507 = L_3506->___wordInfo;
@@ -13657,6 +14778,7 @@ IL_62b1:
 		NullCheck(L_3507);
 		int32_t L_3509 = V_45;
 		((L_3507)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3508)))->___firstCharacterIndex = L_3509;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4669>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3510 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3510);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3511 = L_3510->___wordInfo;
@@ -13664,6 +14786,7 @@ IL_62b1:
 		NullCheck(L_3511);
 		int32_t L_3513 = V_46;
 		((L_3511)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3512)))->___lastCharacterIndex = L_3513;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4670>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3514 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3514);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3515 = L_3514->___wordInfo;
@@ -13672,6 +14795,7 @@ IL_62b1:
 		int32_t L_3517 = V_46;
 		int32_t L_3518 = V_45;
 		((L_3515)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3516)))->___characterCount = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_3517, L_3518)), 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4671>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3519 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3519);
 		TMP_WordInfoU5BU5D_tD1759E5A84DCCCD42B718D79E953E72A432BB4DC* L_3520 = L_3519->___wordInfo;
@@ -13679,14 +14803,17 @@ IL_62b1:
 		NullCheck(L_3520);
 		((L_3520)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3521)))->___textComponent = __this;
 		Il2CppCodeGenWriteBarrier((void**)(&((L_3520)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3521)))->___textComponent), (void*)__this);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4673>
 		int32_t L_3522 = V_40;
 		V_40 = ((int32_t)il2cpp_codegen_add(L_3522, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4674>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3523 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3524 = L_3523;
 		NullCheck(L_3524);
 		int32_t L_3525 = L_3524->___wordCount;
 		NullCheck(L_3524);
 		L_3524->___wordCount = ((int32_t)il2cpp_codegen_add(L_3525, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4675>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3526 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3526);
 		TMP_LineInfoU5BU5D_tE485ECF6A7A96441C72B53D75E7A5A5461A2CA0E* L_3527 = L_3526->___lineInfo;
@@ -13700,19 +14827,23 @@ IL_62b1:
 
 IL_634e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4684>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3532 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3532);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3533 = L_3532->___characterInfo;
 		int32_t L_3534 = V_185;
 		NullCheck(L_3533);
 		int32_t L_3535 = ((L_3533)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3534)))->___style;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4685>
 		if (!((((int32_t)((int32_t)((int32_t)L_3535&4))) == ((int32_t)4))? 1 : 0))
 		{
 			goto IL_67b1;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4687>
 		V_210 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4688>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3536 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3536);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3537 = L_3536->___characterInfo;
@@ -13720,6 +14851,7 @@ IL_634e:
 		NullCheck(L_3537);
 		int32_t L_3539 = ((L_3537)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3538)))->___pageNumber;
 		V_211 = L_3539;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4689>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3540 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3540);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3541 = L_3540->___characterInfo;
@@ -13727,6 +14859,7 @@ IL_634e:
 		NullCheck(L_3541);
 		int32_t L_3543 = V_35;
 		((L_3541)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3542)))->___underlineVertexIndex = L_3543;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4691>
 		int32_t L_3544 = V_185;
 		int32_t L_3545 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxVisibleCharacters;
 		if ((((int32_t)L_3544) > ((int32_t)L_3545)))
@@ -13760,11 +14893,13 @@ IL_634e:
 
 IL_63cd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4692>
 		V_210 = (bool)0;
 	}
 
 IL_63d0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4695>
 		bool L_3551 = V_188;
 		if (L_3551)
 		{
@@ -13779,6 +14914,7 @@ IL_63d0:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4697>
 		float L_3553 = V_55;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3554 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3554);
@@ -13789,6 +14925,7 @@ IL_63d0:
 		float L_3558;
 		L_3558 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_3553, L_3557, NULL);
 		V_55 = L_3558;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4698>
 		float L_3559 = V_52;
 		float L_3560 = V_51;
 		float L_3561;
@@ -13796,6 +14933,7 @@ IL_63d0:
 		float L_3562;
 		L_3562 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_3559, L_3561, NULL);
 		V_52 = L_3562;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4699>
 		int32_t L_3563 = V_211;
 		int32_t L_3564 = V_57;
 		if ((((int32_t)L_3563) == ((int32_t)L_3564)))
@@ -13832,12 +14970,14 @@ IL_641c:
 		float L_3574;
 		L_3574 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(G_B762_0, ((float)il2cpp_codegen_add(L_3569, ((float)il2cpp_codegen_multiply(L_3572, L_3573)))), NULL);
 		V_56 = L_3574;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4700>
 		int32_t L_3575 = V_211;
 		V_57 = L_3575;
 	}
 
 IL_6452:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4703>
 		bool L_3576 = V_8;
 		if (L_3576)
 		{
@@ -13882,6 +15022,7 @@ IL_6452:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4705>
 		int32_t L_3584 = V_185;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_3585 = V_190;
 		int32_t L_3586 = L_3585.___lastVisibleCharacterIndex;
@@ -13903,7 +15044,9 @@ IL_6452:
 
 IL_649d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4709>
 		V_8 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4710>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3589 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3589);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3590 = L_3589->___characterInfo;
@@ -13911,6 +15054,7 @@ IL_649d:
 		NullCheck(L_3590);
 		float L_3592 = ((L_3590)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3591)))->___scale;
 		V_53 = L_3592;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4711>
 		float L_3593 = V_55;
 		if ((!(((float)L_3593) == ((float)(0.0f)))))
 		{
@@ -13918,14 +15062,17 @@ IL_649d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4713>
 		float L_3594 = V_53;
 		V_55 = L_3594;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4714>
 		float L_3595 = V_51;
 		V_52 = L_3595;
 	}
 
 IL_64ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4716>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3596 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3596);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3597 = L_3596->___characterInfo;
@@ -13935,6 +15082,7 @@ IL_64ca:
 		float L_3600 = L_3599->___x;
 		float L_3601 = V_56;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_9), L_3600, L_3601, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4717>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3602 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3602);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3603 = L_3602->___characterInfo;
@@ -13946,6 +15094,7 @@ IL_64ca:
 
 IL_650d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4722>
 		bool L_3606 = V_8;
 		if (!L_3606)
 		{
@@ -13960,7 +15109,9 @@ IL_650d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4724>
 		V_8 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4725>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3608 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3608);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3609 = L_3608->___characterInfo;
@@ -13970,6 +15121,7 @@ IL_650d:
 		float L_3612 = L_3611->___x;
 		float L_3613 = V_56;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_10), L_3612, L_3613, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4726>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3614 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3614);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3615 = L_3614->___characterInfo;
@@ -13977,6 +15129,7 @@ IL_650d:
 		NullCheck(L_3615);
 		float L_3617 = ((L_3615)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3616)))->___scale;
 		V_54 = L_3617;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4728>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3618 = V_9;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3619 = V_10;
 		float L_3620 = V_53;
@@ -13985,14 +15138,18 @@ IL_650d:
 		float L_3623 = V_52;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_3624 = V_48;
 		VirtualActionInvoker8< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, int32_t*, float, float, float, float, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B >::Invoke(125, __this, L_3618, L_3619, (&V_35), L_3620, L_3621, L_3622, L_3623, L_3624);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4729>
 		V_55 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4730>
 		V_52 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4731>
 		V_56 = (32767.0f);
 		goto IL_682a;
 	}
 
 IL_6590:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4733>
 		bool L_3625 = V_8;
 		if (!L_3625)
 		{
@@ -14020,6 +15177,7 @@ IL_6590:
 
 IL_65b0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4736>
 		bool L_3632 = V_188;
 		if (L_3632)
 		{
@@ -14036,9 +15194,11 @@ IL_65b0:
 
 IL_65bd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4738>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_3634 = V_190;
 		int32_t L_3635 = L_3634.___lastVisibleCharacterIndex;
 		V_212 = L_3635;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4739>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3636 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3636);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3637 = L_3636->___characterInfo;
@@ -14048,6 +15208,7 @@ IL_65bd:
 		float L_3640 = L_3639->___x;
 		float L_3641 = V_56;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_10), L_3640, L_3641, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4740>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3642 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3642);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3643 = L_3642->___characterInfo;
@@ -14060,6 +15221,7 @@ IL_65bd:
 
 IL_660b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4744>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3646 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3646);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3647 = L_3646->___characterInfo;
@@ -14069,6 +15231,7 @@ IL_660b:
 		float L_3650 = L_3649->___x;
 		float L_3651 = V_56;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_10), L_3650, L_3651, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4745>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3652 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3652);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3653 = L_3652->___characterInfo;
@@ -14080,7 +15243,9 @@ IL_660b:
 
 IL_664e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4748>
 		V_8 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4749>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3656 = V_9;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3657 = V_10;
 		float L_3658 = V_53;
@@ -14089,14 +15254,18 @@ IL_664e:
 		float L_3661 = V_52;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_3662 = V_48;
 		VirtualActionInvoker8< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, int32_t*, float, float, float, float, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B >::Invoke(125, __this, L_3656, L_3657, (&V_35), L_3658, L_3659, L_3660, L_3661, L_3662);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4750>
 		V_55 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4751>
 		V_52 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4752>
 		V_56 = (32767.0f);
 		goto IL_682a;
 	}
 
 IL_6681:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4754>
 		bool L_3663 = V_8;
 		if (!L_3663)
 		{
@@ -14111,7 +15280,9 @@ IL_6681:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4756>
 		V_8 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4757>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3665 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3665);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3666 = L_3665->___characterInfo;
@@ -14121,6 +15292,7 @@ IL_6681:
 		float L_3669 = L_3668->___x;
 		float L_3670 = V_56;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_10), L_3669, L_3670, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4758>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3671 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3671);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3672 = L_3671->___characterInfo;
@@ -14128,6 +15300,7 @@ IL_6681:
 		NullCheck(L_3672);
 		float L_3674 = ((L_3672)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_3673, 1)))))->___scale;
 		V_54 = L_3674;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4760>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3675 = V_9;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3676 = V_10;
 		float L_3677 = V_53;
@@ -14136,14 +15309,18 @@ IL_6681:
 		float L_3680 = V_52;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_3681 = V_48;
 		VirtualActionInvoker8< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, int32_t*, float, float, float, float, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B >::Invoke(125, __this, L_3675, L_3676, (&V_35), L_3677, L_3678, L_3679, L_3680, L_3681);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4761>
 		V_55 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4762>
 		V_52 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4763>
 		V_56 = (32767.0f);
 		goto IL_682a;
 	}
 
 IL_6703:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4765>
 		bool L_3682 = V_8;
 		if (!L_3682)
 		{
@@ -14174,7 +15351,9 @@ IL_6703:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4768>
 		V_8 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4769>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3691 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3691);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3692 = L_3691->___characterInfo;
@@ -14184,6 +15363,7 @@ IL_6703:
 		float L_3695 = L_3694->___x;
 		float L_3696 = V_56;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_10), L_3695, L_3696, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4770>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3697 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3697);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3698 = L_3697->___characterInfo;
@@ -14191,6 +15371,7 @@ IL_6703:
 		NullCheck(L_3698);
 		float L_3700 = ((L_3698)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3699)))->___scale;
 		V_54 = L_3700;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4772>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3701 = V_9;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3702 = V_10;
 		float L_3703 = V_53;
@@ -14199,14 +15380,18 @@ IL_6703:
 		float L_3706 = V_52;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_3707 = V_48;
 		VirtualActionInvoker8< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, int32_t*, float, float, float, float, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B >::Invoke(125, __this, L_3701, L_3702, (&V_35), L_3703, L_3704, L_3705, L_3706, L_3707);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4773>
 		V_55 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4774>
 		V_52 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4775>
 		V_56 = (32767.0f);
 		goto IL_682a;
 	}
 
 IL_67b1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4781>
 		bool L_3708 = V_8;
 		if (!L_3708)
 		{
@@ -14214,7 +15399,9 @@ IL_67b1:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4783>
 		V_8 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4784>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3709 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3709);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3710 = L_3709->___characterInfo;
@@ -14224,6 +15411,7 @@ IL_67b1:
 		float L_3713 = L_3712->___x;
 		float L_3714 = V_56;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_10), L_3713, L_3714, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4785>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3715 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3715);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3716 = L_3715->___characterInfo;
@@ -14231,6 +15419,7 @@ IL_67b1:
 		NullCheck(L_3716);
 		float L_3718 = ((L_3716)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_3717, 1)))))->___scale;
 		V_54 = L_3718;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4787>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3719 = V_9;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3720 = V_10;
 		float L_3721 = V_53;
@@ -14239,32 +15428,40 @@ IL_67b1:
 		float L_3724 = V_52;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_3725 = V_48;
 		VirtualActionInvoker8< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, int32_t*, float, float, float, float, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B >::Invoke(125, __this, L_3719, L_3720, (&V_35), L_3721, L_3722, L_3723, L_3724, L_3725);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4788>
 		V_55 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4789>
 		V_52 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4790>
 		V_56 = (32767.0f);
 	}
 
 IL_682a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4799>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3726 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3726);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3727 = L_3726->___characterInfo;
 		int32_t L_3728 = V_185;
 		NullCheck(L_3727);
 		int32_t L_3729 = ((L_3727)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3728)))->___style;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4800>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_3730 = V_186;
 		NullCheck(L_3730);
 		FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* L_3731 = (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756*)(&((TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969*)L_3730)->___m_FaceInfo);
 		float L_3732;
 		L_3732 = FaceInfo_get_strikethroughOffset_m7997E4A1512FE358331B3A6543C62C92A0AA5CA5_inline(L_3731, NULL);
 		V_193 = L_3732;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4802>
 		if (!((((int32_t)((int32_t)((int32_t)L_3729&((int32_t)64)))) == ((int32_t)((int32_t)64)))? 1 : 0))
 		{
 			goto IL_6d19;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4804>
 		V_213 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4805>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3733 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3733);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3734 = L_3733->___characterInfo;
@@ -14272,6 +15469,7 @@ IL_682a:
 		NullCheck(L_3734);
 		int32_t L_3736 = V_35;
 		((L_3734)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3735)))->___strikethroughVertexIndex = L_3736;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4807>
 		int32_t L_3737 = V_185;
 		int32_t L_3738 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxVisibleCharacters;
 		if ((((int32_t)L_3737) > ((int32_t)L_3738)))
@@ -14310,11 +15508,13 @@ IL_682a:
 
 IL_68b5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4808>
 		V_213 = (bool)0;
 	}
 
 IL_68b8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4810>
 		bool L_3747 = V_11;
 		bool L_3748 = V_213;
 		if (!((int32_t)(((((int32_t)L_3747) == ((int32_t)0))? 1 : 0)&(int32_t)L_3748)))
@@ -14353,6 +15553,7 @@ IL_68b8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4812>
 		int32_t L_3755 = V_185;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_3756 = V_190;
 		int32_t L_3757 = L_3756.___lastVisibleCharacterIndex;
@@ -14374,7 +15575,9 @@ IL_68b8:
 
 IL_6905:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4816>
 		V_11 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4817>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3760 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3760);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3761 = L_3760->___characterInfo;
@@ -14382,6 +15585,7 @@ IL_6905:
 		NullCheck(L_3761);
 		float L_3763 = ((L_3761)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3762)))->___pointSize;
 		V_58 = L_3763;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4818>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3764 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3764);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3765 = L_3764->___characterInfo;
@@ -14389,6 +15593,7 @@ IL_6905:
 		NullCheck(L_3765);
 		float L_3767 = ((L_3765)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3766)))->___scale;
 		V_59 = L_3767;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4819>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3768 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3768);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3769 = L_3768->___characterInfo;
@@ -14405,6 +15610,7 @@ IL_6905:
 		float L_3777 = V_193;
 		float L_3778 = V_59;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_12), L_3772, ((float)il2cpp_codegen_add(L_3776, ((float)il2cpp_codegen_multiply(L_3777, L_3778)))), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4820>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3779 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3779);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3780 = L_3779->___characterInfo;
@@ -14412,6 +15618,7 @@ IL_6905:
 		NullCheck(L_3780);
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_3782 = ((L_3780)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3781)))->___strikethroughColor;
 		V_49 = L_3782;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4821>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3783 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3783);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3784 = L_3783->___characterInfo;
@@ -14423,6 +15630,7 @@ IL_6905:
 
 IL_69b1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4827>
 		bool L_3787 = V_11;
 		if (!L_3787)
 		{
@@ -14437,7 +15645,9 @@ IL_69b1:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4829>
 		V_11 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4830>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3789 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3789);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3790 = L_3789->___characterInfo;
@@ -14454,6 +15664,7 @@ IL_69b1:
 		float L_3798 = V_193;
 		float L_3799 = V_59;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_13), L_3793, ((float)il2cpp_codegen_add(L_3797, ((float)il2cpp_codegen_multiply(L_3798, L_3799)))), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4832>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3800 = V_12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3801 = V_13;
 		float L_3802 = V_59;
@@ -14467,6 +15678,7 @@ IL_69b1:
 
 IL_6a21:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4834>
 		bool L_3807 = V_11;
 		if (!L_3807)
 		{
@@ -14483,6 +15695,7 @@ IL_6a21:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4837>
 		bool L_3811 = V_188;
 		if (L_3811)
 		{
@@ -14499,9 +15712,11 @@ IL_6a21:
 
 IL_6a43:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4839>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_3813 = V_190;
 		int32_t L_3814 = L_3813.___lastVisibleCharacterIndex;
 		V_214 = L_3814;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4840>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3815 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3815);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3816 = L_3815->___characterInfo;
@@ -14523,6 +15738,7 @@ IL_6a43:
 
 IL_6a93:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4845>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3826 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3826);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3827 = L_3826->___characterInfo;
@@ -14543,7 +15759,9 @@ IL_6a93:
 
 IL_6ad8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4848>
 		V_11 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4849>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3837 = V_12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3838 = V_13;
 		float L_3839 = V_59;
@@ -14557,6 +15775,7 @@ IL_6ad8:
 
 IL_6af6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4851>
 		bool L_3844 = V_11;
 		if (!L_3844)
 		{
@@ -14605,10 +15824,13 @@ IL_6af6:
 
 IL_6b54:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4854>
 		V_11 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4856>
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_3860 = V_190;
 		int32_t L_3861 = L_3860.___lastVisibleCharacterIndex;
 		V_215 = L_3861;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4857>
 		int32_t L_3862 = V_185;
 		int32_t L_3863 = V_215;
 		if ((((int32_t)L_3862) <= ((int32_t)L_3863)))
@@ -14617,6 +15839,7 @@ IL_6b54:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4858>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3864 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3864);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3865 = L_3864->___characterInfo;
@@ -14638,6 +15861,7 @@ IL_6b54:
 
 IL_6bad:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4860>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3875 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3875);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3876 = L_3875->___characterInfo;
@@ -14658,6 +15882,7 @@ IL_6bad:
 
 IL_6bf2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4862>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3886 = V_12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3887 = V_13;
 		float L_3888 = V_59;
@@ -14671,6 +15896,7 @@ IL_6bf2:
 
 IL_6c0d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4865>
 		bool L_3893 = V_11;
 		if (!L_3893)
 		{
@@ -14705,7 +15931,9 @@ IL_6c0d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4868>
 		V_11 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4869>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3903 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3903);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3904 = L_3903->___characterInfo;
@@ -14722,6 +15950,7 @@ IL_6c0d:
 		float L_3912 = V_193;
 		float L_3913 = V_59;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_13), L_3907, ((float)il2cpp_codegen_add(L_3911, ((float)il2cpp_codegen_multiply(L_3912, L_3913)))), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4871>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3914 = V_12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3915 = V_13;
 		float L_3916 = V_59;
@@ -14735,6 +15964,7 @@ IL_6c0d:
 
 IL_6ca7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4873>
 		bool L_3921 = V_11;
 		if (!L_3921)
 		{
@@ -14749,7 +15979,9 @@ IL_6ca7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4876>
 		V_11 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4877>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3923 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3923);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3924 = L_3923->___characterInfo;
@@ -14766,6 +15998,7 @@ IL_6ca7:
 		float L_3932 = V_193;
 		float L_3933 = V_59;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_13), L_3927, ((float)il2cpp_codegen_add(L_3931, ((float)il2cpp_codegen_multiply(L_3932, L_3933)))), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4879>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3934 = V_12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3935 = V_13;
 		float L_3936 = V_59;
@@ -14779,6 +16012,7 @@ IL_6ca7:
 
 IL_6d19:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4885>
 		bool L_3941 = V_11;
 		if (!L_3941)
 		{
@@ -14786,7 +16020,9 @@ IL_6d19:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4887>
 		V_11 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4888>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3942 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3942);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3943 = L_3942->___characterInfo;
@@ -14803,6 +16039,7 @@ IL_6d19:
 		float L_3951 = V_193;
 		float L_3952 = V_59;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_13), L_3946, ((float)il2cpp_codegen_add(L_3950, ((float)il2cpp_codegen_multiply(L_3951, L_3952)))), (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4890>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3953 = V_12;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3954 = V_13;
 		float L_3955 = V_59;
@@ -14815,19 +16052,23 @@ IL_6d19:
 
 IL_6d7f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4898>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3960 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3960);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3961 = L_3960->___characterInfo;
 		int32_t L_3962 = V_185;
 		NullCheck(L_3961);
 		int32_t L_3963 = ((L_3961)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3962)))->___style;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4899>
 		if (!((((int32_t)((int32_t)((int32_t)L_3963&((int32_t)512)))) == ((int32_t)((int32_t)512)))? 1 : 0))
 		{
 			goto IL_7152;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4901>
 		V_216 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4902>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3964 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3964);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3965 = L_3964->___characterInfo;
@@ -14835,6 +16076,7 @@ IL_6d7f:
 		NullCheck(L_3965);
 		int32_t L_3967 = ((L_3965)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3966)))->___pageNumber;
 		V_217 = L_3967;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4904>
 		int32_t L_3968 = V_185;
 		int32_t L_3969 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_maxVisibleCharacters;
 		if ((((int32_t)L_3968) > ((int32_t)L_3969)))
@@ -14868,11 +16110,13 @@ IL_6d7f:
 
 IL_6ded:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4905>
 		V_216 = (bool)0;
 	}
 
 IL_6df0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4907>
 		bool L_3975 = V_14;
 		if (L_3975)
 		{
@@ -14917,6 +16161,7 @@ IL_6df0:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4909>
 		int32_t L_3983 = V_185;
 		TMP_LineInfo_tB75C1965B58DB7B3A046C8CA55AD6AB92B6B17B3 L_3984 = V_190;
 		int32_t L_3985 = L_3984.___lastVisibleCharacterIndex;
@@ -14938,16 +16183,20 @@ IL_6df0:
 
 IL_6e29:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4913>
 		V_14 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4914>
 		CHECKED_LOCAL_INIT(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticInit,(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3988 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___k_LargePositiveVector2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3989;
 		L_3989 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_3988, NULL);
 		V_15 = L_3989;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4915>
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3990 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9_il2cpp_TypeInfo_var))->___k_LargeNegativeVector2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3991;
 		L_3991 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_3990, NULL);
 		V_16 = L_3991;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4916>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3992 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3992);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3993 = L_3992->___characterInfo;
@@ -14959,6 +16208,7 @@ IL_6e29:
 
 IL_6e5d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4920>
 		bool L_3996 = V_14;
 		if (!L_3996)
 		{
@@ -14966,6 +16216,7 @@ IL_6e5d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4922>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_3997 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_3997);
 		TMP_CharacterInfoU5BU5D_t297D56FCF66DAA99D8FEA7C30F9F3926902C5B99* L_3998 = L_3997->___characterInfo;
@@ -14974,10 +16225,13 @@ IL_6e5d:
 		int32_t L_4000 = L_3999;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4001 = (L_3998)->GetAt(static_cast<il2cpp_array_size_t>(L_4000));
 		V_218 = L_4001;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4923>
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4002 = V_218;
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4003 = L_4002.___highlightState;
 		V_219 = L_4003;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4925>
 		V_220 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4928>
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4004 = V_50;
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4005 = V_219;
 		bool L_4006;
@@ -14988,6 +16242,7 @@ IL_6e5d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4931>
 		bool L_4007 = V_188;
 		if (!L_4007)
 		{
@@ -14995,6 +16250,7 @@ IL_6e5d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4932>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4008 = V_16;
 		float L_4009 = L_4008.___x;
 		TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6* L_4010 = (TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6*)(&(&V_50)->___padding);
@@ -15009,6 +16265,7 @@ IL_6e5d:
 
 IL_6ec1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4934>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4014 = V_16;
 		float L_4015 = L_4014.___x;
 		TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6* L_4016 = (TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6*)(&(&V_50)->___padding);
@@ -15023,6 +16280,7 @@ IL_6ec1:
 
 IL_6eef:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4936>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4021 = V_15;
 		float L_4022 = L_4021.___y;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4023 = V_218;
@@ -15030,6 +16288,7 @@ IL_6eef:
 		float L_4025;
 		L_4025 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_4022, L_4024, NULL);
 		(&V_15)->___y = L_4025;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4937>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4026 = V_16;
 		float L_4027 = L_4026.___y;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4028 = V_218;
@@ -15037,12 +16296,15 @@ IL_6eef:
 		float L_4030;
 		L_4030 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_4027, L_4029, NULL);
 		(&V_16)->___y = L_4030;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4939>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4031 = V_15;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4032 = V_16;
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4033 = V_50;
 		Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B L_4034 = L_4033.___color;
 		VirtualActionInvoker4< Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, int32_t*, Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B >::Invoke(126, __this, L_4031, L_4032, (&V_35), L_4034);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4941>
 		V_14 = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4942>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4035 = V_16;
 		float L_4036 = L_4035.___x;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4037 = V_218;
@@ -15057,6 +16319,7 @@ IL_6eef:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4042;
 		L_4042 = Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline(L_4041, NULL);
 		V_15 = L_4042;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4944>
 		bool L_4043 = V_188;
 		if (!L_4043)
 		{
@@ -15064,6 +16327,7 @@ IL_6eef:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4945>
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4044 = V_218;
 		float L_4045 = L_4044.___xAdvance;
 		TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6* L_4046 = (TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6*)(&(&V_219)->___padding);
@@ -15086,6 +16350,7 @@ IL_6eef:
 
 IL_6f9a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4947>
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4054 = V_218;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4055 = L_4054.___topRight;
 		float L_4056 = L_4055.___x;
@@ -15108,13 +16373,16 @@ IL_6f9a:
 
 IL_6fd3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4949>
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4065 = V_219;
 		V_50 = L_4065;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4951>
 		V_220 = (bool)1;
 	}
 
 IL_6fda:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4954>
 		bool L_4066 = V_220;
 		if (L_4066)
 		{
@@ -15122,6 +16390,7 @@ IL_6fda:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4956>
 		bool L_4067 = V_188;
 		if (!L_4067)
 		{
@@ -15129,6 +16398,7 @@ IL_6fda:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4959>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4068 = V_15;
 		float L_4069 = L_4068.___x;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4070 = V_218;
@@ -15140,6 +16410,7 @@ IL_6fda:
 		float L_4074;
 		L_4074 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_4069, ((float)il2cpp_codegen_subtract(L_4071, L_4073)), NULL);
 		(&V_15)->___x = L_4074;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4960>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4075 = V_16;
 		float L_4076 = L_4075.___x;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4077 = V_218;
@@ -15155,6 +16426,7 @@ IL_6fda:
 
 IL_7035:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4965>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4082 = V_15;
 		float L_4083 = L_4082.___x;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4084 = V_218;
@@ -15167,6 +16439,7 @@ IL_7035:
 		float L_4089;
 		L_4089 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_4083, ((float)il2cpp_codegen_subtract(L_4086, L_4088)), NULL);
 		(&V_15)->___x = L_4089;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4966>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4090 = V_16;
 		float L_4091 = L_4090.___x;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4092 = V_218;
@@ -15182,6 +16455,7 @@ IL_7035:
 
 IL_708d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4969>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4098 = V_15;
 		float L_4099 = L_4098.___y;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4100 = V_218;
@@ -15193,6 +16467,7 @@ IL_708d:
 		float L_4104;
 		L_4104 = Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline(L_4099, ((float)il2cpp_codegen_subtract(L_4101, L_4103)), NULL);
 		(&V_15)->___y = L_4104;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4970>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4105 = V_16;
 		float L_4106 = L_4105.___y;
 		TMP_CharacterInfo_t8B8FF32D6AACE251F2E7835AA5BC6608D535D9F8 L_4107 = V_218;
@@ -15207,6 +16482,7 @@ IL_708d:
 
 IL_70db:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4975>
 		bool L_4112 = V_14;
 		if (!L_4112)
 		{
@@ -15221,7 +16497,9 @@ IL_70db:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4977>
 		V_14 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4979>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4114 = V_15;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4115 = V_16;
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4116 = V_50;
@@ -15232,6 +16510,7 @@ IL_70db:
 
 IL_7100:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4981>
 		bool L_4118 = V_14;
 		if (!L_4118)
 		{
@@ -15259,7 +16538,9 @@ IL_7100:
 
 IL_711a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4983>
 		V_14 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4984>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4125 = V_15;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4126 = V_16;
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4127 = V_50;
@@ -15270,6 +16551,7 @@ IL_711a:
 
 IL_7132:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4986>
 		bool L_4129 = V_14;
 		if (!L_4129)
 		{
@@ -15284,7 +16566,9 @@ IL_7132:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4988>
 		V_14 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4989>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4131 = V_15;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4132 = V_16;
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4133 = V_50;
@@ -15295,6 +16579,7 @@ IL_7132:
 
 IL_7152:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4995>
 		bool L_4135 = V_14;
 		if (!L_4135)
 		{
@@ -15302,7 +16587,9 @@ IL_7152:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4997>
 		V_14 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4998>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4136 = V_15;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4137 = V_16;
 		HighlightState_tE4F50287E5E2E91D42AB77DEA281D88D3AD6A28B L_4138 = V_50;
@@ -15312,14 +16599,17 @@ IL_7152:
 
 IL_716c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5003>
 		int32_t L_4140 = V_189;
 		V_42 = L_4140;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4275>
 		int32_t L_4141 = V_185;
 		V_185 = ((int32_t)il2cpp_codegen_add(L_4141, 1));
 	}
 
 IL_7176:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:4275>
 		int32_t L_4142 = V_185;
 		int32_t L_4143 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		if ((((int32_t)L_4142) < ((int32_t)L_4143)))
@@ -15328,6 +16618,7 @@ IL_7176:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5008>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4144 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4144);
 		TMP_MeshInfoU5BU5D_t3549EA3B9F542558E0DB1EDFAB98C612FE4231D7* L_4145 = L_4144->___meshInfo;
@@ -15336,18 +16627,22 @@ IL_7176:
 		NullCheck(L_4145);
 		int32_t L_4148 = V_35;
 		((L_4145)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4147)))->___vertexCount = L_4148;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5011>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4149 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		int32_t L_4150 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_characterCount;
 		NullCheck(L_4149);
 		L_4149->___characterCount = L_4150;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5012>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4151 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		int32_t L_4152 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_spriteCount;
 		NullCheck(L_4151);
 		L_4151->___spriteCount = L_4152;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5013>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4153 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		int32_t L_4154 = V_41;
 		NullCheck(L_4153);
 		L_4153->___lineCount = L_4154;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5014>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4155 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		int32_t L_4156 = V_40;
 		if (!L_4156)
@@ -15385,10 +16680,12 @@ IL_71ec:
 	{
 		NullCheck(G_B882_1);
 		G_B882_1->___wordCount = G_B882_0;
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5015>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4159 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		int32_t L_4160 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_pageNumber;
 		NullCheck(L_4159);
 		L_4159->___pageCount = ((int32_t)il2cpp_codegen_add(L_4160, 1));
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5023>
 		int32_t L_4161 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_renderMode;
 		if ((!(((uint32_t)L_4161) == ((uint32_t)((int32_t)255)))))
 		{
@@ -15404,6 +16701,7 @@ IL_71ec:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5026>
 		Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1* L_4163 = __this->___OnPreRenderText;
 		Action_1_tB93AB717F9D419A1BEC832FF76E74EAA32184CC1* L_4164 = L_4163;
 		if (L_4164)
@@ -15426,6 +16724,7 @@ IL_722b:
 
 IL_7236:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5029>
 		int32_t L_4166 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_geometrySortingOrder;
 		if (!L_4166)
 		{
@@ -15433,6 +16732,7 @@ IL_7236:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5030>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4167 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4167);
 		TMP_MeshInfoU5BU5D_t3549EA3B9F542558E0DB1EDFAB98C612FE4231D7* L_4168 = L_4167->___meshInfo;
@@ -15443,9 +16743,11 @@ IL_7236:
 
 IL_7255:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5033>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_4169 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_mesh;
 		NullCheck(L_4169);
 		Mesh_MarkDynamic_m718089940F240AFE625D6DC9DA4E6F20229CC322(L_4169, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5034>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_4170 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_mesh;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4171 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4171);
@@ -15454,6 +16756,7 @@ IL_7255:
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_4173 = ((L_4172)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___vertices;
 		NullCheck(L_4170);
 		Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C(L_4170, L_4173, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5035>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_4174 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_mesh;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4175 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4175);
@@ -15462,6 +16765,7 @@ IL_7255:
 		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_4177 = ((L_4176)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___uvs0;
 		NullCheck(L_4174);
 		Mesh_SetUVs_mDFA98E5557AB6585FE0F8AB5C9286D1C69A53324(L_4174, 0, L_4177, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5036>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_4178 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_mesh;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4179 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4179);
@@ -15470,6 +16774,7 @@ IL_7255:
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_4181 = ((L_4180)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___uvs2;
 		NullCheck(L_4178);
 		Mesh_set_uv2_m37B442C04EBB029C0AD9545C54F95D9BDAD8E9B5(L_4178, L_4181, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5038>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_4182 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_mesh;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4183 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4183);
@@ -15478,15 +16783,18 @@ IL_7255:
 		Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259* L_4185 = ((L_4184)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___colors32;
 		NullCheck(L_4182);
 		Mesh_set_colors32_m0E4462B7A1D613E6FB15DD7584BCE5491C17820F(L_4182, L_4185, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5041>
 		Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* L_4186 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_mesh;
 		NullCheck(L_4186);
 		Mesh_RecalculateBounds_mA9B293F57C6CD298AE2D2DB19061FC23B05AB90B(L_4186, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5044>
 		V_221 = 1;
 		goto IL_7405;
 	}
 
 IL_72f8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5047>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4187 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4187);
 		TMP_MeshInfoU5BU5D_t3549EA3B9F542558E0DB1EDFAB98C612FE4231D7* L_4188 = L_4187->___meshInfo;
@@ -15494,6 +16802,7 @@ IL_72f8:
 		NullCheck(L_4188);
 		CHECKED_LOCAL_INIT(TMP_MeshInfo_t320C52212E9D672EBB5F5C18C3E0700AA33DD76B_StaticInit,(TMP_MeshInfo_t320C52212E9D672EBB5F5C18C3E0700AA33DD76B_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TMP_MeshInfo_ClearUnusedVertices_mF5DC41BB72A19486A4079208D13472DD0BDE2CD9(((L_4188)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4189))), NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5049>
 		TMP_SubMeshU5BU5D_t48FE70F8537594C6446E85588EB5D69635194CB9* L_4190 = __this->___m_subTextObjects;
 		int32_t L_4191 = V_221;
 		NullCheck(L_4190);
@@ -15508,6 +16817,7 @@ IL_72f8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5052>
 		int32_t L_4195 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_geometrySortingOrder;
 		if (!L_4195)
 		{
@@ -15515,6 +16825,7 @@ IL_72f8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5053>
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4196 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4196);
 		TMP_MeshInfoU5BU5D_t3549EA3B9F542558E0DB1EDFAB98C612FE4231D7* L_4197 = L_4196->___meshInfo;
@@ -15526,6 +16837,7 @@ IL_72f8:
 
 IL_7343:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5055>
 		TMP_SubMeshU5BU5D_t48FE70F8537594C6446E85588EB5D69635194CB9* L_4199 = __this->___m_subTextObjects;
 		int32_t L_4200 = V_221;
 		NullCheck(L_4199);
@@ -15542,6 +16854,7 @@ IL_7343:
 		Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* L_4207 = ((L_4205)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4206)))->___vertices;
 		NullCheck(L_4203);
 		Mesh_set_vertices_m5BB814D89E9ACA00DBF19F7D8E22CB73AC73FE5C(L_4203, L_4207, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5056>
 		TMP_SubMeshU5BU5D_t48FE70F8537594C6446E85588EB5D69635194CB9* L_4208 = __this->___m_subTextObjects;
 		int32_t L_4209 = V_221;
 		NullCheck(L_4208);
@@ -15558,6 +16871,7 @@ IL_7343:
 		Vector4U5BU5D_tC0F3A7115F85007510F6D173968200CD31BCF7AD* L_4216 = ((L_4214)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4215)))->___uvs0;
 		NullCheck(L_4212);
 		Mesh_SetUVs_mDFA98E5557AB6585FE0F8AB5C9286D1C69A53324(L_4212, 0, L_4216, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5057>
 		TMP_SubMeshU5BU5D_t48FE70F8537594C6446E85588EB5D69635194CB9* L_4217 = __this->___m_subTextObjects;
 		int32_t L_4218 = V_221;
 		NullCheck(L_4217);
@@ -15574,6 +16888,7 @@ IL_7343:
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_4225 = ((L_4223)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4224)))->___uvs2;
 		NullCheck(L_4221);
 		Mesh_set_uv2_m37B442C04EBB029C0AD9545C54F95D9BDAD8E9B5(L_4221, L_4225, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5059>
 		TMP_SubMeshU5BU5D_t48FE70F8537594C6446E85588EB5D69635194CB9* L_4226 = __this->___m_subTextObjects;
 		int32_t L_4227 = V_221;
 		NullCheck(L_4226);
@@ -15590,6 +16905,7 @@ IL_7343:
 		Color32U5BU5D_t38116C3E91765C4C5726CE12C77FAD7F9F737259* L_4234 = ((L_4232)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4233)))->___colors32;
 		NullCheck(L_4230);
 		Mesh_set_colors32_m0E4462B7A1D613E6FB15DD7584BCE5491C17820F(L_4230, L_4234, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5061>
 		TMP_SubMeshU5BU5D_t48FE70F8537594C6446E85588EB5D69635194CB9* L_4235 = __this->___m_subTextObjects;
 		int32_t L_4236 = V_221;
 		NullCheck(L_4235);
@@ -15604,12 +16920,14 @@ IL_7343:
 
 IL_73ff:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5044>
 		int32_t L_4240 = V_221;
 		V_221 = ((int32_t)il2cpp_codegen_add(L_4240, 1));
 	}
 
 IL_7405:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5044>
 		int32_t L_4241 = V_221;
 		TMP_TextInfo_t09A8E906329422C3F0C059876801DD695B8D524D* L_4242 = ((TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9*)__this)->___m_textInfo;
 		NullCheck(L_4242);
@@ -15622,48 +16940,50 @@ IL_7405:
 
 IL_7417:
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5069>
 		CHECKED_LOCAL_INIT(TMPro_EventManager_t0234DB5BF625FC164B395C5C3B6F2CB8C89A3BA9_StaticInit,(TMPro_EventManager_t0234DB5BF625FC164B395C5C3B6F2CB8C89A3BA9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TMPro_EventManager_ON_TEXT_CHANGED_mC933ED67F225E90E2F7B5F0D176D62D3A560BFAE(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TextMeshPro.cs:5083>
 		return;
 	}
 }
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 58466
+// Method Definition Index: 58640
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_pointSize_mDCB57F74233408806DF4F658751ECEE9A66C003E_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:37>
 		float L_0 = __this->___m_PointSize;
 		return L_0;
 	}
 }
-// Method Definition Index: 58467
+// Method Definition Index: 58641
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_scale_mC475A572AD4956B47D8B9F8D90DC69BBBB102FCD_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:43>
 		float L_0 = __this->___m_Scale;
 		return L_0;
 	}
 }
-// Method Definition Index: 33869
+// Method Definition Index: 33905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:722>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }
-// Method Definition Index: 33735
+// Method Definition Index: 33771
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B Color32_op_Implicit_m79AF5E0BDE9CE041CAC4D89CBFA66E71C6DD1B70_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___0_c, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:47>
 		il2cpp_codegen_initobj((&V_0), sizeof(Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B));
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0 = ___0_c;
 		float L_1 = L_0.___r;
@@ -15701,7 +17021,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color32_t73C5004937BF5BB8AD55323D
 		return L_20;
 	}
 }
-// Method Definition Index: 44202
+// Method Definition Index: 44332
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6 TMP_Offset_get_zero_m8D8E8D2E46EAB0DFFED647AC5EEB41A5B2AA2339_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15711,63 +17031,63 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_Offset_t2262BE4E87D9662487777
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_CharacterInfo.cs:56>
 		CHECKED_LOCAL_INIT(TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6_StaticInit,(TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6 L_0 = ((TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6_StaticFields*)il2cpp_codegen_static_fields_for(TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6_il2cpp_TypeInfo_var))->___k_ZeroOffset;
 		return L_0;
 	}
 }
-// Method Definition Index: 33870
+// Method Definition Index: 33906
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_one_mC9B289F1E15C42C597180C9FE6FB492495B51D02_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:728>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___oneVector;
 		return L_0;
 	}
 }
-// Method Definition Index: 33905
+// Method Definition Index: 33941
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_get_identity_m7E701AE095ED10FD5EA0B50ABCFDE2EEFF2173A5_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:76>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ((Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_StaticFields*)il2cpp_codegen_static_fields_for(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974_il2cpp_TypeInfo_var))->___identityQuaternion;
 		return L_0;
 	}
 }
-// Method Definition Index: 58471
+// Method Definition Index: 58645
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_lineHeight_m528B4A822181FCECF3D4FF1045DF288E5872AB9D_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:55>
 		float L_0 = __this->___m_LineHeight;
 		return L_0;
 	}
 }
-// Method Definition Index: 58472
+// Method Definition Index: 58646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_ascentLine_m193755D649428EC24A7E433A1728F11DA7547ABD_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:60>
 		float L_0 = __this->___m_AscentLine;
 		return L_0;
 	}
 }
-// Method Definition Index: 58478
+// Method Definition Index: 58652
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_descentLine_m811A243C9B328B0C546BF9927A010A05DF172BD3_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:80>
 		float L_0 = __this->___m_DescentLine;
 		return L_0;
 	}
 }
-// Method Definition Index: 33964
+// Method Definition Index: 34000
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Clamp_m4DC36EEFDBE5F07C16249DA568023C5ECCFF0E7B_inline (int32_t ___0_value, int32_t ___1_min, int32_t ___2_max, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:296>
 		int32_t L_0 = ___0_value;
 		int32_t L_1 = ___1_min;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -15800,317 +17120,322 @@ IL_000c:
 		return L_6;
 	}
 }
-// Method Definition Index: 45517
+// Method Definition Index: 45648
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969* TMP_TextElement_get_textAsset_m3FFA01E6D0068D1F8F578CBF2590A752683A61EA_inline (TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextElement.cs:32>
 		TMP_Asset_t135A047D4F5CBBA9CD356B762B55AB164122B969* L_0 = __this->___m_TextAsset;
 		return L_0;
 	}
 }
-// Method Definition Index: 45521
+// Method Definition Index: 45652
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t TMP_TextElement_get_glyphIndex_m149D0BB0350CFC7D3C46CA011669295DC8CF8E9E_inline (TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextElement.cs:42>
 		uint32_t L_0 = __this->___m_GlyphIndex;
 		return L_0;
 	}
 }
-// Method Definition Index: 58513
+// Method Definition Index: 58687
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Glyph_get_scale_m3ED738CBB032247526DB38161E180759B2D06F29_inline (Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:268>
 		float L_0 = __this->___m_Scale;
 		return L_0;
 	}
 }
-// Method Definition Index: 58477
+// Method Definition Index: 58651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_baseline_m934B597D3E0080FEF98CBDD091C457B497179C3A_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:75>
 		float L_0 = __this->___m_Baseline;
 		return L_0;
 	}
 }
-// Method Definition Index: 58509
+// Method Definition Index: 58683
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A Glyph_get_metrics_mB6E9D3D1899E35BA257638F6F58B7D260170B6FA_inline (Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:258>
 		GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A L_0 = __this->___m_Metrics;
 		return L_0;
 	}
 }
-// Method Definition Index: 58499
+// Method Definition Index: 58673
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphMetrics_get_height_mE0872B23CE1A20BF78DEACDBD53BAF789D84AD5C_inline (GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:150>
 		float L_0 = __this->___m_Height;
 		return L_0;
 	}
 }
-// Method Definition Index: 45096
+// Method Definition Index: 45227
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TMP_SubMesh_get_padding_mF12E331397602A9A39ECB674B02412668752F766_inline (TMP_SubMesh_t03A386328B843ADDDC3D5C53D901B38294142214* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_SubMesh.cs:127>
 		float L_0 = __this->___m_padding;
 		return L_0;
 	}
 }
-// Method Definition Index: 58624
+// Method Definition Index: 58798
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7 GlyphPairAdjustmentRecord_get_firstAdjustmentRecord_m867469548F17B298F893B78EE2F93D34E4A6C39C_inline (GlyphPairAdjustmentRecord_t6E4295094D349DBF22BC59116FBC8F22EA55420E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:450>
 		GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7 L_0 = __this->___m_FirstAdjustmentRecord;
 		return L_0;
 	}
 }
-// Method Definition Index: 58619
+// Method Definition Index: 58793
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E GlyphAdjustmentRecord_get_glyphValueRecord_m83866DCE07A22F903D4BA417476E64114625BDD7_inline (GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:381>
 		GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E L_0 = __this->___m_GlyphValueRecord;
 		return L_0;
 	}
 }
-// Method Definition Index: 58627
+// Method Definition Index: 58801
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GlyphPairAdjustmentRecord_get_featureLookupFlags_m08DA76766FDE949068B881DBEA29955C9C43E8A9_inline (GlyphPairAdjustmentRecord_t6E4295094D349DBF22BC59116FBC8F22EA55420E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:460>
 		int32_t L_0 = __this->___m_FeatureLookupFlags;
 		return L_0;
 	}
 }
-// Method Definition Index: 58626
+// Method Definition Index: 58800
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7 GlyphPairAdjustmentRecord_get_secondAdjustmentRecord_mFDFECB1F7A38E22BD2388FFE9C71E732F6B44D91_inline (GlyphPairAdjustmentRecord_t6E4295094D349DBF22BC59116FBC8F22EA55420E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:455>
 		GlyphAdjustmentRecord_tC7A1B2E0AC7C4ED9CDB8E95E48790A46B6F315F7 L_0 = __this->___m_SecondAdjustmentRecord;
 		return L_0;
 	}
 }
-// Method Definition Index: 58610
+// Method Definition Index: 58784
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphValueRecord_get_xAdvance_m6C392027FA91E0705C1585C5EF40D984AAA0013E_inline (GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:271>
 		float L_0 = __this->___m_XAdvance;
 		return L_0;
 	}
 }
-// Method Definition Index: 45519
+// Method Definition Index: 45650
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* TMP_TextElement_get_glyph_mB86D5107DDF4ADB051309056E876FEAE843E3D07_inline (TMP_TextElement_t262A55214F712D4274485ABE5676E5254B84D0A5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextElement.cs:37>
 		Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* L_0 = __this->___m_Glyph;
 		return L_0;
 	}
 }
-// Method Definition Index: 58507
+// Method Definition Index: 58681
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t Glyph_get_index_mCFBBCF85E7F3434B7A595EEE3411EFFB78E5675B_inline (Glyph_t700CF8EBE04ED4AEAB520885AAA1B309E02A103F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:253>
 		uint32_t L_0 = __this->___m_Index;
 		return L_0;
 	}
 }
-// Method Definition Index: 44420
+// Method Definition Index: 44550
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_FontFeatureTable_t726A09E64FDF682A8FFE294BB6CFE7747F6C40EA* TMP_FontAsset_get_fontFeatureTable_mF00EEAEDD0448BE4667CB959CCE79ED45D2300AE_inline (TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_FontAsset.cs:394>
 		TMP_FontFeatureTable_t726A09E64FDF682A8FFE294BB6CFE7747F6C40EA* L_0 = __this->___m_FontFeatureTable;
 		return L_0;
 	}
 }
-// Method Definition Index: 44121
+// Method Definition Index: 44251
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 MarkToBaseAdjustmentRecord_get_baseGlyphAnchorPoint_mFECF1D5AFAC10D1DBB0C5147325AE5D6D9083E31_inline (MarkToBaseAdjustmentRecord_t03C041CB56601B46F025C69B899BBAB750201C71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:88>
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_0 = __this->___m_BaseGlyphAnchorPoint;
 		return L_0;
 	}
 }
-// Method Definition Index: 44110
+// Method Definition Index: 44240
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphAnchorPoint_get_xCoordinate_m17636F751AE0D4897647F617EE2823093E8968A0_inline (GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:17>
 		float L_0 = __this->___m_XCoordinate;
 		return L_0;
 	}
 }
-// Method Definition Index: 44125
+// Method Definition Index: 44255
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62ED MarkToBaseAdjustmentRecord_get_markPositionAdjustment_mC04ECF73BB1C639C692E34DF7DBBC21B09661E84_inline (MarkToBaseAdjustmentRecord_t03C041CB56601B46F025C69B899BBAB750201C71* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:98>
 		MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62ED L_0 = __this->___m_MarkPositionAdjustment;
 		return L_0;
 	}
 }
-// Method Definition Index: 44114
+// Method Definition Index: 44244
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MarkPositionAdjustment_get_xPositionAdjustment_m20DA20230B832D18BD7AE7A715981046917833F3_inline (MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:45>
 		float L_0 = __this->___m_XPositionAdjustment;
 		return L_0;
 	}
 }
-// Method Definition Index: 58607
+// Method Definition Index: 58781
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GlyphValueRecord_set_xPlacement_m79F92029922BDE50ED63A6A03EBE478869F1CCFC_inline (GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:261>
 		float L_0 = ___0_value;
 		__this->___m_XPlacement = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:261>
 		return;
 	}
 }
-// Method Definition Index: 44112
+// Method Definition Index: 44242
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphAnchorPoint_get_yCoordinate_mF413FBEB1E2819FC6CFEA33234080D0359F06549_inline (GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:22>
 		float L_0 = __this->___m_YCoordinate;
 		return L_0;
 	}
 }
-// Method Definition Index: 44116
+// Method Definition Index: 44246
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float MarkPositionAdjustment_get_yPositionAdjustment_m0D9AA5E5D5AFFF371CBFE74D2133B47364CD238A_inline (MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62ED* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:50>
 		float L_0 = __this->___m_YPositionAdjustment;
 		return L_0;
 	}
 }
-// Method Definition Index: 58609
+// Method Definition Index: 58783
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GlyphValueRecord_set_yPlacement_m04DA300FAB827A708CB291DA3B2EA3128279CA2B_inline (GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:266>
 		float L_0 = ___0_value;
 		__this->___m_YPlacement = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:266>
 		return;
 	}
 }
-// Method Definition Index: 44129
+// Method Definition Index: 44259
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 MarkToMarkAdjustmentRecord_get_baseMarkGlyphAnchorPoint_mA5B70EE56DD3ACAA43B0B8F517F99D6EBE8B6D4F_inline (MarkToMarkAdjustmentRecord_t5D12F757E4ECB2EA12EB404228D70FA4DDBD6654* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:131>
 		GlyphAnchorPoint_t1E0A7753CCCC41F22D3C408C4F96DDEC70291929 L_0 = __this->___m_BaseMarkGlyphAnchorPoint;
 		return L_0;
 	}
 }
-// Method Definition Index: 44133
+// Method Definition Index: 44263
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62ED MarkToMarkAdjustmentRecord_get_combiningMarkPositionAdjustment_m9C1B756599DAE78BA91E728565A52EA49BFF60FC_inline (MarkToMarkAdjustmentRecord_t5D12F757E4ECB2EA12EB404228D70FA4DDBD6654* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/FontFeatureCommonGPOS.cs:141>
 		MarkPositionAdjustment_tEE7CE316B8F61A7D6725524435B6363E849C62ED L_0 = __this->___m_CombiningMarkPositionAdjustment;
 		return L_0;
 	}
 }
-// Method Definition Index: 58608
+// Method Definition Index: 58782
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphValueRecord_get_yPlacement_mB6303F8800305F6F96ECCD0CD9AA70A1A30A15DA_inline (GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:266>
 		float L_0 = __this->___m_YPlacement;
 		return L_0;
 	}
 }
-// Method Definition Index: 58502
+// Method Definition Index: 58676
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphMetrics_get_horizontalAdvance_m110E66C340A19E672FB1C26DFB875AB6900AFFF1_inline (GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:166>
 		float L_0 = __this->___m_HorizontalAdvance;
 		return L_0;
 	}
 }
-// Method Definition Index: 58498
+// Method Definition Index: 58672
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphMetrics_get_width_m0F9F391E3A98984167E8001D4101BE1CE9354D13_inline (GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:145>
 		float L_0 = __this->___m_Width;
 		return L_0;
 	}
 }
-// Method Definition Index: 58500
+// Method Definition Index: 58674
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphMetrics_get_horizontalBearingX_m9C39B5E6D27FF34B706649AE47EE9390B5D76D6F_inline (GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:155>
 		float L_0 = __this->___m_HorizontalBearingX;
 		return L_0;
 	}
 }
-// Method Definition Index: 58606
+// Method Definition Index: 58780
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphValueRecord_get_xPlacement_m5E2B8B05A5DF57B2DC4B3795E71330CDDE1761C8_inline (GlyphValueRecord_t780927A39D46924E0D546A2AE5DDF1BB2B5A9C8E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FontFeatureCommon.cs:261>
 		float L_0 = __this->___m_XPlacement;
 		return L_0;
 	}
 }
-// Method Definition Index: 58501
+// Method Definition Index: 58675
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float GlyphMetrics_get_horizontalBearingY_mD316BDD38A32258256994D6A2BCF0FC051D9B223_inline (GlyphMetrics_t6C1C65A891A6279A0EE807C436436B1E44F7AF1A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/Glyph.cs:160>
 		float L_0 = __this->___m_HorizontalBearingY;
 		return L_0;
 	}
 }
-// Method Definition Index: 58473
+// Method Definition Index: 58647
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_capLine_m0D95B5D5CEC5CFB12091F5EB5965DE6E38588C88_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:65>
 		float L_0 = __this->___m_CapLine;
 		return L_0;
 	}
 }
-// Method Definition Index: 33842
+// Method Definition Index: 33878
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		return;
 	}
 }
-// Method Definition Index: 33877
+// Method Definition Index: 33913
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:778>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -16131,11 +17456,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 33908
+// Method Definition Index: 33944
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_op_Inequality_m4EC1EF263D0E42432A301F85CB52028D2973F5DA_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_lhs, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:119>
 		float L_0;
 		L_0 = Quaternion_Dot_m80E67A0F9F1FD9EAD0C8EEF7D5396ADF612FA105_inline((&___0_lhs), (&___1_rhs), NULL);
 		bool L_1;
@@ -16143,10 +17468,9 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_op_Inequality_m4E
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 33820
+// Method Definition Index: 33856
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 Matrix4x4_Rotate_m015442530DFF5651458BBFDFB3CBC9180FC09D9E_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_q, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -16162,96 +17486,125 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Matrix4x4_tDB70CF134A14BA38190C59
 	Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 V_12;
 	memset((&V_12), 0, sizeof(V_12));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:511>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ___0_q;
 		float L_1 = L_0.___x;
 		V_0 = ((float)il2cpp_codegen_multiply(L_1, (2.0f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:512>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_2 = ___0_q;
 		float L_3 = L_2.___y;
 		V_1 = ((float)il2cpp_codegen_multiply(L_3, (2.0f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:513>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_4 = ___0_q;
 		float L_5 = L_4.___z;
 		V_2 = ((float)il2cpp_codegen_multiply(L_5, (2.0f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:514>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_6 = ___0_q;
 		float L_7 = L_6.___x;
 		float L_8 = V_0;
 		V_3 = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:515>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_9 = ___0_q;
 		float L_10 = L_9.___y;
 		float L_11 = V_1;
 		V_4 = ((float)il2cpp_codegen_multiply(L_10, L_11));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:516>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_12 = ___0_q;
 		float L_13 = L_12.___z;
 		float L_14 = V_2;
 		V_5 = ((float)il2cpp_codegen_multiply(L_13, L_14));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:517>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15 = ___0_q;
 		float L_16 = L_15.___x;
 		float L_17 = V_1;
 		V_6 = ((float)il2cpp_codegen_multiply(L_16, L_17));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:518>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_18 = ___0_q;
 		float L_19 = L_18.___x;
 		float L_20 = V_2;
 		V_7 = ((float)il2cpp_codegen_multiply(L_19, L_20));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:519>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_21 = ___0_q;
 		float L_22 = L_21.___y;
 		float L_23 = V_2;
 		V_8 = ((float)il2cpp_codegen_multiply(L_22, L_23));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:520>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_24 = ___0_q;
 		float L_25 = L_24.___w;
 		float L_26 = V_0;
 		V_9 = ((float)il2cpp_codegen_multiply(L_25, L_26));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:521>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_27 = ___0_q;
 		float L_28 = L_27.___w;
 		float L_29 = V_1;
 		V_10 = ((float)il2cpp_codegen_multiply(L_28, L_29));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:522>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_30 = ___0_q;
 		float L_31 = L_30.___w;
 		float L_32 = V_2;
 		V_11 = ((float)il2cpp_codegen_multiply(L_31, L_32));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:526>
 		float L_33 = V_4;
 		float L_34 = V_5;
 		(&V_12)->___m00 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_add(L_33, L_34))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:526>
 		float L_35 = V_6;
 		float L_36 = V_11;
 		(&V_12)->___m10 = ((float)il2cpp_codegen_add(L_35, L_36));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:526>
 		float L_37 = V_7;
 		float L_38 = V_10;
 		(&V_12)->___m20 = ((float)il2cpp_codegen_subtract(L_37, L_38));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:526>
 		(&V_12)->___m30 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:527>
 		float L_39 = V_6;
 		float L_40 = V_11;
 		(&V_12)->___m01 = ((float)il2cpp_codegen_subtract(L_39, L_40));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:527>
 		float L_41 = V_3;
 		float L_42 = V_5;
 		(&V_12)->___m11 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_add(L_41, L_42))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:527>
 		float L_43 = V_8;
 		float L_44 = V_9;
 		(&V_12)->___m21 = ((float)il2cpp_codegen_add(L_43, L_44));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:527>
 		(&V_12)->___m31 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:528>
 		float L_45 = V_7;
 		float L_46 = V_10;
 		(&V_12)->___m02 = ((float)il2cpp_codegen_add(L_45, L_46));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:528>
 		float L_47 = V_8;
 		float L_48 = V_9;
 		(&V_12)->___m12 = ((float)il2cpp_codegen_subtract(L_47, L_48));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:528>
 		float L_49 = V_3;
 		float L_50 = V_4;
 		(&V_12)->___m22 = ((float)il2cpp_codegen_subtract((1.0f), ((float)il2cpp_codegen_add(L_49, L_50))));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:528>
 		(&V_12)->___m32 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:529>
 		(&V_12)->___m03 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:529>
 		(&V_12)->___m13 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:529>
 		(&V_12)->___m23 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:529>
 		(&V_12)->___m33 = (1.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:530>
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_51 = V_12;
 		return L_51;
 	}
 }
-// Method Definition Index: 33882
+// Method Definition Index: 33918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:793>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -16269,13 +17622,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_9;
 	}
 }
-// Method Definition Index: 33878
+// Method Definition Index: 33914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:781>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -16296,13 +17649,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 33816
+// Method Definition Index: 33852
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_point, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:404>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		float L_0 = __this->___m00;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_point;
@@ -16341,11 +17694,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_30;
 	}
 }
-// Method Definition Index: 33949
+// Method Definition Index: 33985
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -16364,11 +17717,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 33947
+// Method Definition Index: 33983
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Min_m747CA71A9483CDB394B13BD0AD048EE17E48FFE4_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:102>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) < ((float)L_1)))
@@ -16387,89 +17740,96 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 58487
+// Method Definition Index: 58661
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_tabWidth_mC6D9F42C40EDD767DE22050E4FBE3878AC96B161_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:125>
 		float L_0 = __this->___m_TabWidth;
 		return L_0;
 	}
 }
-// Method Definition Index: 33982
+// Method Definition Index: 34018
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 33732
+// Method Definition Index: 33768
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_white_m068F5AF879B0FCA584E3693F762EA41BB65532C6_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:1029>
 		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (1.0f), (1.0f), (1.0f), NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 33734
+// Method Definition Index: 33770
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color32__ctor_mC9C6B443F0C7CA3F8B174158B2AF6F05E18EAC4E_inline (Color32_t73C5004937BF5BB8AD55323D51AAA40A898EF48B* __this, uint8_t ___0_r, uint8_t ___1_g, uint8_t ___2_b, uint8_t ___3_a, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:40>
 		__this->___rgba = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:40>
 		uint8_t L_0 = ___0_r;
 		__this->___r = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:40>
 		uint8_t L_1 = ___1_g;
 		__this->___g = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:40>
 		uint8_t L_2 = ___2_b;
 		__this->___b = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:40>
 		uint8_t L_3 = ___3_a;
 		__this->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color32.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 45175
+// Method Definition Index: 45306
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* TMP_Text_get_font_m1F5E907B9181A54212FBD8123242583C1CA4BE2A_inline (TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_Text.cs:176>
 		TMP_FontAsset_t923BF2F78D7C5AC36376E168A1193B7CB4855160* L_0 = __this->___m_fontAsset;
 		return L_0;
 	}
 }
-// Method Definition Index: 58483
+// Method Definition Index: 58657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_underlineOffset_mB1CBB29ECFFE69047F35E654E7F90755F95DD251_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:105>
 		float L_0 = __this->___m_UnderlineOffset;
 		return L_0;
 	}
 }
-// Method Definition Index: 58485
+// Method Definition Index: 58659
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float FaceInfo_get_strikethroughOffset_m7997E4A1512FE358331B3A6543C62C92A0AA5CA5_inline (FaceInfo_t12F0319E555A62CBA1D9E51A16C7963393932756* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/TextCoreFontEngine/Managed/FaceInfo.cs:115>
 		float L_0 = __this->___m_StrikethroughOffset;
 		return L_0;
 	}
 }
-// Method Definition Index: 34013
+// Method Definition Index: 34049
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector2_op_Implicit_m6D9CABB2C791A192867D7A4559D132BE86DD3EB7_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:657>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_v;
 		float L_1 = L_0.___x;
@@ -16482,47 +17842,47 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_4;
 	}
 }
-// Method Definition Index: 44192
+// Method Definition Index: 44322
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TMP_Offset_get_right_m268492C5D14D1239A429A152ED04DD8790EC98C4_inline (TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_CharacterInfo.cs:43>
 		float L_0 = __this->___m_Right;
 		return L_0;
 	}
 }
-// Method Definition Index: 44196
+// Method Definition Index: 44326
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TMP_Offset_get_bottom_m71E985879E87F76BE28A0FB0485F279866279845_inline (TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_CharacterInfo.cs:47>
 		float L_0 = __this->___m_Bottom;
 		return L_0;
 	}
 }
-// Method Definition Index: 44194
+// Method Definition Index: 44324
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TMP_Offset_get_top_m5BAE1A688A264A63524AD4C456CE88CB2086105E_inline (TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_CharacterInfo.cs:45>
 		float L_0 = __this->___m_Top;
 		return L_0;
 	}
 }
-// Method Definition Index: 44190
+// Method Definition Index: 44320
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float TMP_Offset_get_left_mCDC93F42B720817E1119AA5360962F038A39E044_inline (TMP_Offset_t2262BE4E87D9662487777FF8FFE1B17B0E4438C6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_CharacterInfo.cs:41>
 		float L_0 = __this->___m_Left;
 		return L_0;
 	}
 }
-// Method Definition Index: 45602
+// Method Definition Index: 45733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t TMP_TextProcessingStack_1_get_Count_m9EAE0A093640CEAA2DB049AD6E89747865404C3A_inline (TMP_TextProcessingStack_1_t2DDA00FFC64AF6E3AFD475AB2086D16C34787E0F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextProcessingStack.cs:217>
 		int32_t L_0 = __this->___m_Count;
 		return L_0;
 	}
@@ -16534,11 +17894,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mDB8F7C7381C
 	typedef void (*FunctionPointerType) (RuntimeObject*, Il2CppSharedGenericObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_obj, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 33965
+// Method Definition Index: 34001
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp01_mA7E048DBDA832D399A581BE4D6DED9FA44CE0F14_inline (float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:302>
 		float L_0 = ___0_value;
 		if ((((float)L_0) < ((float)(0.0f))))
 		{
@@ -16567,11 +17927,11 @@ IL_0018:
 		return (0.0f);
 	}
 }
-// Method Definition Index: 33910
+// Method Definition Index: 33946
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Quaternion_Dot_m80E67A0F9F1FD9EAD0C8EEF7D5396ADF612FA105_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___0_a, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:180>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* L_0 = ___0_a;
 		float L_1 = L_0->___x;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* L_2 = ___1_b;
@@ -16591,28 +17951,32 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Quaternion_Dot_m80E67A0F9F1
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11)))), ((float)il2cpp_codegen_multiply(L_13, L_15))));
 	}
 }
-// Method Definition Index: 33909
+// Method Definition Index: 33945
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Quaternion_IsEqualUsingDot_m9C672201C918C2D1E739F559DBE4406F95997CBD_inline (float ___0_dot, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:172>
 		float L_0 = ___0_dot;
 		return (bool)((((float)L_0) > ((float)(0.999998987f)))? 1 : 0);
 	}
 }
-// Method Definition Index: 33702
+// Method Definition Index: 33738
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_0 = ___0_r;
 		__this->___r = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_1 = ___1_g;
 		__this->___g = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_2 = ___2_b;
 		__this->___b = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:39>
 		float L_3 = ___3_a;
 		__this->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Color.cs:40>
 		return;
 	}
 }

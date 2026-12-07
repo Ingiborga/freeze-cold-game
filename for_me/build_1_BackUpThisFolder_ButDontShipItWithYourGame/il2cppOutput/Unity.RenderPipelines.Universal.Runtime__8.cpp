@@ -717,7 +717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainLightShadowCasterPass_RenderMainLigh
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40395
+// Method Definition Index: 40525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainLightShadowConstantBuffer__cctor_m14A3DA235FD398CC1C9F0495A250FD34CBCDEB21 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -737,38 +737,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainLightShadowConstantBuffer__cctor_m14
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralABC8C9038985FA39FE6CEE7EA87E485F8723F5AE);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:49>
 		int32_t L_0;
 		L_0 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral7796075F085B1A73F0304B0217A48603C4A6B819, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____WorldToShadow = L_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:50>
 		int32_t L_1;
 		L_1 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral22CD4666EAE2AB1BED30C112E46A3027A62CFC9B, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____ShadowParams = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:51>
 		int32_t L_2;
 		L_2 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteralABC8C9038985FA39FE6CEE7EA87E485F8723F5AE, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____CascadeShadowSplitSpheres0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:52>
 		int32_t L_3;
 		L_3 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral1428B80A06183DF581677E12334AA50BA983AEA7, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____CascadeShadowSplitSpheres1 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:53>
 		int32_t L_4;
 		L_4 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral7A4F8AA35B73603CF0C795996C54334A2D00248C, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____CascadeShadowSplitSpheres2 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:54>
 		int32_t L_5;
 		L_5 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral2CC3067D916B46FDC1022B552374730D579C2A17, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____CascadeShadowSplitSpheres3 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:55>
 		int32_t L_6;
 		L_6 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral5F20103D3E71C714D1518DC7B1C00D058D9A1D37, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____CascadeShadowSplitSphereRadii = L_6;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:56>
 		int32_t L_7;
 		L_7 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral078C5819101F5FFE2A982E701EF7729257290FF7, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____ShadowOffset0 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:57>
 		int32_t L_8;
 		L_8 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral7E7DB1B4C2DED075605289B76FF28624395D3688, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____ShadowOffset1 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:58>
 		int32_t L_9;
 		L_9 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral59DE37D5237EDCD7A817E9624C3FD01BE5F920C3, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____ShadowmapSize = L_9;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:59>
 		int32_t L_10;
 		L_10 = Shader_PropertyToID_mE98523D50F5656CAE89B30695C458253EB8956CA(_stringLiteral5FCFE8BB42D2AA29FAADC098234D0BEF8F39BE29, NULL);
 		((MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_StaticFields*)il2cpp_codegen_static_fields_for(MainLightShadowConstantBuffer_tDE7E52C397EA5C7066924F7C9DC843321DF0A6E3_il2cpp_TypeInfo_var))->____MainLightShadowmapID = L_10;
@@ -783,7 +793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainLightShadowConstantBuffer__cctor_m14
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40396
+// Method Definition Index: 40526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassData__ctor_m8A566CD8229EC1D10D7A229EC89195F68F862CE9 (PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -792,8 +802,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassData__ctor_m8A566CD8229EC1D10D7A229E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RendererListHandleU5BU5D_t9F182E8E1E5140DEC19C6EE1F096F0329CCB7E3B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:72>
 		RendererListHandleU5BU5D_t9F182E8E1E5140DEC19C6EE1F096F0329CCB7E3B* L_0 = (RendererListHandleU5BU5D_t9F182E8E1E5140DEC19C6EE1F096F0329CCB7E3B*)(RendererListHandleU5BU5D_t9F182E8E1E5140DEC19C6EE1F096F0329CCB7E3B*)SZArrayNew(RendererListHandleU5BU5D_t9F182E8E1E5140DEC19C6EE1F096F0329CCB7E3B_il2cpp_TypeInfo_var, (uint32_t)4);
 		__this->___shadowRendererListsHandle = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___shadowRendererListsHandle), (void*)L_0);
@@ -809,7 +819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PassData__ctor_m8A566CD8229EC1D10D7A229E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 40397
+// Method Definition Index: 40527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m0C5537439A9A39074863DDB68E4394401731B16A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -827,7 +837,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m0C5537439A9A39074863DDB6
 		return;
 	}
 }
-// Method Definition Index: 40398
+// Method Definition Index: 40528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m058892C1C716FD6680DFAFD5ED2A8BFAD692237C (U3CU3Ec_tC651251045AF6738E88E0DC843CE52D8B72A3264* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -836,7 +846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m058892C1C716FD6680DFAFD5E
 		return;
 	}
 }
-// Method Definition Index: 40399
+// Method Definition Index: 40529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CFetchShadowMapAndSetParametersU3Eb__36_0_m501BEDD046ACAE3EE6724C9C237201C3447A6A50 (U3CU3Ec_tC651251045AF6738E88E0DC843CE52D8B72A3264* __this, PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* ___0_data, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___1_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -848,20 +858,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CFetchShadowMapAndSetParameter
 	}
 	CHECKED_LOCAL(ShaderGlobalKeywords_tCD2A8F654428E5D252204D24E379C6725E5A2C91_StaticInit);
 	CHECKED_LOCAL(MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3_StaticInit);
-	//<source_info:<no-source>:1>
 	UniversalLightData_tCFFFAB4033CD97BE9F339F0C90BB7F98C06FFBA2* V_0 = NULL;
 	int32_t V_1 = 0;
 	VisibleLight_t0A4DF5B22865A00F618A0352B805277FA0132805 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:454>
 		PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* L_0 = ___0_data;
 		NullCheck(L_0);
 		UniversalLightData_tCFFFAB4033CD97BE9F339F0C90BB7F98C06FFBA2* L_1 = L_0->___lightData;
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:455>
 		UniversalLightData_tCFFFAB4033CD97BE9F339F0C90BB7F98C06FFBA2* L_2 = V_0;
 		NullCheck(L_2);
 		int32_t L_3 = L_2->___mainLightIndex;
 		V_1 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:456>
 		int32_t L_4 = V_1;
 		if ((!(((uint32_t)L_4) == ((uint32_t)(-1)))))
 		{
@@ -869,11 +881,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CFetchShadowMapAndSetParameter
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:457>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:459>
 		UniversalLightData_tCFFFAB4033CD97BE9F339F0C90BB7F98C06FFBA2* L_5 = V_0;
 		NullCheck(L_5);
 		NativeArray_1_t71485A1E60B31CCAD3E525C907CF172E8B804468* L_6 = (NativeArray_1_t71485A1E60B31CCAD3E525C907CF172E8B804468*)(&L_5->___visibleLights);
@@ -881,6 +895,7 @@ IL_0013:
 		VisibleLight_t0A4DF5B22865A00F618A0352B805277FA0132805 L_8;
 		L_8 = IL2CPP_NATIVEARRAY_GET_ITEM(VisibleLight_t0A4DF5B22865A00F618A0352B805277FA0132805, (L_6)->___m_Buffer, L_7);
 		V_2 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:460>
 		PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* L_9 = ___0_data;
 		NullCheck(L_9);
 		MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3* L_10 = L_9->___pass;
@@ -891,6 +906,7 @@ IL_0013:
 		UniversalShadowData_t25DAA68FC1556989EBF2235389B4E652DF98B06C* L_14 = L_13->___shadowData;
 		NullCheck(L_10);
 		MainLightShadowCasterPass_SetShadowGlobalKeywordsAndConstants_m3030AA5F49470AE9C8D6025220C9D1761246AD0E(L_10, L_12, (&V_2), L_14, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:462>
 		PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* L_15 = ___0_data;
 		NullCheck(L_15);
 		bool L_16 = L_15->___emptyShadowmap;
@@ -900,6 +916,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:464>
 		PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* L_17 = ___0_data;
 		NullCheck(L_17);
 		bool L_18 = L_17->___setKeywordForEmptyShadowmap;
@@ -909,6 +926,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:465>
 		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_19 = ___1_context;
 		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_20 = L_19.___cmd;
 		CHECKED_LOCAL_INIT(ShaderGlobalKeywords_tCD2A8F654428E5D252204D24E379C6725E5A2C91_StaticInit,(ShaderGlobalKeywords_tCD2A8F654428E5D252204D24E379C6725E5A2C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -918,6 +936,7 @@ IL_0013:
 
 IL_0059:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:466>
 		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_21 = ___1_context;
 		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_22 = L_21.___cmd;
 		CHECKED_LOCAL_INIT(MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3_StaticInit,(MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -926,10 +945,11 @@ IL_0059:
 
 IL_0064:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:468>
 		return;
 	}
 }
-// Method Definition Index: 40400
+// Method Definition Index: 40530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CRenderU3Eb__37_0_m6CBB5D8DADEBCE58DCEF11EB40CFFC57FF8D699E (U3CU3Ec_tC651251045AF6738E88E0DC843CE52D8B72A3264* __this, PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* ___0_data, RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 ___1_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -941,12 +961,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CRenderU3Eb__37_0_m6CBB5D8DADE
 	}
 	CHECKED_LOCAL(ShaderGlobalKeywords_tCD2A8F654428E5D252204D24E379C6725E5A2C91_StaticInit);
 	CHECKED_LOCAL(MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3_StaticInit);
-	//<source_info:<no-source>:1>
 	RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:510>
 		RasterGraphContext_tC4D3E53FF7131476487751ACB0237D56C8327147 L_0 = ___1_context;
 		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_1 = L_0.___cmd;
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:511>
 		PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* L_2 = ___0_data;
 		NullCheck(L_2);
 		bool L_3 = L_2->___emptyShadowmap;
@@ -956,6 +977,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CRenderU3Eb__37_0_m6CBB5D8DADE
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:513>
 		PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* L_4 = ___0_data;
 		NullCheck(L_4);
 		MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3* L_5 = L_4->___pass;
@@ -967,6 +989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec_U3CRenderU3Eb__37_0_m6CBB5D8DADE
 
 IL_001e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:517>
 		PassData_t4EBCD157121F31BADC982DAC39A13767A7E5207A* L_7 = ___0_data;
 		NullCheck(L_7);
 		bool L_8 = L_7->___setKeywordForEmptyShadowmap;
@@ -976,6 +999,7 @@ IL_001e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:518>
 		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_9 = V_0;
 		CHECKED_LOCAL_INIT(ShaderGlobalKeywords_tCD2A8F654428E5D252204D24E379C6725E5A2C91_StaticInit,(ShaderGlobalKeywords_tCD2A8F654428E5D252204D24E379C6725E5A2C91_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		NullCheck(L_9);
@@ -984,9 +1008,11 @@ IL_001e:
 
 IL_0031:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:519>
 		RasterCommandBuffer_t4300C4F080EA3CF43C7ACFDBD4F94EA633FE98E8* L_10 = V_0;
 		CHECKED_LOCAL_INIT(MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3_StaticInit,(MainLightShadowCasterPass_tC550260377ED69F98337CF963695B7A090B137E3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		MainLightShadowCasterPass_SetShadowParamsForEmptyShadowmap_mCBE8758960CEB5A2DF6953350A969A492312810E(L_10, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.universal@dd3d9560a6c5/Runtime/Passes/MainLightShadowCasterPass.cs:521>
 		return;
 	}
 }

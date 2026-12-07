@@ -373,7 +373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_remove_identityToke
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59728
+// Method Definition Index: 59923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m720B656498A69B70F91C7FEDEE30EB53209087BD (EmbeddedAttribute_t4F9BF30A9A883EE726EC9C75EB05952312DD9B34* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -390,7 +390,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m720B656498A69B7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59729
+// Method Definition Index: 59924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mD4883EFA6A7FB332CB6C3B41AEE96B4A7B0FD787 (RefSafetyRulesAttribute_tC8269378E822707D4CD2BACE7C0157815EA4FA15* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -409,7 +409,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mD4883EFA6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59730
+// Method Definition Index: 59925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_add_Updated_m236B4D6AAF3342720696E96A252AAD9956B84A72 (UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -456,7 +456,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59731
+// Method Definition Index: 59926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_remove_Updated_m6DD904116828854B4BDD51B968AE01FC49872A3B (UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -503,7 +503,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59732
+// Method Definition Index: 59927
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_add_BeforeFetchFromServer_m7C4023E81A6D8BDD9C7799109B2D3C16A8A71249 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -550,7 +550,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59733
+// Method Definition Index: 59928
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_remove_BeforeFetchFromServer_m170DE118276391E8544343DD0EBFFF9DAA6EBD57 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -597,7 +597,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59734
+// Method Definition Index: 59929
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_add_Completed_mC6EBFB8A2A4CD30593ECE8E25A5D8F03F6197925 (Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -644,7 +644,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59735
+// Method Definition Index: 59930
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_remove_Completed_mF2B0CB5D6B5538FB6890D167271E5925A8EC90FF (Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -691,7 +691,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59736
+// Method Definition Index: 59931
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdated_m6202CCC0AF33D44838BB46977D075E54FD5EC069 (bool ___0_wasLastUpdatedFromServer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -701,12 +701,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdated_m62
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit);
-	//<source_info:<no-source>:1>
 	UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:30>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* L_0 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___Updated;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:31>
 		UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* L_1 = V_0;
 		if (!L_1)
 		{
@@ -714,6 +715,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdated_m62
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:32>
 		UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* L_2 = V_0;
 		NullCheck(L_2);
 		UpdatedEventHandler_Invoke_m4D496F648FD908A8537A35C4A94CBB44294D6D50_inline(L_2, NULL);
@@ -721,10 +723,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdated_m62
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 59737
+// Method Definition Index: 59932
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsBeforeFetchFromServer_m677DED4CFA8C9E498227A3E939242974DF8FA35C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -734,12 +737,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsBeforeFetch
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit);
-	//<source_info:<no-source>:1>
 	Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:38>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___BeforeFetchFromServer;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:39>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = V_0;
 		if (!L_1)
 		{
@@ -747,6 +751,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsBeforeFetch
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:40>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = V_0;
 		NullCheck(L_2);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_2, NULL);
@@ -754,10 +759,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsBeforeFetch
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 59738
+// Method Definition Index: 59933
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdateCompleted_m56713308E00B18BF0E5FADEC93D67A70F7E5FD86 (bool ___0_wasLastUpdatedFromServer, bool ___1_settingsChanged, int32_t ___2_response, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -767,12 +773,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdateCompl
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit);
-	//<source_info:<no-source>:1>
 	Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:46>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* L_0 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___Completed;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:47>
 		Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* L_1 = V_0;
 		if (!L_1)
 		{
@@ -780,6 +787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdateCompl
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:48>
 		Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* L_2 = V_0;
 		bool L_3 = ___0_wasLastUpdatedFromServer;
 		bool L_4 = ___1_settingsChanged;
@@ -790,10 +798,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings_RemoteSettingsUpdateCompl
 
 IL_0012:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 59739
+// Method Definition Index: 59934
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_m70E203F0445B0F5E6B504D2441AFFC455157EDBE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -806,10 +815,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings___AutoStaticsCleanup_Unit
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit);
-	//<source_info:<no-source>:1>
 	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:27>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* L_0 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___Updated;
 		if (!L_0)
@@ -818,6 +827,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings___AutoStaticsCleanup_Unit
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:29>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* L_1 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___Updated;
 		NullCheck(L_1);
@@ -830,11 +840,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings___AutoStaticsCleanup_Unit
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:29>
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		Delegate_t* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:31>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RemoteSettings_remove_Updated_m6DD904116828854B4BDD51B968AE01FC49872A3B(((UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4*)CastclassSealed((RuntimeObject*)L_6, UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4_il2cpp_TypeInfo_var)), NULL);
 		int32_t L_7 = V_1;
@@ -843,6 +855,7 @@ IL_0016:
 
 IL_0027:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:29>
 		int32_t L_8 = V_1;
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_9 = V_0;
 		NullCheck(L_9);
@@ -855,6 +868,7 @@ IL_0027:
 
 IL_002d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:34>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_11 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___BeforeFetchFromServer;
 		if (!L_11)
@@ -863,6 +877,7 @@ IL_002d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:36>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_12 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___BeforeFetchFromServer;
 		NullCheck(L_12);
@@ -875,11 +890,13 @@ IL_002d:
 
 IL_0043:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:36>
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_14 = V_0;
 		int32_t L_15 = V_1;
 		NullCheck(L_14);
 		int32_t L_16 = L_15;
 		Delegate_t* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:38>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RemoteSettings_remove_BeforeFetchFromServer_m170DE118276391E8544343DD0EBFFF9DAA6EBD57(((Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)CastclassSealed((RuntimeObject*)L_17, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var)), NULL);
 		int32_t L_18 = V_1;
@@ -888,6 +905,7 @@ IL_0043:
 
 IL_0054:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:36>
 		int32_t L_19 = V_1;
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_20 = V_0;
 		NullCheck(L_20);
@@ -900,6 +918,7 @@ IL_0054:
 
 IL_005a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:41>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* L_22 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___Completed;
 		if (!L_22)
@@ -908,6 +927,7 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:43>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB* L_23 = ((RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticFields*)il2cpp_codegen_static_fields_for(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var))->___Completed;
 		NullCheck(L_23);
@@ -920,11 +940,13 @@ IL_005a:
 
 IL_0070:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:43>
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_25 = V_0;
 		int32_t L_26 = V_1;
 		NullCheck(L_25);
 		int32_t L_27 = L_26;
 		Delegate_t* L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:45>
 		CHECKED_LOCAL_INIT(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_StaticInit,(RemoteSettings_t9DFFC747AB3E7A39DF4527F245B529A407427250_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RemoteSettings_remove_Completed_mF2B0CB5D6B5538FB6890D167271E5925A8EC90FF(((Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB*)Castclass((RuntimeObject*)L_28, Action_3_t4730167C8E7EB19F1E0034580790A915D549F6CB_il2cpp_TypeInfo_var)), NULL);
 		int32_t L_29 = V_1;
@@ -933,6 +955,7 @@ IL_0070:
 
 IL_0081:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:43>
 		int32_t L_30 = V_1;
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_31 = V_0;
 		NullCheck(L_31);
@@ -945,10 +968,11 @@ IL_0081:
 
 IL_0087:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 59740
+// Method Definition Index: 59935
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings__cctor_m902604C6AA3E17D91AF6F9AD882A468192715A4E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -962,8 +986,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteSettings__cctor_m902604C6AA3E17D91
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.RemoteSettings.autocleanup.generated.cs:50>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_0, NULL, (intptr_t)((void*)RemoteSettings___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_m70E203F0445B0F5E6B504D2441AFFC455157EDBE_RuntimeMethod_var), NULL);
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var) };
@@ -1008,7 +1032,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_UpdatedEventHandler_tB0D5A5BA322FE0
 	il2cppPInvokeFunc();
 
 }
-// Method Definition Index: 59741
+// Method Definition Index: 59936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdatedEventHandler__ctor_mB914409481F8FDC738B4EDB1DBB4883F743F863A (UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1043,7 +1067,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdatedEventHandler__ctor_mB914409481F8F
 	}
 	__this->___extra_arg = (intptr_t)UpdatedEventHandler_Invoke_m4D496F648FD908A8537A35C4A94CBB44294D6D50_Multicast;
 }
-// Method Definition Index: 59742
+// Method Definition Index: 59937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UpdatedEventHandler_Invoke_m4D496F648FD908A8537A35C4A94CBB44294D6D50 (UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1104,16 +1128,17 @@ IL2CPP_EXTERN_C void RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25F
 IL2CPP_EXTERN_C void RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25FE52_marshal_com_cleanup(RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25FE52_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59743
+// Method Definition Index: 59938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigSettings_RemoteConfigSettingsUpdated_mA71E7C6CDAF5D349BF0B4880A4D54DF2365EB948 (RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25FE52* ___0_rcs, bool ___1_wasLastUpdatedFromServer, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:183>
 		RemoteConfigSettings_tC979947EE51355162B3241B9F80D95A8FD25FE52* L_0 = ___0_rcs;
 		NullCheck(L_0);
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = L_0->___Updated;
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:184>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_2 = V_0;
 		if (!L_2)
 		{
@@ -1121,6 +1146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigSettings_RemoteConfigSetting
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:185>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_3 = V_0;
 		bool L_4 = ___1_wasLastUpdatedFromServer;
 		NullCheck(L_3);
@@ -1129,6 +1155,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RemoteConfigSettings_RemoteConfigSetting
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/RemoteSettings/RemoteSettings.bindings.cs:186>
 		return;
 	}
 }
@@ -1172,7 +1199,7 @@ IL_0011:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59744
+// Method Definition Index: 59939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_add_sessionStateChanged_mF51918A05A7489228D8EF3EA7E5CF34B1294FCD6 (SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1219,7 +1246,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59745
+// Method Definition Index: 59940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_remove_sessionStateChanged_m92DCC7984A5447F18D61BF0ECBA4D3C2AAACB2CC (SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1266,7 +1293,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59746
+// Method Definition Index: 59941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallSessionStateChanged_m6C3C7DD13064E37D7C3AE9411355BCEF77C4664B (int32_t ___0_sessionState, int64_t ___1_sessionId, int64_t ___2_sessionElapsedTime, bool ___3_sessionChanged, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1276,12 +1303,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallSessionStateCha
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit);
-	//<source_info:<no-source>:1>
 	SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:29>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* L_0 = ((AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var))->___sessionStateChanged;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:30>
 		SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* L_1 = V_0;
 		if (!L_1)
 		{
@@ -1289,6 +1317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallSessionStateCha
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:31>
 		SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* L_2 = V_0;
 		int32_t L_3 = ___0_sessionState;
 		int64_t L_4 = ___1_sessionId;
@@ -1300,10 +1329,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallSessionStateCha
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 59747
+// Method Definition Index: 59942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_add_identityTokenChanged_m64C2D38EAE253AA50478B858E5E01CA1B13EFF78 (IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1350,7 +1380,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59748
+// Method Definition Index: 59943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_remove_identityTokenChanged_mA043898827661833FCE89DCC3682B5FF3FC19C69 (IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1397,7 +1427,7 @@ IL_0006:
 		return;
 	}
 }
-// Method Definition Index: 59749
+// Method Definition Index: 59944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallIdentityTokenChanged_m1AD21A1840BCB9CB222455F609DBBF7B7B380911 (String_t* ___0_token, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1407,12 +1437,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallIdentityTokenCh
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit);
-	//<source_info:<no-source>:1>
 	IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:108>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* L_0 = ((AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var))->___identityTokenChanged;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:109>
 		IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* L_1 = V_0;
 		if (!L_1)
 		{
@@ -1420,6 +1451,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallIdentityTokenCh
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:110>
 		IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* L_2 = V_0;
 		String_t* L_3 = ___0_token;
 		NullCheck(L_2);
@@ -1428,10 +1460,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo_CallIdentityTokenCh
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/UnityAnalytics/Public/AnalyticsSessionInfo.bindings.cs:111>
 		return;
 	}
 }
-// Method Definition Index: 59750
+// Method Definition Index: 59945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mD0CF962989CF83060CE540F74D394D11FDBEB34B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1443,10 +1476,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo___AutoStaticsCleanu
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit);
-	//<source_info:<no-source>:1>
 	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:15>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* L_0 = ((AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var))->___sessionStateChanged;
 		if (!L_0)
@@ -1455,6 +1488,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo___AutoStaticsCleanu
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:17>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* L_1 = ((AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var))->___sessionStateChanged;
 		NullCheck(L_1);
@@ -1467,11 +1501,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo___AutoStaticsCleanu
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:17>
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_3 = V_0;
 		int32_t L_4 = V_1;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		Delegate_t* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:19>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AnalyticsSessionInfo_remove_sessionStateChanged_m92DCC7984A5447F18D61BF0ECBA4D3C2AAACB2CC(((SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C*)CastclassSealed((RuntimeObject*)L_6, SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C_il2cpp_TypeInfo_var)), NULL);
 		int32_t L_7 = V_1;
@@ -1480,6 +1516,7 @@ IL_0016:
 
 IL_0027:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:17>
 		int32_t L_8 = V_1;
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_9 = V_0;
 		NullCheck(L_9);
@@ -1492,6 +1529,7 @@ IL_0027:
 
 IL_002d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:22>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* L_11 = ((AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var))->___identityTokenChanged;
 		if (!L_11)
@@ -1500,6 +1538,7 @@ IL_002d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:24>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* L_12 = ((AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticFields*)il2cpp_codegen_static_fields_for(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var))->___identityTokenChanged;
 		NullCheck(L_12);
@@ -1512,11 +1551,13 @@ IL_002d:
 
 IL_0043:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:24>
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_14 = V_0;
 		int32_t L_15 = V_1;
 		NullCheck(L_14);
 		int32_t L_16 = L_15;
 		Delegate_t* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:26>
 		CHECKED_LOCAL_INIT(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_StaticInit,(AnalyticsSessionInfo_tDE8F7A9E13EF9723E2D975F76E916753DA61AD76_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AnalyticsSessionInfo_remove_identityTokenChanged_mA043898827661833FCE89DCC3682B5FF3FC19C69(((IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395*)CastclassSealed((RuntimeObject*)L_17, IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395_il2cpp_TypeInfo_var)), NULL);
 		int32_t L_18 = V_1;
@@ -1525,6 +1566,7 @@ IL_0043:
 
 IL_0054:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:24>
 		int32_t L_19 = V_1;
 		DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* L_20 = V_0;
 		NullCheck(L_20);
@@ -1537,10 +1579,11 @@ IL_0054:
 
 IL_005a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:29>
 		return;
 	}
 }
-// Method Definition Index: 59751
+// Method Definition Index: 59946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo__cctor_mB6F61DDA0DDB0D371D13A6A30E77B872A6C2580F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1554,8 +1597,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AnalyticsSessionInfo__cctor_mB6F61DDA0DD
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/UnityEngine.Analytics.AnalyticsSessionInfo.autocleanup.generated.cs:31>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_0, NULL, (intptr_t)((void*)AnalyticsSessionInfo___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_mD0CF962989CF83060CE540F74D394D11FDBEB34B_RuntimeMethod_var), NULL);
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var) };
@@ -1600,7 +1643,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_SessionStateChanged_t1180FB66E702B6
 	il2cppPInvokeFunc(___0_sessionState, ___1_sessionId, ___2_sessionElapsedTime, static_cast<int32_t>(___3_sessionChanged));
 
 }
-// Method Definition Index: 59752
+// Method Definition Index: 59947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionStateChanged__ctor_m8E04BB6766439BA455F9C808171BD791230496D8 (SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1635,7 +1678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionStateChanged__ctor_m8E04BB6766439
 	}
 	__this->___extra_arg = (intptr_t)SessionStateChanged_Invoke_mB9195B30A226CB3E53E470C24FD31E039E5BB4F5_Multicast;
 }
-// Method Definition Index: 59753
+// Method Definition Index: 59948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SessionStateChanged_Invoke_mB9195B30A226CB3E53E470C24FD31E039E5BB4F5 (SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* __this, int32_t ___0_sessionState, int64_t ___1_sessionId, int64_t ___2_sessionElapsedTime, bool ___3_sessionChanged, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1685,7 +1728,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_IdentityTokenChanged_tE8CB0DAB5F6E6
 	____0_token_marshaled = NULL;
 
 }
-// Method Definition Index: 59754
+// Method Definition Index: 59949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdentityTokenChanged__ctor_m1970F8BEEDAA84A8FC5ABB973C0DB62FA2AA8312 (IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1728,7 +1771,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdentityTokenChanged__ctor_m1970F8BEEDAA
 	}
 	__this->___extra_arg = (intptr_t)IdentityTokenChanged_Invoke_m22D3DA825F0D6E701D050EFA3D35E84DFAC7F8D9_Multicast;
 }
-// Method Definition Index: 59755
+// Method Definition Index: 59950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdentityTokenChanged_Invoke_m22D3DA825F0D6E701D050EFA3D35E84DFAC7F8D9 (IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* __this, String_t* ___0_token, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1738,7 +1781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IdentityTokenChanged_Invoke_m22D3DA825F0
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 59742
+// Method Definition Index: 59937
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UpdatedEventHandler_Invoke_m4D496F648FD908A8537A35C4A94CBB44294D6D50_inline (UpdatedEventHandler_tB0D5A5BA322FE093894992C29DCF51E7E12579C4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1752,14 +1795,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 59753
+// Method Definition Index: 59948
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SessionStateChanged_Invoke_mB9195B30A226CB3E53E470C24FD31E039E5BB4F5_inline (SessionStateChanged_t1180FB66E702B635CAD9316DC661D931277B2A0C* __this, int32_t ___0_sessionState, int64_t ___1_sessionId, int64_t ___2_sessionElapsedTime, bool ___3_sessionChanged, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, int64_t, int64_t, bool, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_sessionState, ___1_sessionId, ___2_sessionElapsedTime, ___3_sessionChanged, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 59755
+// Method Definition Index: 59950
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void IdentityTokenChanged_Invoke_m22D3DA825F0D6E701D050EFA3D35E84DFAC7F8D9_inline (IdentityTokenChanged_tE8CB0DAB5F6E640A847803F582E6CB6237742395* __this, String_t* ___0_token, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

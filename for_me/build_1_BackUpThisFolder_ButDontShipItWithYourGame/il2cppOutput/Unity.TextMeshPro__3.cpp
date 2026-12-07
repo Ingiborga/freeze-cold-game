@@ -92,7 +92,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HashSet_1_Add_mDA8E52933A6A885D9FCF549C9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 45558
+// Method Definition Index: 45689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMP_TextParsingUtilities__cctor_mEE5F7444F4B17038658A67A8C46BCE39169D141F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -104,8 +104,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMP_TextParsingUtilities__cctor_mEE5F744
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TMP_TextParsingUtilities_tF6AF6ED06ADFB8C71F4C1D713D677D821A1AB6FA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:170>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:171>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:173>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:174>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:175>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:176>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:177>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:178>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:179>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:180>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:181>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:182>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:183>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:184>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:185>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:186>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:187>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:188>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:189>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:190>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:191>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:192>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:193>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:194>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:195>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:196>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:197>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:198>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:199>
 		HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A* L_0 = (HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A*)il2cpp_codegen_object_new(HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m4058973F19EEF9E5FCFF05F3779C7F219544C68A(L_0, HashSet_1__ctor_m4058973F19EEF9E5FCFF05F3779C7F219544C68A_RuntimeMethod_var);
 		HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A* L_1 = L_0;
@@ -5834,6 +5863,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMP_TextParsingUtilities__cctor_mEE5F744
 		L_2862 = HashSet_1_Add_mDA8E52933A6A885D9FCF549C99489EF5E095BE1E(L_2861, ((int32_t)129784), HashSet_1_Add_mDA8E52933A6A885D9FCF549C99489EF5E095BE1E_RuntimeMethod_var);
 		((TMP_TextParsingUtilities_tF6AF6ED06ADFB8C71F4C1D713D677D821A1AB6FA_StaticFields*)il2cpp_codegen_static_fields_for(TMP_TextParsingUtilities_tF6AF6ED06ADFB8C71F4C1D713D677D821A1AB6FA_il2cpp_TypeInfo_var))->___k_EmojiLookup = L_2861;
 		Il2CppCodeGenWriteBarrier((void**)(&((TMP_TextParsingUtilities_tF6AF6ED06ADFB8C71F4C1D713D677D821A1AB6FA_StaticFields*)il2cpp_codegen_static_fields_for(TMP_TextParsingUtilities_tF6AF6ED06ADFB8C71F4C1D713D677D821A1AB6FA_il2cpp_TypeInfo_var))->___k_EmojiLookup), (void*)L_2861);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:205>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:206>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:207>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:208>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:209>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:211>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:212>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:213>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:214>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:215>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:216>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:217>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:218>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:219>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:220>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:221>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:222>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:223>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:224>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:225>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:226>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:227>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:228>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:229>
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/TMP/TMP_TextParsingUtilities.cs:230>
 		HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A* L_2863 = (HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A*)il2cpp_codegen_object_new(HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m4058973F19EEF9E5FCFF05F3779C7F219544C68A(L_2863, HashSet_1__ctor_m4058973F19EEF9E5FCFF05F3779C7F219544C68A_RuntimeMethod_var);
 		HashSet_1_t5DD20B42149A11AEBF12A75505306E6EFC34943A* L_2864 = L_2863;

@@ -588,7 +588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__43737
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 52731
+// Method Definition Index: 52885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* SerializationHelpers_EncodeToR2D_m71307B7B8C9F4F79456D9A2AAC215495AD11A1FB (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_tex, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -600,17 +600,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	MethodInfo_t* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:14>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (ImageConversion_tD7B6C2CDCD3E1078708B1668B9695914A502C252_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_1;
 		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:16>
 		NullCheck(L_1);
 		MethodInfo_t* L_2;
 		L_2 = Type_GetMethod_m9E66B5053F150537A74C490C1DA5174A7875189D(L_1, _stringLiteral4ED83A0FFAE25BFEF00214379AAF552C16AC804D, ((int32_t)40), NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:17>
 		MethodInfo_t* L_3 = V_0;
 		bool L_4;
 		L_4 = MethodInfo_op_Equality_m1466AB76300C9F07856E706E7E914062175189D1(L_3, (MethodInfo_t*)NULL, NULL);
@@ -620,6 +622,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:18>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
 		L_5 = Array_Empty_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m6080CA526758F4FA182A066B2780D1761CD36ED5_inline(Array_Empty_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m6080CA526758F4FA182A066B2780D1761CD36ED5_RuntimeMethod_var);
 		return L_5;
@@ -627,6 +630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 
 IL_0026:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:20>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_6 = { reinterpret_cast<intptr_t> (Func_2_t4238E83C1EB9AB00DA8D8B724B81F31AA4197F98_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_7;
@@ -634,6 +638,7 @@ IL_0026:
 		MethodInfo_t* L_8 = V_0;
 		Delegate_t* L_9;
 		L_9 = Delegate_CreateDelegate_m166F8149A673DE0A735634C1AB9DE71FD34A6BB4(L_7, L_8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:22>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_10 = ___0_tex;
 		NullCheck(((Func_2_t4238E83C1EB9AB00DA8D8B724B81F31AA4197F98*)Castclass((RuntimeObject*)L_9, Func_2_t4238E83C1EB9AB00DA8D8B724B81F31AA4197F98_il2cpp_TypeInfo_var)));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11;
@@ -641,7 +646,7 @@ IL_0026:
 		return L_11;
 	}
 }
-// Method Definition Index: 52732
+// Method Definition Index: 52886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_ReadbackTexture_m5FE0091A15A9D509A0815D3BE4DEE226C5926860 (Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* ___0_texture, AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7 ___1_request, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -651,10 +656,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_ReadbackTexture_m5F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Texture2D_LoadRawTextureData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDA75074E580F4DE5D4F322EBF5542EA73FFBADE3_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:31>
 		bool L_0;
 		L_0 = AsyncGPUReadbackRequest_get_hasError_m374BB20A32B9DCDBFD8F81BBE542847B82F04EE5((&___1_request), NULL);
 		if (!L_0)
@@ -663,11 +668,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_ReadbackTexture_m5F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:34>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:36>
 		bool L_1;
 		L_1 = AsyncGPUReadbackRequest_get_done_mC042016E5BE850F18995831CBB4F06655914798C((&___1_request), NULL);
 		if (!L_1)
@@ -676,22 +683,26 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:38>
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_2;
 		L_2 = AsyncGPUReadbackRequest_GetData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mC365851AEF03CCC25905B4A8808B40AB3969C136((&___1_request), 0, AsyncGPUReadbackRequest_GetData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mC365851AEF03CCC25905B4A8808B40AB3969C136_RuntimeMethod_var);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:39>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_3 = ___0_texture;
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_4 = V_0;
 		NullCheck(L_3);
 		Texture2D_LoadRawTextureData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDA75074E580F4DE5D4F322EBF5542EA73FFBADE3(L_3, L_4, Texture2D_LoadRawTextureData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mDA75074E580F4DE5D4F322EBF5542EA73FFBADE3_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:40>
 		return;
 	}
 
 IL_0024:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:43>
 		return;
 	}
 }
-// Method Definition Index: 52733
+// Method Definition Index: 52887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_m2F82B0037C93427993C21E137517ED42A41584A2 (CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* ___0_cmd, RenderTargetIdentifier_tA528663AC6EB3911D8E91AA40F7070FA5455442B ___1_renderTex, int32_t ___2_textureFormat, int32_t ___3_width, int32_t ___4_height, String_t* ___5_path, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -710,12 +721,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 	CHECKED_LOCAL(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_StaticInit);
 	CHECKED_LOCAL(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit);
 	CHECKED_LOCAL(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit);
-	//<source_info:<no-source>:1>
 	U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* V_0 = NULL;
 	{
 		U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* L_0 = (U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2_il2cpp_TypeInfo_var);
 		U3CU3Ec__DisplayClass2_0__ctor_mBB12C34A06DB19BE3C8FE47CAE19F07E94F6470E(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:47>
 		U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* L_1 = V_0;
 		int32_t L_2 = ___3_width;
 		int32_t L_3 = ___4_height;
@@ -731,6 +742,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 		NullCheck(L_1);
 		L_1->___readableTex = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___readableTex), (void*)L_7);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:48>
 		CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* L_8 = ___0_cmd;
 		RenderTargetIdentifier_tA528663AC6EB3911D8E91AA40F7070FA5455442B L_9 = ___1_renderTex;
 		U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* L_10 = V_0;
@@ -740,6 +752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 		L_12 = RenderTargetIdentifier_op_Implicit_mBF13C6AE62DCEDDEFDC1C7305BE646FE99D2F24C(L_11, NULL);
 		NullCheck(L_8);
 		CommandBuffer_CopyTexture_mDA8B82E30D465C5CC29046C558507601E3CC5BAF(L_8, L_9, L_12, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:49>
 		CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* L_13 = ___0_cmd;
 		U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* L_14 = V_0;
 		NullCheck(L_14);
@@ -749,15 +762,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 		Action_1__ctor_m347338A163A1A0840FA150F7ACCC029D46339777(L_17, L_16, (intptr_t)((void*)U3CU3Ec__DisplayClass2_0_U3CWriteRenderTextureU3Eb__0_m568AD6C7C0FC51665DAEC74B75F68DEB111C0091_RuntimeMethod_var), NULL);
 		NullCheck(L_13);
 		CommandBuffer_RequestAsyncReadback_mD64C87481494210F5855D5ED1CD4FC3714DE0F91(L_13, L_15, 0, L_17, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:50>
 		CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* L_18 = ___0_cmd;
 		NullCheck(L_18);
 		CommandBuffer_WaitAllAsyncReadbackRequests_m6585A039EF9132447EDDA66336D4D37B9E209B1C(L_18, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:51>
 		CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* L_19 = ___0_cmd;
 		CHECKED_LOCAL_INIT(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_StaticInit,(Graphics_t99CD970FFEA58171C70F54DF0C06D315BD452F2C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Graphics_ExecuteCommandBuffer_mE7D922583404AB08A25C1413A3EA9F6B0D2F16B9(L_19, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:52>
 		CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* L_20 = ___0_cmd;
 		NullCheck(L_20);
 		CommandBuffer_Clear_m4E1272BD1A0C162C9C26434E115279F42FA557C7(L_20, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:54>
 		String_t* L_21 = ___5_path;
 		CHECKED_LOCAL_INIT(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit,(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_22;
@@ -770,6 +787,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:55>
 		String_t* L_24 = ___5_path;
 		CHECKED_LOCAL_INIT(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_StaticInit,(Path_t8A38A801D0219E8209C1B1D90D82D4D755D998BC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_25;
@@ -780,6 +798,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 
 IL_0081:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:56>
 		String_t* L_27 = ___5_path;
 		U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* L_28 = V_0;
 		NullCheck(L_28);
@@ -787,19 +806,21 @@ IL_0081:
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30;
 		L_30 = SerializationHelpers_EncodeToR2D_m71307B7B8C9F4F79456D9A2AAC215495AD11A1FB(L_29, NULL);
 		File_WriteAllBytes_mC491031DA14AA9B591F62D6AD0181D090E081077(L_27, L_30, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:57>
 		U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* L_31 = V_0;
 		NullCheck(L_31);
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_32 = L_31->___readableTex;
 		CHECKED_LOCAL_INIT(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit,(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CoreUtils_Destroy_mD2FDD299C528530E4CC5F99EFBAF90ABC7B02C69(L_32, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 52734
+// Method Definition Index: 52888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_m6437632AC238973D1DE07533E527480505A3BE35 (CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* ___0_cmd, String_t* ___1_path, RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* ___2_renderTex, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:63>
 		CommandBuffer_tB56007DC84EF56296C325EC32DD12AC1E3DC91F7* L_0 = ___0_cmd;
 		RenderTexture_tBA90C4C3AD9EECCFDDCC632D97C29FAB80D60D27* L_1 = ___2_renderTex;
 		RenderTargetIdentifier_tA528663AC6EB3911D8E91AA40F7070FA5455442B L_2;
@@ -814,6 +835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 		L_6 = VirtualFuncInvoker0< int32_t >::Invoke(7, L_5);
 		String_t* L_7 = ___1_path;
 		SerializationHelpers_WriteRenderTexture_m2F82B0037C93427993C21E137517ED42A41584A2(L_0, L_2, ((int32_t)20), L_4, L_6, L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:64>
 		return;
 	}
 }
@@ -825,7 +847,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SerializationHelpers_WriteRenderTexture_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 52735
+// Method Definition Index: 52889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass2_0__ctor_mBB12C34A06DB19BE3C8FE47CAE19F07E94F6470E (U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -834,14 +856,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass2_0__ctor_mBB12C34A
 		return;
 	}
 }
-// Method Definition Index: 52736
+// Method Definition Index: 52890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass2_0_U3CWriteRenderTextureU3Eb__0_m568AD6C7C0FC51665DAEC74B75F68DEB111C0091 (U3CU3Ec__DisplayClass2_0_tA1B345B0EF788EBCDCB0B47A2BD62230686E91D2* __this, AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7 ___0_request, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:49>
 		Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4* L_0 = __this->___readableTex;
 		AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7 L_1 = ___0_request;
 		SerializationHelpers_ReadbackTexture_m5FE0091A15A9D509A0815D3BE4DEE226C5926860(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/PathTracing/WriteRenderTexture.cs:49>
 		return;
 	}
 }
@@ -869,7 +892,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass2_0_U3CWriteRenderT
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 52737
+// Method Definition Index: 52891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__4373703915155920805_CreateJobReflectionData_mF3D2480D9BF9EAA645F061D05A59AF0F6A1D9D24 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -910,7 +933,7 @@ IL_0016:
 		return;
 	}
 }
-// Method Definition Index: 52738
+// Method Definition Index: 52892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__4373703915155920805_EarlyInit_mC3E7B3C10A6AF9451B6DF5CD775F1B560A71A8BB (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

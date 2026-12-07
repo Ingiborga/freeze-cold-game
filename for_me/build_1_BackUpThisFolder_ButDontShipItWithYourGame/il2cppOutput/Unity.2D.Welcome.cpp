@@ -102,7 +102,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScriptableObject__ctor_mD037FDB0B487295E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 60178
+// Method Definition Index: 60425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Welcome2DScript_Open2DLandingPage_m6DDE3D5C86AA75D77DE5607C0E0A61E8A0E40283 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -113,14 +113,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Welcome2DScript_Open2DLandingPage_m6DDE3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:D:/proj/u/freeze ice cold/Assets/Welcome/Welcome2DScript.cs:10>
 		CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Application_OpenURL_mE748FA4D503715DEE12BCA4BDD8A5305AE41DB89(_stringLiteral82FF183D713BDCD59087C34CB4620F149E0278D8, NULL);
+		//<source_info:D:/proj/u/freeze ice cold/Assets/Welcome/Welcome2DScript.cs:11>
 		return;
 	}
 }
-// Method Definition Index: 60179
+// Method Definition Index: 60426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Welcome2DScript__ctor_m1509132DE576967C2CC30381248BC411314D2066 (Welcome2DScript_t26D60C4AB7258C13CACECC551B6AC2F01EF09329* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

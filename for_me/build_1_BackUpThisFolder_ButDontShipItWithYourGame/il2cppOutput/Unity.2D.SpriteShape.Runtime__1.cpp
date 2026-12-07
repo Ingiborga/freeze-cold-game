@@ -1123,7 +1123,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 53207
+// Method Definition Index: 53361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m3B0AC2339A8DE4BC31CEDD5BADA65B9D7949A349 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1141,7 +1141,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m3B0AC2339A8DE4BC31CEDD5B
 		return;
 	}
 }
-// Method Definition Index: 53208
+// Method Definition Index: 53362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mA91FE5EA2C14E43491278E311B2F74B7478EF999 (U3CU3Ec_tBCE2556A62FBB2630B0C191C01319B1FBE992F74* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1150,21 +1150,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_mA91FE5EA2C14E43491278E311
 		return;
 	}
 }
-// Method Definition Index: 53209
+// Method Definition Index: 53363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint16_t U3CU3Ec_U3CTessellateContourMainThreadU3Eb__155_0_m4DC5973A9C496EEA6F7E0098F7A5D14133CF8FA8 (U3CU3Ec_tBCE2556A62FBB2630B0C191C01319B1FBE992F74* __this, int32_t ___0_i, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1311>
 		int32_t L_0 = ___0_i;
 		uint16_t L_1 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(L_0,NULL));
 		return L_1;
 	}
 }
-// Method Definition Index: 53210
+// Method Definition Index: 53364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 U3CU3Ec_U3CTessellateContourMainThreadU3Eb__155_1_mF10AA4653D6AE7C5ECCE75B6EE424F6A82D6B37C (U3CU3Ec_tBCE2556A62FBB2630B0C191C01319B1FBE992F74* __this, ContourVertex_tCF411C2A25CB1E379D7566058ACD30AE23E7FC66 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1312>
 		ContourVertex_tCF411C2A25CB1E379D7566058ACD30AE23E7FC66 L_0 = ___0_v;
 		Vec3_t2DC07E9249C572CF68A4D54873B4038A68B77E74 L_1 = L_0.___Position;
 		float L_2 = L_1.___X;
@@ -1213,7 +1213,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_UTessellator_000001B2U24PostfixBurs
 	il2cppPInvokeFunc(___0_geom, ___1_maxCount, ___2_tessPoints, ___3_tessPointCount, ___4_indices, ___5_iCount, ___6_vertices, ___7_stride, ___8_vCount, ___9_label);
 
 }
-// Method Definition Index: 53211
+// Method Definition Index: 53365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24PostfixBurstDelegate__ctor_m3B097019F038734A2B5DE459AD6FACF98536EFD8 (UTessellator_000001B2U24PostfixBurstDelegate_t3392297A1858A996B1372DE2E0A44AE7F7CAD72D* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1256,14 +1256,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24PostfixBurstDele
 	}
 	__this->___extra_arg = (intptr_t)UTessellator_000001B2U24PostfixBurstDelegate_Invoke_mD4C5C437336616BF5FA515C77B8C48266D8C21B5_Multicast;
 }
-// Method Definition Index: 53212
+// Method Definition Index: 53366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24PostfixBurstDelegate_Invoke_mD4C5C437336616BF5FA515C77B8C48266D8C21B5 (UTessellator_000001B2U24PostfixBurstDelegate_t3392297A1858A996B1372DE2E0A44AE7F7CAD72D* __this, SpriteShapeSegment_tB32CE039E823A27997165CD087F6DE1906C4C8D5* ___0_geom, int32_t ___1_maxCount, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* ___2_tessPoints, int32_t ___3_tessPointCount, uint16_t* ___4_indices, int32_t* ___5_iCount, uint8_t* ___6_vertices, int32_t ___7_stride, int32_t* ___8_vCount, int32_t ___9_label, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, SpriteShapeSegment_tB32CE039E823A27997165CD087F6DE1906C4C8D5*, int32_t, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*, int32_t, uint16_t*, int32_t*, uint8_t*, int32_t, int32_t*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_geom, ___1_maxCount, ___2_tessPoints, ___3_tessPointCount, ___4_indices, ___5_iCount, ___6_vertices, ___7_stride, ___8_vCount, ___9_label, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 53213
+// Method Definition Index: 53367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UTessellator_000001B2U24PostfixBurstDelegate_BeginInvoke_mF87998E5BC95A0C61FE09A6B54F79E167C5E8EDE (UTessellator_000001B2U24PostfixBurstDelegate_t3392297A1858A996B1372DE2E0A44AE7F7CAD72D* __this, SpriteShapeSegment_tB32CE039E823A27997165CD087F6DE1906C4C8D5* ___0_geom, int32_t ___1_maxCount, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* ___2_tessPoints, int32_t ___3_tessPointCount, uint16_t* ___4_indices, int32_t* ___5_iCount, uint8_t* ___6_vertices, int32_t ___7_stride, int32_t* ___8_vCount, int32_t ___9_label, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___10_p, RuntimeObject* ___11_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1287,7 +1287,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* UTessellator_000001B2U24Postfi
 	__d_args[9] = Box(Allocator_t996642592271AAD9EE688F142741D512C07B5824_il2cpp_TypeInfo_var, &___9_label);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___10_p, (RuntimeObject*)___11_p);
 }
-// Method Definition Index: 53214
+// Method Definition Index: 53368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24PostfixBurstDelegate_EndInvoke_m2E65768B3F4FD096636BB8D395AB2875A2E122E8 (UTessellator_000001B2U24PostfixBurstDelegate_t3392297A1858A996B1372DE2E0A44AE7F7CAD72D* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1301,7 +1301,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24PostfixBurstDele
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 53215
+// Method Definition Index: 53369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24BurstDirectCall_ClearFunctionPointer_mA1F82EC1CBC89C66A418901355452ADDCFC7DA97 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1316,7 +1316,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24BurstDirectCall_
 		return;
 	}
 }
-// Method Definition Index: 53216
+// Method Definition Index: 53370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24BurstDirectCall_GetFunctionPointerDiscard_m2EA11876FD6BC7866043A9EE3C8004897DA589E1 (intptr_t* ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1359,7 +1359,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 53217
+// Method Definition Index: 53371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t UTessellator_000001B2U24BurstDirectCall_GetFunctionPointer_m7ECFC9780348F0D3298D96DAD7F64EA3D35FC9AC (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1373,7 +1373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t UTessellator_000001B2U24BurstDirectC
 		return L_1;
 	}
 }
-// Method Definition Index: 53218
+// Method Definition Index: 53372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UTessellator_000001B2U24BurstDirectCall_Invoke_mB6CB047E22CD06291A49BF5431C91D49AD09F3AF (SpriteShapeSegment_tB32CE039E823A27997165CD087F6DE1906C4C8D5* ___0_geom, int32_t ___1_maxCount, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* ___2_tessPoints, int32_t ___3_tessPointCount, uint16_t* ___4_indices, int32_t* ___5_iCount, uint8_t* ___6_vertices, int32_t ___7_stride, int32_t* ___8_vCount, int32_t ___9_label, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1446,13 +1446,13 @@ IL_002d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 53221
+// Method Definition Index: 53375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeGeometryCreator_GetVersion_m44860C0EE661F0B0B7D145D084BA7D5CE6C7ACA8 (SpriteShapeGeometryCreator_t7A84B10A6429A625610D783C12A86ED5F1C515C4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGeometryCreator.cs:39>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0;
 		L_0 = Object_GetEntityId_mA47FDD98E6DEC141206BD6B02F31B6436C6EF1D7(__this, NULL);
 		V_0 = L_0;
@@ -1461,7 +1461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeGeometryCreator_GetVersion
 		return L_1;
 	}
 }
-// Method Definition Index: 53222
+// Method Definition Index: 53376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeGeometryCreator__ctor_m11995DD5FE4D69A420FABBD8AE3DB243E9D4EF7B (SpriteShapeGeometryCreator_t7A84B10A6429A625610D783C12A86ED5F1C515C4* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1478,13 +1478,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeGeometryCreator__ctor_m11995D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 53224
+// Method Definition Index: 53378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeGeometryModifier_GetVersion_m279A107B00A417E5058A6456CEAA750C66C88D89 (SpriteShapeGeometryModifier_tBCAFA8CB38E611DA5EB0D1F2E6DD67762302369F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGeometryModifier.cs:33>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0;
 		L_0 = Object_GetEntityId_mA47FDD98E6DEC141206BD6B02F31B6436C6EF1D7(__this, NULL);
 		V_0 = L_0;
@@ -1493,7 +1493,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeGeometryModifier_GetVersio
 		return L_1;
 	}
 }
-// Method Definition Index: 53225
+// Method Definition Index: 53379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeGeometryModifier__ctor_mC8B2D08FC71266F54041FAD12592B2009883C48E (SpriteShapeGeometryModifier_tBCAFA8CB38E611DA5EB0D1F2E6DD67762302369F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1518,122 +1518,128 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeGeometryModifier__ctor_mC8B2D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 53226
+// Method Definition Index: 53380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_get_setNormal_mDF4F4E07D5CD4B8A7D5A3B1A280BB21FBD8A0567 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:61>
 		bool L_0 = __this->___m_SetNormal;
 		return L_0;
 	}
 }
-// Method Definition Index: 53227
+// Method Definition Index: 53381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_setNormal_mC372153584297F251B6C0010110900584F0C7FC4 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:62>
 		bool L_0 = ___0_value;
 		__this->___m_SetNormal = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:62>
 		return;
 	}
 }
-// Method Definition Index: 53228
+// Method Definition Index: 53382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeObjectPlacement_get_mode_mC07CCEC65A4CF7075CE09754A2B503D3926E428E (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:70>
 		int32_t L_0 = __this->___m_Mode;
 		return L_0;
 	}
 }
-// Method Definition Index: 53229
+// Method Definition Index: 53383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_mode_m4F946059DDF7E8EEBC818BE0ECCE59C3A7193F2F (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:71>
 		int32_t L_0 = ___0_value;
 		__this->___m_Mode = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:71>
 		return;
 	}
 }
-// Method Definition Index: 53230
+// Method Definition Index: 53384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SpriteShapeObjectPlacement_get_ratio_m1AD37D2E67595975F88822C70707DF5EFB8B5F3B (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:79>
 		float L_0 = __this->___m_Ratio;
 		return L_0;
 	}
 }
-// Method Definition Index: 53231
+// Method Definition Index: 53385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_ratio_mED658B93A3A246178CCB30DEC877EA54DA1842EC (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:80>
 		float L_0 = ___0_value;
 		__this->___m_Ratio = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 53232
+// Method Definition Index: 53386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:88>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_0 = __this->___m_SpriteShapeController;
 		return L_0;
 	}
 }
-// Method Definition Index: 53233
+// Method Definition Index: 53387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_spriteShapeController_m20610E17F7CF90F7DA016ED8D7F3E335AACE7F01 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:89>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_0 = ___0_value;
 		__this->___m_SpriteShapeController = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_SpriteShapeController), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:89>
 		return;
 	}
 }
-// Method Definition Index: 53234
+// Method Definition Index: 53388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeObjectPlacement_get_startPoint_m1C539FDCDDB00A0918771704D55D113549A08D12 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:97>
 		int32_t L_0 = __this->___m_StartPoint;
 		return L_0;
 	}
 }
-// Method Definition Index: 53235
+// Method Definition Index: 53389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_startPoint_m2C880BECFF67C3478402FF2A88C8F5F5E2E60CA6 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:98>
 		int32_t L_0 = ___0_value;
 		__this->___m_StartPoint = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:98>
 		return;
 	}
 }
-// Method Definition Index: 53236
+// Method Definition Index: 53390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeObjectPlacement_get_endPoint_m1183FA74B1AF9A9806EC708DC9AB9FC183983335 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:106>
 		int32_t L_0 = __this->___m_EndPoint;
 		return L_0;
 	}
 }
-// Method Definition Index: 53237
+// Method Definition Index: 53391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_endPoint_m62B77B64D9F7332D75A19F768B1CFF1FB919C040 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:107>
 		int32_t L_0 = ___0_value;
 		__this->___m_EndPoint = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:107>
 		return;
 	}
 }
-// Method Definition Index: 53238
+// Method Definition Index: 53392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_PlaceObjectOnHashChange_m71263E4A1E32BA74D19300AC80B4D9A544441692 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1647,7 +1653,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_PlaceObjectOn
 	CHECKED_LOCAL(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit);
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	CHECKED_LOCAL(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_2 = NULL;
@@ -1662,6 +1667,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_PlaceObjectOn
 	int32_t V_7 = 0;
 	double V_8 = 0.0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:112>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_0;
 		L_0 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		CHECKED_LOCAL_INIT(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticInit,(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -1673,18 +1679,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_PlaceObjectOn
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:113>
 		return (bool)0;
 	}
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:117>
 		V_0 = 0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:118>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_2;
 		L_2 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = SpriteShapeController_get_splineHashCode_m5FD24A66B300EA0F8E1A1B0E5100ED3D0AA8FB98_inline(L_2, NULL);
 		V_1 = ((int32_t)(((int32_t)-2128831035)^L_3));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:119>
 		int32_t L_4 = V_1;
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_5;
 		L_5 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
@@ -1692,6 +1702,7 @@ IL_0010:
 		int32_t L_6;
 		L_6 = SpriteShapeController_get_spriteShapeHashCode_mF2D6ABCAF590DFC5A0461E61A8B78356FD2FB520_inline(L_5, NULL);
 		V_1 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_4, ((int32_t)16777619)))^L_6));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:120>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_7;
 		L_7 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_7);
@@ -1701,6 +1712,7 @@ IL_0010:
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9;
 		L_9 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_8, NULL);
 		V_2 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:121>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_10;
 		L_10 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_10);
@@ -1710,6 +1722,7 @@ IL_0010:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
 		L_12 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_11, NULL);
 		V_3 = L_12;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:122>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_13;
 		L_13 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_13);
@@ -1719,18 +1732,22 @@ IL_0010:
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_15;
 		L_15 = Transform_get_rotation_m32AF40CA0D50C797DA639A696F8EAEC7524C179C(L_14, NULL);
 		V_4 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:123>
 		int32_t L_16 = V_1;
 		bool L_17;
 		L_17 = SpriteShapeObjectPlacement_get_setNormal_mDF4F4E07D5CD4B8A7D5A3B1A280BB21FBD8A0567_inline(__this, NULL);
 		V_1 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_16, ((int32_t)16777619)))^((!(((uint32_t)L_17) <= ((uint32_t)0)))? 1 : 0)));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:124>
 		int32_t L_18 = V_1;
 		int32_t L_19;
 		L_19 = SpriteShapeObjectPlacement_get_startPoint_m1C539FDCDDB00A0918771704D55D113549A08D12_inline(__this, NULL);
 		V_1 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_18, ((int32_t)16777619)))^L_19));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:125>
 		int32_t L_20 = V_1;
 		int32_t L_21;
 		L_21 = SpriteShapeObjectPlacement_get_endPoint_m1183FA74B1AF9A9806EC708DC9AB9FC183983335_inline(__this, NULL);
 		V_1 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_20, ((int32_t)16777619)))^L_21));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:126>
 		int32_t L_22 = V_1;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_23 = V_2;
 		NullCheck(L_23);
@@ -1740,6 +1757,7 @@ IL_0010:
 		int32_t L_25;
 		L_25 = Vector3_GetHashCode_mB08429DC931A85BD29CE11B9ABC77DE7E0E46327_inline((&V_5), NULL);
 		V_1 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_22, ((int32_t)16777619)))^L_25));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:127>
 		int32_t L_26 = V_1;
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_27 = V_2;
 		NullCheck(L_27);
@@ -1753,6 +1771,7 @@ IL_0010:
 
 IL_00d8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:132>
 		int32_t L_30 = V_1;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31 = V_3;
 		float L_32 = L_31.___x;
@@ -1764,6 +1783,7 @@ IL_00d8:
 		int32_t L_35;
 		L_35 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_30, ((int32_t)16777619)))^L_35));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:133>
 		int32_t L_36 = V_7;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37 = V_3;
 		float L_38 = L_37.___y;
@@ -1774,6 +1794,7 @@ IL_00d8:
 		int32_t L_41;
 		L_41 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_36, ((int32_t)16777619)))^L_41));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:134>
 		int32_t L_42 = V_7;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_43 = V_3;
 		float L_44 = L_43.___z;
@@ -1784,6 +1805,7 @@ IL_00d8:
 		int32_t L_47;
 		L_47 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_42, ((int32_t)16777619)))^L_47));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:135>
 		int32_t L_48 = V_7;
 		float L_49;
 		L_49 = SpriteShapeObjectPlacement_get_ratio_m1AD37D2E67595975F88822C70707DF5EFB8B5F3B_inline(__this, NULL);
@@ -1794,6 +1816,7 @@ IL_00d8:
 		int32_t L_52;
 		L_52 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_48, ((int32_t)16777619)))^L_52));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:136>
 		int32_t L_53 = V_7;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_54 = V_4;
 		float L_55 = L_54.___x;
@@ -1804,6 +1827,7 @@ IL_00d8:
 		int32_t L_58;
 		L_58 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_53, ((int32_t)16777619)))^L_58));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:137>
 		int32_t L_59 = V_7;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_60 = V_4;
 		float L_61 = L_60.___y;
@@ -1814,6 +1838,7 @@ IL_00d8:
 		int32_t L_64;
 		L_64 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_59, ((int32_t)16777619)))^L_64));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:138>
 		int32_t L_65 = V_7;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_66 = V_4;
 		float L_67 = L_66.___z;
@@ -1824,6 +1849,7 @@ IL_00d8:
 		int32_t L_70;
 		L_70 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_65, ((int32_t)16777619)))^L_70));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:139>
 		int32_t L_71 = V_7;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_72 = V_4;
 		float L_73 = L_72.___w;
@@ -1834,6 +1860,7 @@ IL_00d8:
 		int32_t L_76;
 		L_76 = Double_GetHashCode_m3761FC05AD24D97A68FA1E8412A9454DF3880E32_inline((&V_8), NULL);
 		V_7 = ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_71, ((int32_t)16777619)))^L_76));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:141>
 		int32_t L_77 = __this->___m_ActiveHashCode;
 		int32_t L_78 = V_7;
 		if ((((int32_t)L_77) == ((int32_t)L_78)))
@@ -1842,16 +1869,20 @@ IL_00d8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:143>
 		bool L_79;
 		L_79 = SpriteShapeObjectPlacement_Place_m67C08775427481BF5175EF5BA5455F6B837140E9(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:144>
 		int32_t L_80 = V_7;
 		__this->___m_ActiveHashCode = L_80;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:145>
 		if (!L_79)
 		{
 			goto IL_0234;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:152>
 		int32_t L_81 = V_0;
 		int32_t L_82 = L_81;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_82, 1));
@@ -1865,20 +1896,22 @@ IL_00d8:
 
 IL_0234:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:155>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 53239
+// Method Definition Index: 53393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SpriteShapeObjectPlacement_Angle_m133A7031202A395E8963E07B72900C9559763B6E (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:160>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_b;
 		float L_2;
 		L_2 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:161>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
 		float L_4 = L_3.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5 = ___1_b;
@@ -1887,16 +1920,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SpriteShapeObjectPlacement_Angle_m133A7
 		float L_8 = L_7.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = ___0_a;
 		float L_10 = L_9.___y;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:162>
 		float L_11 = V_0;
 		float L_12;
 		L_12 = atan2f(((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_4, L_6)), ((float)il2cpp_codegen_multiply(L_8, L_10)))), L_11);
 		return ((float)il2cpp_codegen_multiply(L_12, (57.2957802f)));
 	}
 }
-// Method Definition Index: 53240
+// Method Definition Index: 53394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SpriteShapeObjectPlacement_GetDistance_m26F046CB844C933DD5EE6A5D744A857B8FB093FB (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, float ___0_dist, int32_t ___1_spoint, int32_t ___2_epoint, int32_t* ___3_start, int32_t* ___4_end, float* ___5_r, NativeArray_1_t0A95B911B33C28DC2EF1F36B38506E94FCAAD50D ___6_shapePoints, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -1929,21 +1962,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SpriteShapeObjectPlacement_GetDistance_
 	int32_t G_B8_0 = 0;
 	int32_t* G_B8_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:166>
 		int32_t* L_0 = ___3_start;
 		*(L_0) = (-1);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:167>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_1;
 		L_1 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = SpriteShapeController_get_splineDetail_mB03C316DE81143E38A30C15C339D36DAD7C56E33_inline(L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:168>
 		V_1 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:169>
 		int32_t L_3 = V_0;
 		float L_4 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_subtract(L_3, 1)),NULL));
 		V_2 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:170>
 		int32_t L_5;
 		L_5 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___6_shapePoints))->___m_Length);
 		V_3 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:172>
 		int32_t L_6 = ___1_spoint;
 		V_4 = L_6;
 		goto IL_011b;
@@ -1951,8 +1990,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float SpriteShapeObjectPlacement_GetDistance_
 
 IL_002b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:174>
 		int32_t L_7 = V_4;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:175>
 		int32_t L_8 = V_5;
 		int32_t L_9 = V_3;
 		if ((!(((uint32_t)L_8) == ((uint32_t)L_9))))
@@ -1961,42 +2002,54 @@ IL_002b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:175>
 		V_5 = 0;
 	}
 
 IL_0039:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:176>
 		int32_t L_10 = V_4;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5, ((&___6_shapePoints))->___m_Buffer, L_10);
 		V_6 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:177>
 		int32_t L_12 = V_5;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_13;
 		L_13 = IL2CPP_NATIVEARRAY_GET_ITEM(ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5, ((&___6_shapePoints))->___m_Buffer, L_12);
 		V_7 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:179>
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_14 = V_6;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15 = L_14.___position;
 		V_8 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:180>
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_16 = V_7;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17 = L_16.___position;
 		V_9 = L_17;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:181>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = V_8;
 		V_10 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:182>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_8;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_20 = V_6;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21 = L_20.___rightTangent;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22;
 		L_22 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_19, L_21, NULL);
 		V_11 = L_22;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:183>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23 = V_9;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_24 = V_7;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25 = L_24.___leftTangent;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
 		L_26 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_23, L_25, NULL);
 		V_12 = L_26;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:184>
 		V_13 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:185>
 		V_14 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:186>
 		V_15 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:188>
 		float L_27 = ___0_dist;
 		if ((((float)L_27) == ((float)(0.0f))))
 		{
@@ -2012,9 +2065,11 @@ IL_0039:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:190>
 		int32_t* L_30 = ___3_start;
 		int32_t L_31 = V_4;
 		*(L_30) = L_31;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:191>
 		int32_t* L_32 = ___4_end;
 		int32_t L_33 = V_4;
 		int32_t L_34 = V_3;
@@ -2041,23 +2096,28 @@ IL_00b6:
 IL_00b7:
 	{
 		*(G_B8_1) = G_B8_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:192>
 		float L_36 = V_1;
 		V_14 = L_36;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:193>
 		V_15 = (bool)1;
 	}
 
 IL_00be:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:196>
 		V_16 = 1;
 		goto IL_00fe;
 	}
 
 IL_00c3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:198>
 		int32_t L_37 = V_16;
 		float L_38 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_37,NULL));
 		float L_39 = V_2;
 		V_17 = ((float)(L_38/L_39));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:199>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = V_11;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41 = V_8;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_9;
@@ -2065,6 +2125,7 @@ IL_00c3:
 		float L_44 = V_17;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45;
 		L_45 = BezierUtility_BezierPoint_m58FBF49282434261BFE28A39F3C891889F6FAF54(L_40, L_41, L_42, L_43, L_44, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:200>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_46;
 		L_46 = Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline(L_45, NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = V_10;
@@ -2073,18 +2134,22 @@ IL_00c3:
 		float L_49;
 		L_49 = math_distance_m6A0AA304D025447EB2232CF1718E464818F2A3C4_inline(L_46, L_48, NULL);
 		V_18 = L_49;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:201>
 		float L_50 = V_13;
 		float L_51 = V_18;
 		V_13 = ((float)il2cpp_codegen_add(L_50, L_51));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:202>
 		float L_52 = V_1;
 		float L_53 = V_18;
 		V_1 = ((float)il2cpp_codegen_add(L_52, L_53));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:196>
 		int32_t L_54 = V_16;
 		V_16 = ((int32_t)il2cpp_codegen_add(L_54, 1));
 	}
 
 IL_00fe:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:196>
 		int32_t L_55 = V_16;
 		int32_t L_56 = V_0;
 		if ((((int32_t)L_55) < ((int32_t)L_56)))
@@ -2093,6 +2158,7 @@ IL_00fe:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:205>
 		bool L_57 = V_15;
 		if (!L_57)
 		{
@@ -2100,9 +2166,11 @@ IL_00fe:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:207>
 		float L_58 = ___0_dist;
 		float L_59 = V_14;
 		V_19 = ((float)il2cpp_codegen_subtract(L_58, L_59));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:208>
 		float* L_60 = ___5_r;
 		float L_61 = V_19;
 		float L_62 = V_13;
@@ -2111,12 +2179,14 @@ IL_00fe:
 
 IL_0115:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:172>
 		int32_t L_63 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_63, 1));
 	}
 
 IL_011b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:172>
 		int32_t L_64 = V_4;
 		int32_t L_65 = ___2_epoint;
 		if ((((int32_t)L_64) < ((int32_t)L_65)))
@@ -2125,11 +2195,12 @@ IL_011b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:211>
 		float L_66 = V_1;
 		return L_66;
 	}
 }
-// Method Definition Index: 53241
+// Method Definition Index: 53395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SpriteShapeObjectPlacement_PlaceObjectInternal_m3936E149DD314A1669C8C3CA8652C68D8350361C (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, int32_t ___0_sp, int32_t ___1_ep, float ___2_t, NativeArray_1_t0A95B911B33C28DC2EF1F36B38506E94FCAAD50D ___3_shapePoints, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2139,7 +2210,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticInit);
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
@@ -2173,20 +2243,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_17;
 	memset((&V_17), 0, sizeof(V_17));
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:216>
 		int32_t L_0 = ___1_ep;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___3_shapePoints))->___m_Length);
 		___1_ep = ((int32_t)(L_0%L_1));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:217>
 		int32_t L_2 = ___0_sp;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5, ((&___3_shapePoints))->___m_Buffer, L_2);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = L_3.___position;
 		V_0 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:218>
 		int32_t L_5 = ___1_ep;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_6;
 		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5, ((&___3_shapePoints))->___m_Buffer, L_5);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = L_6.___position;
 		V_1 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:219>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = V_0;
 		int32_t L_9 = ___0_sp;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_10;
@@ -2195,6 +2269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
 		L_12 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_8, L_11, NULL);
 		V_2 = L_12;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:220>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = V_1;
 		int32_t L_14 = ___1_ep;
 		ShapeControlPoint_tFB166AFC7B226867782300A7448C406D6DE6F8F5 L_15;
@@ -2203,6 +2278,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
 		L_17 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_13, L_16, NULL);
 		V_3 = L_17;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:221>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19 = V_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20 = V_1;
@@ -2211,11 +2287,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
 		L_23 = BezierUtility_BezierPoint_m58FBF49282434261BFE28A39F3C891889F6FAF54(L_18, L_19, L_20, L_21, L_22, NULL);
 		V_4 = L_23;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:222>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24 = V_4;
 		float L_25 = L_24.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26 = V_4;
 		float L_27 = L_26.___y;
 		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&V_5), L_25, L_27, (0.0f), NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:223>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_28;
 		L_28 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_28);
@@ -2225,21 +2303,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_30;
 		L_30 = Transform_get_localToWorldMatrix_m5D35188766856338DD21DE756F42277C21719E6D(L_29, NULL);
 		V_6 = L_30;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:224>
 		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_31;
 		L_31 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
 		NullCheck(L_31);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_32;
 		L_32 = GameObject_get_transform_m0BC10ADFA1632166AE5544BDF9038A2650C2AE56(L_31, NULL);
 		V_7 = L_32;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:225>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33 = V_5;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
 		L_34 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_6), L_33, NULL);
 		V_8 = L_34;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:226>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_35 = V_7;
 		NullCheck(L_35);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36;
 		L_36 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_35, NULL);
 		V_9 = L_36;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:227>
 		int32_t L_37 = __this->___m_Mode;
 		if (L_37)
 		{
@@ -2247,6 +2329,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:228>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38 = V_8;
 		float L_39 = L_38.___y;
 		(&V_9)->___y = L_39;
@@ -2255,16 +2338,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 
 IL_00c0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:230>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40 = V_8;
 		V_9 = L_40;
 	}
 
 IL_00c4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:231>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_41 = V_7;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_42 = V_9;
 		NullCheck(L_41);
 		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_41, L_42, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:233>
 		bool L_43;
 		L_43 = SpriteShapeObjectPlacement_get_setNormal_mDF4F4E07D5CD4B8A7D5A3B1A280BB21FBD8A0567_inline(__this, NULL);
 		if (!L_43)
@@ -2273,10 +2359,12 @@ IL_00c4:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:235>
 		float L_44 = ___2_t;
 		float L_45;
 		L_45 = math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline(L_44, (0.00200000009f), (0.998000026f), NULL);
 		V_10 = L_45;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:236>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_46 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_47 = V_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_48 = V_1;
@@ -2285,6 +2373,7 @@ IL_00c4:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51;
 		L_51 = BezierUtility_BezierPoint_m58FBF49282434261BFE28A39F3C891889F6FAF54(L_46, L_47, L_48, L_49, ((float)il2cpp_codegen_subtract(L_50, (0.00100000005f))), NULL);
 		V_11 = L_51;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:237>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53 = V_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_54 = V_1;
@@ -2293,6 +2382,7 @@ IL_00c4:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57;
 		L_57 = BezierUtility_BezierPoint_m58FBF49282434261BFE28A39F3C891889F6FAF54(L_52, L_53, L_54, L_55, L_56, NULL);
 		V_4 = L_57;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:238>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_58 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59 = V_0;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_60 = V_1;
@@ -2301,6 +2391,7 @@ IL_00c4:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_63;
 		L_63 = BezierUtility_BezierPoint_m58FBF49282434261BFE28A39F3C891889F6FAF54(L_58, L_59, L_60, L_61, ((float)il2cpp_codegen_add(L_62, (0.00100000005f))), NULL);
 		V_12 = L_63;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:239>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_64 = V_11;
 		float L_65 = L_64.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_66 = V_11;
@@ -2320,6 +2411,7 @@ IL_00c4:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75;
 		L_75 = Vector3_Normalize_mEF8349CC39674236CFC694189AFD36E31F89AC8F_inline(L_74, NULL);
 		V_13 = L_75;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:240>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_76 = V_12;
 		float L_77 = L_76.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_78 = V_12;
@@ -2339,19 +2431,23 @@ IL_00c4:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_87;
 		L_87 = Vector3_Normalize_mEF8349CC39674236CFC694189AFD36E31F89AC8F_inline(L_86, NULL);
 		V_14 = L_87;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:241>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_88;
 		L_88 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_89 = V_13;
 		CHECKED_LOCAL_INIT(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticInit,(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_90;
 		L_90 = SpriteShapeObjectPlacement_Angle_m133A7031202A395E8963E07B72900C9559763B6E(L_88, L_89, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:242>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_91 = V_13;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_92 = V_14;
 		float L_93;
 		L_93 = SpriteShapeObjectPlacement_Angle_m133A7031202A395E8963E07B72900C9559763B6E(L_91, L_92, NULL);
 		V_15 = L_93;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:243>
 		float L_94 = V_15;
 		V_16 = ((float)il2cpp_codegen_add(L_90, ((float)il2cpp_codegen_multiply(L_94, (0.5f)))));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:244>
 		float L_95 = V_15;
 		if ((!(((float)L_95) > ((float)(0.0f)))))
 		{
@@ -2359,16 +2455,19 @@ IL_00c4:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:245>
 		float L_96 = V_16;
 		V_16 = ((float)il2cpp_codegen_add((180.0f), L_96));
 	}
 
 IL_01ca:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:246>
 		float L_97 = V_16;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_98;
 		L_98 = Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline((0.0f), (0.0f), L_97, NULL);
 		V_17 = L_98;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:247>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_99 = V_7;
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_100;
 		L_100 = Matrix4x4_get_rotation_m7E2C29FCB2AAFAE4D7B4FBD3563E9EDB53F5A8BB_inline((&V_6), NULL);
@@ -2381,14 +2480,14 @@ IL_01ca:
 
 IL_01f2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:249>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_103 = V_9;
 		return L_103;
 	}
 }
-// Method Definition Index: 53242
+// Method Definition Index: 53396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 SpriteShapeObjectPlacement_PlaceObject_m7FB81E5C890FECC6A79C3A46C6BC326B2C9A4D5E (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, Spline_tD674213224F697425072FBF76AE3FD203AD2B818* ___0_spline, int32_t ___1_sp, int32_t ___2_ep, bool* ___3_run, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeArray_1_t0A95B911B33C28DC2EF1F36B38506E94FCAAD50D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float V_1 = 0.0f;
@@ -2397,12 +2496,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 	float V_4 = 0.0f;
 	float V_5 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:254>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_0;
 		L_0 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_0);
 		NativeArray_1_t0A95B911B33C28DC2EF1F36B38506E94FCAAD50D L_1;
 		L_1 = SpriteShapeController_GetShapeControlPoints_m4A0BF704DB4274546156AC4085353536541B30D5(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:255>
 		int32_t L_2 = ___1_sp;
 		int32_t L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_0))->___m_Length);
@@ -2423,8 +2524,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 
 IL_0020:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:257>
 		bool* L_6 = ___3_run;
 		*(((int8_t*)L_6)) = ((int8_t)0);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:258>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
 		L_7 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		return L_7;
@@ -2432,11 +2535,13 @@ IL_0020:
 
 IL_002a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:261>
 		float L_8;
 		L_8 = SpriteShapeObjectPlacement_get_ratio_m1AD37D2E67595975F88822C70707DF5EFB8B5F3B_inline(__this, NULL);
 		float L_9;
 		L_9 = math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline(L_8, (9.99999975E-05f), (0.999899983f), NULL);
 		V_1 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:262>
 		int32_t L_10 = ___2_ep;
 		int32_t L_11 = ___1_sp;
 		if ((!(((uint32_t)((int32_t)il2cpp_codegen_subtract(L_10, L_11))) == ((uint32_t)1))))
@@ -2445,8 +2550,10 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:264>
 		bool* L_12 = ___3_run;
 		*(((int8_t*)L_12)) = ((int8_t)1);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:265>
 		int32_t L_13 = ___1_sp;
 		int32_t L_14 = ___2_ep;
 		float L_15 = V_1;
@@ -2458,10 +2565,15 @@ IL_002a:
 
 IL_0055:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:269>
 		V_2 = 0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:270>
 		V_3 = 0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:271>
 		V_4 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:272>
 		V_5 = (0.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:273>
 		float L_18 = V_4;
 		int32_t L_19 = ___1_sp;
 		int32_t L_20 = ___2_ep;
@@ -2470,12 +2582,14 @@ IL_0055:
 		L_22 = SpriteShapeObjectPlacement_GetDistance_m26F046CB844C933DD5EE6A5D744A857B8FB093FB(__this, L_18, L_19, L_20, (&V_2), (&V_3), (&V_5), L_21, NULL);
 		float L_23 = V_1;
 		V_4 = ((float)il2cpp_codegen_multiply(L_22, L_23));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:274>
 		float L_24 = V_4;
 		int32_t L_25 = ___1_sp;
 		int32_t L_26 = ___2_ep;
 		NativeArray_1_t0A95B911B33C28DC2EF1F36B38506E94FCAAD50D L_27 = V_0;
 		float L_28;
 		L_28 = SpriteShapeObjectPlacement_GetDistance_m26F046CB844C933DD5EE6A5D744A857B8FB093FB(__this, L_24, L_25, L_26, (&V_2), (&V_3), (&V_5), L_27, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:275>
 		int32_t L_29 = V_2;
 		if ((((int32_t)L_29) < ((int32_t)0)))
 		{
@@ -2483,8 +2597,10 @@ IL_0055:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:277>
 		bool* L_30 = ___3_run;
 		*(((int8_t*)L_30)) = ((int8_t)1);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:278>
 		int32_t L_31 = V_2;
 		int32_t L_32 = V_3;
 		float L_33 = V_5;
@@ -2496,30 +2612,34 @@ IL_0055:
 
 IL_00a2:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:281>
 		bool* L_36 = ___3_run;
 		*(((int8_t*)L_36)) = ((int8_t)0);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:282>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_37;
 		L_37 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
 		return L_37;
 	}
 }
-// Method Definition Index: 53243
+// Method Definition Index: 53397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SpriteShapeObjectPlacement_GetSplinePointCount_mF27D6D3AAE57EF8C5A3C0FDC91A341E3BA3EE117 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:287>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_0;
 		L_0 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_0);
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_1;
 		L_1 = SpriteShapeController_get_spline_m1266CB84F33024475FA4FC6C2F35E4E3E74AD6B9_inline(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:288>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_2 = L_1;
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = Spline_GetPointCount_m9A872A9A4C7CA81296EF70F93D48B8C47A5F7415(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:289>
 		NullCheck(L_2);
 		bool L_4;
 		L_4 = Spline_get_isOpenEnded_m09BD0EAEDB52B06A28C0D5718F63043791DC6861(L_2, NULL);
@@ -2543,11 +2663,12 @@ IL_001c:
 IL_001f:
 	{
 		V_0 = G_B3_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:290>
 		int32_t L_7 = V_0;
 		return L_7;
 	}
 }
-// Method Definition Index: 53244
+// Method Definition Index: 53398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_Place_m67C08775427481BF5175EF5BA5455F6B837140E9 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2560,7 +2681,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_Place_m67C087
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	CHECKED_LOCAL(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_2;
@@ -2594,10 +2714,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_Place_m67C087
 	int32_t G_B16_0 = 0;
 	SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* G_B16_1 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:295>
 		int32_t L_0;
 		L_0 = SpriteShapeObjectPlacement_GetSplinePointCount_mF27D6D3AAE57EF8C5A3C0FDC91A341E3BA3EE117(__this, NULL);
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:296>
 		V_1 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:297>
 		int32_t L_1 = __this->___m_Mode;
 		if ((!(((uint32_t)L_1) == ((uint32_t)1))))
 		{
@@ -2605,18 +2728,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_Place_m67C087
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:299>
 		int32_t L_2;
 		L_2 = SpriteShapeObjectPlacement_get_startPoint_m1C539FDCDDB00A0918771704D55D113549A08D12_inline(__this, NULL);
 		int32_t L_3 = V_0;
 		int32_t L_4;
 		L_4 = math_clamp_mAC089580E6D865AEFD963A6629C5D63F79FFED80_inline(L_2, 0, L_3, NULL);
 		V_3 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:300>
 		int32_t L_5;
 		L_5 = SpriteShapeObjectPlacement_get_endPoint_m1183FA74B1AF9A9806EC708DC9AB9FC183983335_inline(__this, NULL);
 		int32_t L_6 = V_0;
 		int32_t L_7;
 		L_7 = math_clamp_mAC089580E6D865AEFD963A6629C5D63F79FFED80_inline(L_5, 0, L_6, NULL);
 		V_4 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:301>
 		int32_t L_8 = V_3;
 		int32_t L_9 = V_4;
 		if ((((int32_t)L_8) < ((int32_t)L_9)))
@@ -2625,8 +2751,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_Place_m67C087
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:303>
 		int32_t L_10 = V_0;
 		SpriteShapeObjectPlacement_set_endPoint_m62B77B64D9F7332D75A19F768B1CFF1FB919C040_inline(__this, L_10, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:304>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_11;
 		L_11 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -2635,6 +2763,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_Place_m67C087
 
 IL_004b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:306>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_12;
 		L_12 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_12);
@@ -2644,33 +2773,43 @@ IL_004b:
 		int32_t L_15 = V_4;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
 		L_16 = SpriteShapeObjectPlacement_PlaceObject_m7FB81E5C890FECC6A79C3A46C6BC326B2C9A4D5E(__this, L_13, L_14, L_15, (&V_1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:307>
 		bool L_17 = V_1;
 		return L_17;
 	}
 
 IL_0064:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:310>
 		CHECKED_LOCAL_INIT(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticInit,(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float L_18 = ((SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticFields*)il2cpp_codegen_static_fields_for(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_il2cpp_TypeInfo_var))->___kMaxDistance;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:311>
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_19;
 		L_19 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
 		NullCheck(L_19);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_20;
 		L_20 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_19, NULL);
 		V_2 = L_20;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:312>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_21;
 		L_21 = Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline(NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:314>
 		V_5 = 0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:314>
 		V_6 = 0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:315>
 		V_7 = (100.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:315>
 		float L_22 = ((SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticFields*)il2cpp_codegen_static_fields_for(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_il2cpp_TypeInfo_var))->___kMaxDistance;
 		V_8 = L_22;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:316>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_23;
 		L_23 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_23);
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_24;
 		L_24 = SpriteShapeController_get_spline_m1266CB84F33024475FA4FC6C2F35E4E3E74AD6B9_inline(L_23, NULL);
 		V_9 = L_24;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:317>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_25;
 		L_25 = SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline(__this, NULL);
 		NullCheck(L_25);
@@ -2680,23 +2819,27 @@ IL_0064:
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_27;
 		L_27 = Transform_get_localToWorldMatrix_m5D35188766856338DD21DE756F42277C21719E6D(L_26, NULL);
 		V_10 = L_27;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:318>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_28 = V_9;
 		NullCheck(L_28);
 		int32_t L_29;
 		L_29 = Spline_GetPointCount_m9A872A9A4C7CA81296EF70F93D48B8C47A5F7415(L_28, NULL);
 		V_11 = L_29;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:320>
 		V_12 = 0;
 		goto IL_0158;
 	}
 
 IL_00c0:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:322>
 		int32_t L_30 = V_12;
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_31 = V_9;
 		NullCheck(L_31);
 		int32_t L_32;
 		L_32 = Spline_GetPointCount_m9A872A9A4C7CA81296EF70F93D48B8C47A5F7415(L_31, NULL);
 		V_13 = ((int32_t)(((int32_t)il2cpp_codegen_add(L_30, 1))%L_32));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:323>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_33 = V_9;
 		int32_t L_34 = V_12;
 		NullCheck(L_33);
@@ -2705,6 +2848,7 @@ IL_00c0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36;
 		L_36 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_10), L_35, NULL);
 		V_14 = L_36;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:324>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_37 = V_9;
 		int32_t L_38 = V_13;
 		NullCheck(L_37);
@@ -2713,6 +2857,7 @@ IL_00c0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_40;
 		L_40 = Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline((&V_10), L_39, NULL);
 		V_15 = L_40;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:325>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_41 = V_9;
 		int32_t L_42 = V_12;
 		NullCheck(L_41);
@@ -2722,6 +2867,7 @@ IL_00c0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_45;
 		L_45 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_43, L_44, NULL);
 		V_16 = L_45;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:326>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_46 = V_9;
 		int32_t L_47 = V_13;
 		NullCheck(L_46);
@@ -2731,6 +2877,14 @@ IL_00c0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_50;
 		L_50 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_48, L_49, NULL);
 		V_17 = L_50;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:331>
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:332>
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:336>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_51 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_52 = V_14;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_53 = V_15;
@@ -2738,6 +2892,7 @@ IL_00c0:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_55 = V_17;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_56;
 		L_56 = BezierUtility_ClosestPointOnCurve_m91458888AC7667493117C7BE8E339A404533656C(L_51, L_52, L_53, L_54, L_55, (9.99999975E-05f), (&V_18), NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:337>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_57 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_58;
 		L_58 = Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline(L_56, L_57, NULL);
@@ -2745,6 +2900,7 @@ IL_00c0:
 		float L_59;
 		L_59 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&V_20), NULL);
 		V_19 = L_59;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:338>
 		float L_60 = V_19;
 		float L_61 = V_8;
 		if ((!(((float)L_60) < ((float)L_61))))
@@ -2753,24 +2909,30 @@ IL_00c0:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:340>
 		int32_t L_62 = V_12;
 		V_5 = L_62;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:341>
 		int32_t L_63 = V_13;
 		V_6 = L_63;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:342>
 		float L_64 = V_18;
 		V_7 = L_64;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:343>
 		float L_65 = V_19;
 		V_8 = L_65;
 	}
 
 IL_0152:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:320>
 		int32_t L_66 = V_12;
 		V_12 = ((int32_t)il2cpp_codegen_add(L_66, 1));
 	}
 
 IL_0158:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:320>
 		int32_t L_67 = V_12;
 		int32_t L_68 = V_0;
 		if ((((int32_t)L_67) < ((int32_t)L_68)))
@@ -2779,6 +2941,7 @@ IL_0158:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:348>
 		int32_t L_69 = V_5;
 		if ((((int32_t)L_69) < ((int32_t)0)))
 		{
@@ -2809,8 +2972,10 @@ IL_0158:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:350>
 		int32_t L_75 = V_5;
 		SpriteShapeObjectPlacement_set_startPoint_m2C880BECFF67C3478402FF2A88C8F5F5E2E60CA6_inline(__this, L_75, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:351>
 		int32_t L_76 = V_6;
 		if (!L_76)
 		{
@@ -2837,8 +3002,10 @@ IL_018b:
 	{
 		NullCheck(G_B16_1);
 		SpriteShapeObjectPlacement_set_endPoint_m62B77B64D9F7332D75A19F768B1CFF1FB919C040_inline(G_B16_1, G_B16_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:352>
 		float L_79 = V_7;
 		SpriteShapeObjectPlacement_set_ratio_mED658B93A3A246178CCB30DEC877EA54DA1842EC_inline(__this, L_79, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:353>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_80 = V_9;
 		int32_t L_81;
 		L_81 = SpriteShapeObjectPlacement_get_startPoint_m1C539FDCDDB00A0918771704D55D113549A08D12_inline(__this, NULL);
@@ -2851,43 +3018,48 @@ IL_018b:
 
 IL_01af:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:356>
 		bool L_84 = V_1;
 		return L_84;
 	}
 }
-// Method Definition Index: 53245
+// Method Definition Index: 53399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_Start_m31DF5A864CF990FAF9C0C1F1EAA899872848B0D8 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:361>
 		bool L_0;
 		L_0 = SpriteShapeObjectPlacement_PlaceObjectOnHashChange_m71263E4A1E32BA74D19300AC80B4D9A544441692(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:362>
 		return;
 	}
 }
-// Method Definition Index: 53246
+// Method Definition Index: 53400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_Update_m6EE91B72EC1D2A270BE170A5B58C88EA3D0F90A6 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:366>
 		bool L_0;
 		L_0 = SpriteShapeObjectPlacement_PlaceObjectOnHashChange_m71263E4A1E32BA74D19300AC80B4D9A544441692(__this, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:367>
 		return;
 	}
 }
-// Method Definition Index: 53247
+// Method Definition Index: 53401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement__ctor_mAF1BA203CB3BF07C913E949F60542FA53B607C71 (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:35>
 		__this->___m_SetNormal = (bool)1;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:46>
 		__this->___m_EndPoint = 1;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:49>
 		__this->___m_Ratio = (0.5f);
 		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
 		return;
 	}
 }
-// Method Definition Index: 53248
+// Method Definition Index: 53402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement__cctor_m78FEDC6133B00B5AD3D7E02315D054DBC519D209 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2896,9 +3068,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement__cctor_m78FED
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:53>
 		((SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticFields*)il2cpp_codegen_static_fields_for(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_il2cpp_TypeInfo_var))->___kMaxDistance = (10000.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:54>
 		((SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_StaticFields*)il2cpp_codegen_static_fields_for(SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB_il2cpp_TypeInfo_var))->___kMaxIteration = ((int32_t)128);
 		return;
 	}
@@ -2911,7 +3084,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement__cctor_m78FED
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 53249
+// Method Definition Index: 53403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoresAccessChecksToAttribute__ctor_m728859019F7923FE706909E6DE9730D6A54AB477 (IgnoresAccessChecksToAttribute_t8E72ACB280D2B64B3F6DB14C6F6DE4A357308F7C* __this, String_t* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2923,7 +3096,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoresAccessChecksToAttribute__ctor_m72
 		return;
 	}
 }
-// Method Definition Index: 53250
+// Method Definition Index: 53404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoresAccessChecksToAttribute_get_AssemblyName_m927948105BB0C0F752CDDB0ED7A78D1F69A418E4 (IgnoresAccessChecksToAttribute_t8E72ACB280D2B64B3F6DB14C6F6DE4A357308F7C* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -2940,7 +3113,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoresAccessChecksToAttribute_get_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 53251
+// Method Definition Index: 53405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U24BurstDirectCallInitializer_Initialize_m9CB01D973E72EFDACCBA8B435C93D60D5369B5FD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2962,19 +3135,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U24BurstDirectCallInitializer_Initialize
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 33982
+// Method Definition Index: 34018
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector2.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 53206
+// Method Definition Index: 53360
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void SpriteShapeGenerator_UTessellatorU24BurstManaged_mFB8EBE802565BC88E547066D54243DC2356E8868_inline (SpriteShapeSegment_tB32CE039E823A27997165CD087F6DE1906C4C8D5* ___0_geom, int32_t ___1_maxCount, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* ___2_tessPoints, int32_t ___3_tessPointCount, uint16_t* ___4_indices, int32_t* ___5_iCount, uint8_t* ___6_vertices, int32_t ___7_stride, int32_t* ___8_vCount, int32_t ___9_label, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2987,7 +3162,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void SpriteShape
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t2F8BE4233858E78501EF0B4D650CECD9A6D5D9F4_StaticInit);
-	//<source_info:<no-source>:1>
 	NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C V_1;
@@ -3012,19 +3186,24 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void SpriteShape
 	int32_t G_B9_0 = 0;
 	int32_t G_B12_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1210>
 		int32_t L_0 = ___3_tessPointCount;
 		int32_t L_1 = ___9_label;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_0), ((int32_t)il2cpp_codegen_subtract(L_0, 1)), L_1, 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1211>
 		int32_t L_2 = ___3_tessPointCount;
 		int32_t L_3 = ___9_label;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_1), ((int32_t)il2cpp_codegen_subtract(L_2, 1)), L_3, 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1212>
 		V_2 = (1.0f);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1213>
 		V_10 = 0;
 		goto IL_004b;
 	}
 
 IL_0025:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1214>
 		int32_t L_4 = V_10;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_5 = ___2_tessPoints;
 		int32_t L_6 = V_10;
@@ -3035,12 +3214,14 @@ IL_0025:
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_11;
 		L_11 = float2_op_Multiply_m585BADCC6BB733C1B6E7112A61B6A033CA034073_inline(L_9, L_10, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&V_1))->___m_Buffer, L_4, (L_11));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1213>
 		int32_t L_12 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_004b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1213>
 		int32_t L_13 = V_10;
 		int32_t L_14;
 		L_14 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_1))->___m_Length);
@@ -3050,29 +3231,36 @@ IL_004b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1216>
 		V_11 = 0;
 		goto IL_008b;
 	}
 
 IL_005b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1218>
 		int32_t L_15 = V_11;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_16;
 		L_16 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&V_0))->___m_Buffer, L_15);
 		V_12 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1219>
 		int32_t L_17 = V_11;
 		(&V_12)->___x = L_17;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1220>
 		int32_t L_18 = V_11;
 		(&V_12)->___y = ((int32_t)il2cpp_codegen_add(L_18, 1));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1221>
 		int32_t L_19 = V_11;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_20 = V_12;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&V_0))->___m_Buffer, L_19, (L_20));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1216>
 		int32_t L_21 = V_11;
 		V_11 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_008b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1216>
 		int32_t L_22 = V_11;
 		int32_t L_23 = ___3_tessPointCount;
 		if ((((int32_t)L_22) < ((int32_t)((int32_t)il2cpp_codegen_subtract(L_23, 2)))))
@@ -3081,29 +3269,38 @@ IL_008b:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1223>
 		int32_t L_24 = ___3_tessPointCount;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_25;
 		L_25 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&V_0))->___m_Buffer, ((int32_t)il2cpp_codegen_subtract(L_24, 2)));
 		V_3 = L_25;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1224>
 		int32_t L_26 = ___3_tessPointCount;
 		(&V_3)->___x = ((int32_t)il2cpp_codegen_subtract(L_26, 2));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1225>
 		(&V_3)->___y = 0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1226>
 		int32_t L_27 = ___3_tessPointCount;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_28 = V_3;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&V_0))->___m_Buffer, ((int32_t)il2cpp_codegen_subtract(L_27, 2)), (L_28));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1228>
 		int32_t L_29 = ___3_tessPointCount;
 		int32_t L_30 = ___9_label;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_4), ((int32_t)il2cpp_codegen_multiply(L_29, 4)), L_30, 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1229>
 		int32_t L_31 = ___3_tessPointCount;
 		int32_t L_32 = ___9_label;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_5), ((int32_t)il2cpp_codegen_multiply(L_31, 4)), L_32, 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1230>
 		int32_t L_33 = ___3_tessPointCount;
 		int32_t L_34 = ___9_label;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_6), ((int32_t)il2cpp_codegen_multiply(L_33, 4)), L_34, 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1231>
 		int32_t L_35 = ___9_label;
 		CHECKED_LOCAL_INIT(ModuleHandle_t2F8BE4233858E78501EF0B4D650CECD9A6D5D9F4_StaticInit,(ModuleHandle_t2F8BE4233858E78501EF0B4D650CECD9A6D5D9F4_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_36;
 		L_36 = ModuleHandle_Tessellate_mE3910C7E188043633DA25274F551F5BDB20E4068(L_35, (&V_1), (&V_0), (&V_4), (&V_7), (&V_5), (&V_8), (&V_6), (&V_9), (bool)0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1232>
 		int32_t L_37 = V_7;
 		int32_t L_38 = ___1_maxCount;
 		if ((((int32_t)L_37) < ((int32_t)L_38)))
@@ -3126,6 +3323,7 @@ IL_0102:
 IL_0104:
 	{
 		V_7 = G_B9_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1233>
 		int32_t L_41 = V_8;
 		int32_t L_42 = ___1_maxCount;
 		if ((((int32_t)L_41) < ((int32_t)L_42)))
@@ -3148,6 +3346,7 @@ IL_010e:
 IL_0110:
 	{
 		V_8 = G_B12_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1235>
 		int32_t L_45 = V_8;
 		if ((((int32_t)L_45) <= ((int32_t)0)))
 		{
@@ -3155,6 +3354,7 @@ IL_0110:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1237>
 		int32_t* L_46 = ___8_vCount;
 		*(L_46) = 0;
 		goto IL_0165;
@@ -3162,8 +3362,10 @@ IL_0110:
 
 IL_011d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1239>
 		uint8_t* L_47 = ___6_vertices;
 		V_13 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_47;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1240>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_48 = V_13;
 		int32_t* L_49 = ___8_vCount;
 		int32_t L_50 = *(L_49);
@@ -3182,9 +3384,11 @@ IL_011d:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_59;
 		L_59 = Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline(L_57, L_58, NULL);
 		*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_48 = L_59;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1241>
 		uint8_t* L_60 = ___6_vertices;
 		int32_t L_61 = ___7_stride;
 		___6_vertices = ((uint8_t*)il2cpp_codegen_add((intptr_t)L_60, L_61));
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1237>
 		int32_t* L_62 = ___8_vCount;
 		int32_t* L_63 = ___8_vCount;
 		int32_t L_64 = *(L_63);
@@ -3193,6 +3397,7 @@ IL_011d:
 
 IL_0165:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1237>
 		int32_t* L_65 = ___8_vCount;
 		int32_t L_66 = *(L_65);
 		int32_t L_67 = V_7;
@@ -3202,6 +3407,7 @@ IL_0165:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1243>
 		int32_t* L_68 = ___5_iCount;
 		*(L_68) = 0;
 		goto IL_018f;
@@ -3209,6 +3415,7 @@ IL_0165:
 
 IL_0172:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1244>
 		uint16_t* L_69 = ___4_indices;
 		int32_t* L_70 = ___5_iCount;
 		int32_t L_71 = *(L_70);
@@ -3219,6 +3426,7 @@ IL_0172:
 		L_75 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_5))->___m_Buffer, L_74);
 		uint16_t L_76 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(L_75,NULL));
 		*(((int16_t*)((uint16_t*)il2cpp_codegen_add((intptr_t)L_69, ((intptr_t)il2cpp_codegen_multiply(L_72, 2)))))) = ((int16_t)L_76);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1243>
 		int32_t* L_77 = ___5_iCount;
 		int32_t* L_78 = ___5_iCount;
 		int32_t L_79 = *(L_78);
@@ -3227,6 +3435,7 @@ IL_0172:
 
 IL_018f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1243>
 		int32_t* L_80 = ___5_iCount;
 		int32_t L_81 = *(L_80);
 		int32_t L_82 = V_8;
@@ -3238,73 +3447,79 @@ IL_018f:
 
 IL_0196:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1247>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_4), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1248>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_5), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1249>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_6), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1250>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_0), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1251>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_1), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeGenerator.cs:1252>
 		return;
 	}
 }
-// Method Definition Index: 53232
+// Method Definition Index: 53386
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* SpriteShapeObjectPlacement_get_spriteShapeController_mA90BED3A705B97FDC4B368365F65922EB268BB2E_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:88>
 		SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* L_0 = __this->___m_SpriteShapeController;
 		return L_0;
 	}
 }
-// Method Definition Index: 53018
+// Method Definition Index: 53172
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SpriteShapeController_get_splineHashCode_m5FD24A66B300EA0F8E1A1B0E5100ED3D0AA8FB98_inline (SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeController.cs:130>
 		int32_t L_0 = __this->___m_ActiveSplineHash;
 		return L_0;
 	}
 }
-// Method Definition Index: 53029
+// Method Definition Index: 53183
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SpriteShapeController_get_spriteShapeHashCode_mF2D6ABCAF590DFC5A0461E61A8B78356FD2FB520_inline (SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeController.cs:202>
 		int32_t L_0 = __this->___m_ActiveSpriteShapeHash;
 		return L_0;
 	}
 }
-// Method Definition Index: 53226
+// Method Definition Index: 53380
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool SpriteShapeObjectPlacement_get_setNormal_mDF4F4E07D5CD4B8A7D5A3B1A280BB21FBD8A0567_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:61>
 		bool L_0 = __this->___m_SetNormal;
 		return L_0;
 	}
 }
-// Method Definition Index: 53234
+// Method Definition Index: 53388
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SpriteShapeObjectPlacement_get_startPoint_m1C539FDCDDB00A0918771704D55D113549A08D12_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:97>
 		int32_t L_0 = __this->___m_StartPoint;
 		return L_0;
 	}
 }
-// Method Definition Index: 53236
+// Method Definition Index: 53390
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SpriteShapeObjectPlacement_get_endPoint_m1183FA74B1AF9A9806EC708DC9AB9FC183983335_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:106>
 		int32_t L_0 = __this->___m_EndPoint;
 		return L_0;
 	}
 }
-// Method Definition Index: 33847
+// Method Definition Index: 33883
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector3_GetHashCode_mB08429DC931A85BD29CE11B9ABC77DE7E0E46327_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:374>
 		float* L_0 = (float*)(&__this->___x);
 		int32_t L_1;
 		L_1 = Single_GetHashCode_mC3F1E099D1CF165C2D71FBCC5EF6A6792F9021D2(L_0, NULL);
@@ -3317,11 +3532,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Vector3_GetHashCode_mB084
 		return ((int32_t)(((int32_t)(L_1^((int32_t)(L_3<<2))))^((int32_t)(L_5>>2))));
 	}
 }
-// Method Definition Index: 33918
+// Method Definition Index: 33954
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Quaternion_GetHashCode_m5F55C34C98E437376595E722BE4EB8A70434F049_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:332>
 		float* L_0 = (float*)(&__this->___x);
 		int32_t L_1;
 		L_1 = Single_GetHashCode_mC3F1E099D1CF165C2D71FBCC5EF6A6792F9021D2(L_0, NULL);
@@ -3368,20 +3583,20 @@ IL_002d:
 		return ((int32_t)(L_6^L_8));
 	}
 }
-// Method Definition Index: 53230
+// Method Definition Index: 53384
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float SpriteShapeObjectPlacement_get_ratio_m1AD37D2E67595975F88822C70707DF5EFB8B5F3B_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:79>
 		float L_0 = __this->___m_Ratio;
 		return L_0;
 	}
 }
-// Method Definition Index: 33855
+// Method Definition Index: 33891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:461>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_rhs;
@@ -3397,22 +3612,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A3
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 53038
+// Method Definition Index: 53192
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t SpriteShapeController_get_splineDetail_mB03C316DE81143E38A30C15C339D36DAD7C56E33_inline (SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeController.cs:236>
 		int32_t L_0 = __this->___m_SplineDetail;
 		return L_0;
 	}
 }
-// Method Definition Index: 33877
+// Method Definition Index: 33913
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:778>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -3433,11 +3648,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 33888
+// Method Definition Index: 33924
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/math_unity_conversion.cs:62>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_v;
@@ -3450,11 +3665,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_6;
 	}
 }
-// Method Definition Index: 57331
+// Method Definition Index: 57499
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_distance_m6A0AA304D025447EB2232CF1718E464818F2A3C4_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3722>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___1_y;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
@@ -3464,27 +3679,30 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_distance_m6A0AA304D025
 		return L_3;
 	}
 }
-// Method Definition Index: 33842
+// Method Definition Index: 33878
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		return;
 	}
 }
-// Method Definition Index: 33816
+// Method Definition Index: 33852
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Matrix4x4_MultiplyPoint3x4_mACCBD70AFA82C63DA88555780B7B6B01281AB814_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_point, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:404>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		float L_0 = __this->___m00;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_point;
@@ -3523,11 +3741,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_30;
 	}
 }
-// Method Definition Index: 57286
+// Method Definition Index: 57455
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline (float ___0_valueToClamp, float ___1_lowerBound, float ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1700>
 		float L_0 = ___1_lowerBound;
 		float L_1 = ___2_upperBound;
 		float L_2 = ___0_valueToClamp;
@@ -3538,13 +3756,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E7137
 		return L_4;
 	}
 }
-// Method Definition Index: 33878
+// Method Definition Index: 33914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:781>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -3565,17 +3783,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 33851
+// Method Definition Index: 33887
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_Normalize_mEF8349CC39674236CFC694189AFD36E31F89AC8F_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:421>
 		float L_0;
 		L_0 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline((&___0_value), NULL);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:422>
 		float L_1 = V_0;
 		if ((((float)L_1) > ((float)(9.99999975E-06f))))
 		{
@@ -3606,22 +3825,22 @@ IL_0016:
 		return L_12;
 	}
 }
-// Method Definition Index: 33873
+// Method Definition Index: 33909
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:745>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
 		return L_0;
 	}
 }
-// Method Definition Index: 33913
+// Method Definition Index: 33949
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_Euler_m9262AB29E3E9CE94EF71051F38A28E82AEC73F90_inline (float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:271>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		float L_0 = ___0_x;
 		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_0, (0.0174532924f)));
@@ -3634,23 +3853,23 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_3;
 	}
 }
-// Method Definition Index: 33777
+// Method Definition Index: 33813
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Matrix4x4_get_rotation_m7E2C29FCB2AAFAE4D7B4FBD3563E9EDB53F5A8BB_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Math.bindings.cs:32>
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0;
 		L_0 = Matrix4x4_GetRotation_mA3388AAB0DC4960D4E93D945398430A5C62D4D6F(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 33906
+// Method Definition Index: 33942
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 Quaternion_op_Multiply_mCB375FCCC12A2EC8F9EB824A1BFB4453B58C2012_inline (Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___0_lhs, Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Quaternion.cs:81>
 		il2cpp_codegen_initobj((&V_0), sizeof(Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974));
 		Quaternion_tDA59F214EF07D7700B26E40E562F267AF7306974 L_0 = ___0_lhs;
 		float L_1 = L_0.___w;
@@ -3724,29 +3943,29 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Quaternion_tDA59F214EF07D7700B26E
 		return L_64;
 	}
 }
-// Method Definition Index: 33869
+// Method Definition Index: 33905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_zero_m0C1249C3F25B1C70EAD3CC8B31259975A457AE39_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:722>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___zeroVector;
 		return L_0;
 	}
 }
-// Method Definition Index: 53051
+// Method Definition Index: 53205
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Spline_tD674213224F697425072FBF76AE3FD203AD2B818* SpriteShapeController_get_spline_m1266CB84F33024475FA4FC6C2F35E4E3E74AD6B9_inline (SpriteShapeController_t38EBBE01E82A48B3533CADFCDB5B23BEA68EDC17* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeController.cs:289>
 		Spline_tD674213224F697425072FBF76AE3FD203AD2B818* L_0 = __this->___m_Spline;
 		return L_0;
 	}
 }
-// Method Definition Index: 57284
+// Method Definition Index: 57453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_clamp_mAC089580E6D865AEFD963A6629C5D63F79FFED80_inline (int32_t ___0_valueToClamp, int32_t ___1_lowerBound, int32_t ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1617>
 		int32_t L_0 = ___1_lowerBound;
 		int32_t L_1 = ___2_upperBound;
 		int32_t L_2 = ___0_valueToClamp;
@@ -3757,17 +3976,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_clamp_mAC089580E6D86
 		return L_4;
 	}
 }
-// Method Definition Index: 53237
+// Method Definition Index: 53391
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_endPoint_m62B77B64D9F7332D75A19F768B1CFF1FB919C040_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:107>
 		int32_t L_0 = ___0_value;
 		__this->___m_EndPoint = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:107>
 		return;
 	}
 }
-// Method Definition Index: 33862
+// Method Definition Index: 33898
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3777,8 +3997,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:673>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -3793,40 +4013,42 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		return L_8;
 	}
 }
-// Method Definition Index: 53235
+// Method Definition Index: 53389
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_startPoint_m2C880BECFF67C3478402FF2A88C8F5F5E2E60CA6_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:98>
 		int32_t L_0 = ___0_value;
 		__this->___m_StartPoint = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:98>
 		return;
 	}
 }
-// Method Definition Index: 53231
+// Method Definition Index: 53385
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void SpriteShapeObjectPlacement_set_ratio_mED658B93A3A246178CCB30DEC877EA54DA1842EC_inline (SpriteShapeObjectPlacement_t353FCF6189C80FC27BF8A579CF73D5E32C7776FB* __this, float ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:80>
 		float L_0 = ___0_value;
 		__this->___m_Ratio = L_0;
+		//<source_info:./Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3/Runtime/SpriteShapeObjectPlacement.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 57052
+// Method Definition Index: 57217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline (FunctionPointer_1_t8F9F55036C9757966AA570D1DB1FADC59D4C7547* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Burst/Managed/FunctionPointer.cs:45>
 		intptr_t L_0 = __this->____ptr;
 		return L_0;
 	}
 }
-// Method Definition Index: 57439
+// Method Definition Index: 57610
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m585BADCC6BB733C1B6E7112A61B6A033CA034073_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:230>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -3839,13 +4061,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_6;
 	}
 }
-// Method Definition Index: 33882
+// Method Definition Index: 33918
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Division_mCC6BB24E372AB96B8380D1678446EF6A8BAE13BB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:793>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -3873,25 +4095,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t BitConverter_DoubleToInt6
 		return L_1;
 	}
 }
-// Method Definition Index: 57464
+// Method Definition Index: 57634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:41>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:42>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:43>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 57476
+// Method Definition Index: 57646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:305>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -3910,11 +4135,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 57323
+// Method Definition Index: 57491
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3619>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -3924,11 +4149,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7
 		return L_3;
 	}
 }
-// Method Definition Index: 57266
+// Method Definition Index: 57435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:930>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -3956,11 +4181,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 57277
+// Method Definition Index: 57446
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1062>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -3988,11 +4213,11 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 57263
+// Method Definition Index: 57432
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:856>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -4011,11 +4236,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 57272
+// Method Definition Index: 57441
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:988>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -4034,23 +4259,25 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 57430
+// Method Definition Index: 57600
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:38>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:39>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 57296
+// Method Definition Index: 57466
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1968>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_y;
@@ -4066,7 +4293,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E64
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 57316
+// Method Definition Index: 57484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4076,8 +4303,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3383>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));

@@ -3054,7 +3054,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR IntPtrU5BU5D_tFD177F8C806A6921AD7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54902
+// Method Definition Index: 55062
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m20ED66A3E4BEE3918E730334B661B56A5E6D03DF (EmbeddedAttribute_t8C638889E001A49C9349F809690AE6536104518D* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3071,7 +3071,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m20ED66A3E4BEE39
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54903
+// Method Definition Index: 55063
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m49A7DA06F9FE5D04F6097A507EF4DF1E009BBD29 (RefSafetyRulesAttribute_t55FB54C4F81E93146B60904BF4F55D17D5B70263* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3246,7 +3246,7 @@ IL2CPP_EXTERN_C void JNINativeMethod_t92A9F760CD913D55613C0CD5A8CB4CB3F4722F59_m
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54904
+// Method Definition Index: 55064
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNIHelper_get_debug_m0F67D4E412EBE1D511C42F5F12294C63E669C907 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3257,7 +3257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNIHelper_get_debug_m0F67D4E412EB
 	bool icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 54905
+// Method Definition Index: 55065
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_set_debug_m66E40D20DC9DC69BD7B139DA5C367BA1185FCA3F (bool ___0_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3267,7 +3267,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_set_debug_m66E40D20DC9D
 	_il2cpp_icall_func = (AndroidJNIHelper_set_debug_m66E40D20DC9DC69BD7B139DA5C367BA1185FCA3F_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNIHelper::set_debug(System.Boolean)");
 	_il2cpp_icall_func(___0_value);
 }
-// Method Definition Index: 54906
+// Method Definition Index: 55066
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_mCF5EAC779FFBD1129C2E28FE1C2171E6FF8AAE95 (intptr_t ___0_javaClass, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3276,15 +3276,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_mC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:49>
 		intptr_t L_0 = ___0_javaClass;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetConstructorID_m2D883140A087C1CDB74FE9195D14643CB9A854F0(L_0, _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 54907
+// Method Definition Index: 55067
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_m2D883140A087C1CDB74FE9195D14643CB9A854F0 (intptr_t ___0_javaClass, String_t* ___1_signature, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3294,8 +3294,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_m2
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:55>
 		intptr_t L_0 = ___0_javaClass;
 		String_t* L_1 = ___1_signature;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3304,7 +3304,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_m2
 		return L_2;
 	}
 }
-// Method Definition Index: 54908
+// Method Definition Index: 55068
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m5D0526B2FE20191F966D72521647D686980EE06B (intptr_t ___0_javaClass, String_t* ___1_methodName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3313,8 +3313,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m5D0526
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:61>
 		intptr_t L_0 = ___0_javaClass;
 		String_t* L_1 = ___1_methodName;
 		intptr_t L_2;
@@ -3322,11 +3322,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m5D0526
 		return L_2;
 	}
 }
-// Method Definition Index: 54909
+// Method Definition Index: 55069
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m58B68CA9B567BF23064BD8891CEA509FF8FA7C76 (intptr_t ___0_javaClass, String_t* ___1_methodName, String_t* ___2_signature, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:67>
 		intptr_t L_0 = ___0_javaClass;
 		String_t* L_1 = ___1_methodName;
 		String_t* L_2 = ___2_signature;
@@ -3335,7 +3335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m58B68C
 		return L_3;
 	}
 }
-// Method Definition Index: 54910
+// Method Definition Index: 55070
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_mDB705DC228B1BB30E6595068797FB3F2A1817BB8 (intptr_t ___0_javaClass, String_t* ___1_methodName, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3345,8 +3345,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_mDB705D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:73>
 		intptr_t L_0 = ___0_javaClass;
 		String_t* L_1 = ___1_methodName;
 		String_t* L_2 = ___2_signature;
@@ -3357,7 +3357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_mDB705D
 		return L_4;
 	}
 }
-// Method Definition Index: 54911
+// Method Definition Index: 55071
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_mB209E2F32D04CA5BCD7D6EC10A0C8DC0ED5D0D3B (intptr_t ___0_javaClass, String_t* ___1_fieldName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3366,8 +3366,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_mB209E2F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:79>
 		intptr_t L_0 = ___0_javaClass;
 		String_t* L_1 = ___1_fieldName;
 		intptr_t L_2;
@@ -3375,11 +3375,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_mB209E2F
 		return L_2;
 	}
 }
-// Method Definition Index: 54912
+// Method Definition Index: 55072
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_m736A1E39AEE90F1DD3C352FA3F1988D4CFD9778F (intptr_t ___0_javaClass, String_t* ___1_fieldName, String_t* ___2_signature, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:85>
 		intptr_t L_0 = ___0_javaClass;
 		String_t* L_1 = ___1_fieldName;
 		String_t* L_2 = ___2_signature;
@@ -3388,7 +3388,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_m736A1E3
 		return L_3;
 	}
 }
-// Method Definition Index: 54913
+// Method Definition Index: 55073
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_mDA4775DFA37126A7EFEBCA8E68EF9640F3D6EF01 (intptr_t ___0_javaClass, String_t* ___1_fieldName, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3398,8 +3398,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_mDA4775D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:91>
 		intptr_t L_0 = ___0_javaClass;
 		String_t* L_1 = ___1_fieldName;
 		String_t* L_2 = ___2_signature;
@@ -3410,7 +3410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetFieldID_mDA4775D
 		return L_4;
 	}
 }
-// Method Definition Index: 54914
+// Method Definition Index: 55074
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_CreateJavaRunnable_mBEE8C5060C69EE5C6922D4BA06C261055A3FF99F (AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* ___0_jrunnable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3420,8 +3420,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_CreateJavaRunnable_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:97>
 		AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* L_0 = ___0_jrunnable;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_1;
@@ -3429,7 +3429,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_CreateJavaRunnable_
 		return L_1;
 	}
 }
-// Method Definition Index: 54915
+// Method Definition Index: 55075
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_CreateJavaProxy_m75CA3C0BF15517CD52658E08F9FCBA1022822E6F (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* ___0_proxy, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3439,13 +3439,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_CreateJavaProxy_m75
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:103>
 		AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* L_0 = ___0_proxy;
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_1;
 		L_1 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_0, NULL);
@@ -3453,6 +3453,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_CreateJavaProxy_m75
 	}
 	try
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:106>
 		intptr_t L_2;
 		L_2 = AndroidApplication_get_UnityPlayerRaw_mBCFB4385E5B54A6D6AA9A67360F70A081664CD04(NULL);
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_3 = V_0;
@@ -3478,17 +3479,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_CreateJavaProxy_m75
 CATCH_001b:
 	{
 		RuntimeObject* L_7 = ((RuntimeObject*)IL2CPP_GET_ACTIVE_EXCEPTION(RuntimeObject*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:108>
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:110>
 		GCHandle_Free_m1320A260E487EB1EA6D95F9E54BFFCB5A4EF83A3((&V_0), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:111>
 		IL2CPP_RETHROW_MANAGED_EXCEPTION(IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*));
 	}
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:113>
 		intptr_t L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 54916
+// Method Definition Index: 55076
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_ConvertToJNIArray_mBEAE4605FF297D19AFB8CE4E8443C9C0F87E9A13 (RuntimeArray* ___0_array, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3498,8 +3503,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_ConvertToJNIArray_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:118>
 		RuntimeArray* L_0 = ___0_array;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_1;
@@ -3507,7 +3512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_ConvertToJNIArray_m
 		return L_1;
 	}
 }
-// Method Definition Index: 54917
+// Method Definition Index: 55077
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* AndroidJNIHelper_CreateJNIArgArray_mC12C279EEB43D740F42C5E90301DC54F6E04B876 (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3518,25 +3523,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR jvalueU5BU5D_t2232DC04C2D2643358141038962889D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:124>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		NullCheck(L_0);
 		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var, (uint32_t)L_1);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:125>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___0_args;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_4 = V_0;
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_5;
 		L_5 = Span_1_op_Implicit_m2562566D0096520B0F0B4642C72BCFA5460FFE30(L_4, NULL);
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		_AndroidJNIHelper_CreateJNIArgArray_mA3976C6F68E0BF29442CB20FBD69CBA72EAB9D45(L_3, L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:126>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_6 = V_0;
 		return L_6;
 	}
 }
-// Method Definition Index: 54918
+// Method Definition Index: 55078
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_CreateJNIArgArray_mD8E0CA2404E31F155EDE1A028EC686C17B17730F (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___1_jniArgs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3546,8 +3553,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_CreateJNIArgArray_mD8E0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:131>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		NullCheck(L_0);
 		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
@@ -3559,6 +3566,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_CreateJNIArgArray_mD8E0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:132>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___0_args;
 		NullCheck(L_3);
 		int32_t L_4 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_3)->max_length),NULL));
@@ -3577,14 +3585,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_CreateJNIArgArray_mD8E0
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:133>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = ___0_args;
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_13 = ___1_jniArgs;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		_AndroidJNIHelper_CreateJNIArgArray_mA3976C6F68E0BF29442CB20FBD69CBA72EAB9D45(L_12, L_13, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:134>
 		return;
 	}
 }
-// Method Definition Index: 54919
+// Method Definition Index: 55079
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_DeleteJNIArgArray_mBDC874B32FF09E6B48E18B2A58794C0A4DE2FA23 (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___1_jniArgs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3594,18 +3604,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_DeleteJNIArgArray_mBDC8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:143>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_1 = ___1_jniArgs;
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2;
 		L_2 = Span_1_op_Implicit_m2562566D0096520B0F0B4642C72BCFA5460FFE30(L_1, NULL);
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		_AndroidJNIHelper_DeleteJNIArgArray_m44D912ADAF5C0E49A914AD7B1DE776C13AC4F61A(L_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:144>
 		return;
 	}
 }
-// Method Definition Index: 54920
+// Method Definition Index: 55080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_DeleteJNIArgArray_m4FC468F2AD104C5B159A0EF496BF215C7260DCC9 (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___1_jniArgs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3615,16 +3626,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_DeleteJNIArgArray_m4FC4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:148>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_1 = ___1_jniArgs;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		_AndroidJNIHelper_DeleteJNIArgArray_m44D912ADAF5C0E49A914AD7B1DE776C13AC4F61A(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:149>
 		return;
 	}
 }
-// Method Definition Index: 54921
+// Method Definition Index: 55081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_m0FDAC24E463246206BA8FBDE44B4A73D6CBF3D40 (intptr_t ___0_jclass, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3634,8 +3646,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_m0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:160>
 		intptr_t L_0 = ___0_jclass;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_args;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3644,7 +3656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetConstructorID_m0
 		return L_2;
 	}
 }
-// Method Definition Index: 54922
+// Method Definition Index: 55082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m283E294AA8DD3F6721A4173CE4C31038B98AA7E5 (intptr_t ___0_jclass, String_t* ___1_methodName, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___2_args, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3654,8 +3666,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m283E29
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:166>
 		intptr_t L_0 = ___0_jclass;
 		String_t* L_1 = ___1_methodName;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = ___2_args;
@@ -3666,7 +3678,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetMethodID_m283E29
 		return L_4;
 	}
 }
-// Method Definition Index: 54923
+// Method Definition Index: 55083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNIHelper_GetSignature_mE8DBE8ABB6506BBF2806880DA2FBB876DD88A047 (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3676,8 +3688,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNIHelper_GetSignature_mE8DB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:172>
 		RuntimeObject* L_0 = ___0_obj;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_1;
@@ -3685,7 +3697,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNIHelper_GetSignature_mE8DB
 		return L_1;
 	}
 }
-// Method Definition Index: 54924
+// Method Definition Index: 55084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNIHelper_GetSignature_m1B2D7B48C9E9D7BB1F10AD60D541EA7F9BE18F45 (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3695,8 +3707,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNIHelper_GetSignature_m1B2D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:178>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_1;
@@ -3704,7 +3716,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNIHelper_GetSignature_m1B2D
 		return L_1;
 	}
 }
-// Method Definition Index: 54929
+// Method Definition Index: 55089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3 (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 ___0_val, String_t* ___1_boxedClass, String_t* ___2_signature, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3713,7 +3725,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mBC04AC9A326AC6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEB86645FD4CAF139C7CFC0A789470B8A75034AF4);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
@@ -3723,6 +3734,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mBC04AC9A326AC6
 	intptr_t V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:210>
 		String_t* L_0 = ___1_boxedClass;
 		intptr_t L_1;
 		L_1 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(L_0, NULL);
@@ -3734,20 +3746,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mBC04AC9A326AC6
 
 FINALLY_002a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:222>
 				intptr_t L_2 = V_0;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_2, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:223>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:213>
 			intptr_t L_3 = V_0;
 			String_t* L_4 = ___2_signature;
 			intptr_t L_5;
 			L_5 = AndroidJNISafe_GetStaticMethodID_mAD5134FF6DE446852F3F28B791C15ADBD5E9E5E8(L_3, _stringLiteralEB86645FD4CAF139C7CFC0A789470B8A75034AF4, L_4, NULL);
 			V_1 = L_5;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:216>
 			uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>((&___0_val),NULL));
 			Span_1__ctor_mA426411A0F5450BCD564C621BB663B1273773B99_inline((&V_2), (void*)L_6, 1, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:217>
 			intptr_t L_7 = V_0;
 			intptr_t L_8 = V_1;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_9 = V_2;
@@ -3768,11 +3785,12 @@ FINALLY_002a:
 
 IL_0031:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:224>
 		intptr_t L_11 = V_3;
 		return L_11;
 	}
 }
-// Method Definition Index: 54930
+// Method Definition Index: 55090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mBFE16B308EDC2E454BB9ED219101EB9248D636B4 (int8_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3782,20 +3800,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mBFE16B308EDC2E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEA534DCC5AF75FC338961478BCA496BAF915BA25);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:228>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:229>
 		int8_t L_0 = ___0_value;
 		(&V_0)->___b = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:230>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteralD85BFB3271277A1AE77CF4A3389CA43FDB875AE3, _stringLiteralEA534DCC5AF75FC338961478BCA496BAF915BA25, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54931
+// Method Definition Index: 55091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mE0E4CB7D7168C7CA04F8B70C3A9C34F2B4CFAF76 (int16_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3805,20 +3825,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mE0E4CB7D7168C7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral396B9B8002327F49552DDF460A71B6B4FF01AB17);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:235>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:236>
 		int16_t L_0 = ___0_value;
 		(&V_0)->___s = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:237>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteral2C90E50B533DC539066D6235CAE875310F48F0C9, _stringLiteral396B9B8002327F49552DDF460A71B6B4FF01AB17, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54932
+// Method Definition Index: 55092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m2C8ACD78C001428B06BA5B1E5D7341B68A484EE1 (int32_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3828,20 +3850,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m2C8ACD78C00142
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC608D7891AF4D70F7C0529C9B6A7D0C628BE0E25);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:242>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:243>
 		int32_t L_0 = ___0_value;
 		(&V_0)->___i = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:244>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteral55AB22B2467908555951B9F987BB50A5863EEBDA, _stringLiteralC608D7891AF4D70F7C0529C9B6A7D0C628BE0E25, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54933
+// Method Definition Index: 55093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m222D02EBC4F32DCBF9DDE8879EF877762E310B6B (int64_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3851,20 +3875,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m222D02EBC4F32D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFB51F8B93B1DFBCB41E905B5B2AEC789B5166BD0);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:249>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:250>
 		int64_t L_0 = ___0_value;
 		(&V_0)->___j = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:251>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteral69E530130A8516E3170C6188E44B384B5820ED9D, _stringLiteralFB51F8B93B1DFBCB41E905B5B2AEC789B5166BD0, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54934
+// Method Definition Index: 55094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m2CDD9646CBB781A968A96F3F38D5D04CD5ACA1AE (float ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3874,20 +3900,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m2CDD9646CBB781
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD26E5078E61AD604403E647FA311CAC40013A11C);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:256>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:257>
 		float L_0 = ___0_value;
 		(&V_0)->___f = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:258>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteralD26E5078E61AD604403E647FA311CAC40013A11C, _stringLiteral72E79314DF52B6DFA07D55DDEEA47F686CD3FBEE, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54935
+// Method Definition Index: 55095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mA3CD0A28FFA5A1971F9AB097842A45450D0D2300 (double ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3897,20 +3925,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mA3CD0A28FFA5A1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB2EA68EC391B5EFF7E39923371ECA65A52D7511F);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:263>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:264>
 		double L_0 = ___0_value;
 		(&V_0)->___d = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:265>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteralB2EA68EC391B5EFF7E39923371ECA65A52D7511F, _stringLiteral6CFB0AEC07EB53F6A7FBFB3E0555055A41FCE8FE, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54936
+// Method Definition Index: 55096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mB7858568094A96BF66DBF382C890B1343EF6FDF6 (Il2CppChar ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3920,20 +3950,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_mB7858568094A96
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9CFBD02E0587C6924CF390B1C1359828167691BC);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:270>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:271>
 		Il2CppChar L_0 = ___0_value;
 		(&V_0)->___c = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:272>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteral9CFBD02E0587C6924CF390B1C1359828167691BC, _stringLiteral9C7A29C87B55B8FF4A154130DF6E8BD260244F6A, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54937
+// Method Definition Index: 55097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m354F5BA4592A9B712951AE557F0B0011B7113C0E (bool ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3943,28 +3975,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_Box_m354F5BA4592A9B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral99FC1E77413E0B4E1641BA07B63F36293BA59B6B);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:277>
 		il2cpp_codegen_initobj((&V_0), sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:278>
 		bool L_0 = ___0_value;
 		(&V_0)->___z = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:279>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225 L_1 = V_0;
 		intptr_t L_2;
 		L_2 = AndroidJNIHelper_Box_mBC04AC9A326AC66A599C56CB1C8EAE11940A72A3(L_1, _stringLiteral99FC1E77413E0B4E1641BA07B63F36293BA59B6B, _stringLiteral82B3E36E6E8906C154EE4B2CED4D1C81C11CC4A8, NULL);
 		return L_2;
 	}
 }
-// Method Definition Index: 54938
+// Method Definition Index: 55098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85 (intptr_t ___0_obj, String_t* ___1_methodName, String_t* ___2_signature, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:286>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNISafe_GetObjectClass_m6FD815CB0F9760199ACD03D16FC88FED055BC9F3(L_0, NULL);
@@ -3976,13 +4010,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNIHelper_GetUnboxMethod_mB15
 
 FINALLY_0012:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:293>
 				intptr_t L_2 = V_0;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_2, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:294>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:289>
 			intptr_t L_3 = V_0;
 			String_t* L_4 = ___1_methodName;
 			String_t* L_5 = ___2_signature;
@@ -4003,11 +4040,12 @@ FINALLY_0012:
 
 IL_0019:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:295>
 		intptr_t L_7 = V_1;
 		return L_7;
 	}
 }
-// Method Definition Index: 54939
+// Method Definition Index: 55099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m8A1E1404D6CB2F0A3829E46A72029A76FF912F1A (intptr_t ___0_obj, int8_t* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4017,16 +4055,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m8A1E1404D6CB2F0A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0ECFDD9652A169EE7470E11B391CD5810466EF4);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:299>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteral1518EB1645470EBD2FAB6435208F4404D786664E, _stringLiteralF0ECFDD9652A169EE7470E11B391CD5810466EF4, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:300>
 		int8_t* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4035,10 +4074,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m8A1E1404D6CB2F0A
 		int8_t L_6;
 		L_6 = AndroidJNISafe_CallSByteMethod_m03F9BD1288769A14F5CE8477DACDD62F6D0B77E7(L_3, L_4, L_5, NULL);
 		*(L_2) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:301>
 		return;
 	}
 }
-// Method Definition Index: 54940
+// Method Definition Index: 55100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mF1E4ABF9304F60C34D7F12F1132AA3BB76A79FBF (intptr_t ___0_obj, int16_t* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4048,16 +4088,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mF1E4ABF9304F60C3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral5AFC64F0526347A82229AA49E66419D8444C4B47);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:305>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteral530BFE609FFD8493BEF7537EACF3B344E426E4EC, _stringLiteral5AFC64F0526347A82229AA49E66419D8444C4B47, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:306>
 		int16_t* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4066,10 +4107,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mF1E4ABF9304F60C3
 		int16_t L_6;
 		L_6 = AndroidJNISafe_CallShortMethod_m7C82D811B75161D4567651B0D85E5F7A2ED83A97(L_3, L_4, L_5, NULL);
 		*(L_2) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:307>
 		return;
 	}
 }
-// Method Definition Index: 54941
+// Method Definition Index: 55101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m8C65F084C98FD54EF50C8FB03300DD9004DAD45C (intptr_t ___0_obj, int32_t* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4079,16 +4121,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m8C65F084C98FD54E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral768F82A25AC6375BDD08F33D316E23F3C9E9872A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:311>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteral768F82A25AC6375BDD08F33D316E23F3C9E9872A, _stringLiteral2D677AB4F1E4297F4CF5654EAD125EEBC50D20EF, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:312>
 		int32_t* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4097,10 +4140,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m8C65F084C98FD54E
 		int32_t L_6;
 		L_6 = AndroidJNISafe_CallIntMethod_m60318205A7EAD0C5CC0643106A7044F1563DCC0E(L_3, L_4, L_5, NULL);
 		*(L_2) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:313>
 		return;
 	}
 }
-// Method Definition Index: 54942
+// Method Definition Index: 55102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m56F15898A0377A7891B60F3F9094F59B2AD138C6 (intptr_t ___0_obj, int64_t* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4110,16 +4154,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m56F15898A0377A78
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4CA7990BECF14138D5FDC8CE74E4D10DEECEE034);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:317>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteral02318B712552D9B62DF47C0277C285D8D227DB68, _stringLiteral4CA7990BECF14138D5FDC8CE74E4D10DEECEE034, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:318>
 		int64_t* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4128,10 +4173,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m56F15898A0377A78
 		int64_t L_6;
 		L_6 = AndroidJNISafe_CallLongMethod_mD04CC840004334A567747BD526F88A813CB833B6(L_3, L_4, L_5, NULL);
 		*(L_2) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:319>
 		return;
 	}
 }
-// Method Definition Index: 54943
+// Method Definition Index: 55103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m81CBC478E8A1124A8887B53DD584F1BEC56054E8 (intptr_t ___0_obj, float* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4141,16 +4187,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m81CBC478E8A1124A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB61F72088FF6940FDC49659789D1C5CA70C2E293);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:323>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteralB61F72088FF6940FDC49659789D1C5CA70C2E293, _stringLiteral0B05380E732030F7F91277D0BB4894B5ACB21433, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:324>
 		float* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4159,10 +4206,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m81CBC478E8A1124A
 		float L_6;
 		L_6 = AndroidJNISafe_CallFloatMethod_m7437E60E0985885D721F1592E4DACF8246F69BBE(L_3, L_4, L_5, NULL);
 		*(L_2) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:325>
 		return;
 	}
 }
-// Method Definition Index: 54944
+// Method Definition Index: 55104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mE24347592484B48D93F88221869D4178AAC25C87 (intptr_t ___0_obj, double* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4172,16 +4220,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mE24347592484B48D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDB8C132238F9E774E6E9E180238DA0A65C25145C);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:329>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteral2357A4E0D0D00387C99FD0191A8303405A83489C, _stringLiteralDB8C132238F9E774E6E9E180238DA0A65C25145C, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:330>
 		double* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4190,10 +4239,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mE24347592484B48D
 		double L_6;
 		L_6 = AndroidJNISafe_CallDoubleMethod_m01B318F7CA4F90C54D689CF0CD84DF312E68CB5E(L_3, L_4, L_5, NULL);
 		*(L_2) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:331>
 		return;
 	}
 }
-// Method Definition Index: 54945
+// Method Definition Index: 55105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m48F8AD7593EA47BD6FFE270C88FE6CBA42026504 (intptr_t ___0_obj, Il2CppChar* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4203,16 +4253,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m48F8AD7593EA47BD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral682203F9A53FBD397E722133EF0FD4D0C4CBECC3);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:335>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteral682203F9A53FBD397E722133EF0FD4D0C4CBECC3, _stringLiteral1E908D2262CAF3DC51E21085DD56A60E15F9D1C0, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:336>
 		Il2CppChar* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4221,10 +4272,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_m48F8AD7593EA47BD
 		Il2CppChar L_6;
 		L_6 = AndroidJNISafe_CallCharMethod_mB777FAF5E9D1BFF480B7EDD5AA5352F30797E1DD(L_3, L_4, L_5, NULL);
 		*(((int16_t*)L_2)) = ((int16_t)L_6);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:337>
 		return;
 	}
 }
-// Method Definition Index: 54946
+// Method Definition Index: 55106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mF84A7086D5E7E04EE635B6C4BF244D2338492BB0 (intptr_t ___0_obj, bool* ___1_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4234,16 +4286,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mF84A7086D5E7E04E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7BD850E4DDBA17AE057506A43953C4D0DB03DC66);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:341>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1;
 		L_1 = AndroidJNIHelper_GetUnboxMethod_mB1586BDBF8F34EF7EFFDC1635C957330ADB79D85(L_0, _stringLiteral7BD850E4DDBA17AE057506A43953C4D0DB03DC66, _stringLiteral3A7E8B37DC1CF04D2B8F62D75855D0FC38A795D1, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:342>
 		bool* L_2 = ___1_value;
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = V_0;
@@ -4252,6 +4305,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mF84A7086D5E7E04E
 		bool L_6;
 		L_6 = AndroidJNISafe_CallBooleanMethod_m2F5824C9EA5D1586C7E555F9F8DE01D84757D972(L_3, L_4, L_5, NULL);
 		*(((int8_t*)L_2)) = ((int8_t)L_6);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:343>
 		return;
 	}
 }
@@ -4263,7 +4317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNIHelper_Unbox_mF84A7086D5E7E04E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54947
+// Method Definition Index: 55107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ReleaseStringChars_mCD43650F9D69C20DA0AF65D6186F6588873F155B (JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 ___0_str, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4272,7 +4326,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ReleaseStringChars_mCD43650F9
 		return;
 	}
 }
-// Method Definition Index: 54948
+// Method Definition Index: 55108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetJavaVM_m5A3861F5CBDB0352855BE858022BA9BCB2BB6F62 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4283,7 +4337,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetJavaVM_m5A3861F5CBDB03
 	intptr_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 54949
+// Method Definition Index: 55109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_AttachCurrentThread_m412647220ED1F7D42F9D41F692D1D7DC4696B6D4 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4294,7 +4348,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_AttachCurrentThread_m41264
 	int32_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 54950
+// Method Definition Index: 55110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_DetachCurrentThread_mC0F3D8974C0681528B801EF0AC2A54E5C7A2E933 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4305,18 +4359,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_DetachCurrentThread_mC0F3D
 	int32_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 54951
+// Method Definition Index: 55111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_InvokeAction_m698F5F0C347B4104B86A3870352FC5E875A67444 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_action, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:392>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ___0_action;
 		NullCheck(L_0);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_0, NULL);
 		return;
 	}
 }
-// Method Definition Index: 54952
+// Method Definition Index: 55112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_InvokeAttached_mEB6C5C6ED0D1255AB545ECCA1E9F1C1763C97B85 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_action, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4326,7 +4380,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_InvokeAttached_mEB6C5C6ED0D12
 	_il2cpp_icall_func = (AndroidJNI_InvokeAttached_mEB6C5C6ED0D1255AB545ECCA1E9F1C1763C97B85_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::InvokeAttached(System.Action)");
 	_il2cpp_icall_func(___0_action);
 }
-// Method Definition Index: 54953
+// Method Definition Index: 55113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetVersion_m8609243FCDE009D1C5DEC7C7E40664386D5C4608 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4337,7 +4391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetVersion_m8609243FCDE009
 	int32_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 54954
+// Method Definition Index: 55114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_FindClass_m6E9908108F8D828563AD510C5A355E71A9A493E9 (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4409,7 +4463,7 @@ IL_0038:
 		return L_10;
 	}
 }
-// Method Definition Index: 54955
+// Method Definition Index: 55115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_FromReflectedMethod_m1613634C8A528B0A2A1F6828B609F31792B7DF43 (intptr_t ___0_refMethod, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4420,7 +4474,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_FromReflectedMethod_m1613
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_refMethod);
 	return icallRetVal;
 }
-// Method Definition Index: 54956
+// Method Definition Index: 55116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_FromReflectedField_m88709F5C3EDD6CB503B1C6EE32CFF6BC328171E8 (intptr_t ___0_refField, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4431,7 +4485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_FromReflectedField_m88709
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_refField);
 	return icallRetVal;
 }
-// Method Definition Index: 54957
+// Method Definition Index: 55117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToReflectedMethod_m50B8B87366FDAB0506EF2023352AB602E14CA7E2 (intptr_t ___0_clazz, intptr_t ___1_methodID, bool ___2_isStatic, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4442,7 +4496,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToReflectedMethod_m50B8B8
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_isStatic);
 	return icallRetVal;
 }
-// Method Definition Index: 54958
+// Method Definition Index: 55118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToReflectedField_mEE3F5294258CD32FB6066A2EB256B75B04B19D3B (intptr_t ___0_clazz, intptr_t ___1_fieldID, bool ___2_isStatic, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4453,7 +4507,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToReflectedField_mEE3F529
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_isStatic);
 	return icallRetVal;
 }
-// Method Definition Index: 54959
+// Method Definition Index: 55119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetSuperclass_m755BF9AA2AADBE96A2C64F15AE8114BD1807AD6A (intptr_t ___0_clazz, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4464,7 +4518,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetSuperclass_m755BF9AA2A
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz);
 	return icallRetVal;
 }
-// Method Definition Index: 54960
+// Method Definition Index: 55120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_IsAssignableFrom_m28DB6B523875A7837F7CC60807F32D58E90F9C25 (intptr_t ___0_clazz1, intptr_t ___1_clazz2, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4475,7 +4529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_IsAssignableFrom_m28DB6B52387
 	bool icallRetVal = _il2cpp_icall_func(___0_clazz1, ___1_clazz2);
 	return icallRetVal;
 }
-// Method Definition Index: 54961
+// Method Definition Index: 55121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_Throw_m7DE4EC0AF3864EDC05EE828A57B20A1EB0C71F5E (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4486,7 +4540,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_Throw_m7DE4EC0AF3864EDC05E
 	int32_t icallRetVal = _il2cpp_icall_func(___0_obj);
 	return icallRetVal;
 }
-// Method Definition Index: 54962
+// Method Definition Index: 55122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_ThrowNew_mDEAF3A3716A9F8D6A9DF48B6928D17740C0112AE (intptr_t ___0_clazz, String_t* ___1_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4565,7 +4619,7 @@ IL_0039:
 		return L_11;
 	}
 }
-// Method Definition Index: 54963
+// Method Definition Index: 55123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ExceptionOccurred_mAE2AE7C57E06059383EDCAB956A01BDF7D03F54C (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4576,7 +4630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ExceptionOccurred_mAE2AE7
 	intptr_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 54964
+// Method Definition Index: 55124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ExceptionDescribe_m20B24A293E6A8467E312E028E6AA250934684508 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4586,7 +4640,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ExceptionDescribe_m20B24A293E
 	_il2cpp_icall_func = (AndroidJNI_ExceptionDescribe_m20B24A293E6A8467E312E028E6AA250934684508_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::ExceptionDescribe()");
 	_il2cpp_icall_func();
 }
-// Method Definition Index: 54965
+// Method Definition Index: 55125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ExceptionClear_m1205CD178ADB8E0E7EBDBE349AFA767D5D7758B8 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4596,7 +4650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ExceptionClear_m1205CD178ADB8
 	_il2cpp_icall_func = (AndroidJNI_ExceptionClear_m1205CD178ADB8E0E7EBDBE349AFA767D5D7758B8_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::ExceptionClear()");
 	_il2cpp_icall_func();
 }
-// Method Definition Index: 54966
+// Method Definition Index: 55126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FatalError_m6F93C97D6802B5FFB6A6A99D16C74234E79AF5D6 (String_t* ___0_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4663,7 +4717,7 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 54967
+// Method Definition Index: 55127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_PushLocalFrame_m2D8050A3799AEBB4A7E506E6790839EB66932E10 (int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4674,7 +4728,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_PushLocalFrame_m2D8050A379
 	int32_t icallRetVal = _il2cpp_icall_func(___0_capacity);
 	return icallRetVal;
 }
-// Method Definition Index: 54968
+// Method Definition Index: 55128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_PopLocalFrame_m32AF6F9065F09D80BFDD3F573B62C782F392E609 (intptr_t ___0_ptr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4685,7 +4739,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_PopLocalFrame_m32AF6F9065
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_ptr);
 	return icallRetVal;
 }
-// Method Definition Index: 54969
+// Method Definition Index: 55129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewGlobalRef_m9A06F23234FB1ECF3F482AF3A6A6148A5916E9A7 (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4696,7 +4750,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewGlobalRef_m9A06F23234F
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_obj);
 	return icallRetVal;
 }
-// Method Definition Index: 54970
+// Method Definition Index: 55130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_DeleteGlobalRef_mC50B6C056F32BB9F44B800949FA169C728D4C41D (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4706,7 +4760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_DeleteGlobalRef_mC50B6C056F32
 	_il2cpp_icall_func = (AndroidJNI_DeleteGlobalRef_mC50B6C056F32BB9F44B800949FA169C728D4C41D_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::DeleteGlobalRef(System.IntPtr)");
 	_il2cpp_icall_func(___0_obj);
 }
-// Method Definition Index: 54971
+// Method Definition Index: 55131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_QueueDeleteGlobalRef_m1C78D0CD2C81BE9D6D6E57CD6C83CFF70F38CBF1 (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4716,7 +4770,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_QueueDeleteGlobalRef_m1C78D0C
 	_il2cpp_icall_func = (AndroidJNI_QueueDeleteGlobalRef_m1C78D0CD2C81BE9D6D6E57CD6C83CFF70F38CBF1_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::QueueDeleteGlobalRef(System.IntPtr)");
 	_il2cpp_icall_func(___0_obj);
 }
-// Method Definition Index: 54972
+// Method Definition Index: 55132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidJNI_GetQueueGlobalRefsCount_m0A44BD8FAACE454492208D0614AA18803155FB34 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4727,7 +4781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t AndroidJNI_GetQueueGlobalRefsCount_m
 	uint32_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 54973
+// Method Definition Index: 55133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CleanQueueGlobalRefs_m75238945C2513FB5B73E8050758EF53A4E026EC2 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4737,7 +4791,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CleanQueueGlobalRefs_m7523894
 	_il2cpp_icall_func = (AndroidJNI_CleanQueueGlobalRefs_m75238945C2513FB5B73E8050758EF53A4E026EC2_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::CleanQueueGlobalRefs()");
 	_il2cpp_icall_func();
 }
-// Method Definition Index: 54974
+// Method Definition Index: 55134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewWeakGlobalRef_m27D74DAC1D1F0A11796E4FA669D8CB8DBB1AF2BA (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4748,7 +4802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewWeakGlobalRef_m27D74DA
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_obj);
 	return icallRetVal;
 }
-// Method Definition Index: 54975
+// Method Definition Index: 55135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_DeleteWeakGlobalRef_mA1F19C1656B86A22A339497C335C156648736E6D (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4758,7 +4812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_DeleteWeakGlobalRef_mA1F19C16
 	_il2cpp_icall_func = (AndroidJNI_DeleteWeakGlobalRef_mA1F19C1656B86A22A339497C335C156648736E6D_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::DeleteWeakGlobalRef(System.IntPtr)");
 	_il2cpp_icall_func(___0_obj);
 }
-// Method Definition Index: 54976
+// Method Definition Index: 55136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewLocalRef_m286E59F912B94D07D1CE54DFE93A631B2162CD65 (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4769,7 +4823,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewLocalRef_m286E59F912B9
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_obj);
 	return icallRetVal;
 }
-// Method Definition Index: 54977
+// Method Definition Index: 55137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_DeleteLocalRef_mD2A2B4F1C17A4F5863BB94F88F268E72FD120DBB (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4779,7 +4833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_DeleteLocalRef_mD2A2B4F1C17A4
 	_il2cpp_icall_func = (AndroidJNI_DeleteLocalRef_mD2A2B4F1C17A4F5863BB94F88F268E72FD120DBB_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::DeleteLocalRef(System.IntPtr)");
 	_il2cpp_icall_func(___0_obj);
 }
-// Method Definition Index: 54978
+// Method Definition Index: 55138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_IsSameObject_mA37D2BE7C0E40F30E6D438A937B038E7703DFDAB (intptr_t ___0_obj1, intptr_t ___1_obj2, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4790,7 +4844,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_IsSameObject_mA37D2BE7C0E40F3
 	bool icallRetVal = _il2cpp_icall_func(___0_obj1, ___1_obj2);
 	return icallRetVal;
 }
-// Method Definition Index: 54979
+// Method Definition Index: 55139
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_EnsureLocalCapacity_mD27645E03F7F82811D5AFFF6B068E226C9C93227 (int32_t ___0_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4801,7 +4855,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_EnsureLocalCapacity_mD2764
 	int32_t icallRetVal = _il2cpp_icall_func(___0_capacity);
 	return icallRetVal;
 }
-// Method Definition Index: 54980
+// Method Definition Index: 55140
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_AllocObject_m5E81D0A72F3DCDFC5D0AD62C2B93816083EE3926 (intptr_t ___0_clazz, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4812,11 +4866,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_AllocObject_m5E81D0A72F3D
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz);
 	return icallRetVal;
 }
-// Method Definition Index: 54981
+// Method Definition Index: 55141
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObject_mF026198FBA1D5E69719DEB52F41E9FDB8B7F93A4 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:495>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -4828,19 +4882,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObject_mF026198FBA1D5E
 		return L_4;
 	}
 }
-// Method Definition Index: 54982
+// Method Definition Index: 55142
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObject_m495F8FDA574E6645C469B34C297768FCF4038C45 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:501>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:503>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -4849,7 +4904,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObject_m495F8FDA574E66
 		return L_6;
 	}
 }
-// Method Definition Index: 54983
+// Method Definition Index: 55143
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObjectA_m95F13B24F964C82A9EEDA81EB5120BA818A042AB (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4860,7 +4915,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObjectA_m95F13B24F964C
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 54984
+// Method Definition Index: 55144
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetObjectClass_m418C2D7DAE432AD104209833A0DF06B16E1E74B5 (intptr_t ___0_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4871,7 +4926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetObjectClass_m418C2D7DA
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_obj);
 	return icallRetVal;
 }
-// Method Definition Index: 54985
+// Method Definition Index: 55145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_IsInstanceOf_m09B386C15D3FBD4A6589D9F6DD3E5F8D259F51B1 (intptr_t ___0_obj, intptr_t ___1_clazz, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4882,7 +4937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_IsInstanceOf_m09B386C15D3FBD4
 	bool icallRetVal = _il2cpp_icall_func(___0_obj, ___1_clazz);
 	return icallRetVal;
 }
-// Method Definition Index: 54986
+// Method Definition Index: 55146
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetMethodID_mA7FF961764CA4D68C4789E5A17926CE5FF9B3549 (intptr_t ___0_clazz, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5006,7 +5061,7 @@ IL_006c:
 		return L_20;
 	}
 }
-// Method Definition Index: 54987
+// Method Definition Index: 55147
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetFieldID_mC6BFB1F17EF5FC82D45F08D25C11D346E51673F2 (intptr_t ___0_clazz, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5130,7 +5185,7 @@ IL_006c:
 		return L_20;
 	}
 }
-// Method Definition Index: 54988
+// Method Definition Index: 55148
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticMethodID_mA13B58796C4E210B46956723FE664B6D0130C5A3 (intptr_t ___0_clazz, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5254,7 +5309,7 @@ IL_006c:
 		return L_20;
 	}
 }
-// Method Definition Index: 54989
+// Method Definition Index: 55149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticFieldID_m89476A442BF57C00C1CBB0DA588077C2B4171654 (intptr_t ___0_clazz, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5378,18 +5433,18 @@ IL_006c:
 		return L_20;
 	}
 }
-// Method Definition Index: 54990
+// Method Definition Index: 55150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewString_m6F3143989EFE907B5D0091850D1754421795A39B (String_t* ___0_chars, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:532>
 		String_t* L_0 = ___0_chars;
 		intptr_t L_1;
 		L_1 = AndroidJNI_NewStringFromStr_mF56D4A6456A326916DEF2E148E826F6EBC93B3CC(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 54991
+// Method Definition Index: 55151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewStringFromStr_mF56D4A6456A326916DEF2E148E826F6EBC93B3CC (String_t* ___0_chars, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5461,7 +5516,7 @@ IL_0038:
 		return L_10;
 	}
 }
-// Method Definition Index: 54992
+// Method Definition Index: 55152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewString_m74F9DCF2F56735C9BE6DC3831134A96C7BCA9F9F (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___0_chars, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5488,7 +5543,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewString_m74F9DCF2F56735
 		return L_5;
 	}
 }
-// Method Definition Index: 54993
+// Method Definition Index: 55153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewStringUTF_mB6A0A0A1C3F931503A6329D4E232DB501B95B5B0 (String_t* ___0_bytes, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5560,14 +5615,14 @@ IL_0038:
 		return L_10;
 	}
 }
-// Method Definition Index: 54994
+// Method Definition Index: 55154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_GetStringChars_mB61E4F713A2457F7DF053DBFE4455A559DA9623C (intptr_t ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:548>
 		intptr_t L_0 = ___0_str;
 		JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 L_1;
 		L_1 = AndroidJNI_GetStringCharsInternal_m4A29366A21945EBA9D3D8A905E220A617491E181(L_0, NULL);
@@ -5585,6 +5640,7 @@ FINALLY_0017:
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:549>
 			String_t* L_2;
 			L_2 = JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BCCDD91C2B9051((&V_0), NULL);
 			V_1 = L_2;
@@ -5602,11 +5658,12 @@ FINALLY_0017:
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:550>
 		String_t* L_3 = V_1;
 		return L_3;
 	}
 }
-// Method Definition Index: 54995
+// Method Definition Index: 55155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 AndroidJNI_GetStringCharsInternal_m4A29366A21945EBA9D3D8A905E220A617491E181 (intptr_t ___0_str, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5619,7 +5676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA
 		return L_1;
 	}
 }
-// Method Definition Index: 54996
+// Method Definition Index: 55156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetStringLength_mD2A44213EB9B131E1DECEF34A315F2B817384760 (intptr_t ___0_str, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5630,7 +5687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetStringLength_mD2A44213E
 	int32_t icallRetVal = _il2cpp_icall_func(___0_str);
 	return icallRetVal;
 }
-// Method Definition Index: 54997
+// Method Definition Index: 55157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetStringUTFLength_m5BE0CC7EE4108BA654A9F7647E66871D831B812A (intptr_t ___0_str, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5641,7 +5698,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetStringUTFLength_m5BE0CC
 	int32_t icallRetVal = _il2cpp_icall_func(___0_str);
 	return icallRetVal;
 }
-// Method Definition Index: 54998
+// Method Definition Index: 55158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_GetStringUTFChars_m61CFD69CF31D17C2728F23656079D3E26D9D2BBB (intptr_t ___0_str, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5683,11 +5740,11 @@ IL_0012:
 		return L_3;
 	}
 }
-// Method Definition Index: 54999
+// Method Definition Index: 55159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStringMethod_m52FAF2826B75AF2AEA8F848AEC973A682216EC4C (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:570>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -5699,19 +5756,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStringMethod_m52FAF2
 		return L_4;
 	}
 }
-// Method Definition Index: 55000
+// Method Definition Index: 55160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStringMethod_m1255E35A517F4BC178F1FC3CA06A6ECDDCF08490 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:576>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:578>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -5720,14 +5778,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStringMethod_m1255E3
 		return L_6;
 	}
 }
-// Method Definition Index: 55001
+// Method Definition Index: 55161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStringMethodUnsafe_m9C19A5FDE56CEE8DF472517EB9F6BA8ECF004614 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:584>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_2 = ___2_args;
@@ -5747,6 +5805,7 @@ FINALLY_0019:
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:585>
 			String_t* L_4;
 			L_4 = JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BCCDD91C2B9051((&V_0), NULL);
 			V_1 = L_4;
@@ -5764,11 +5823,12 @@ FINALLY_0019:
 
 IL_0027:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:586>
 		String_t* L_5 = V_1;
 		return L_5;
 	}
 }
-// Method Definition Index: 55002
+// Method Definition Index: 55162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 AndroidJNI_CallStringMethodUnsafeInternal_m8E91110F481397B450F1E502529C2C724E106DF6 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5783,11 +5843,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA
 		return L_3;
 	}
 }
-// Method Definition Index: 55003
+// Method Definition Index: 55163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallObjectMethod_m21944B19534CA3EB8885BE3F1057E6A72AAC4355 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:594>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -5799,19 +5859,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallObjectMethod_m21944B1
 		return L_4;
 	}
 }
-// Method Definition Index: 55004
+// Method Definition Index: 55164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallObjectMethod_mF3C4822DD3311879591F5BC730DC01ED6F24571F (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:600>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:602>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -5820,7 +5881,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallObjectMethod_mF3C4822
 		return L_6;
 	}
 }
-// Method Definition Index: 55005
+// Method Definition Index: 55165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallObjectMethodUnsafe_m2C9A9AB2D47751AA9F2D9048E0B23ED8057C8B56 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5831,11 +5892,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallObjectMethodUnsafe_m2
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55006
+// Method Definition Index: 55166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallIntMethod_mD1299CB9F99E26D2734A0F02D376DE6EF49F1741 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:611>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -5847,19 +5908,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallIntMethod_mD1299CB9F99
 		return L_4;
 	}
 }
-// Method Definition Index: 55007
+// Method Definition Index: 55167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallIntMethod_m3895BC6DD12AFFF33323C1878E32864E166D8283 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:617>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:619>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -5868,7 +5930,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallIntMethod_m3895BC6DD12
 		return L_6;
 	}
 }
-// Method Definition Index: 55008
+// Method Definition Index: 55168
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallIntMethodUnsafe_m41FAB53999456E0A70C8E310BCA63C6310C0B2F6 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5879,11 +5941,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallIntMethodUnsafe_m41FAB
 	int32_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55009
+// Method Definition Index: 55169
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallBooleanMethod_m78FC31B29854285F1164C75974AB463FE5716F84 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:628>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -5895,19 +5957,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallBooleanMethod_m78FC31B298
 		return L_4;
 	}
 }
-// Method Definition Index: 55010
+// Method Definition Index: 55170
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallBooleanMethod_m61006AE6C02C028A0A43761330FDB9C9AE655184 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:634>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:636>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -5916,7 +5979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallBooleanMethod_m61006AE6C0
 		return L_6;
 	}
 }
-// Method Definition Index: 55011
+// Method Definition Index: 55171
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallBooleanMethodUnsafe_m3DF3E7781C06330CA520F66BEA96CFF615794A4A (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5927,11 +5990,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallBooleanMethodUnsafe_m3DF3
 	bool icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55012
+// Method Definition Index: 55172
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallShortMethod_mC3C11BD9E32604C41710756104D5A8AFCFA792E4 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:645>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -5943,19 +6006,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallShortMethod_mC3C11BD9E
 		return L_4;
 	}
 }
-// Method Definition Index: 55013
+// Method Definition Index: 55173
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallShortMethod_mED891B3ED4526E3CEB3C7B133460E61DCF015432 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:651>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:653>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -5964,7 +6028,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallShortMethod_mED891B3ED
 		return L_6;
 	}
 }
-// Method Definition Index: 55014
+// Method Definition Index: 55174
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallShortMethodUnsafe_m211540B39F818D275F1F51268C9B676B809BC8DF (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5975,11 +6039,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallShortMethodUnsafe_m211
 	int16_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55015
+// Method Definition Index: 55175
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_CallByteMethod_m7E2B355303C36B0992364D036BFCCF1CB4DD8154 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:662>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -5989,11 +6053,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_CallByteMethod_m7E2B355303
 		return L_4;
 	}
 }
-// Method Definition Index: 55016
+// Method Definition Index: 55176
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallSByteMethod_mA98E61BB8186A06CBF4A175E29E2F0F194FB8507 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:668>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6005,19 +6069,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallSByteMethod_mA98E61BB81
 		return L_4;
 	}
 }
-// Method Definition Index: 55017
+// Method Definition Index: 55177
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallSByteMethod_mFF5A7095DF874C9536DE192057C0624F7A500FF6 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:674>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:676>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6026,7 +6091,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallSByteMethod_mFF5A7095DF
 		return L_6;
 	}
 }
-// Method Definition Index: 55018
+// Method Definition Index: 55178
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallSByteMethodUnsafe_m40F4B14CAAF4B55614D741C32DACCE3D2CAE68A7 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6037,11 +6102,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallSByteMethodUnsafe_m40F4
 	int8_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55019
+// Method Definition Index: 55179
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallCharMethod_m560F0E113CA6E4F4A73BDAF93D53DADDA8D2047B (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:685>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6053,19 +6118,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallCharMethod_m560F0E1
 		return L_4;
 	}
 }
-// Method Definition Index: 55020
+// Method Definition Index: 55180
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallCharMethod_m6319B0007021421F5EA1D3660F1322AFE56E9547 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:691>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:693>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6074,7 +6140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallCharMethod_m6319B00
 		return L_6;
 	}
 }
-// Method Definition Index: 55021
+// Method Definition Index: 55181
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallCharMethodUnsafe_m258168724E6F6CC0313A584A885A061E0B543698 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6085,11 +6151,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallCharMethodUnsafe_m2
 	Il2CppChar icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55022
+// Method Definition Index: 55182
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallFloatMethod_mF94056CFCC7E045F7B350D2D3285335482A2AE8E (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:702>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6101,19 +6167,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallFloatMethod_mF94056CFCC7
 		return L_4;
 	}
 }
-// Method Definition Index: 55023
+// Method Definition Index: 55183
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallFloatMethod_mBED49D3756A1A8FB3038A454AA421734DF87E609 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:708>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:710>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6122,7 +6189,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallFloatMethod_mBED49D3756A
 		return L_6;
 	}
 }
-// Method Definition Index: 55024
+// Method Definition Index: 55184
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallFloatMethodUnsafe_mA19B4DA3E878B13479A41063AAA0053D97D25AE5 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6133,11 +6200,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallFloatMethodUnsafe_mA19B4
 	float icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55025
+// Method Definition Index: 55185
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallDoubleMethod_m9001B2EF56623D6F17B4E9E87788CDD3E760A897 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:719>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6149,19 +6216,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallDoubleMethod_m9001B2EF5
 		return L_4;
 	}
 }
-// Method Definition Index: 55026
+// Method Definition Index: 55186
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallDoubleMethod_m4A66035AEA817B8F0C1C2C0FA009447116E9A686 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:725>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:727>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6170,7 +6238,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallDoubleMethod_m4A66035AE
 		return L_6;
 	}
 }
-// Method Definition Index: 55027
+// Method Definition Index: 55187
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallDoubleMethodUnsafe_m211C3DA7C876DD9C5B925230C220F6E51A6D245F (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6181,11 +6249,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallDoubleMethodUnsafe_m211
 	double icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55028
+// Method Definition Index: 55188
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallLongMethod_mDE82FA5F26CBE0E0F8251D3A7698D376524E1A4B (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:736>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6197,19 +6265,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallLongMethod_mDE82FA5F26
 		return L_4;
 	}
 }
-// Method Definition Index: 55029
+// Method Definition Index: 55189
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallLongMethod_m63392BAB11BF3A055E39B43A0FB3BFF959AD5253 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:742>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:744>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6218,7 +6287,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallLongMethod_m63392BAB11
 		return L_6;
 	}
 }
-// Method Definition Index: 55030
+// Method Definition Index: 55190
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallLongMethodUnsafe_m0AE09B468D8A3EB89920E9570731E95725A5F3C8 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6229,11 +6298,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallLongMethodUnsafe_m0AE0
 	int64_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55031
+// Method Definition Index: 55191
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallVoidMethod_mFCFF6A5FF4A51305C3D2DBFB3A0699617EF40D48 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:753>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6241,32 +6310,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallVoidMethod_mFCFF6A5FF4A51
 		memset((&L_3), 0, sizeof(L_3));
 		Span_1__ctor_m13E8571165DB8DB1A1909B44B65D4F220890AC8F_inline((&L_3), L_2, NULL);
 		AndroidJNI_CallVoidMethod_m5A3A884F6B2257FF6D7FDD769AE54B508EA5CD88(L_0, L_1, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:754>
 		return;
 	}
 }
-// Method Definition Index: 55032
+// Method Definition Index: 55192
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallVoidMethod_m5A3A884F6B2257FF6D7FDD769AE54B508EA5CD88 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:759>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:761>
 		intptr_t L_3 = ___0_obj;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
 		AndroidJNI_CallVoidMethodUnsafe_mCF5A52E0A9D82069CAAD4365D82E39B467B80DCD(L_3, L_4, L_5, NULL);
 		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_1 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:764>
 		return;
 	}
 }
-// Method Definition Index: 55033
+// Method Definition Index: 55193
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallVoidMethodUnsafe_mCF5A52E0A9D82069CAAD4365D82E39B467B80DCD (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6276,14 +6348,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallVoidMethodUnsafe_mCF5A52E
 	_il2cpp_icall_func = (AndroidJNI_CallVoidMethodUnsafe_mCF5A52E0A9D82069CAAD4365D82E39B467B80DCD_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::CallVoidMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)");
 	_il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args);
 }
-// Method Definition Index: 55034
+// Method Definition Index: 55194
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_GetStringField_m6A2FA57794ADA8735B103FF5D4819F3C4813992F (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:773>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_fieldID;
 		JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 L_2;
@@ -6302,6 +6374,7 @@ FINALLY_0018:
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:774>
 			String_t* L_3;
 			L_3 = JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BCCDD91C2B9051((&V_0), NULL);
 			V_1 = L_3;
@@ -6319,11 +6392,12 @@ FINALLY_0018:
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:775>
 		String_t* L_4 = V_1;
 		return L_4;
 	}
 }
-// Method Definition Index: 55035
+// Method Definition Index: 55195
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 AndroidJNI_GetStringFieldInternal_mB8CE4638A5CAB75A8F1583590C27DDA9912945CE (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6337,7 +6411,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA
 		return L_2;
 	}
 }
-// Method Definition Index: 55036
+// Method Definition Index: 55196
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetObjectField_m5E3C5FF1582F4A62155220FDCB849574C0E36AD6 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6348,7 +6422,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetObjectField_m5E3C5FF15
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55037
+// Method Definition Index: 55197
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_GetBooleanField_mC900428E2FD1E55BA21808A31B760FB0F10BC047 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6359,11 +6433,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_GetBooleanField_mC900428E2FD1
 	bool icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55038
+// Method Definition Index: 55198
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_GetByteField_m675BEFB1024363DE587C000406B8A09C5762B847 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:789>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_fieldID;
 		int8_t L_2;
@@ -6372,7 +6446,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_GetByteField_m675BEFB10243
 		return L_3;
 	}
 }
-// Method Definition Index: 55039
+// Method Definition Index: 55199
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_GetSByteField_mB81412A4748ABB311535E2B73092569AAE6CB735 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6383,7 +6457,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_GetSByteField_mB81412A4748A
 	int8_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55040
+// Method Definition Index: 55200
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_GetCharField_m7DA94A98ED33A97EE7874872C9F51515F151F019 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6394,7 +6468,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_GetCharField_m7DA94A98E
 	Il2CppChar icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55041
+// Method Definition Index: 55201
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_GetShortField_m5EEACBB3920623AD54D9DF77499E8BA92B35E3D8 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6405,7 +6479,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_GetShortField_m5EEACBB3920
 	int16_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55042
+// Method Definition Index: 55202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetIntField_m6B78A3F6F8EE6D1ADEDECF1EC145BC9C5AE37E88 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6416,7 +6490,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetIntField_m6B78A3F6F8EE6
 	int32_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55043
+// Method Definition Index: 55203
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetLongField_mC2DC315C44320CE9A406B95A4CAA1117A0FF56A8 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6427,7 +6501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetLongField_mC2DC315C4432
 	int64_t icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55044
+// Method Definition Index: 55204
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_GetFloatField_m5C92103D7307A19F72F28DD40118F84D91C19A39 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6438,7 +6512,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_GetFloatField_m5C92103D7307A
 	float icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55045
+// Method Definition Index: 55205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_GetDoubleField_mE2B23D9F1363B48811B6207BEF8A18B39CB3B22B (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6449,7 +6523,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_GetDoubleField_mE2B23D9F136
 	double icallRetVal = _il2cpp_icall_func(___0_obj, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55046
+// Method Definition Index: 55206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStringField_mE9B2983BC7C61C0EEEA3FA31484B570B48E210DC (intptr_t ___0_obj, intptr_t ___1_fieldID, String_t* ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6532,7 +6606,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 55047
+// Method Definition Index: 55207
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetObjectField_m6BA777B66D76ECD1E34D69D800A8F2F51C51026C (intptr_t ___0_obj, intptr_t ___1_fieldID, intptr_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6542,7 +6616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetObjectField_m6BA777B66D76E
 	_il2cpp_icall_func = (AndroidJNI_SetObjectField_m6BA777B66D76ECD1E34D69D800A8F2F51C51026C_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetObjectField(System.IntPtr,System.IntPtr,System.IntPtr)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55048
+// Method Definition Index: 55208
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetBooleanField_m9A22242BD25A8B3802C05F70C2EB5ACE7E8BF2A0 (intptr_t ___0_obj, intptr_t ___1_fieldID, bool ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6552,20 +6626,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetBooleanField_m9A22242BD25A
 	_il2cpp_icall_func = (AndroidJNI_SetBooleanField_m9A22242BD25A8B3802C05F70C2EB5ACE7E8BF2A0_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetBooleanField(System.IntPtr,System.IntPtr,System.Boolean)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55049
+// Method Definition Index: 55209
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetByteField_mA1EBC3D4A3734B8064330782DC240DD1775C7C4B (intptr_t ___0_obj, intptr_t ___1_fieldID, uint8_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:828>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_fieldID;
 		uint8_t L_2 = ___2_val;
 		int8_t L_3 = (il2cpp_codegen_conv<int8_t,uint8_t,int32_t,false,false>(L_2,NULL));
 		AndroidJNI_SetSByteField_mA360303CC36670BDC442E1366D64333A5363D09F(L_0, L_1, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:829>
 		return;
 	}
 }
-// Method Definition Index: 55050
+// Method Definition Index: 55210
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetSByteField_mA360303CC36670BDC442E1366D64333A5363D09F (intptr_t ___0_obj, intptr_t ___1_fieldID, int8_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6575,7 +6650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetSByteField_mA360303CC36670
 	_il2cpp_icall_func = (AndroidJNI_SetSByteField_mA360303CC36670BDC442E1366D64333A5363D09F_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetSByteField(System.IntPtr,System.IntPtr,System.SByte)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55051
+// Method Definition Index: 55211
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetCharField_m86543FBDB219D090EFEA141F679CCD22E195B680 (intptr_t ___0_obj, intptr_t ___1_fieldID, Il2CppChar ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6585,7 +6660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetCharField_m86543FBDB219D09
 	_il2cpp_icall_func = (AndroidJNI_SetCharField_m86543FBDB219D090EFEA141F679CCD22E195B680_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetCharField(System.IntPtr,System.IntPtr,System.Char)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55052
+// Method Definition Index: 55212
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetShortField_m8811FC677647B47F855FC9533D51437517B53066 (intptr_t ___0_obj, intptr_t ___1_fieldID, int16_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6595,7 +6670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetShortField_m8811FC677647B4
 	_il2cpp_icall_func = (AndroidJNI_SetShortField_m8811FC677647B47F855FC9533D51437517B53066_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetShortField(System.IntPtr,System.IntPtr,System.Int16)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55053
+// Method Definition Index: 55213
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetIntField_mCAB8E0B5C4F1773F6CAF81731DFB224FB78F0138 (intptr_t ___0_obj, intptr_t ___1_fieldID, int32_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6605,7 +6680,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetIntField_mCAB8E0B5C4F1773F
 	_il2cpp_icall_func = (AndroidJNI_SetIntField_mCAB8E0B5C4F1773F6CAF81731DFB224FB78F0138_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetIntField(System.IntPtr,System.IntPtr,System.Int32)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55054
+// Method Definition Index: 55214
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetLongField_m763D39D8B341907F54921AF5EFE4E0C37EB44B00 (intptr_t ___0_obj, intptr_t ___1_fieldID, int64_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6615,7 +6690,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetLongField_m763D39D8B341907
 	_il2cpp_icall_func = (AndroidJNI_SetLongField_m763D39D8B341907F54921AF5EFE4E0C37EB44B00_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetLongField(System.IntPtr,System.IntPtr,System.Int64)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55055
+// Method Definition Index: 55215
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetFloatField_m953B7DC631E56432E2AB59154CAC15EE10B28E02 (intptr_t ___0_obj, intptr_t ___1_fieldID, float ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6625,7 +6700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetFloatField_m953B7DC631E564
 	_il2cpp_icall_func = (AndroidJNI_SetFloatField_m953B7DC631E56432E2AB59154CAC15EE10B28E02_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetFloatField(System.IntPtr,System.IntPtr,System.Single)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55056
+// Method Definition Index: 55216
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetDoubleField_m30FB81E1DEE48DB3C22117F3D017813A204B474D (intptr_t ___0_obj, intptr_t ___1_fieldID, double ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6635,11 +6710,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetDoubleField_m30FB81E1DEE48
 	_il2cpp_icall_func = (AndroidJNI_SetDoubleField_m30FB81E1DEE48DB3C22117F3D017813A204B474D_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetDoubleField(System.IntPtr,System.IntPtr,System.Double)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55057
+// Method Definition Index: 55217
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStaticStringMethod_m7E8E3AFF8296764C324060E65B052B23500C18AB (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:859>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6651,19 +6726,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStaticStringMethod_m
 		return L_4;
 	}
 }
-// Method Definition Index: 55058
+// Method Definition Index: 55218
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStaticStringMethod_m42628886D81E2DB3F9802AEC7A872B5EB5044FE7 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:865>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:867>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6672,14 +6748,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStaticStringMethod_m
 		return L_6;
 	}
 }
-// Method Definition Index: 55059
+// Method Definition Index: 55219
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_CallStaticStringMethodUnsafe_m809DC1DE90B6FC3564CCDAB919740DF1916EC552 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:873>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_2 = ___2_args;
@@ -6699,6 +6775,7 @@ FINALLY_0019:
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:874>
 			String_t* L_4;
 			L_4 = JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BCCDD91C2B9051((&V_0), NULL);
 			V_1 = L_4;
@@ -6716,11 +6793,12 @@ FINALLY_0019:
 
 IL_0027:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:875>
 		String_t* L_5 = V_1;
 		return L_5;
 	}
 }
-// Method Definition Index: 55060
+// Method Definition Index: 55220
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 AndroidJNI_CallStaticStringMethodUnsafeInternal_m4631BF61BE8D7C2FCD0AC680E16D2CDD875400D0 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6735,11 +6813,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA
 		return L_3;
 	}
 }
-// Method Definition Index: 55061
+// Method Definition Index: 55221
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallStaticObjectMethod_m5D0C02761602E6ED1AE4FAD90B7762A6376A35D5 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:882>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6751,19 +6829,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallStaticObjectMethod_m5
 		return L_4;
 	}
 }
-// Method Definition Index: 55062
+// Method Definition Index: 55222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallStaticObjectMethod_m563873CBBD357A5301C122CAF6563B8AA302E43C (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:888>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:890>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6772,7 +6851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallStaticObjectMethod_m5
 		return L_6;
 	}
 }
-// Method Definition Index: 55063
+// Method Definition Index: 55223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallStaticObjectMethodUnsafe_m3892FD7D99D186C1AE028F8E49C660737E1DF89D (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6783,11 +6862,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_CallStaticObjectMethodUns
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55064
+// Method Definition Index: 55224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallStaticIntMethod_m7AA48D4603F398E99E45DF3E057BB58FB6D374FC (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:899>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6799,19 +6878,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallStaticIntMethod_m7AA48
 		return L_4;
 	}
 }
-// Method Definition Index: 55065
+// Method Definition Index: 55225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallStaticIntMethod_mD9A45F8ECDE53096DDAC297DEDA6D6309C80BBC3 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:905>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:907>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6820,7 +6900,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallStaticIntMethod_mD9A45
 		return L_6;
 	}
 }
-// Method Definition Index: 55066
+// Method Definition Index: 55226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallStaticIntMethodUnsafe_mD53EAF407A8B5062744982BFD22F22B340065BEA (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6831,11 +6911,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_CallStaticIntMethodUnsafe_
 	int32_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55067
+// Method Definition Index: 55227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallStaticBooleanMethod_m6D035B0525AF900D6BF3F91C174C093FE2531453 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:916>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6847,19 +6927,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallStaticBooleanMethod_m6D03
 		return L_4;
 	}
 }
-// Method Definition Index: 55068
+// Method Definition Index: 55228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallStaticBooleanMethod_mD168ECFAF2855BE5A4E61B5EF3EFADAAA7297734 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:922>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:924>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6868,7 +6949,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallStaticBooleanMethod_mD168
 		return L_6;
 	}
 }
-// Method Definition Index: 55069
+// Method Definition Index: 55229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallStaticBooleanMethodUnsafe_m3F99D47A3B64BC4477DCF3228859601094BE1FAF (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6879,11 +6960,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_CallStaticBooleanMethodUnsafe
 	bool icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55070
+// Method Definition Index: 55230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallStaticShortMethod_m10E61636B448E36034CD6DE902A286B0257C7586 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:933>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6895,19 +6976,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallStaticShortMethod_m10E
 		return L_4;
 	}
 }
-// Method Definition Index: 55071
+// Method Definition Index: 55231
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallStaticShortMethod_m78EEA97BFBC305BCB3B7578A81EF245F71ADA1A9 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:939>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:941>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6916,7 +6998,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallStaticShortMethod_m78E
 		return L_6;
 	}
 }
-// Method Definition Index: 55072
+// Method Definition Index: 55232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallStaticShortMethodUnsafe_m8379FEC6D9133BC9CEA171BE5A82351576CA5C9C (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6927,11 +7009,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_CallStaticShortMethodUnsaf
 	int16_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55073
+// Method Definition Index: 55233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_CallStaticByteMethod_mFC6A3C4731086DD6CD298C5EDC86C0211B90C69C (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:951>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6941,11 +7023,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_CallStaticByteMethod_mFC6A
 		return L_4;
 	}
 }
-// Method Definition Index: 55074
+// Method Definition Index: 55234
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallStaticSByteMethod_mA2BA2E72F9CF73A04E15420CDCCFD7CFD809E0DA (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:956>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -6957,19 +7039,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallStaticSByteMethod_mA2BA
 		return L_4;
 	}
 }
-// Method Definition Index: 55075
+// Method Definition Index: 55235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallStaticSByteMethod_m0EF2AF8C9395B147DCE092F9A1778BF0FB23ACDB (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:962>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:964>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -6978,7 +7061,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallStaticSByteMethod_m0EF2
 		return L_6;
 	}
 }
-// Method Definition Index: 55076
+// Method Definition Index: 55236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallStaticSByteMethodUnsafe_m1921CB76340B4B912D290B317CE1D1445A803F65 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6989,11 +7072,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_CallStaticSByteMethodUnsafe
 	int8_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55077
+// Method Definition Index: 55237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallStaticCharMethod_mCC7C287BA2CD34A0526577D194237277F9708353 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:973>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -7005,19 +7088,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallStaticCharMethod_mC
 		return L_4;
 	}
 }
-// Method Definition Index: 55078
+// Method Definition Index: 55238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallStaticCharMethod_m8A6B5AAB05E1AC468D1E927A02E9ECEA46D933DB (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:979>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:981>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -7026,7 +7110,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallStaticCharMethod_m8
 		return L_6;
 	}
 }
-// Method Definition Index: 55079
+// Method Definition Index: 55239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallStaticCharMethodUnsafe_mB7CBD75837AAED45237D624B79F081DC1E60967C (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7037,11 +7121,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_CallStaticCharMethodUns
 	Il2CppChar icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55080
+// Method Definition Index: 55240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallStaticFloatMethod_m19DBC375D9E707CA40BE8D997C84F553EF71040A (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:990>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -7053,19 +7137,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallStaticFloatMethod_m19DBC
 		return L_4;
 	}
 }
-// Method Definition Index: 55081
+// Method Definition Index: 55241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallStaticFloatMethod_mEC10B7CC01D5C2933E9A993D8C9683EE6C5EB5CD (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:996>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:998>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -7074,7 +7159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallStaticFloatMethod_mEC10B
 		return L_6;
 	}
 }
-// Method Definition Index: 55082
+// Method Definition Index: 55242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallStaticFloatMethodUnsafe_m68A9454AF94B2DD4F31C2AA29A412D4599010435 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7085,11 +7170,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_CallStaticFloatMethodUnsafe_
 	float icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55083
+// Method Definition Index: 55243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallStaticDoubleMethod_m052484ED56097C439FA22A89CA0FE393BBFFD305 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1007>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -7101,19 +7186,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallStaticDoubleMethod_m052
 		return L_4;
 	}
 }
-// Method Definition Index: 55084
+// Method Definition Index: 55244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallStaticDoubleMethod_m3409D4BF5A4801BCAB79E4EE0498CD358B283F4A (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1013>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1015>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -7122,7 +7208,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallStaticDoubleMethod_m340
 		return L_6;
 	}
 }
-// Method Definition Index: 55085
+// Method Definition Index: 55245
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallStaticDoubleMethodUnsafe_m2B11C8E55CB6CFB33749CF1F8750F5D7669BFEFB (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7133,11 +7219,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_CallStaticDoubleMethodUnsaf
 	double icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55086
+// Method Definition Index: 55246
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallStaticLongMethod_mC103D7C5C92E7DC15B7AC043BD5D7FE398F559AC (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1024>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -7149,19 +7235,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallStaticLongMethod_mC103
 		return L_4;
 	}
 }
-// Method Definition Index: 55087
+// Method Definition Index: 55247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallStaticLongMethod_mB5EA26617BD31207DFD57C50FD49ECAF659D6CCB (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1030>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1032>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
@@ -7170,7 +7257,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallStaticLongMethod_mB5EA
 		return L_6;
 	}
 }
-// Method Definition Index: 55088
+// Method Definition Index: 55248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallStaticLongMethodUnsafe_m61FBCF3A08EA05FB3B5E0C3FD54A6E6D64E816FD (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7181,11 +7268,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_CallStaticLongMethodUnsafe
 	int64_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 	return icallRetVal;
 }
-// Method Definition Index: 55089
+// Method Definition Index: 55249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStaticVoidMethod_m2DB4A797A541A547320D853111F8D1E5D27D9C5E (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1041>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -7193,32 +7280,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStaticVoidMethod_m2DB4A79
 		memset((&L_3), 0, sizeof(L_3));
 		Span_1__ctor_m13E8571165DB8DB1A1909B44B65D4F220890AC8F_inline((&L_3), L_2, NULL);
 		AndroidJNI_CallStaticVoidMethod_m12188877F62FA50C21D16ABEF706410E81651D50(L_0, L_1, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1042>
 		return;
 	}
 }
-// Method Definition Index: 55090
+// Method Definition Index: 55250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStaticVoidMethod_m12188877F62FA50C21D16ABEF706410E81651D50 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_0 = NULL;
 	jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1047>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_0;
 		L_0 = Span_1_GetPinnableReference_m56356CEAA8E67F718DC61AF6B7C4A08BB6CB7049((&___2_args), NULL);
 		V_1 = L_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_1 = V_1;
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*,intptr_t,false,false>(L_1,NULL));
 		V_0 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1049>
 		intptr_t L_3 = ___0_clazz;
 		intptr_t L_4 = ___1_methodID;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5 = V_0;
 		AndroidJNI_CallStaticVoidMethodUnsafe_mD825FBC0CC3F6D642C2123AC79933C21AE26CA08(L_3, L_4, L_5, NULL);
 		uintptr_t L_6 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_1 = (jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1052>
 		return;
 	}
 }
-// Method Definition Index: 55091
+// Method Definition Index: 55251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStaticVoidMethodUnsafe_mD825FBC0CC3F6D642C2123AC79933C21AE26CA08 (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7228,14 +7318,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStaticVoidMethodUnsafe_mD
 	_il2cpp_icall_func = (AndroidJNI_CallStaticVoidMethodUnsafe_mD825FBC0CC3F6D642C2123AC79933C21AE26CA08_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::CallStaticVoidMethodUnsafe(System.IntPtr,System.IntPtr,UnityEngine.jvalue*)");
 	_il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args);
 }
-// Method Definition Index: 55092
+// Method Definition Index: 55252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNI_GetStaticStringField_mFE7F821C85A677C32C199BB9B23CEB66A523A977 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1061>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_fieldID;
 		JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 L_2;
@@ -7254,6 +7344,7 @@ FINALLY_0018:
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1062>
 			String_t* L_3;
 			L_3 = JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BCCDD91C2B9051((&V_0), NULL);
 			V_1 = L_3;
@@ -7271,11 +7362,12 @@ FINALLY_0018:
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1063>
 		String_t* L_4 = V_1;
 		return L_4;
 	}
 }
-// Method Definition Index: 55093
+// Method Definition Index: 55253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 AndroidJNI_GetStaticStringFieldInternal_mBE34C9FAF5AB79748AA8FD778184452FEA549565 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7289,7 +7381,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA
 		return L_2;
 	}
 }
-// Method Definition Index: 55094
+// Method Definition Index: 55254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticObjectField_m52268140CD4BD65B9FAC976669DBBD65D763731C (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7300,7 +7392,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticObjectField_m522
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55095
+// Method Definition Index: 55255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_GetStaticBooleanField_m6BC154F7001DA04748F5F96F61878A3D6205ECA4 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7311,11 +7403,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_GetStaticBooleanField_m6BC154
 	bool icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55096
+// Method Definition Index: 55256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_GetStaticByteField_m1817BBECBE096B84C719026A308F3F0961025070 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1076>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_fieldID;
 		int8_t L_2;
@@ -7324,7 +7416,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_GetStaticByteField_m1817BB
 		return L_3;
 	}
 }
-// Method Definition Index: 55097
+// Method Definition Index: 55257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_GetStaticSByteField_m0A5D05E28F47C16783818258361281644C5C6585 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7335,7 +7427,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_GetStaticSByteField_m0A5D05
 	int8_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55098
+// Method Definition Index: 55258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_GetStaticCharField_m3B1D9B99424A25FB6F665DA504125C0F20CEC0BF (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7346,7 +7438,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_GetStaticCharField_m3B1
 	Il2CppChar icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55099
+// Method Definition Index: 55259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_GetStaticShortField_m66353DB84BAFDD75B35914D8AA5056AC6B3C0BDB (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7357,7 +7449,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_GetStaticShortField_m66353
 	int16_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55100
+// Method Definition Index: 55260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetStaticIntField_m039F7CB6BD326410250D18A49836F55CD1DD87F9 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7368,7 +7460,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetStaticIntField_m039F7CB
 	int32_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55101
+// Method Definition Index: 55261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetStaticLongField_mD403EAC792740D06B021D1E9D34D25CAFEE59194 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7379,7 +7471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetStaticLongField_mD403EA
 	int64_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55102
+// Method Definition Index: 55262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_GetStaticFloatField_m68704C9BF92DF84E6982FCB03EAC0935F3934399 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7390,7 +7482,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_GetStaticFloatField_m68704C9
 	float icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55103
+// Method Definition Index: 55263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_GetStaticDoubleField_mF882F4F690FE87E2A81D8779BB62C905DC217700 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7401,7 +7493,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_GetStaticDoubleField_mF882F
 	double icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_fieldID);
 	return icallRetVal;
 }
-// Method Definition Index: 55104
+// Method Definition Index: 55264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticStringField_m42D87A914D4AD4DAE0B66661BAE6B708F4ED3AF8 (intptr_t ___0_clazz, intptr_t ___1_fieldID, String_t* ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7484,7 +7576,7 @@ IL_0039:
 		return;
 	}
 }
-// Method Definition Index: 55105
+// Method Definition Index: 55265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticObjectField_mFA62D317DCE3F48E5D63FBA0AC3464977C0459A3 (intptr_t ___0_clazz, intptr_t ___1_fieldID, intptr_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7494,7 +7586,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticObjectField_mFA62D31
 	_il2cpp_icall_func = (AndroidJNI_SetStaticObjectField_mFA62D317DCE3F48E5D63FBA0AC3464977C0459A3_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticObjectField(System.IntPtr,System.IntPtr,System.IntPtr)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55106
+// Method Definition Index: 55266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticBooleanField_m18BC2337480DF6ED4F40F9B674D5DAA19225F3D2 (intptr_t ___0_clazz, intptr_t ___1_fieldID, bool ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7504,20 +7596,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticBooleanField_m18BC23
 	_il2cpp_icall_func = (AndroidJNI_SetStaticBooleanField_m18BC2337480DF6ED4F40F9B674D5DAA19225F3D2_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticBooleanField(System.IntPtr,System.IntPtr,System.Boolean)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55107
+// Method Definition Index: 55267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticByteField_m22249B7319EA4C4751995AFAE6CB41317EAF7190 (intptr_t ___0_clazz, intptr_t ___1_fieldID, uint8_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1115>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_fieldID;
 		uint8_t L_2 = ___2_val;
 		int8_t L_3 = (il2cpp_codegen_conv<int8_t,uint8_t,int32_t,false,false>(L_2,NULL));
 		AndroidJNI_SetStaticSByteField_mCA2EA01B1AD261349CD5BE1E3F7AD43A8596837C(L_0, L_1, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1116>
 		return;
 	}
 }
-// Method Definition Index: 55108
+// Method Definition Index: 55268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticSByteField_mCA2EA01B1AD261349CD5BE1E3F7AD43A8596837C (intptr_t ___0_clazz, intptr_t ___1_fieldID, int8_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7527,7 +7620,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticSByteField_mCA2EA01B
 	_il2cpp_icall_func = (AndroidJNI_SetStaticSByteField_mCA2EA01B1AD261349CD5BE1E3F7AD43A8596837C_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticSByteField(System.IntPtr,System.IntPtr,System.SByte)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55109
+// Method Definition Index: 55269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticCharField_m73B891760479DB05E0C3EC3D60F90D4503AA67A0 (intptr_t ___0_clazz, intptr_t ___1_fieldID, Il2CppChar ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7537,7 +7630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticCharField_m73B891760
 	_il2cpp_icall_func = (AndroidJNI_SetStaticCharField_m73B891760479DB05E0C3EC3D60F90D4503AA67A0_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticCharField(System.IntPtr,System.IntPtr,System.Char)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55110
+// Method Definition Index: 55270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticShortField_mBC6DC87D8235408532C23E5CDB19C178C5F2D77E (intptr_t ___0_clazz, intptr_t ___1_fieldID, int16_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7547,7 +7640,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticShortField_mBC6DC87D
 	_il2cpp_icall_func = (AndroidJNI_SetStaticShortField_mBC6DC87D8235408532C23E5CDB19C178C5F2D77E_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticShortField(System.IntPtr,System.IntPtr,System.Int16)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55111
+// Method Definition Index: 55271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticIntField_mCBEADFA609B9541779AC51B1FE200B50D51C10F7 (intptr_t ___0_clazz, intptr_t ___1_fieldID, int32_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7557,7 +7650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticIntField_mCBEADFA609
 	_il2cpp_icall_func = (AndroidJNI_SetStaticIntField_mCBEADFA609B9541779AC51B1FE200B50D51C10F7_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticIntField(System.IntPtr,System.IntPtr,System.Int32)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55112
+// Method Definition Index: 55272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticLongField_mEEDC663D7A85F4DAEE0CA7935EF5E27CD377E5FA (intptr_t ___0_clazz, intptr_t ___1_fieldID, int64_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7567,7 +7660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticLongField_mEEDC663D7
 	_il2cpp_icall_func = (AndroidJNI_SetStaticLongField_mEEDC663D7A85F4DAEE0CA7935EF5E27CD377E5FA_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticLongField(System.IntPtr,System.IntPtr,System.Int64)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55113
+// Method Definition Index: 55273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticFloatField_m836FCB6A7FB278526013F0C7BCAFCE33F2D7C016 (intptr_t ___0_clazz, intptr_t ___1_fieldID, float ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7577,7 +7670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticFloatField_m836FCB6A
 	_il2cpp_icall_func = (AndroidJNI_SetStaticFloatField_m836FCB6A7FB278526013F0C7BCAFCE33F2D7C016_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticFloatField(System.IntPtr,System.IntPtr,System.Single)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55114
+// Method Definition Index: 55274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticDoubleField_mF7F4869A92C98895DC79F0EEBEB0DA0C576CBDF7 (intptr_t ___0_clazz, intptr_t ___1_fieldID, double ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7587,7 +7680,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticDoubleField_mF7F4869
 	_il2cpp_icall_func = (AndroidJNI_SetStaticDoubleField_mF7F4869A92C98895DC79F0EEBEB0DA0C576CBDF7_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticDoubleField(System.IntPtr,System.IntPtr,System.Double)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55115
+// Method Definition Index: 55275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ConvertToBooleanArray_mD477C12C1ACDAE9D798650F6AA5A8636AEF12351 (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7614,11 +7707,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ConvertToBooleanArray_mD4
 		return L_5;
 	}
 }
-// Method Definition Index: 55116
+// Method Definition Index: 55276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToBooleanArray_m06017AECA409DC3207C993113FA1F88277F1D71B (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1147>
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_0 = ___0_array;
 		if (!L_0)
 		{
@@ -7637,7 +7730,7 @@ IL_000a:
 		return 0;
 	}
 }
-// Method Definition Index: 55117
+// Method Definition Index: 55277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToByteArray_mE72C1AF34FE140D36F10A0386454137D4550FBDD (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7664,13 +7757,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToByteArray_mE72C1AF34FE1
 		return L_5;
 	}
 }
-// Method Definition Index: 55118
+// Method Definition Index: 55278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToSByteArray_m1307FD21FE087877599392D80474D56EA03AA0B8 (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int8_t* V_0 = NULL;
 	SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1158>
 		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -7678,11 +7771,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToSByteArray_m1307FD21FE0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1159>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1160>
 		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_1 = ___0_array;
 		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_2 = L_1;
 		V_1 = L_2;
@@ -7718,6 +7813,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1162>
 		int8_t* L_8 = V_0;
 		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -7727,7 +7823,7 @@ IL_0021:
 		return L_11;
 	}
 }
-// Method Definition Index: 55119
+// Method Definition Index: 55279
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToSByteArray_mFF630560D87EDF0DECAFDAD991B4F5D97D14F888 (int8_t* ___0_array, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7738,13 +7834,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToSByteArray_mFF630560D87
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55120
+// Method Definition Index: 55280
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToCharArray_mF58CDE4DA760CD4518E8F5F4DAD7A885B7166C5B (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Il2CppChar* V_0 = NULL;
 	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1173>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -7752,11 +7848,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToCharArray_mF58CDE4DA760
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1174>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1175>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_1 = ___0_array;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_2 = L_1;
 		V_1 = L_2;
@@ -7792,6 +7890,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1177>
 		Il2CppChar* L_8 = V_0;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -7801,7 +7900,7 @@ IL_0021:
 		return L_11;
 	}
 }
-// Method Definition Index: 55121
+// Method Definition Index: 55281
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToCharArray_mC6D05FB1B5597173C755B9C722434B2E7EC3F88F (Il2CppChar* ___0_array, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7812,13 +7911,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToCharArray_mC6D05FB1B559
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55122
+// Method Definition Index: 55282
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToShortArray_m28E2EB565D92A8A0396646B0E3EBFF80A7E10246 (Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int16_t* V_0 = NULL;
 	Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1188>
 		Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -7826,11 +7925,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToShortArray_m28E2EB565D9
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1189>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1190>
 		Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_1 = ___0_array;
 		Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_2 = L_1;
 		V_1 = L_2;
@@ -7866,6 +7967,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1192>
 		int16_t* L_8 = V_0;
 		Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -7875,7 +7977,7 @@ IL_0021:
 		return L_11;
 	}
 }
-// Method Definition Index: 55123
+// Method Definition Index: 55283
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToShortArray_m1074CE2547E0B7BBB2AEB765578E75D313496DC7 (int16_t* ___0_array, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7886,13 +7988,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToShortArray_m1074CE2547E
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55124
+// Method Definition Index: 55284
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToIntArray_mA5B1AF83EE6484437CABB1485875E86A5EAA8208 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t* V_0 = NULL;
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1203>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -7900,11 +8002,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToIntArray_mA5B1AF83EE648
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1204>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1205>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_2 = L_1;
 		V_1 = L_2;
@@ -7940,6 +8044,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1207>
 		int32_t* L_8 = V_0;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -7949,7 +8054,7 @@ IL_0021:
 		return L_11;
 	}
 }
-// Method Definition Index: 55125
+// Method Definition Index: 55285
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToIntArray_m81093A2BD5CF7C3B8BFDC2CD3D476D7AC60C1F56 (int32_t* ___0_array, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7960,13 +8065,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToIntArray_m81093A2BD5CF7
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55126
+// Method Definition Index: 55286
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToLongArray_m53576F1D2526D6021B07FF19F4F3C220B13A4A92 (Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t* V_0 = NULL;
 	Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1218>
 		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -7974,11 +8079,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToLongArray_m53576F1D2526
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1219>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1220>
 		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_1 = ___0_array;
 		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_2 = L_1;
 		V_1 = L_2;
@@ -8014,6 +8121,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1222>
 		int64_t* L_8 = V_0;
 		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -8023,7 +8131,7 @@ IL_0021:
 		return L_11;
 	}
 }
-// Method Definition Index: 55127
+// Method Definition Index: 55287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToLongArray_mECBB804892E33578D9C6ECEF875A8FE3A00803C7 (int64_t* ___0_array, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8034,13 +8142,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToLongArray_mECBB804892E3
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55128
+// Method Definition Index: 55288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToFloatArray_m61F723D6040BFC3A3622EE08E0EF9BBCE2E8E88B (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float* V_0 = NULL;
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1233>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -8048,11 +8156,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToFloatArray_m61F723D6040
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1234>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1235>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = ___0_array;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = L_1;
 		V_1 = L_2;
@@ -8088,6 +8198,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1237>
 		float* L_8 = V_0;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -8097,7 +8208,7 @@ IL_0021:
 		return L_11;
 	}
 }
-// Method Definition Index: 55129
+// Method Definition Index: 55289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToFloatArray_m7EB20DAF4AB85B6B3CBCA81FD28E160D03106E05 (float* ___0_array, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8108,13 +8219,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToFloatArray_m7EB20DAF4AB
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55130
+// Method Definition Index: 55290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToDoubleArray_m368EFFE8C4387F994423DFC4DA5834A4D4B1EC0E (DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double* V_0 = NULL;
 	DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1248>
 		DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -8122,11 +8233,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToDoubleArray_m368EFFE8C4
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1249>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1250>
 		DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_1 = ___0_array;
 		DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_2 = L_1;
 		V_1 = L_2;
@@ -8162,6 +8275,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1252>
 		double* L_8 = V_0;
 		DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -8171,7 +8285,7 @@ IL_0021:
 		return L_11;
 	}
 }
-// Method Definition Index: 55131
+// Method Definition Index: 55291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToDoubleArray_m96775F800752F09E88CC22CDAE6722F833F8685C (double* ___0_array, int32_t ___1_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8182,7 +8296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToDoubleArray_m96775F8007
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55132
+// Method Definition Index: 55292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToObjectArray_mE2FC617A376102D3F45FE0BD382B59A0B592F182 (intptr_t* ___0_array, int32_t ___1_length, intptr_t ___2_arrayClass, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8193,13 +8307,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToObjectArray_mE2FC617A37
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_length, ___2_arrayClass);
 	return icallRetVal;
 }
-// Method Definition Index: 55133
+// Method Definition Index: 55293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToObjectArray_m4843C4E669DDFDA28853BB0D627A4A30DD0E9944 (IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___0_array, intptr_t ___1_arrayClass, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t* V_0 = NULL;
 	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1267>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -8207,11 +8321,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToObjectArray_m4843C4E669
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1268>
 		return 0;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1269>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_1 = ___0_array;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_2 = L_1;
 		V_1 = L_2;
@@ -8247,6 +8363,7 @@ IL_0018:
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1271>
 		intptr_t* L_8 = V_0;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_9 = ___0_array;
 		NullCheck(L_9);
@@ -8257,18 +8374,18 @@ IL_0021:
 		return L_12;
 	}
 }
-// Method Definition Index: 55134
+// Method Definition Index: 55294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToObjectArray_m86E80FA6CB35FF8AF0B5611106934EE3C9FC59D3 (IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1279>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0 = ___0_array;
 		intptr_t L_1;
 		L_1 = AndroidJNI_ToObjectArray_m4843C4E669DDFDA28853BB0D627A4A30DD0E9944(L_0, 0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 55135
+// Method Definition Index: 55295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* AndroidJNI_FromBooleanArray_m95D7BE45F113A7576DF27BF14BBDC35DD7748A67 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8316,7 +8433,7 @@ IL_0016:
 		return L_2;
 	}
 }
-// Method Definition Index: 55136
+// Method Definition Index: 55296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* AndroidJNI_FromByteArray_m5C52B7F13653B39F42FFB7FEB1B665FAC07F0388 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8364,7 +8481,7 @@ IL_0016:
 		return L_2;
 	}
 }
-// Method Definition Index: 55137
+// Method Definition Index: 55297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* AndroidJNI_FromSByteArray_mFED4929D339523808AE9C94F3C2AB3A317E9C5E1 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8375,7 +8492,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06A
 	SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55138
+// Method Definition Index: 55298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* AndroidJNI_FromCharArray_m7149E127743A7D659017D1E1C3B174C3D615C638 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8386,7 +8503,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8
 	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55139
+// Method Definition Index: 55299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* AndroidJNI_FromShortArray_mA89CCCFED02DDFDA91835418DAD8211A4B7BDDC6 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8397,7 +8514,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC5705
 	Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55140
+// Method Definition Index: 55300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* AndroidJNI_FromIntArray_m5B8A47C4B6FDD607B3A67B02D4D1297B4C11CA6A (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8408,7 +8525,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55141
+// Method Definition Index: 55301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* AndroidJNI_FromLongArray_mB042FE2F3D5AC91673FE72145E98D04B8775BE36 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8419,7 +8536,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97
 	Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55142
+// Method Definition Index: 55302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* AndroidJNI_FromFloatArray_mBA9EB0CE3EC9662D669877E2D7DA004B794C4331 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8430,7 +8547,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52C
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55143
+// Method Definition Index: 55303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* AndroidJNI_FromDoubleArray_mF5D9E2F0D26862F10C98E8ECC8EB436EB9804692 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8441,7 +8558,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2
 	DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55144
+// Method Definition Index: 55304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* AndroidJNI_FromObjectArray_mF29F2969BD34276ECCA7ABA7ADDD34C04694E445 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8489,7 +8606,7 @@ IL_0016:
 		return L_2;
 	}
 }
-// Method Definition Index: 55145
+// Method Definition Index: 55305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetArrayLength_m7C02A09EAFEC667B3E8EBA9A06177E22E61028CB (intptr_t ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8500,7 +8617,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetArrayLength_m7C02A09EAF
 	int32_t icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55146
+// Method Definition Index: 55306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewBooleanArray_m9C7018583B95EC216E181204717267902A426029 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8511,18 +8628,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewBooleanArray_m9C701858
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55147
+// Method Definition Index: 55307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewByteArray_mADACAA676D3E057D1C6109D8353EB704D10E7806 (int32_t ___0_size, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1330>
 		int32_t L_0 = ___0_size;
 		intptr_t L_1;
 		L_1 = AndroidJNI_NewSByteArray_mFDAF396EF3C3CC7C315C20F1B7E14B2B51714F41(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 55148
+// Method Definition Index: 55308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewSByteArray_mFDAF396EF3C3CC7C315C20F1B7E14B2B51714F41 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8533,7 +8650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewSByteArray_mFDAF396EF3
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55149
+// Method Definition Index: 55309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewCharArray_m801332FB86A2CEBF424B046128C4C0E8F7D5D80C (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8544,7 +8661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewCharArray_m801332FB86A
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55150
+// Method Definition Index: 55310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewShortArray_m6CC9E93F24ED8BFC02A13D89DA95E6F17276BCA6 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8555,7 +8672,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewShortArray_m6CC9E93F24
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55151
+// Method Definition Index: 55311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewIntArray_m46F3D6CBFA7BB4D79BDBB0971E68DE459A9F5D99 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8566,7 +8683,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewIntArray_m46F3D6CBFA7B
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55152
+// Method Definition Index: 55312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewLongArray_m707798711EAB93F83F0F2E2489C13C9AFA6886D7 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8577,7 +8694,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewLongArray_m707798711EA
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55153
+// Method Definition Index: 55313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewFloatArray_mDC04BC46000F25D8D640A2DDAB36F9C81BD496F7 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8588,7 +8705,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewFloatArray_mDC04BC4600
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55154
+// Method Definition Index: 55314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewDoubleArray_mA3DFC7AC3EC990D498539B59094FB3CEE4229E57 (int32_t ___0_size, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8599,7 +8716,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewDoubleArray_mA3DFC7AC3
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size);
 	return icallRetVal;
 }
-// Method Definition Index: 55155
+// Method Definition Index: 55315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObjectArray_m4EAB5EA40119977AAD41793C78A3C19FF19A7043 (int32_t ___0_size, intptr_t ___1_clazz, intptr_t ___2_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8610,7 +8727,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewObjectArray_m4EAB5EA40
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_size, ___1_clazz, ___2_obj);
 	return icallRetVal;
 }
-// Method Definition Index: 55156
+// Method Definition Index: 55316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_GetBooleanArrayElement_mCEC9DA5F142E7F4DCF70453B8B0D506720D8F4F6 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8621,11 +8738,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_GetBooleanArrayElement_mCEC9D
 	bool icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55157
+// Method Definition Index: 55317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_GetByteArrayElement_m4E66A92347AFB54172A7483F1F224A36C927C913 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1364>
 		intptr_t L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		int8_t L_2;
@@ -8634,7 +8751,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t AndroidJNI_GetByteArrayElement_m4E66A
 		return L_3;
 	}
 }
-// Method Definition Index: 55158
+// Method Definition Index: 55318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_GetSByteArrayElement_mD8BC0A3483C53C6DB56EEE74274E71F7457B4DC2 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8645,7 +8762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNI_GetSByteArrayElement_mD8BC0
 	int8_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55159
+// Method Definition Index: 55319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_GetCharArrayElement_m46AE455A6DB4CE743D19B26986A7340C9EBE4EC4 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8656,7 +8773,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNI_GetCharArrayElement_m46
 	Il2CppChar icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55160
+// Method Definition Index: 55320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_GetShortArrayElement_mEE788A8EDA8C2D81C30B5783B26983ACD908F1BD (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8667,7 +8784,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNI_GetShortArrayElement_mEE78
 	int16_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55161
+// Method Definition Index: 55321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetIntArrayElement_m8D21128A83A398C97034293C4232487F6DEE8B52 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8678,7 +8795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_GetIntArrayElement_m8D2112
 	int32_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55162
+// Method Definition Index: 55322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetLongArrayElement_m1043DAB33A9DCA3BF5EDBA12F5D3121DFCD21BBC (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8689,7 +8806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetLongArrayElement_m1043D
 	int64_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55163
+// Method Definition Index: 55323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_GetFloatArrayElement_m432455F5B77316342396460CF547335798BA7E64 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8700,7 +8817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNI_GetFloatArrayElement_m432455
 	float icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55164
+// Method Definition Index: 55324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_GetDoubleArrayElement_m2A6B6A5F27DC6CDC378797E525402C238CD65E02 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8711,7 +8828,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNI_GetDoubleArrayElement_m2A6B
 	double icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55165
+// Method Definition Index: 55325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetObjectArrayElement_mC4CAF9744617F69EFCD95B71D95492DA20A0FACE (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8722,19 +8839,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetObjectArrayElement_mC4
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array, ___1_index);
 	return icallRetVal;
 }
-// Method Definition Index: 55166
+// Method Definition Index: 55326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetBooleanArrayElement_mADEB936138A96C081CCE560B6F11C427C4729292 (intptr_t ___0_array, int32_t ___1_index, uint8_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1396>
 		intptr_t L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		uint8_t L_2 = ___2_val;
 		AndroidJNI_SetBooleanArrayElement_m16CF5F014FABEB28253AACFC93D4FF113D13DEC3(L_0, L_1, (bool)((!(((uint32_t)L_2) <= ((uint32_t)0)))? 1 : 0), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1397>
 		return;
 	}
 }
-// Method Definition Index: 55167
+// Method Definition Index: 55327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetBooleanArrayElement_m16CF5F014FABEB28253AACFC93D4FF113D13DEC3 (intptr_t ___0_array, int32_t ___1_index, bool ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8744,19 +8862,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetBooleanArrayElement_m16CF5
 	_il2cpp_icall_func = (AndroidJNI_SetBooleanArrayElement_m16CF5F014FABEB28253AACFC93D4FF113D13DEC3_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetBooleanArrayElement(System.IntPtr,System.Int32,System.Boolean)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55168
+// Method Definition Index: 55328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetByteArrayElement_m484197612F5E5C163F9116A0F63B0355823C375F (intptr_t ___0_array, int32_t ___1_index, int8_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1404>
 		intptr_t L_0 = ___0_array;
 		int32_t L_1 = ___1_index;
 		int8_t L_2 = ___2_val;
 		AndroidJNI_SetSByteArrayElement_m470F13FC7EA450CB5B113641F99EF040E19E708C(L_0, L_1, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1405>
 		return;
 	}
 }
-// Method Definition Index: 55169
+// Method Definition Index: 55329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetSByteArrayElement_m470F13FC7EA450CB5B113641F99EF040E19E708C (intptr_t ___0_array, int32_t ___1_index, int8_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8766,7 +8885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetSByteArrayElement_m470F13F
 	_il2cpp_icall_func = (AndroidJNI_SetSByteArrayElement_m470F13FC7EA450CB5B113641F99EF040E19E708C_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetSByteArrayElement(System.IntPtr,System.Int32,System.SByte)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55170
+// Method Definition Index: 55330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetCharArrayElement_m56BE8F363275BF93E558F4D4BF6042DA9CDF1A39 (intptr_t ___0_array, int32_t ___1_index, Il2CppChar ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8776,7 +8895,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetCharArrayElement_m56BE8F36
 	_il2cpp_icall_func = (AndroidJNI_SetCharArrayElement_m56BE8F363275BF93E558F4D4BF6042DA9CDF1A39_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetCharArrayElement(System.IntPtr,System.Int32,System.Char)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55171
+// Method Definition Index: 55331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetShortArrayElement_m8D2E6451D917D5452770325BE62DC667DFA26DBF (intptr_t ___0_array, int32_t ___1_index, int16_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8786,7 +8905,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetShortArrayElement_m8D2E645
 	_il2cpp_icall_func = (AndroidJNI_SetShortArrayElement_m8D2E6451D917D5452770325BE62DC667DFA26DBF_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetShortArrayElement(System.IntPtr,System.Int32,System.Int16)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55172
+// Method Definition Index: 55332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetIntArrayElement_m66DF089843878DC016F15596A173906A2804E555 (intptr_t ___0_array, int32_t ___1_index, int32_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8796,7 +8915,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetIntArrayElement_m66DF08984
 	_il2cpp_icall_func = (AndroidJNI_SetIntArrayElement_m66DF089843878DC016F15596A173906A2804E555_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetIntArrayElement(System.IntPtr,System.Int32,System.Int32)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55173
+// Method Definition Index: 55333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetLongArrayElement_m54F052B44CF922C9675C31BF32B4B3726E67AC79 (intptr_t ___0_array, int32_t ___1_index, int64_t ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8806,7 +8925,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetLongArrayElement_m54F052B4
 	_il2cpp_icall_func = (AndroidJNI_SetLongArrayElement_m54F052B44CF922C9675C31BF32B4B3726E67AC79_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetLongArrayElement(System.IntPtr,System.Int32,System.Int64)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55174
+// Method Definition Index: 55334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetFloatArrayElement_mF3230F001486735FB129DD4117DD01260C998343 (intptr_t ___0_array, int32_t ___1_index, float ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8816,7 +8935,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetFloatArrayElement_mF3230F0
 	_il2cpp_icall_func = (AndroidJNI_SetFloatArrayElement_mF3230F001486735FB129DD4117DD01260C998343_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetFloatArrayElement(System.IntPtr,System.Int32,System.Single)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55175
+// Method Definition Index: 55335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetDoubleArrayElement_m82F4EBCB94088644F17F30C7AF48475E31BE5211 (intptr_t ___0_array, int32_t ___1_index, double ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8826,7 +8945,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetDoubleArrayElement_m82F4EB
 	_il2cpp_icall_func = (AndroidJNI_SetDoubleArrayElement_m82F4EBCB94088644F17F30C7AF48475E31BE5211_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetDoubleArrayElement(System.IntPtr,System.Int32,System.Double)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_val);
 }
-// Method Definition Index: 55176
+// Method Definition Index: 55336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetObjectArrayElement_mAEA12A91B1C20BF46CBFB5DC3B1D5AF95AA463B2 (intptr_t ___0_array, int32_t ___1_index, intptr_t ___2_obj, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8836,7 +8955,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetObjectArrayElement_mAEA12A
 	_il2cpp_icall_func = (AndroidJNI_SetObjectArrayElement_mAEA12A91B1C20BF46CBFB5DC3B1D5AF95AA463B2_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetObjectArrayElement(System.IntPtr,System.Int32,System.IntPtr)");
 	_il2cpp_icall_func(___0_array, ___1_index, ___2_obj);
 }
-// Method Definition Index: 55177
+// Method Definition Index: 55337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewDirectByteBuffer_m17389ED6D98CC0364180BAB43F2747B48FFDB107 (uint8_t* ___0_buffer, int64_t ___1_capacity, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8847,29 +8966,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewDirectByteBuffer_m1738
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_buffer, ___1_capacity);
 	return icallRetVal;
 }
-// Method Definition Index: 55178
+// Method Definition Index: 55338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewDirectByteBuffer_mA3DE61CE618552F4E241D9C027DC7819370D13EB (NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF ___0_buffer, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1439>
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_0 = ___0_buffer;
 		intptr_t L_1;
 		L_1 = AndroidJNI_NewDirectByteBufferFromNativeArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m5CA9D512889E4FD11E06BC83A1E6FE316CD1BC0F(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 55179
+// Method Definition Index: 55339
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewDirectByteBuffer_m933D59F86028E7B4AF11006992B2CDDD7BC854F3 (NativeArray_1_tC3AFDC9012293850DE671F2A1E55484968716190 ___0_buffer, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1444>
 		NativeArray_1_tC3AFDC9012293850DE671F2A1E55484968716190 L_0 = ___0_buffer;
 		intptr_t L_1;
 		L_1 = AndroidJNI_NewDirectByteBufferFromNativeArray_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mB9A49EBBCCE6CE5AF7544594285D5F56E7EF279C(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 55181
+// Method Definition Index: 55341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t* AndroidJNI_GetDirectBufferAddress_m0E0B127BFEB7AAF065829DC6AE11163D5616EBE8 (intptr_t ___0_buffer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8880,7 +8999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t* AndroidJNI_GetDirectBufferAddress_m0E
 	int8_t* icallRetVal = _il2cpp_icall_func(___0_buffer);
 	return icallRetVal;
 }
-// Method Definition Index: 55182
+// Method Definition Index: 55342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetDirectBufferCapacity_mCAC8D9C8E45481BE59FB17406E1E16D4F9628183 (intptr_t ___0_buffer, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8891,7 +9010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNI_GetDirectBufferCapacity_mC
 	int64_t icallRetVal = _il2cpp_icall_func(___0_buffer);
 	return icallRetVal;
 }
-// Method Definition Index: 55184
+// Method Definition Index: 55344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF AndroidJNI_GetDirectByteBuffer_m69EB5F58FB87F8F6848974E800F98EC4C11E7E50 (intptr_t ___0_buffer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8900,15 +9019,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t81F55263465517B73C455D3400CF67
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJNI_GetDirectBuffer_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m971CFD6732DCF55F07C2820EA7F2D685FED934CD_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1490>
 		intptr_t L_0 = ___0_buffer;
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_1;
 		L_1 = AndroidJNI_GetDirectBuffer_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m971CFD6732DCF55F07C2820EA7F2D685FED934CD(L_0, AndroidJNI_GetDirectBuffer_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m971CFD6732DCF55F07C2820EA7F2D685FED934CD_RuntimeMethod_var);
 		return L_1;
 	}
 }
-// Method Definition Index: 55185
+// Method Definition Index: 55345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tC3AFDC9012293850DE671F2A1E55484968716190 AndroidJNI_GetDirectSByteBuffer_m0B37CD4B8AA4309BCA9A17A0F65CC161B48E8017 (intptr_t ___0_buffer, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8917,18 +9036,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tC3AFDC9012293850DE671F2A1E5548
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJNI_GetDirectBuffer_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mD58C4C3DF41E0AFB0378C0FF602335B30319D382_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1495>
 		intptr_t L_0 = ___0_buffer;
 		NativeArray_1_tC3AFDC9012293850DE671F2A1E55484968716190 L_1;
 		L_1 = AndroidJNI_GetDirectBuffer_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mD58C4C3DF41E0AFB0378C0FF602335B30319D382(L_0, AndroidJNI_GetDirectBuffer_TisSByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_mD58C4C3DF41E0AFB0378C0FF602335B30319D382_RuntimeMethod_var);
 		return L_1;
 	}
 }
-// Method Definition Index: 55186
+// Method Definition Index: 55346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_RegisterNatives_m41F24DA5DCB80C5E593100B4A0166B8505C9F931 (intptr_t ___0_clazz, JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* ___1_methods, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* V_1 = NULL;
@@ -8937,6 +9055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_RegisterNatives_m41F24DA5D
 	memset((&V_3), 0, sizeof(V_3));
 	int32_t V_4 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1505>
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_0 = ___1_methods;
 		if (!L_0)
 		{
@@ -8954,11 +9073,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_RegisterNatives_m41F24DA5D
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1506>
 		return (-1);
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1507>
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_2 = ___1_methods;
 		V_1 = L_2;
 		V_2 = 0;
@@ -8967,12 +9088,14 @@ IL_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1507>
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_3 = V_1;
 		int32_t L_4 = V_2;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		JNINativeMethod_t92A9F760CD913D55613C0CD5A8CB4CB3F4722F59 L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_3 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1508>
 		JNINativeMethod_t92A9F760CD913D55613C0CD5A8CB4CB3F4722F59 L_7 = V_3;
 		String_t* L_8 = L_7.___name;
 		bool L_9;
@@ -8995,6 +9118,7 @@ IL_000f:
 
 IL_0031:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1509>
 		return (-1);
 	}
 
@@ -9006,6 +9130,7 @@ IL_0033:
 
 IL_0037:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1507>
 		int32_t L_14 = V_2;
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_15 = V_1;
 		NullCheck(L_15);
@@ -9016,18 +9141,21 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1514>
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_17 = ___1_methods;
 		NullCheck(L_17);
 		int32_t L_18 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_17)->max_length),NULL));
 		intptr_t L_19;
 		L_19 = AndroidJNI_RegisterNativesAllocate_m2F86513297C977FF48D7D1EC927AB9E9F8A6BE6A(L_18, NULL);
 		V_0 = L_19;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1515>
 		V_4 = 0;
 		goto IL_0080;
 	}
 
 IL_004b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1516>
 		intptr_t L_20 = V_0;
 		int32_t L_21 = V_4;
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_22 = ___1_methods;
@@ -9043,12 +9171,14 @@ IL_004b:
 		NullCheck(L_28);
 		intptr_t L_30 = ((L_28)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_29)))->___fnPtr;
 		AndroidJNI_RegisterNativesSet_mAB1A4FD2EB5BE4D1773EA5287C6CD03C8C9DCAC1(L_20, L_21, L_24, L_27, L_30, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1515>
 		int32_t L_31 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_31, 1));
 	}
 
 IL_0080:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1515>
 		int32_t L_32 = V_4;
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_33 = ___1_methods;
 		NullCheck(L_33);
@@ -9059,6 +9189,7 @@ IL_0080:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:1517>
 		intptr_t L_35 = ___0_clazz;
 		intptr_t L_36 = V_0;
 		JNINativeMethodU5BU5D_t3639BFC4021CAEE2FF84E6A07594B8AB2F119913* L_37 = ___1_methods;
@@ -9069,7 +9200,7 @@ IL_0080:
 		return L_39;
 	}
 }
-// Method Definition Index: 55187
+// Method Definition Index: 55347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_RegisterNativesAllocate_m2F86513297C977FF48D7D1EC927AB9E9F8A6BE6A (int32_t ___0_length, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9080,7 +9211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_RegisterNativesAllocate_m
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_length);
 	return icallRetVal;
 }
-// Method Definition Index: 55188
+// Method Definition Index: 55348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_RegisterNativesSet_mAB1A4FD2EB5BE4D1773EA5287C6CD03C8C9DCAC1 (intptr_t ___0_natives, int32_t ___1_idx, String_t* ___2_name, String_t* ___3_signature, intptr_t ___4_fnPtr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9211,7 +9342,7 @@ IL_006d:
 		return;
 	}
 }
-// Method Definition Index: 55189
+// Method Definition Index: 55349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_RegisterNativesAndFree_m2E2C1C1B3CEC86C3CCCC6D7B8E8A5467538D0518 (intptr_t ___0_clazz, intptr_t ___1_natives, int32_t ___2_n, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9222,7 +9353,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_RegisterNativesAndFree_m2E
 	int32_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_natives, ___2_n);
 	return icallRetVal;
 }
-// Method Definition Index: 55190
+// Method Definition Index: 55350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_UnregisterNatives_mFA7685BF971CE1DEC19A6E14EF80EBE6E979E82B (intptr_t ___0_clazz, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9233,7 +9364,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_UnregisterNatives_mFA7685B
 	int32_t icallRetVal = _il2cpp_icall_func(___0_clazz);
 	return icallRetVal;
 }
-// Method Definition Index: 55191
+// Method Definition Index: 55351
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_DumpReferenceTables_mEAA5E5F70FD7754DA3C43554319C7350022ABCA9 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9244,7 +9375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNI_DumpReferenceTables_mEAA5E5F7
 	bool icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 55192
+// Method Definition Index: 55352
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ReleaseStringChars_Injected_mE5D1C7E0A4FAAECAC5AD07552D5C832A0B04D48F (JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* ___0_str, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9254,7 +9385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_ReleaseStringChars_Injected_m
 	_il2cpp_icall_func = (AndroidJNI_ReleaseStringChars_Injected_mE5D1C7E0A4FAAECAC5AD07552D5C832A0B04D48F_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::ReleaseStringChars_Injected(UnityEngine.AndroidJNI/JStringBinding&)");
 	_il2cpp_icall_func(___0_str);
 }
-// Method Definition Index: 55193
+// Method Definition Index: 55353
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_FindClass_Injected_mF92C37E74183AD29ECB2EDE2FAE9C8155B93C959 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_name, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9265,7 +9396,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_FindClass_Injected_mF92C3
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_name);
 	return icallRetVal;
 }
-// Method Definition Index: 55194
+// Method Definition Index: 55354
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_ThrowNew_Injected_m7190FEA40BC371D238C9FC66F4A3CF8DF3827EC4 (intptr_t ___0_clazz, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9276,7 +9407,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNI_ThrowNew_Injected_m7190FEA
 	int32_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_message);
 	return icallRetVal;
 }
-// Method Definition Index: 55195
+// Method Definition Index: 55355
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FatalError_Injected_m5FD62573F42A76EEC5F47ADB72D70E712DA0AC89 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9286,7 +9417,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FatalError_Injected_m5FD62573
 	_il2cpp_icall_func = (AndroidJNI_FatalError_Injected_m5FD62573F42A76EEC5F47ADB72D70E712DA0AC89_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::FatalError_Injected(UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_message);
 }
-// Method Definition Index: 55196
+// Method Definition Index: 55356
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetMethodID_Injected_m141ED2170917D31404DF612A66AA46E65B04AE89 (intptr_t ___0_clazz, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_name, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9297,7 +9428,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetMethodID_Injected_m141
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_name, ___2_sig);
 	return icallRetVal;
 }
-// Method Definition Index: 55197
+// Method Definition Index: 55357
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetFieldID_Injected_mB66B723EB495B6AFA56F5F3ACE97FBB51753E3A9 (intptr_t ___0_clazz, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_name, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9308,7 +9439,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetFieldID_Injected_mB66B
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_name, ___2_sig);
 	return icallRetVal;
 }
-// Method Definition Index: 55198
+// Method Definition Index: 55358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticMethodID_Injected_m9CD817C0A0578D5B236BF5A8BEA8EC7A307FD01F (intptr_t ___0_clazz, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_name, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9319,7 +9450,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticMethodID_Injecte
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_name, ___2_sig);
 	return icallRetVal;
 }
-// Method Definition Index: 55199
+// Method Definition Index: 55359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticFieldID_Injected_m0551D536282B74A4E19E581D1D489C42C61B14DF (intptr_t ___0_clazz, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_name, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_sig, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9330,7 +9461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_GetStaticFieldID_Injected
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_clazz, ___1_name, ___2_sig);
 	return icallRetVal;
 }
-// Method Definition Index: 55200
+// Method Definition Index: 55360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewStringFromStr_Injected_m941B71C893F4B8FC41BB357889E31742E26CF3F0 (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_chars, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9341,7 +9472,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewStringFromStr_Injected
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_chars);
 	return icallRetVal;
 }
-// Method Definition Index: 55201
+// Method Definition Index: 55361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewString_Injected_m9C9115E800D1741532A06C446B50B60C4090382E (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_chars, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9352,7 +9483,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewString_Injected_m9C911
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_chars);
 	return icallRetVal;
 }
-// Method Definition Index: 55202
+// Method Definition Index: 55362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewStringUTF_Injected_m2DD36F116BD35AE94162D052AD2E5AB8D9AD456B (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_bytes, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9363,7 +9494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_NewStringUTF_Injected_m2D
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_bytes);
 	return icallRetVal;
 }
-// Method Definition Index: 55203
+// Method Definition Index: 55363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStringCharsInternal_Injected_m2C5A58C0E9D4DE54A176CB6E1FC9AE61CD78D801 (intptr_t ___0_str, JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* ___1_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9373,7 +9504,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStringCharsInternal_Inject
 	_il2cpp_icall_func = (AndroidJNI_GetStringCharsInternal_Injected_m2C5A58C0E9D4DE54A176CB6E1FC9AE61CD78D801_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::GetStringCharsInternal_Injected(System.IntPtr,UnityEngine.AndroidJNI/JStringBinding&)");
 	_il2cpp_icall_func(___0_str, ___1_ret);
 }
-// Method Definition Index: 55204
+// Method Definition Index: 55364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStringUTFChars_Injected_m2BD1E26296B13C87592A112D79A34044AFCA6AF5 (intptr_t ___0_str, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9383,7 +9514,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStringUTFChars_Injected_m2
 	_il2cpp_icall_func = (AndroidJNI_GetStringUTFChars_Injected_m2BD1E26296B13C87592A112D79A34044AFCA6AF5_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::GetStringUTFChars_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_str, ___1_ret);
 }
-// Method Definition Index: 55205
+// Method Definition Index: 55365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStringMethodUnsafeInternal_Injected_mDC6F5F4DA41AC6AAFFC2FE8C7E92CB7C01AFAE92 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* ___3_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9393,7 +9524,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStringMethodUnsafeInterna
 	_il2cpp_icall_func = (AndroidJNI_CallStringMethodUnsafeInternal_Injected_mDC6F5F4DA41AC6AAFFC2FE8C7E92CB7C01AFAE92_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::CallStringMethodUnsafeInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.jvalue*,UnityEngine.AndroidJNI/JStringBinding&)");
 	_il2cpp_icall_func(___0_obj, ___1_methodID, ___2_args, ___3_ret);
 }
-// Method Definition Index: 55206
+// Method Definition Index: 55366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStringFieldInternal_Injected_mC1D9DAA4DDD9C14A1B9CFE94BAEBEA5A4CE66573 (intptr_t ___0_obj, intptr_t ___1_fieldID, JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* ___2_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9403,7 +9534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStringFieldInternal_Inject
 	_il2cpp_icall_func = (AndroidJNI_GetStringFieldInternal_Injected_mC1D9DAA4DDD9C14A1B9CFE94BAEBEA5A4CE66573_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::GetStringFieldInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.AndroidJNI/JStringBinding&)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_ret);
 }
-// Method Definition Index: 55207
+// Method Definition Index: 55367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStringField_Injected_mB9D9DAD933CFFCC4D9F28108A4F847AC051588EC (intptr_t ___0_obj, intptr_t ___1_fieldID, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9413,7 +9544,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStringField_Injected_mB9D9
 	_il2cpp_icall_func = (AndroidJNI_SetStringField_Injected_mB9D9DAD933CFFCC4D9F28108A4F847AC051588EC_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStringField_Injected(System.IntPtr,System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_obj, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55208
+// Method Definition Index: 55368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStaticStringMethodUnsafeInternal_Injected_mFACB96ECECFDB2085775D92597680235BF10452E (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* ___2_args, JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* ___3_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9423,7 +9554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_CallStaticStringMethodUnsafeI
 	_il2cpp_icall_func = (AndroidJNI_CallStaticStringMethodUnsafeInternal_Injected_mFACB96ECECFDB2085775D92597680235BF10452E_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::CallStaticStringMethodUnsafeInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.jvalue*,UnityEngine.AndroidJNI/JStringBinding&)");
 	_il2cpp_icall_func(___0_clazz, ___1_methodID, ___2_args, ___3_ret);
 }
-// Method Definition Index: 55209
+// Method Definition Index: 55369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStaticStringFieldInternal_Injected_m0D7DAF76C40AA7A9984143EED3C1E21E362D9028 (intptr_t ___0_clazz, intptr_t ___1_fieldID, JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* ___2_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9433,7 +9564,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_GetStaticStringFieldInternal_
 	_il2cpp_icall_func = (AndroidJNI_GetStaticStringFieldInternal_Injected_m0D7DAF76C40AA7A9984143EED3C1E21E362D9028_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::GetStaticStringFieldInternal_Injected(System.IntPtr,System.IntPtr,UnityEngine.AndroidJNI/JStringBinding&)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_ret);
 }
-// Method Definition Index: 55210
+// Method Definition Index: 55370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticStringField_Injected_mF8B1737F3ADDD102CD982E6738502CFD936ABEF4 (intptr_t ___0_clazz, intptr_t ___1_fieldID, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_val, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9443,7 +9574,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_SetStaticStringField_Injected
 	_il2cpp_icall_func = (AndroidJNI_SetStaticStringField_Injected_mF8B1737F3ADDD102CD982E6738502CFD936ABEF4_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::SetStaticStringField_Injected(System.IntPtr,System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0_clazz, ___1_fieldID, ___2_val);
 }
-// Method Definition Index: 55211
+// Method Definition Index: 55371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ConvertToBooleanArray_Injected_m32D78F7974DFE164A3CD1C2574F1B83AF06565EF (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9454,7 +9585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ConvertToBooleanArray_Inj
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55212
+// Method Definition Index: 55372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToByteArray_Injected_m33EA80915ED682A92A1BCE495BF279ECFDB3D5CE (ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___0_array, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9465,7 +9596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNI_ToByteArray_Injected_m33E
 	intptr_t icallRetVal = _il2cpp_icall_func(___0_array);
 	return icallRetVal;
 }
-// Method Definition Index: 55213
+// Method Definition Index: 55373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FromBooleanArray_Injected_m232AC7888550C4D056AB1B5A0C87B6A1D8861F84 (intptr_t ___0_array, BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* ___1_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9475,7 +9606,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FromBooleanArray_Injected_m23
 	_il2cpp_icall_func = (AndroidJNI_FromBooleanArray_Injected_m232AC7888550C4D056AB1B5A0C87B6A1D8861F84_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::FromBooleanArray_Injected(System.IntPtr,UnityEngine.Bindings.BlittableArrayWrapper&)");
 	_il2cpp_icall_func(___0_array, ___1_ret);
 }
-// Method Definition Index: 55214
+// Method Definition Index: 55374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FromByteArray_Injected_m0F12983B3DB83DE571286963493D2B7C91EB3C5D (intptr_t ___0_array, BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* ___1_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9485,7 +9616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FromByteArray_Injected_m0F129
 	_il2cpp_icall_func = (AndroidJNI_FromByteArray_Injected_m0F12983B3DB83DE571286963493D2B7C91EB3C5D_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::FromByteArray_Injected(System.IntPtr,UnityEngine.Bindings.BlittableArrayWrapper&)");
 	_il2cpp_icall_func(___0_array, ___1_ret);
 }
-// Method Definition Index: 55215
+// Method Definition Index: 55375
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FromObjectArray_Injected_m3AAE2F0432DC9EF033843D3D6B809004D2B03B1F (intptr_t ___0_array, BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* ___1_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9495,7 +9626,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_FromObjectArray_Injected_m3AA
 	_il2cpp_icall_func = (AndroidJNI_FromObjectArray_Injected_m3AAE2F0432DC9EF033843D3D6B809004D2B03B1F_ftn)il2cpp_codegen_resolve_icall ("UnityEngine.AndroidJNI::FromObjectArray_Injected(System.IntPtr,UnityEngine.Bindings.BlittableArrayWrapper&)");
 	_il2cpp_icall_func(___0_array, ___1_ret);
 }
-// Method Definition Index: 55216
+// Method Definition Index: 55376
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNI_RegisterNativesSet_Injected_mB68F291C8E760B207B8E42B28088D6D01C80704D (intptr_t ___0_natives, int32_t ___1_idx, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_name, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___3_signature, intptr_t ___4_fnPtr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9567,11 +9698,11 @@ IL2CPP_EXTERN_C void JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74_ma
 IL2CPP_EXTERN_C void JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74_marshal_com_cleanup(JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 55217
+// Method Definition Index: 55377
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BCCDD91C2B9051 (JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:362>
 		int32_t L_0 = __this->___length;
 		if (L_0)
 		{
@@ -9579,6 +9710,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* JStringBinding_ToString_mD50BA7AA65
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:363>
 		intptr_t L_1 = __this->___chars;
 		bool L_2;
 		L_2 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_1, 0, NULL);
@@ -9599,6 +9731,7 @@ IL_0020:
 
 IL_0022:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:366>
 		intptr_t L_4 = __this->___chars;
 		void* L_5;
 		L_5 = IntPtr_op_Explicit_m2728CBA081E79B97DDCF1D4FAD77B309CA1E94BF(L_4, NULL);
@@ -9616,11 +9749,11 @@ IL2CPP_EXTERN_C  String_t* JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BC
 	_returnValue = JStringBinding_ToString_mD50BA7AA65F37BF1CD48CCAF39BCCDD91C2B9051(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 55218
+// Method Definition Index: 55378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JStringBinding_Dispose_m4182F892B4BFDAF1271D9FCAF22B7B3A4483ACE5 (JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:371>
 		int32_t L_0 = __this->___length;
 		if ((((int32_t)L_0) <= ((int32_t)0)))
 		{
@@ -9628,12 +9761,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JStringBinding_Dispose_m4182F892B4BFDAF1
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:372>
 		JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74 L_1 = (*(JStringBinding_t9B40246176FCFF5ECDCFADB38CEDA9A027ECAC74*)__this);
 		AndroidJNI_ReleaseStringChars_mCD43650F9D69C20DA0AF65D6186F6588873F155B(L_1, NULL);
 	}
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNI.bindings.cs:373>
 		return;
 	}
 }
@@ -9651,10 +9786,9 @@ IL2CPP_EXTERN_C  void JStringBinding_Dispose_m4182F892B4BFDAF1271D9FCAF22B7B3A44
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55219
+// Method Definition Index: 55379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
@@ -9668,9 +9802,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_CheckException_m465A2955F
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_5 = NULL;
 	String_t* V_6 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:9>
 		intptr_t L_0;
 		L_0 = AndroidJNI_ExceptionOccurred_mAE2AE7C57E06059383EDCAB956A01BDF7D03F54C(NULL);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:10>
 		intptr_t L_1 = V_0;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -9680,10 +9816,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_CheckException_m465A2955F
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:12>
 		AndroidJNI_ExceptionClear_m1205CD178ADB8E0E7EBDBE349AFA767D5D7758B8(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:13>
 		intptr_t L_3;
 		L_3 = AndroidJNI_FindClass_m6E9908108F8D828563AD510C5A355E71A9A493E9(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBFBE2EF02B478337E3E96E4014859EBED0CCE65C)), NULL);
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:14>
 		intptr_t L_4;
 		L_4 = AndroidJNI_FindClass_m6E9908108F8D828563AD510C5A355E71A9A493E9(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFDD3352BD99189DE5E9D144947AC562A510FA72E)), NULL);
 		V_2 = L_4;
@@ -9694,43 +9833,54 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_CheckException_m465A2955F
 
 FINALLY_008a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:28>
 				intptr_t L_5 = V_0;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_5, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:29>
 				intptr_t L_6 = V_1;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_6, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:30>
 				intptr_t L_7 = V_2;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_7, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:31>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:17>
 			intptr_t L_8 = V_1;
 			intptr_t L_9;
 			L_9 = AndroidJNI_GetMethodID_mA7FF961764CA4D68C4789E5A17926CE5FF9B3549(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral495DD512A2F1C21C6107D1EA689AF431C75A1C5A)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE4EE767F8D4A5FC13E8CF3DB41F06A5631E37D56)), NULL);
 			V_3 = L_9;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:18>
 			intptr_t L_10 = V_2;
 			intptr_t L_11;
 			L_11 = AndroidJNI_GetStaticMethodID_mA13B58796C4E210B46956723FE664B6D0130C5A3(L_10, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA1CA335EF287DF9364E8A16BB365BDAEB23ED4A3)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4163EC7E399C450E8F73BD99DA4C4E81184962CB)), NULL);
 			V_4 = L_11;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:19>
 			intptr_t L_12 = V_0;
 			intptr_t L_13 = V_3;
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_14;
 			L_14 = Array_Empty_Tisjvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225_mD8B08917D1DC7B424036208C74F0A7A6EC83DAAE_inline(((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Array_Empty_Tisjvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225_mD8B08917D1DC7B424036208C74F0A7A6EC83DAAE_RuntimeMethod_var)));
 			String_t* L_15;
 			L_15 = AndroidJNI_CallStringMethod_m52FAF2826B75AF2AEA8F848AEC973A682216EC4C(L_12, L_13, L_14, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:21>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_16 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var)), (uint32_t)1);
 			V_5 = L_16;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:22>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_17 = V_5;
 			NullCheck(L_17);
 			intptr_t L_18 = V_0;
 			((L_17)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___l = L_18;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:23>
 			intptr_t L_19 = V_2;
 			intptr_t L_20 = V_4;
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_21 = V_5;
 			String_t* L_22;
 			L_22 = AndroidJNI_CallStaticStringMethod_m7E8E3AFF8296764C324060E65B052B23500C18AB(L_19, L_20, L_21, NULL);
 			V_6 = L_22;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:24>
 			String_t* L_23 = V_6;
 			AndroidJavaException_t26383CDFF7DF5904124FA37E4E46B561FC3698BD* L_24 = (AndroidJavaException_t26383CDFF7DF5904124FA37E4E46B561FC3698BD*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidJavaException_t26383CDFF7DF5904124FA37E4E46B561FC3698BD_il2cpp_TypeInfo_var)));
 			AndroidJavaException__ctor_mD4B5992BB074504F8E86D79EA98752D3CB154541(L_24, L_15, L_23, NULL);
@@ -9748,14 +9898,15 @@ FINALLY_008a:
 
 IL_009d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 55220
+// Method Definition Index: 55380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_QueueDeleteGlobalRef_mC800F26B3A689FCEA01B7EB26F9CD7875BAF147B (intptr_t ___0_globalref, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:42>
 		intptr_t L_0 = ___0_globalref;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -9765,20 +9916,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_QueueDeleteGlobalRef_mC80
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:42>
 		intptr_t L_2 = ___0_globalref;
 		AndroidJNI_QueueDeleteGlobalRef_m1C78D0CD2C81BE9D6D6E57CD6C83CFF70F38CBF1(L_2, NULL);
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:43>
 		return;
 	}
 }
-// Method Definition Index: 55221
+// Method Definition Index: 55381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_DeleteWeakGlobalRef_mBC786B6240AB03EA493A71A43D4297871FFC679A (intptr_t ___0_globalref, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:47>
 		intptr_t L_0 = ___0_globalref;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -9788,20 +9941,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_DeleteWeakGlobalRef_mBC78
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:47>
 		intptr_t L_2 = ___0_globalref;
 		AndroidJNI_DeleteWeakGlobalRef_mA1F19C1656B86A22A339497C335C156648736E6D(L_2, NULL);
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 55222
+// Method Definition Index: 55382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094 (intptr_t ___0_localref, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:52>
 		intptr_t L_0 = ___0_localref;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -9811,19 +9966,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_DeleteLocalRef_m20303564C
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:52>
 		intptr_t L_2 = ___0_localref;
 		AndroidJNI_DeleteLocalRef_mD2A2B4F1C17A4F5863BB94F88F268E72FD120DBB(L_2, NULL);
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 55223
+// Method Definition Index: 55383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_NewString_m6A9EC18D8B122E7B901DB6BF469BFD38D1E8FE5A (String_t* ___0_chars, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -9832,12 +9988,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_NewString_m6A9EC18D8B
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:57>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:57>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:57>
 			String_t* L_0 = ___0_chars;
 			intptr_t L_1;
 			L_1 = AndroidJNI_NewString_m6F3143989EFE907B5D0091850D1754421795A39B(L_0, NULL);
@@ -9856,14 +10015,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:58>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55224
+// Method Definition Index: 55384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_GetStringChars_mE246814CD8FF4EDDEE6EBF107367C4A8EAF03849 (intptr_t ___0_str, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -9871,12 +10030,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_GetStringChars_mE246
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:67>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:67>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:67>
 			intptr_t L_0 = ___0_str;
 			String_t* L_1;
 			L_1 = AndroidJNI_GetStringChars_mB61E4F713A2457F7DF053DBFE4455A559DA9623C(L_0, NULL);
@@ -9895,14 +10057,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:68>
 		String_t* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55225
+// Method Definition Index: 55385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetObjectClass_m6FD815CB0F9760199ACD03D16FC88FED055BC9F3 (intptr_t ___0_ptr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -9911,12 +10073,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetObjectClass_m6FD81
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:77>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:77>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:77>
 			intptr_t L_0 = ___0_ptr;
 			intptr_t L_1;
 			L_1 = AndroidJNI_GetObjectClass_m418C2D7DAE432AD104209833A0DF06B16E1E74B5(L_0, NULL);
@@ -9935,14 +10100,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:78>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55226
+// Method Definition Index: 55386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetStaticMethodID_mAD5134FF6DE446852F3F28B791C15ADBD5E9E5E8 (intptr_t ___0_clazz, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -9951,12 +10116,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetStaticMethodID_mAD
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:82>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:82>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:82>
 			intptr_t L_0 = ___0_clazz;
 			String_t* L_1 = ___1_name;
 			String_t* L_2 = ___2_sig;
@@ -9977,14 +10145,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:83>
 		intptr_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55227
+// Method Definition Index: 55387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetMethodID_mF095B57A77BE529D51F369D94B66D14C2BC88536 (intptr_t ___0_obj, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -9993,12 +10161,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetMethodID_mF095B57A
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:87>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:87>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:87>
 			intptr_t L_0 = ___0_obj;
 			String_t* L_1 = ___1_name;
 			String_t* L_2 = ___2_sig;
@@ -10019,14 +10190,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:88>
 		intptr_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55228
+// Method Definition Index: 55388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetFieldID_mAD9554C6DCE9389C441A9AB556001211B9B2663D (intptr_t ___0_clazz, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -10035,12 +10206,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetFieldID_mAD9554C6D
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:92>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:92>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:92>
 			intptr_t L_0 = ___0_clazz;
 			String_t* L_1 = ___1_name;
 			String_t* L_2 = ___2_sig;
@@ -10061,14 +10235,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:93>
 		intptr_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55229
+// Method Definition Index: 55389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetStaticFieldID_mCCCE792F7BE47B6370951D417CCB1E2713DBF482 (intptr_t ___0_clazz, String_t* ___1_name, String_t* ___2_sig, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -10077,12 +10251,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetStaticFieldID_mCCC
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:97>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:97>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:97>
 			intptr_t L_0 = ___0_clazz;
 			String_t* L_1 = ___1_name;
 			String_t* L_2 = ___2_sig;
@@ -10103,14 +10280,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:98>
 		intptr_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55230
+// Method Definition Index: 55390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_FromReflectedMethod_mED131988778BF0267C4CE711854D4BC26D0D960B (intptr_t ___0_refMethod, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -10119,12 +10296,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_FromReflectedMethod_m
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:102>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:102>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:102>
 			intptr_t L_0 = ___0_refMethod;
 			intptr_t L_1;
 			L_1 = AndroidJNI_FromReflectedMethod_m1613634C8A528B0A2A1F6828B609F31792B7DF43(L_0, NULL);
@@ -10143,14 +10323,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:103>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55231
+// Method Definition Index: 55391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B (String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -10159,12 +10339,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_FindClass_m2E8072B600
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:112>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:112>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:112>
 			String_t* L_0 = ___0_name;
 			intptr_t L_1;
 			L_1 = AndroidJNI_FindClass_m6E9908108F8D828563AD510C5A355E71A9A493E9(L_0, NULL);
@@ -10183,15 +10366,16 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:113>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55232
+// Method Definition Index: 55392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_PushLocalFrame_mBD80F37B9AA8EF3360C22C260458B0B8CAC0876B (int32_t ___0_capacity, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:117>
 		int32_t L_0 = ___0_capacity;
 		int32_t L_1;
 		L_1 = AndroidJNI_PushLocalFrame_m2D8050A3799AEBB4A7E506E6790839EB66932E10(L_0, NULL);
@@ -10201,18 +10385,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_PushLocalFrame_mBD80F37B9
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:118>
 		AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
 	}
 
 IL_000e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:119>
 		return;
 	}
 }
-// Method Definition Index: 55233
+// Method Definition Index: 55393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_NewObject_m0DEC2DAD0835B99FC58E6B44F14994A7EE05565E (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -10221,12 +10406,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_NewObject_m0DEC2DAD08
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:128>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:128>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:128>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -10247,30 +10435,34 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:129>
 		intptr_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55234
+// Method Definition Index: 55394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticObjectField_m7757F7E30F8122DAF89F138A8AE727CB896BC721 (intptr_t ___0_clazz, intptr_t ___1_fieldID, intptr_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:133>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:133>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:133>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			intptr_t L_2 = ___2_val;
 			AndroidJNI_SetStaticObjectField_mFA62D317DCE3F48E5D63FBA0AC3464977C0459A3(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:133>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10285,29 +10477,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:134>
 		return;
 	}
 }
-// Method Definition Index: 55235
+// Method Definition Index: 55395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticStringField_m445D977B2374056C6E4607FAEDB7E99A1353E2EE (intptr_t ___0_clazz, intptr_t ___1_fieldID, String_t* ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:138>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:138>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:138>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			String_t* L_2 = ___2_val;
 			AndroidJNI_SetStaticStringField_m42D87A914D4AD4DAE0B66661BAE6B708F4ED3AF8(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:138>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10322,29 +10518,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:139>
 		return;
 	}
 }
-// Method Definition Index: 55236
+// Method Definition Index: 55396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticCharField_m2B8245275C36525798C869B7B1088B25BA663613 (intptr_t ___0_clazz, intptr_t ___1_fieldID, Il2CppChar ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:143>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:143>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:143>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			Il2CppChar L_2 = ___2_val;
 			AndroidJNI_SetStaticCharField_m73B891760479DB05E0C3EC3D60F90D4503AA67A0(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:143>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10359,29 +10559,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:144>
 		return;
 	}
 }
-// Method Definition Index: 55237
+// Method Definition Index: 55397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticDoubleField_mA0253927D476917D2158A9CE29F1BF535485B956 (intptr_t ___0_clazz, intptr_t ___1_fieldID, double ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:148>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:148>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:148>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			double L_2 = ___2_val;
 			AndroidJNI_SetStaticDoubleField_mF7F4869A92C98895DC79F0EEBEB0DA0C576CBDF7(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:148>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10396,29 +10600,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:149>
 		return;
 	}
 }
-// Method Definition Index: 55238
+// Method Definition Index: 55398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticFloatField_mB2EDDE632AB2088CD12F1FD12174FB86990BCBEE (intptr_t ___0_clazz, intptr_t ___1_fieldID, float ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:153>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:153>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:153>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			float L_2 = ___2_val;
 			AndroidJNI_SetStaticFloatField_m836FCB6A7FB278526013F0C7BCAFCE33F2D7C016(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:153>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10433,29 +10641,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:154>
 		return;
 	}
 }
-// Method Definition Index: 55239
+// Method Definition Index: 55399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticLongField_m299AAC2DE8B6747B0B5E109BABB2F3A4FC1F486E (intptr_t ___0_clazz, intptr_t ___1_fieldID, int64_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:158>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:158>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:158>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int64_t L_2 = ___2_val;
 			AndroidJNI_SetStaticLongField_mEEDC663D7A85F4DAEE0CA7935EF5E27CD377E5FA(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:158>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10470,29 +10682,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:159>
 		return;
 	}
 }
-// Method Definition Index: 55240
+// Method Definition Index: 55400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticShortField_m92534AAA86D7E1055E12936C8A7BD6B865B7DB81 (intptr_t ___0_clazz, intptr_t ___1_fieldID, int16_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:163>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:163>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:163>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int16_t L_2 = ___2_val;
 			AndroidJNI_SetStaticShortField_mBC6DC87D8235408532C23E5CDB19C178C5F2D77E(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:163>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10507,29 +10723,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:164>
 		return;
 	}
 }
-// Method Definition Index: 55241
+// Method Definition Index: 55401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticSByteField_m242120982A9227E1E8344FFE9F06FD74986D15E9 (intptr_t ___0_clazz, intptr_t ___1_fieldID, int8_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:168>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:168>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:168>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int8_t L_2 = ___2_val;
 			AndroidJNI_SetStaticSByteField_mCA2EA01B1AD261349CD5BE1E3F7AD43A8596837C(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:168>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10544,29 +10764,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:169>
 		return;
 	}
 }
-// Method Definition Index: 55242
+// Method Definition Index: 55402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticBooleanField_mBE4E40DA1B07A29D356AEEE6CB9519F2B3621AC9 (intptr_t ___0_clazz, intptr_t ___1_fieldID, bool ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:173>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:173>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:173>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			bool L_2 = ___2_val;
 			AndroidJNI_SetStaticBooleanField_m18BC2337480DF6ED4F40F9B674D5DAA19225F3D2(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:173>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10581,29 +10805,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:174>
 		return;
 	}
 }
-// Method Definition Index: 55243
+// Method Definition Index: 55403
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStaticIntField_m1E20F6C72260CAFBF73207DCEC1816B2816EEBE1 (intptr_t ___0_clazz, intptr_t ___1_fieldID, int32_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:178>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:178>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:178>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int32_t L_2 = ___2_val;
 			AndroidJNI_SetStaticIntField_mCBEADFA609B9541779AC51B1FE200B50D51C10F7(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:178>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10618,13 +10846,13 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:179>
 		return;
 	}
 }
-// Method Definition Index: 55244
+// Method Definition Index: 55404
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetStaticObjectField_mB6B9A9EB2619DFDF1DA56300BF9FEC19BF883867 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -10633,12 +10861,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetStaticObjectField_
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:183>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:183>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:183>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			intptr_t L_2;
@@ -10658,14 +10889,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:184>
 		intptr_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55245
+// Method Definition Index: 55405
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_GetStaticStringField_mB3D1325B08A38C7DAF1FA3E6CB52F6D8E0A2CB47 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10673,12 +10904,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_GetStaticStringField
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:188>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:188>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:188>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			String_t* L_2;
@@ -10698,14 +10932,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:189>
 		String_t* L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55246
+// Method Definition Index: 55406
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_GetStaticCharField_mF70F6D197261364AF2A9E875D84DDDA35BD0ED96 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Il2CppChar V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10713,12 +10947,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_GetStaticCharField_
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:193>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:193>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:193>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			Il2CppChar L_2;
@@ -10738,14 +10975,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:194>
 		Il2CppChar L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55247
+// Method Definition Index: 55407
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_GetStaticDoubleField_mEB86F2CE1F3879AAA9DEDA4B496F882C0E1DCBC2 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10753,12 +10990,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_GetStaticDoubleField_mE
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:198>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:198>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:198>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			double L_2;
@@ -10778,14 +11018,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:199>
 		double L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55248
+// Method Definition Index: 55408
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_GetStaticFloatField_mD1456B729026959309A839C2647279C0B6541356 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10793,12 +11033,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_GetStaticFloatField_mD14
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:203>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:203>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:203>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			float L_2;
@@ -10818,14 +11061,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:204>
 		float L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55249
+// Method Definition Index: 55409
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_GetStaticLongField_mABC2B933CEB757E3FAF1FD6C60AA0C4D38E9C49D (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10833,12 +11076,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_GetStaticLongField_mAB
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:208>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:208>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:208>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int64_t L_2;
@@ -10858,14 +11104,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:209>
 		int64_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55250
+// Method Definition Index: 55410
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_GetStaticShortField_m83716D4D85B30F26803F866AC47D5C04AAB5D320 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int16_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10873,12 +11119,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_GetStaticShortField_m8
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:213>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:213>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:213>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int16_t L_2;
@@ -10898,14 +11147,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:214>
 		int16_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55251
+// Method Definition Index: 55411
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_GetStaticSByteField_m77596E5B1AE58DAFF39268AC954CAD53974A688D (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int8_t V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10913,12 +11162,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_GetStaticSByteField_m77
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:218>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:218>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:218>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int8_t L_2;
@@ -10938,14 +11190,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:219>
 		int8_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55252
+// Method Definition Index: 55412
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_GetStaticBooleanField_m172BEAA3F0AB6754EA5F1AD30C36DAA0D3D7C666 (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10953,12 +11205,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_GetStaticBooleanField_m17
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:223>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:223>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:223>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			bool L_2;
@@ -10978,14 +11233,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:224>
 		bool L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55253
+// Method Definition Index: 55413
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_GetStaticIntField_m0698D50C44E490A009E8388C7321630DED5973BD (intptr_t ___0_clazz, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -10993,12 +11248,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_GetStaticIntField_m069
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:228>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:228>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:228>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_fieldID;
 			int32_t L_2;
@@ -11018,30 +11276,34 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:229>
 		int32_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55254
+// Method Definition Index: 55414
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_CallStaticVoidMethod_m6550C24C8D4E39C18D1D9C97FD2DBEED5452DFC2 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:238>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:238>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:238>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
 			AndroidJNI_CallStaticVoidMethod_m12188877F62FA50C21D16ABEF706410E81651D50(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:238>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11056,14 +11318,15 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:239>
 		return;
 	}
 }
-// Method Definition Index: 55255
+// Method Definition Index: 55415
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallStaticObjectMethod_m545474765D15AC9B0144192760B45BAA963B8F5E (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:243>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -11075,10 +11338,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallStaticObjectMetho
 		return L_4;
 	}
 }
-// Method Definition Index: 55256
+// Method Definition Index: 55416
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallStaticObjectMethod_m3171BFAEF780EEF400AD592B6F040E7BE87C2387 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -11087,12 +11349,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallStaticObjectMetho
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:248>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:248>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:248>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11113,15 +11378,16 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:249>
 		intptr_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55257
+// Method Definition Index: 55417
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_CallStaticStringMethod_m8BD92117111558CC00540B45437B4A90222B89BE (intptr_t ___0_clazz, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:253>
 		intptr_t L_0 = ___0_clazz;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -11133,13 +11399,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_CallStaticStringMeth
 		return L_4;
 	}
 }
-// Method Definition Index: 55258
+// Method Definition Index: 55418
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_CallStaticStringMethod_m4E150E34CC6DBF27A955F8DAEE5941D6E10879C0 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:258>
 		V_0 = (String_t*)NULL;
 	}
 	{
@@ -11149,6 +11415,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_CallStaticStringMeth
 FINALLY_000f:
 			{
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:266>
 					String_t* L_0 = V_0;
 					if (L_0)
 					{
@@ -11156,23 +11423,27 @@ FINALLY_000f:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:267>
 					AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
 				}
 
 IL_0017:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:268>
 					return;
 				}
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:261>
 			intptr_t L_1 = ___0_clazz;
 			intptr_t L_2 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_3 = ___2_args;
 			String_t* L_4;
 			L_4 = AndroidJNI_CallStaticStringMethod_m42628886D81E2DB3F9802AEC7A872B5EB5044FE7(L_1, L_2, L_3, NULL);
 			V_0 = L_4;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:262>
 			String_t* L_5 = V_0;
 			V_1 = L_5;
 			goto IL_0018;
@@ -11189,14 +11460,14 @@ IL_0017:
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:269>
 		String_t* L_6 = V_1;
 		return L_6;
 	}
 }
-// Method Definition Index: 55259
+// Method Definition Index: 55419
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_CallStaticCharMethod_mC4B40190CE095728E823AB8B724ECDC8F4B36155 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Il2CppChar V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11204,12 +11475,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_CallStaticCharMetho
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:278>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:278>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:278>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11230,14 +11504,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:279>
 		Il2CppChar L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55260
+// Method Definition Index: 55420
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_CallStaticDoubleMethod_m73F1D51601D6849EE480389B4E43AED68C42B2B5 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11245,12 +11519,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_CallStaticDoubleMethod_
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:288>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:288>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:288>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11271,14 +11548,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:289>
 		double L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55261
+// Method Definition Index: 55421
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_CallStaticFloatMethod_m3F5419A10B9DF599352938B2BAD8866F8F112364 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11286,12 +11563,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_CallStaticFloatMethod_m3
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:298>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:298>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:298>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11312,14 +11592,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:299>
 		float L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55262
+// Method Definition Index: 55422
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_CallStaticLongMethod_mDDE01239BEFCF007ECE05E51A249B3EB5BB61234 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11327,12 +11607,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_CallStaticLongMethod_m
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:308>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:308>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:308>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11353,14 +11636,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:309>
 		int64_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55263
+// Method Definition Index: 55423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_CallStaticShortMethod_m8330383670ECCD7E24CDD68C419745E486FA6426 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int16_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11368,12 +11651,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_CallStaticShortMethod_
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:318>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:318>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:318>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11394,14 +11680,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:319>
 		int16_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55264
+// Method Definition Index: 55424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_CallStaticSByteMethod_m3E1F75978A2D686BC32DBF5A2F1F70F0D746C2B7 (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int8_t V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11409,12 +11695,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_CallStaticSByteMethod_m
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:328>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:328>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:328>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11435,14 +11724,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:329>
 		int8_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55265
+// Method Definition Index: 55425
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_CallStaticBooleanMethod_m652685AC18F590965249C0F9B107C00C142595BB (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11450,12 +11739,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_CallStaticBooleanMethod_m
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:338>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:338>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:338>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11476,14 +11768,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:339>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55266
+// Method Definition Index: 55426
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_CallStaticIntMethod_m915549FA8FD7FB93B57A9708AD759488EA64418C (intptr_t ___0_clazz, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11491,12 +11783,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_CallStaticIntMethod_m9
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:348>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:348>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:348>
 			intptr_t L_0 = ___0_clazz;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -11517,30 +11812,34 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:349>
 		int32_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55267
+// Method Definition Index: 55427
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetObjectField_mFE500926F9C963FF106E8AA30A16F4C671BAA8CA (intptr_t ___0_obj, intptr_t ___1_fieldID, intptr_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:353>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:353>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:353>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			intptr_t L_2 = ___2_val;
 			AndroidJNI_SetObjectField_m6BA777B66D76ECD1E34D69D800A8F2F51C51026C(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:353>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11555,29 +11854,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:354>
 		return;
 	}
 }
-// Method Definition Index: 55268
+// Method Definition Index: 55428
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetStringField_m649363D4E87763D6A9760359EAFB29802E90B409 (intptr_t ___0_obj, intptr_t ___1_fieldID, String_t* ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:358>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:358>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:358>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			String_t* L_2 = ___2_val;
 			AndroidJNI_SetStringField_mE9B2983BC7C61C0EEEA3FA31484B570B48E210DC(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:358>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11592,29 +11895,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:359>
 		return;
 	}
 }
-// Method Definition Index: 55269
+// Method Definition Index: 55429
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetCharField_m69D09A6A2CEA55D84B240FE32D90300AAB1334F9 (intptr_t ___0_obj, intptr_t ___1_fieldID, Il2CppChar ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:363>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:363>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:363>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			Il2CppChar L_2 = ___2_val;
 			AndroidJNI_SetCharField_m86543FBDB219D090EFEA141F679CCD22E195B680(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:363>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11629,29 +11936,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:364>
 		return;
 	}
 }
-// Method Definition Index: 55270
+// Method Definition Index: 55430
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetDoubleField_mE93D0C5EC2019A1B657BD32970FE6EFC9B005A58 (intptr_t ___0_obj, intptr_t ___1_fieldID, double ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:368>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:368>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:368>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			double L_2 = ___2_val;
 			AndroidJNI_SetDoubleField_m30FB81E1DEE48DB3C22117F3D017813A204B474D(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:368>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11666,29 +11977,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:369>
 		return;
 	}
 }
-// Method Definition Index: 55271
+// Method Definition Index: 55431
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetFloatField_m589CA6B8DD2BFD4515C5AEAE3772782B293F02C3 (intptr_t ___0_obj, intptr_t ___1_fieldID, float ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:373>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:373>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:373>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			float L_2 = ___2_val;
 			AndroidJNI_SetFloatField_m953B7DC631E56432E2AB59154CAC15EE10B28E02(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:373>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11703,29 +12018,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:374>
 		return;
 	}
 }
-// Method Definition Index: 55272
+// Method Definition Index: 55432
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetLongField_m13905547F5CDC7E01AB0D8C787BF98DC2870EC35 (intptr_t ___0_obj, intptr_t ___1_fieldID, int64_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:378>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:378>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:378>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int64_t L_2 = ___2_val;
 			AndroidJNI_SetLongField_m763D39D8B341907F54921AF5EFE4E0C37EB44B00(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:378>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11740,29 +12059,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:379>
 		return;
 	}
 }
-// Method Definition Index: 55273
+// Method Definition Index: 55433
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetShortField_mF95E569C142DEDD604CE8BA7617328B3EDDD2F0D (intptr_t ___0_obj, intptr_t ___1_fieldID, int16_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:383>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:383>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:383>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int16_t L_2 = ___2_val;
 			AndroidJNI_SetShortField_m8811FC677647B47F855FC9533D51437517B53066(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:383>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11777,29 +12100,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:384>
 		return;
 	}
 }
-// Method Definition Index: 55274
+// Method Definition Index: 55434
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetSByteField_mB021168746571E7CAA8C0EAD7AA7F02C18B5EE33 (intptr_t ___0_obj, intptr_t ___1_fieldID, int8_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:388>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:388>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:388>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int8_t L_2 = ___2_val;
 			AndroidJNI_SetSByteField_mA360303CC36670BDC442E1366D64333A5363D09F(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:388>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11814,29 +12141,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:389>
 		return;
 	}
 }
-// Method Definition Index: 55275
+// Method Definition Index: 55435
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetBooleanField_m5279EA41B214699E79733DC6C93259CC9DCA1D9E (intptr_t ___0_obj, intptr_t ___1_fieldID, bool ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:393>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:393>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:393>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			bool L_2 = ___2_val;
 			AndroidJNI_SetBooleanField_m9A22242BD25A8B3802C05F70C2EB5ACE7E8BF2A0(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:393>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11851,29 +12182,33 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:394>
 		return;
 	}
 }
-// Method Definition Index: 55276
+// Method Definition Index: 55436
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_SetIntField_mD238DA37BA1B3D7693484237951A6EFEA9C62120 (intptr_t ___0_obj, intptr_t ___1_fieldID, int32_t ___2_val, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:398>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:398>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:398>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int32_t L_2 = ___2_val;
 			AndroidJNI_SetIntField_mCAB8E0B5C4F1773F6CAF81731DFB224FB78F0138(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:398>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11888,13 +12223,13 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:399>
 		return;
 	}
 }
-// Method Definition Index: 55277
+// Method Definition Index: 55437
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetObjectField_mCF3BB1C38718D6F55081126BC7F6C286B382B275 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -11903,12 +12238,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetObjectField_mCF3BB
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:403>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:403>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:403>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			intptr_t L_2;
@@ -11928,14 +12266,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:404>
 		intptr_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55278
+// Method Definition Index: 55438
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_GetStringField_mADFCA05D6DE790600B57E90B20F2E75AFC036B0F (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11943,12 +12281,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_GetStringField_mADFC
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:408>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:408>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:408>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			String_t* L_2;
@@ -11968,14 +12309,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:409>
 		String_t* L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55279
+// Method Definition Index: 55439
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_GetCharField_m8301FA96B40E27C032590FE3F8E84A777A4739C3 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Il2CppChar V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -11983,12 +12324,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_GetCharField_m8301F
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:413>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:413>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:413>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			Il2CppChar L_2;
@@ -12008,14 +12352,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:414>
 		Il2CppChar L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55280
+// Method Definition Index: 55440
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_GetDoubleField_mBCBD5E80223EDECC06FA783F34149E3625219074 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12023,12 +12367,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_GetDoubleField_mBCBD5E8
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:418>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:418>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:418>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			double L_2;
@@ -12048,14 +12395,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:419>
 		double L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55281
+// Method Definition Index: 55441
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_GetFloatField_m1EAA1ED33002BBA28CA2B630521D6BF1B7D3A2E7 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12063,12 +12410,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_GetFloatField_m1EAA1ED33
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:423>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:423>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:423>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			float L_2;
@@ -12088,14 +12438,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:424>
 		float L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55282
+// Method Definition Index: 55442
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_GetLongField_m7DD751358D10BB276D8A95D413B9DFB1E8EE81D8 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12103,12 +12453,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_GetLongField_m7DD75135
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:428>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:428>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:428>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int64_t L_2;
@@ -12128,14 +12481,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:429>
 		int64_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55283
+// Method Definition Index: 55443
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_GetShortField_m5D21E87061C1DAC89DF58671C53432D0361F0C6E (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int16_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12143,12 +12496,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_GetShortField_m5D21E87
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:433>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:433>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:433>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int16_t L_2;
@@ -12168,14 +12524,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:434>
 		int16_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55284
+// Method Definition Index: 55444
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_GetSByteField_mAD3B08AA8A97F77CAE17DD25B0F389AFAC2023B1 (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int8_t V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12183,12 +12539,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_GetSByteField_mAD3B08AA
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:438>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:438>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:438>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int8_t L_2;
@@ -12208,14 +12567,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:439>
 		int8_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55285
+// Method Definition Index: 55445
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_GetBooleanField_m34F37B560A6AEC81B9061FB3B72698C84720435D (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12223,12 +12582,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_GetBooleanField_m34F37B56
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:443>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:443>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:443>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			bool L_2;
@@ -12248,14 +12610,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:444>
 		bool L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55286
+// Method Definition Index: 55446
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_GetIntField_mBD983688B73063DE5C55D320F60F266443FAC97C (intptr_t ___0_obj, intptr_t ___1_fieldID, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12263,12 +12625,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_GetIntField_mBD983688B
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:448>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:448>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:448>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_fieldID;
 			int32_t L_2;
@@ -12288,30 +12653,34 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:449>
 		int32_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55287
+// Method Definition Index: 55447
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJNISafe_CallVoidMethod_mC5385EEE65AD90278C00FE8DD589A63EB2CF32FB (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:458>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:458>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:458>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
 			AndroidJNI_CallVoidMethod_m5A3A884F6B2257FF6D7FDD769AE54B508EA5CD88(L_0, L_1, L_2, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:458>
 			goto IL_0010;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -12326,14 +12695,15 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:459>
 		return;
 	}
 }
-// Method Definition Index: 55288
+// Method Definition Index: 55448
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallObjectMethod_mBA06053048352614B802E9429FFF50C4A1B56057 (intptr_t ___0_obj, intptr_t ___1_methodID, jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:463>
 		intptr_t L_0 = ___0_obj;
 		intptr_t L_1 = ___1_methodID;
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_2 = ___2_args;
@@ -12345,10 +12715,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallObjectMethod_mBA0
 		return L_4;
 	}
 }
-// Method Definition Index: 55289
+// Method Definition Index: 55449
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallObjectMethod_m12F882542956F2920187AADCD0295D4E32124BEF (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -12357,12 +12726,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_CallObjectMethod_m12F
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:468>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:468>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:468>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12383,17 +12755,18 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:469>
 		intptr_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55290
+// Method Definition Index: 55450
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_CallStringMethod_m4E40DA54A224C0C10A8C600CAC1C2C838B69264C (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	String_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:478>
 		V_0 = (String_t*)NULL;
 	}
 	{
@@ -12403,6 +12776,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJNISafe_CallStringMethod_m4E
 FINALLY_000f:
 			{
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:486>
 					String_t* L_0 = V_0;
 					if (L_0)
 					{
@@ -12410,23 +12784,27 @@ FINALLY_000f:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:487>
 					AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
 				}
 
 IL_0017:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:488>
 					return;
 				}
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:481>
 			intptr_t L_1 = ___0_obj;
 			intptr_t L_2 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_3 = ___2_args;
 			String_t* L_4;
 			L_4 = AndroidJNI_CallStringMethod_m1255E35A517F4BC178F1FC3CA06A6ECDDCF08490(L_1, L_2, L_3, NULL);
 			V_0 = L_4;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:482>
 			String_t* L_5 = V_0;
 			V_1 = L_5;
 			goto IL_0018;
@@ -12443,14 +12821,14 @@ IL_0017:
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:489>
 		String_t* L_6 = V_1;
 		return L_6;
 	}
 }
-// Method Definition Index: 55291
+// Method Definition Index: 55451
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_CallCharMethod_mB777FAF5E9D1BFF480B7EDD5AA5352F30797E1DD (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Il2CppChar V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12458,12 +12836,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppChar AndroidJNISafe_CallCharMethod_mB77
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:498>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:498>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:498>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12484,14 +12865,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:499>
 		Il2CppChar L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55292
+// Method Definition Index: 55452
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_CallDoubleMethod_m01B318F7CA4F90C54D689CF0CD84DF312E68CB5E (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12499,12 +12880,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double AndroidJNISafe_CallDoubleMethod_m01B31
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:508>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:508>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:508>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12525,14 +12909,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:509>
 		double L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55293
+// Method Definition Index: 55453
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_CallFloatMethod_m7437E60E0985885D721F1592E4DACF8246F69BBE (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12540,12 +12924,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidJNISafe_CallFloatMethod_m7437E60
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:518>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:518>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:518>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12566,14 +12953,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:519>
 		float L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55294
+// Method Definition Index: 55454
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_CallLongMethod_mD04CC840004334A567747BD526F88A813CB833B6 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12581,12 +12968,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t AndroidJNISafe_CallLongMethod_mD04CC8
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:528>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:528>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:528>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12607,14 +12997,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:529>
 		int64_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55295
+// Method Definition Index: 55455
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_CallShortMethod_m7C82D811B75161D4567651B0D85E5F7A2ED83A97 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int16_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12622,12 +13012,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int16_t AndroidJNISafe_CallShortMethod_m7C82D
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:538>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:538>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:538>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12648,14 +13041,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:539>
 		int16_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55296
+// Method Definition Index: 55456
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_CallSByteMethod_m03F9BD1288769A14F5CE8477DACDD62F6D0B77E7 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int8_t V_0 = 0x0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12663,12 +13056,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int8_t AndroidJNISafe_CallSByteMethod_m03F9BD
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:548>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:548>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:548>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12689,14 +13085,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:549>
 		int8_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55297
+// Method Definition Index: 55457
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_CallBooleanMethod_m2F5824C9EA5D1586C7E555F9F8DE01D84757D972 (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12704,12 +13100,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJNISafe_CallBooleanMethod_m2F5824
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:558>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:558>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:558>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12730,14 +13129,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:559>
 		bool L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55298
+// Method Definition Index: 55458
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_CallIntMethod_m60318205A7EAD0C5CC0643106A7044F1563DCC0E (intptr_t ___0_obj, intptr_t ___1_methodID, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___2_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12745,12 +13144,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_CallIntMethod_m6031820
 
 FINALLY_000b:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:568>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:568>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:568>
 			intptr_t L_0 = ___0_obj;
 			intptr_t L_1 = ___1_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_2 = ___2_args;
@@ -12771,14 +13173,14 @@ FINALLY_000b:
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:569>
 		int32_t L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 55299
+// Method Definition Index: 55459
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* AndroidJNISafe_FromCharArray_m54EDC9D2BE92F9973F4E00EE953EE242B231EA96 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12786,12 +13188,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:578>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:578>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:578>
 			intptr_t L_0 = ___0_array;
 			CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_1;
 			L_1 = AndroidJNI_FromCharArray_m7149E127743A7D659017D1E1C3B174C3D615C638(L_0, NULL);
@@ -12810,14 +13215,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:579>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55300
+// Method Definition Index: 55460
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* AndroidJNISafe_FromDoubleArray_mDEA8F2C7854101272F3A2733F351B570AAD5D9D9 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12825,12 +13230,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:583>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:583>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:583>
 			intptr_t L_0 = ___0_array;
 			DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_1;
 			L_1 = AndroidJNI_FromDoubleArray_mF5D9E2F0D26862F10C98E8ECC8EB436EB9804692(L_0, NULL);
@@ -12849,14 +13257,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:584>
 		DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55301
+// Method Definition Index: 55461
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* AndroidJNISafe_FromFloatArray_mDE02985159EEFD2CB28611C797AC21DE8B6300B8 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12864,12 +13272,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52C
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:588>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:588>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:588>
 			intptr_t L_0 = ___0_array;
 			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1;
 			L_1 = AndroidJNI_FromFloatArray_mBA9EB0CE3EC9662D669877E2D7DA004B794C4331(L_0, NULL);
@@ -12888,14 +13299,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:589>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55302
+// Method Definition Index: 55462
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* AndroidJNISafe_FromLongArray_mC4D73C0DA27F212947AB85AA2030A35BECDF8288 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12903,12 +13314,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:593>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:593>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:593>
 			intptr_t L_0 = ___0_array;
 			Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_1;
 			L_1 = AndroidJNI_FromLongArray_mB042FE2F3D5AC91673FE72145E98D04B8775BE36(L_0, NULL);
@@ -12927,14 +13341,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:594>
 		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55303
+// Method Definition Index: 55463
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* AndroidJNISafe_FromShortArray_m62C0CB2D0BAE96D4B8CE365630361150EBE884FC (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12942,12 +13356,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC5705
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:598>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:598>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:598>
 			intptr_t L_0 = ___0_array;
 			Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_1;
 			L_1 = AndroidJNI_FromShortArray_mA89CCCFED02DDFDA91835418DAD8211A4B7BDDC6(L_0, NULL);
@@ -12966,14 +13383,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:599>
 		Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55304
+// Method Definition Index: 55464
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* AndroidJNISafe_FromByteArray_mB06EF0FDBF6C738231E8F9D4998C38551131C4C5 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -12981,12 +13398,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A8261
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:604>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:604>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:604>
 			intptr_t L_0 = ___0_array;
 			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
 			L_1 = AndroidJNI_FromByteArray_m5C52B7F13653B39F42FFB7FEB1B665FAC07F0388(L_0, NULL);
@@ -13005,14 +13425,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:606>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55305
+// Method Definition Index: 55465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* AndroidJNISafe_FromSByteArray_m261D638D8B059AB777BEF0BEFDD0822717DFF2B1 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -13020,12 +13440,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06A
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:610>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:610>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:610>
 			intptr_t L_0 = ___0_array;
 			SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_1;
 			L_1 = AndroidJNI_FromSByteArray_mFED4929D339523808AE9C94F3C2AB3A317E9C5E1(L_0, NULL);
@@ -13044,14 +13467,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:611>
 		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55306
+// Method Definition Index: 55466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* AndroidJNISafe_FromBooleanArray_m36ED740401185EC0A959CA0F96A324A69E668646 (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -13059,12 +13482,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:615>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:615>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:615>
 			intptr_t L_0 = ___0_array;
 			BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_1;
 			L_1 = AndroidJNI_FromBooleanArray_m95D7BE45F113A7576DF27BF14BBDC35DD7748A67(L_0, NULL);
@@ -13083,14 +13509,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:616>
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55307
+// Method Definition Index: 55467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* AndroidJNISafe_FromIntArray_mC4C4DC70FFA39CD6E3E02FDAC7192324E6D4614E (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -13098,12 +13524,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:620>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:620>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:620>
 			intptr_t L_0 = ___0_array;
 			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1;
 			L_1 = AndroidJNI_FromIntArray_m5B8A47C4B6FDD607B3A67B02D4D1297B4C11CA6A(L_0, NULL);
@@ -13122,14 +13551,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:621>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55308
+// Method Definition Index: 55468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToObjectArray_m4C95D999242E900D9C70891E44100A5EB5020C5F (IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___0_array, intptr_t ___1_type, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13138,12 +13567,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToObjectArray_m4C95D9
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:630>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:630>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:630>
 			IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0 = ___0_array;
 			intptr_t L_1 = ___1_type;
 			intptr_t L_2;
@@ -13163,14 +13595,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:631>
 		intptr_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55309
+// Method Definition Index: 55469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToCharArray_mFBF42A984F1C5D618CD0366B3B344E2BF8856B12 (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13179,12 +13611,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToCharArray_mFBF42A98
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:635>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:635>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:635>
 			CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToCharArray_mF58CDE4DA760CD4518E8F5F4DAD7A885B7166C5B(L_0, NULL);
@@ -13203,14 +13638,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:636>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55310
+// Method Definition Index: 55470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToDoubleArray_m6C1716EFF6DCA1AE3E04D292EB38A31E4132C1C1 (DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13219,12 +13654,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToDoubleArray_m6C1716
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:640>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:640>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:640>
 			DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToDoubleArray_m368EFFE8C4387F994423DFC4DA5834A4D4B1EC0E(L_0, NULL);
@@ -13243,14 +13681,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:641>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55311
+// Method Definition Index: 55471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToFloatArray_m18207119C3AC0C5D71DA537B2CEB21D11301B732 (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13259,12 +13697,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToFloatArray_m1820711
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:645>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:645>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:645>
 			SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToFloatArray_m61F723D6040BFC3A3622EE08E0EF9BBCE2E8E88B(L_0, NULL);
@@ -13283,14 +13724,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:646>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55312
+// Method Definition Index: 55472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToLongArray_m67486F6D1F467D2354EEB74DACFDA79A1F3F7E0C (Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13299,12 +13740,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToLongArray_m67486F6D
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:650>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:650>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:650>
 			Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToLongArray_m53576F1D2526D6021B07FF19F4F3C220B13A4A92(L_0, NULL);
@@ -13323,14 +13767,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:651>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55313
+// Method Definition Index: 55473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToShortArray_m170C4D2D7D1ED3A02B4C707FB666BF4F2A9D02ED (Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13339,12 +13783,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToShortArray_m170C4D2
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:655>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:655>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:655>
 			Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToShortArray_m28E2EB565D92A8A0396646B0E3EBFF80A7E10246(L_0, NULL);
@@ -13363,14 +13810,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:656>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55314
+// Method Definition Index: 55474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToByteArray_mB36D6ABE2FF31844554A353E136B2153BFDF0F65 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13379,12 +13826,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToByteArray_mB36D6ABE
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:661>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:661>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:661>
 			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToByteArray_mE72C1AF34FE140D36F10A0386454137D4550FBDD(L_0, NULL);
@@ -13403,14 +13853,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:663>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55315
+// Method Definition Index: 55475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToSByteArray_m10BD1D36C8D2D7F764FD8C87742FD700DB48665C (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13419,12 +13869,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToSByteArray_m10BD1D3
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:667>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:667>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:667>
 			SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToSByteArray_m1307FD21FE087877599392D80474D56EA03AA0B8(L_0, NULL);
@@ -13443,14 +13896,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:668>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55316
+// Method Definition Index: 55476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToBooleanArray_m94630C7B69D819D7BE683691B46879C6154B5F3A (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13459,12 +13912,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToBooleanArray_m94630
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:672>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:672>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:672>
 			BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToBooleanArray_m06017AECA409DC3207C993113FA1F88277F1D71B(L_0, NULL);
@@ -13483,14 +13939,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:673>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55317
+// Method Definition Index: 55477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToIntArray_mE4647AC18D85206D98121752C3B8CD7D52A321EB (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13499,12 +13955,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_ToIntArray_mE4647AC18
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:677>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:677>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:677>
 			Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = ___0_array;
 			intptr_t L_1;
 			L_1 = AndroidJNI_ToIntArray_mA5B1AF83EE6484437CABB1485875E86A5EAA8208(L_0, NULL);
@@ -13523,14 +13982,14 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:678>
 		intptr_t L_2 = V_0;
 		return L_2;
 	}
 }
-// Method Definition Index: 55318
+// Method Definition Index: 55478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetObjectArrayElement_m02B6993F13670DD2D1557D75EC31D8D860F10FD0 (intptr_t ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -13539,12 +13998,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJNISafe_GetObjectArrayElement
 
 FINALLY_000a:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:682>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:682>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:682>
 			intptr_t L_0 = ___0_array;
 			int32_t L_1 = ___1_index;
 			intptr_t L_2;
@@ -13564,14 +14026,14 @@ FINALLY_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:683>
 		intptr_t L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55319
+// Method Definition Index: 55479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_GetArrayLength_m809419F04C9BB93FED5B4A89F0539231C9B90E6F (intptr_t ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -13579,12 +14041,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJNISafe_GetArrayLength_m809419
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:687>
 				AndroidJNISafe_CheckException_m465A2955F921417ED62C035390E550889E93F8DC(NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:687>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:687>
 			intptr_t L_0 = ___0_array;
 			int32_t L_1;
 			L_1 = AndroidJNI_GetArrayLength_m7C02A09EAFEC667B3E8EBA9A06177E22E61028CB(L_0, NULL);
@@ -13603,6 +14068,7 @@ FINALLY_0009:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJNISafe.cs:688>
 		int32_t L_2 = V_0;
 		return L_2;
 	}
@@ -13638,7 +14104,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_AndroidJavaRunnable_tF23B9BBDA8C99A
 	il2cppPInvokeFunc();
 
 }
-// Method Definition Index: 55320
+// Method Definition Index: 55480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaRunnable__ctor_m000E4FEB2DE8031A1CD733610D76E2BF60490334 (AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13673,7 +14139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaRunnable__ctor_m000E4FEB2DE80
 	}
 	__this->___extra_arg = (intptr_t)AndroidJavaRunnable_Invoke_m98CFB1479B942F71BF29F53CFDAC1CB9DAFAEBE1_Multicast;
 }
-// Method Definition Index: 55321
+// Method Definition Index: 55481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaRunnable_Invoke_m98CFB1479B942F71BF29F53CFDAC1CB9DAFAEBE1 (AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13688,26 +14154,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaRunnable_Invoke_m98CFB1479B94
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55322
+// Method Definition Index: 55482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaException__ctor_mD4B5992BB074504F8E86D79EA98752D3CB154541 (AndroidJavaException_t26383CDFF7DF5904124FA37E4E46B561FC3698BD* __this, String_t* ___0_message, String_t* ___1_javaStackTrace, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Exception_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:14>
 		String_t* L_0 = ___0_message;
 		CHECKED_LOCAL_INIT(Exception_t_StaticInit,(Exception_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:16>
 		String_t* L_1 = ___1_javaStackTrace;
 		__this->___mJavaStackTrace = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mJavaStackTrace), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:17>
 		return;
 	}
 }
-// Method Definition Index: 55323
+// Method Definition Index: 55483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJavaException_get_StackTrace_m28AC922BCC16051CCBA4C7E5F69698264AA7CC27 (AndroidJavaException_t26383CDFF7DF5904124FA37E4E46B561FC3698BD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:23>
 		String_t* L_0 = __this->___mJavaStackTrace;
 		String_t* L_1;
 		L_1 = Exception_get_StackTrace_m601D1BDBA58B7BAB3B750ABC5E72C9449F6FD58E(__this, NULL);
@@ -13724,17 +14192,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJavaException_get_StackTrace
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55324
+// Method Definition Index: 55484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8 (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* __this, intptr_t ___0_jobject, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* G_B2_0 = NULL;
 	GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* G_B1_0 = NULL;
 	intptr_t G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* G_B3_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:30>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:32>
 		intptr_t L_0 = ___0_jobject;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -13764,25 +14233,27 @@ IL_0021:
 	{
 		NullCheck(G_B3_1);
 		G_B3_1->___m_jobject = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 55325
+// Method Definition Index: 55485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalJavaObjectRef_Finalize_m2EE89F98A391773F885A4A312FD4BD134E0D46D8 (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_0008:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:38>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:37>
 			GlobalJavaObjectRef_Dispose_m45E67345587866D5A50D250D1C17425110703520(__this, NULL);
 			goto IL_000f;
 		}
@@ -13798,25 +14269,26 @@ FINALLY_0008:
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 55326
+// Method Definition Index: 55486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24 (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:42>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = ___0_obj;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_jobject;
 		return L_1;
 	}
 }
-// Method Definition Index: 55327
+// Method Definition Index: 55487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalJavaObjectRef_Dispose_m45E67345587866D5A50D250D1C17425110703520 (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:48>
 		bool L_0 = __this->___m_disposed;
 		if (!L_0)
 		{
@@ -13824,12 +14296,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GlobalJavaObjectRef_Dispose_m45E67345587
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:49>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:51>
 		__this->___m_disposed = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:53>
 		intptr_t L_1 = __this->___m_jobject;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -13839,12 +14314,14 @@ IL_0009:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:55>
 		intptr_t L_3 = __this->___m_jobject;
 		AndroidJNISafe_QueueDeleteGlobalRef_mC800F26B3A689FCEA01B7EB26F9CD7875BAF147B(L_3, NULL);
 	}
 
 IL_002d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:57>
 		return;
 	}
 }
@@ -13856,7 +14333,7 @@ IL_002d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55328
+// Method Definition Index: 55488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaRunnableProxy__ctor_mB173256AF7629962B226343C4F6F94FFFF7317C3 (AndroidJavaRunnableProxy_t547CDA51566934F90B55642DCD5824DB5FC388F1* __this, AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* ___0_runnable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13867,28 +14344,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaRunnableProxy__ctor_mB173256A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:65>
 		CHECKED_LOCAL_INIT(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticInit,(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		AndroidJavaProxy__ctor_m2832886A0E1BBF6702653A7C6A4609F11FB712C7(__this, _stringLiteral22225741051C0DE6E1B24FA555DFA8109FC5CA2B, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:65>
 		AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* L_0 = ___0_runnable;
 		__this->___mRunnable = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___mRunnable), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 55329
+// Method Definition Index: 55489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaRunnableProxy_run_m014F4E0A8ED56A054096F2BAC90653716D2A0D46 (AndroidJavaRunnableProxy_t547CDA51566934F90B55642DCD5824DB5FC388F1* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:66>
 		AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* L_0 = __this->___mRunnable;
 		NullCheck(L_0);
 		AndroidJavaRunnable_Invoke_m98CFB1479B942F71BF29F53CFDAC1CB9DAFAEBE1_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:66>
 		return;
 	}
 }
-// Method Definition Index: 55330
+// Method Definition Index: 55490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaRunnableProxy_Invoke_m72839D8A915DA6FB2E25959330E57B4AC884CB77 (AndroidJavaRunnableProxy_t547CDA51566934F90B55642DCD5824DB5FC388F1* __this, String_t* ___0_methodName, intptr_t ___1_javaArgs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13897,10 +14377,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaRunnableProxy_Invoke_m728
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9F24FB9F6B79BD601755A6710686857F7B86347B);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:70>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:71>
 		intptr_t L_0 = ___1_javaArgs;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -13910,6 +14391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaRunnableProxy_Invoke_m728
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:72>
 		intptr_t L_2 = ___1_javaArgs;
 		int32_t L_3;
 		L_3 = AndroidJNISafe_GetArrayLength_m809419F04C9BB93FED5B4A89F0539231C9B90E6F(L_2, NULL);
@@ -13918,6 +14400,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaRunnableProxy_Invoke_m728
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:73>
 		int32_t L_4 = V_0;
 		if (L_4)
 		{
@@ -13934,12 +14417,15 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:75>
 		AndroidJavaRunnableProxy_run_m014F4E0A8ED56A054096F2BAC90653716D2A0D46(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:76>
 		return 0;
 	}
 
 IL_0032:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:79>
 		String_t* L_7 = ___0_methodName;
 		intptr_t L_8 = ___1_javaArgs;
 		intptr_t L_9;
@@ -13955,7 +14441,7 @@ IL_0032:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55331
+// Method Definition Index: 55491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy__ctor_m2832886A0E1BBF6702653A7C6A4609F11FB712C7 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, String_t* ___0_javaInterface, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13964,44 +14450,49 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy__ctor_m2832886A0E1BBF67
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:86>
 		String_t* L_0 = ___0_javaInterface;
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_1 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
 		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_1, L_0, NULL);
 		AndroidJavaProxy__ctor_mFA05DF6B31FC284C65D378C02A2A34F277DFE6E5(__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:86>
 		return;
 	}
 }
-// Method Definition Index: 55332
+// Method Definition Index: 55492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy__ctor_mFA05DF6B31FC284C65D378C02A2A34F277DFE6E5 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* ___0_javaInterface, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:273>
 		__this->___proxyObject = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:87>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:89>
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_0 = ___0_javaInterface;
 		__this->___javaInterface = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___javaInterface), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 55333
+// Method Definition Index: 55493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy_Finalize_m6E4C294F2117D7A07E82A315081C9239AFA217E8 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_000d:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:95>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:94>
 			intptr_t L_0 = __this->___proxyObject;
 			AndroidJNISafe_DeleteWeakGlobalRef_mBC786B6240AB03EA493A71A43D4297871FFC679A(L_0, NULL);
 			goto IL_0014;
@@ -14018,10 +14509,11 @@ FINALLY_000d:
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:95>
 		return;
 	}
 }
-// Method Definition Index: 55334
+// Method Definition Index: 55494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidJavaProxy_Invoke_m9D765F3E7DC37C5CB14C4884F2873B48D2F96BFB (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, String_t* ___0_methodName, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14043,7 +14535,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	Exception_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -14088,20 +14579,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B45_2 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B45_3 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:99>
 		V_0 = (Exception_t*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:100>
 		V_1 = ((int32_t)60);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:101>
 		V_2 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:102>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___1_args;
 		NullCheck(L_0);
 		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_2 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)L_1);
 		V_3 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:104>
 		V_6 = 0;
 		goto IL_0039;
 	}
 
 IL_0015:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:106>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___1_args;
 		int32_t L_4 = V_6;
 		NullCheck(L_3);
@@ -14113,11 +14610,13 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:108>
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_7 = V_3;
 		int32_t L_8 = V_6;
 		NullCheck(L_7);
 		ArrayElementTypeCheck (L_7, NULL);
 		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (Type_t*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:109>
 		int32_t L_9 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 		goto IL_0033;
@@ -14125,6 +14624,7 @@ IL_0015:
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:113>
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_10 = V_3;
 		int32_t L_11 = V_6;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = ___1_args;
@@ -14142,12 +14642,14 @@ IL_0026:
 
 IL_0033:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:104>
 		int32_t L_17 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_17, 1));
 	}
 
 IL_0039:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:104>
 		int32_t L_18 = V_6;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = ___1_args;
 		NullCheck(L_19);
@@ -14162,7 +14664,9 @@ IL_0039:
 	try
 	{
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:119>
 			V_7 = (MethodInfo_t*)NULL;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:120>
 			int32_t L_21 = V_2;
 			if ((((int32_t)L_21) <= ((int32_t)0)))
 			{
@@ -14170,13 +14674,16 @@ IL_0039:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:122>
 			Type_t* L_22;
 			L_22 = il2cpp_codegen_object_get_type(__this);
 			int32_t L_23 = V_1;
 			NullCheck(L_22);
 			MethodInfoU5BU5D_tDF3670604A0AECF814A0B0BA09B91FBF0D6A3265* L_24;
 			L_24 = VirtualFuncInvoker1< MethodInfoU5BU5D_tDF3670604A0AECF814A0B0BA09B91FBF0D6A3265*, int32_t >::Invoke(98, L_22, L_23);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:124>
 			V_8 = 0;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:126>
 			V_9 = L_24;
 			V_10 = 0;
 			goto IL_00f2_1;
@@ -14184,12 +14691,14 @@ IL_0039:
 
 IL_0064_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:126>
 			MethodInfoU5BU5D_tDF3670604A0AECF814A0B0BA09B91FBF0D6A3265* L_25 = V_9;
 			int32_t L_26 = V_10;
 			NullCheck(L_25);
 			int32_t L_27 = L_26;
 			MethodInfo_t* L_28 = (L_25)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
 			V_11 = L_28;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:129>
 			String_t* L_29 = ___0_methodName;
 			MethodInfo_t* L_30 = V_11;
 			NullCheck(L_30);
@@ -14203,11 +14712,13 @@ IL_0064_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:132>
 			MethodInfo_t* L_33 = V_11;
 			NullCheck(L_33);
 			ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_34;
 			L_34 = VirtualFuncInvoker0< ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* >::Invoke(16, L_33);
 			V_12 = L_34;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:135>
 			ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_35 = V_12;
 			NullCheck(L_35);
 			int32_t L_36 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_35)->max_length),NULL));
@@ -14220,13 +14731,16 @@ IL_0064_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:138>
 			V_13 = (bool)1;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:140>
 			V_14 = 0;
 			goto IL_00d6_1;
 		}
 
 IL_0094_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:142>
 			TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_39 = V_3;
 			int32_t L_40 = V_14;
 			NullCheck(L_39);
@@ -14241,6 +14755,7 @@ IL_0094_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:144>
 			ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_44 = V_12;
 			int32_t L_45 = V_14;
 			NullCheck(L_44);
@@ -14258,12 +14773,15 @@ IL_0094_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:146>
 			V_13 = (bool)0;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:147>
 			goto IL_00de_1;
 		}
 
 IL_00b6_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:150>
 			ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_50 = V_12;
 			int32_t L_51 = V_14;
 			NullCheck(L_50);
@@ -14286,18 +14804,22 @@ IL_00b6_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:152>
 			V_13 = (bool)0;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:153>
 			goto IL_00de_1;
 		}
 
 IL_00d0_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:140>
 			int32_t L_60 = V_14;
 			V_14 = ((int32_t)il2cpp_codegen_add(L_60, 1));
 		}
 
 IL_00d6_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:140>
 			int32_t L_61 = V_14;
 			ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_62 = V_12;
 			NullCheck(L_62);
@@ -14310,6 +14832,7 @@ IL_00d6_1:
 
 IL_00de_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:157>
 			bool L_64 = V_13;
 			if (!L_64)
 			{
@@ -14317,8 +14840,10 @@ IL_00de_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:160>
 			int32_t L_65 = V_8;
 			V_8 = ((int32_t)il2cpp_codegen_add(L_65, 1));
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:162>
 			MethodInfo_t* L_66 = V_11;
 			V_7 = L_66;
 		}
@@ -14331,6 +14856,7 @@ IL_00ec_1:
 
 IL_00f2_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:126>
 			int32_t L_68 = V_10;
 			MethodInfoU5BU5D_tDF3670604A0AECF814A0B0BA09B91FBF0D6A3265* L_69 = V_9;
 			NullCheck(L_69);
@@ -14341,6 +14867,7 @@ IL_00f2_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:165>
 			int32_t L_71 = V_8;
 			if ((((int32_t)L_71) <= ((int32_t)1)))
 			{
@@ -14348,6 +14875,7 @@ IL_00f2_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:166>
 			String_t* L_72 = ___0_methodName;
 			String_t* L_73;
 			L_73 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7B099BB94CC0052FF2CBFC5C1BA25A116C36B87C)), L_72, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8AAC20E5D53C1C388E8C041E599C16DDD947F38C)), NULL);
@@ -14358,6 +14886,7 @@ IL_00f2_1:
 
 IL_0118_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:170>
 			Type_t* L_75;
 			L_75 = il2cpp_codegen_object_get_type(__this);
 			String_t* L_76 = ___0_methodName;
@@ -14371,6 +14900,7 @@ IL_0118_1:
 
 IL_012a_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:172>
 			MethodInfo_t* L_80 = V_7;
 			bool L_81;
 			L_81 = MethodInfo_op_Inequality_mB73597A1FCC2F906DBCADDEC68A1B7D5B7E89FA8(L_80, (MethodInfo_t*)NULL, NULL);
@@ -14380,6 +14910,7 @@ IL_012a_1:
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:173>
 			MethodInfo_t* L_82 = V_7;
 			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_83 = ___1_args;
 			NullCheck(L_82);
@@ -14394,6 +14925,7 @@ IL_012a_1:
 
 IL_0149_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:175>
 			goto IL_0156;
 		}
 	}
@@ -14415,10 +14947,12 @@ IL_0149_1:
 CATCH_014b:
 	{
 		TargetInvocationException_t46C470A37ED9947AFD45BD814387DF64665B69F2* L_86 = ((TargetInvocationException_t46C470A37ED9947AFD45BD814387DF64665B69F2*)IL2CPP_GET_ACTIVE_EXCEPTION(TargetInvocationException_t46C470A37ED9947AFD45BD814387DF64665B69F2*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:178>
 		NullCheck(L_86);
 		Exception_t* L_87;
 		L_87 = Exception_get_InnerException_m0C1BDB339C786BA4DA7D2C1AD214571CFBBB1410_inline(L_86, NULL);
 		V_0 = L_87;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:179>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0156;
 	}
@@ -14426,24 +14960,29 @@ CATCH_014b:
 CATCH_0153:
 	{
 		Exception_t* L_88 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:182>
 		V_0 = L_88;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:183>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0156;
 	}
 
 IL_0156:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:186>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_89 = ___1_args;
 		NullCheck(L_89);
 		int32_t L_90 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_89)->max_length),NULL));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_91 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)L_90);
 		V_4 = L_91;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:187>
 		V_16 = 0;
 		goto IL_0191;
 	}
 
 IL_0165:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:189>
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_92 = V_3;
 		int32_t L_93 = V_16;
 		NullCheck(L_92);
@@ -14458,6 +14997,7 @@ IL_0165:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:190>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_97 = V_4;
 		int32_t L_98 = V_16;
 		NullCheck(L_97);
@@ -14467,6 +15007,7 @@ IL_0165:
 
 IL_017d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:192>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_99 = V_4;
 		int32_t L_100 = V_16;
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_101 = V_3;
@@ -14483,12 +15024,14 @@ IL_017d:
 
 IL_018b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:187>
 		int32_t L_106 = V_16;
 		V_16 = ((int32_t)il2cpp_codegen_add(L_106, 1));
 	}
 
 IL_0191:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:187>
 		int32_t L_107 = V_16;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_108 = V_4;
 		NullCheck(L_108);
@@ -14499,6 +15042,7 @@ IL_0191:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:195>
 		Exception_t* L_110 = V_0;
 		if (!L_110)
 		{
@@ -14506,6 +15050,7 @@ IL_0191:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:196>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_111 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var)), (uint32_t)6);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_112 = L_111;
 		Type_t* L_113;
@@ -14576,6 +15121,7 @@ IL_01b6:
 
 IL_01ee:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:198>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_127 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)7);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_128 = L_127;
 		NullCheck(L_128);
@@ -14643,10 +15189,12 @@ IL_0210:
 		L_141 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_140, NULL);
 		Exception_t* L_142 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_142, L_141, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:200>
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_143;
 		L_143 = AndroidReflection_CreateInvocationError_m20254A88DCE4AEE011AAC3D42B94DC7B588AB20F(L_142, (bool)1, NULL);
 		V_5 = L_143;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:201>
 		intptr_t L_144 = V_5;
 		bool L_145;
 		L_145 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_144, 0, NULL);
@@ -14669,11 +15217,12 @@ IL_0264:
 
 IL_0266:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:202>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_148 = V_15;
 		return L_148;
 	}
 }
-// Method Definition Index: 55335
+// Method Definition Index: 55495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidJavaProxy_Invoke_mCAE9C5E669AD50DE372494E12224FF1F31A43F1D (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, String_t* ___0_methodName, AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* ___1_javaArgs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14685,21 +15234,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:206>
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_0 = ___1_javaArgs;
 		NullCheck(L_0);
 		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)L_1);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:207>
 		V_1 = 0;
 		goto IL_0033;
 	}
 
 IL_000d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:209>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = V_0;
 		int32_t L_4 = V_1;
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_5 = ___1_javaArgs;
@@ -14713,6 +15264,7 @@ IL_000d:
 		NullCheck(L_3);
 		ArrayElementTypeCheck (L_3, L_9);
 		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (RuntimeObject*)L_9);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:210>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_10 = V_0;
 		int32_t L_11 = V_1;
 		NullCheck(L_10);
@@ -14724,6 +15276,7 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:214>
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_14 = ___1_javaArgs;
 		int32_t L_15 = V_1;
 		NullCheck(L_14);
@@ -14735,6 +15288,7 @@ IL_000d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:215>
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_18 = ___1_javaArgs;
 		int32_t L_19 = V_1;
 		NullCheck(L_18);
@@ -14746,12 +15300,14 @@ IL_000d:
 
 IL_002f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:207>
 		int32_t L_22 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 	}
 
 IL_0033:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:207>
 		int32_t L_23 = V_1;
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_24 = ___1_javaArgs;
 		NullCheck(L_24);
@@ -14762,6 +15318,7 @@ IL_0033:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:218>
 		String_t* L_26 = ___0_methodName;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_27 = V_0;
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_28;
@@ -14769,7 +15326,7 @@ IL_0033:
 		return L_28;
 	}
 }
-// Method Definition Index: 55336
+// Method Definition Index: 55496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_Invoke_mD2B81C060739751DA8148FB2B8C3DBCBE1EE4FCE (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, String_t* ___0_methodName, intptr_t ___1_javaArgs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14782,7 +15339,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_Invoke_mD2B81C06073
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAA489EA826FC32F62BC08789E6EF6725A45BE807);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* V_1 = NULL;
 	intptr_t V_2;
@@ -14803,7 +15359,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_Invoke_mD2B81C06073
 	int32_t G_B15_1 = 0;
 	AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* G_B15_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:223>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:224>
 		intptr_t L_0 = ___1_javaArgs;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -14813,6 +15371,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_Invoke_mD2B81C06073
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:225>
 		intptr_t L_2 = ___1_javaArgs;
 		int32_t L_3;
 		L_3 = AndroidJNISafe_GetArrayLength_m809419F04C9BB93FED5B4A89F0539231C9B90E6F(L_2, NULL);
@@ -14821,6 +15380,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_Invoke_mD2B81C06073
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:227>
 		int32_t L_4 = V_0;
 		if ((!(((uint32_t)L_4) == ((uint32_t)1))))
 		{
@@ -14837,10 +15397,12 @@ IL_0016:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:229>
 		intptr_t L_7 = ___1_javaArgs;
 		intptr_t L_8;
 		L_8 = AndroidJNISafe_GetObjectArrayElement_m02B6993F13670DD2D1557D75EC31D8D860F10FD0(L_7, 0, NULL);
 		V_2 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:230>
 		intptr_t L_9 = V_2;
 		bool L_10;
 		L_10 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_9, 0, NULL);
@@ -14865,6 +15427,7 @@ IL_0044:
 IL_0045:
 	{
 		V_3 = G_B7_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:231>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_13 = V_3;
 		bool L_14;
 		L_14 = VirtualFuncInvoker1< bool, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* >::Invoke(7, __this, L_13);
@@ -14875,6 +15438,7 @@ IL_0045:
 
 IL_0053:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:233>
 		int32_t L_16 = V_0;
 		if (L_16)
 		{
@@ -14891,6 +15455,7 @@ IL_0053:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:235>
 		int32_t L_19;
 		L_19 = VirtualFuncInvoker0< int32_t >::Invoke(8, __this);
 		intptr_t L_20;
@@ -14900,20 +15465,24 @@ IL_0053:
 
 IL_006f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:238>
 		int32_t L_21 = V_0;
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_22 = (AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001*)(AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001*)SZArrayNew(AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001_il2cpp_TypeInfo_var, (uint32_t)L_21);
 		V_1 = L_22;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:239>
 		V_4 = 0;
 		goto IL_00a7;
 	}
 
 IL_007b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:241>
 		intptr_t L_23 = ___1_javaArgs;
 		int32_t L_24 = V_4;
 		intptr_t L_25;
 		L_25 = AndroidJNISafe_GetObjectArrayElement_m02B6993F13670DD2D1557D75EC31D8D860F10FD0(L_23, L_24, NULL);
 		V_5 = L_25;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:242>
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_26 = V_1;
 		int32_t L_27 = V_4;
 		intptr_t L_28 = V_5;
@@ -14950,12 +15519,14 @@ IL_00a0:
 		NullCheck(G_B15_2);
 		ArrayElementTypeCheck (G_B15_2, G_B15_0);
 		(G_B15_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B15_1), (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)G_B15_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:239>
 		int32_t L_32 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_32, 1));
 	}
 
 IL_00a7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:239>
 		int32_t L_33 = V_4;
 		int32_t L_34 = V_0;
 		if ((((int32_t)L_33) < ((int32_t)L_34)))
@@ -14964,6 +15535,7 @@ IL_00a7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:244>
 		String_t* L_35 = ___0_methodName;
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_36 = V_1;
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_37;
@@ -14998,6 +15570,7 @@ IL_00de:
 		try
 		{
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:246>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_40 = V_6;
 				if (L_40)
 				{
@@ -15005,12 +15578,14 @@ IL_00de:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:247>
 				V_7 = 0;
 				goto IL_00df;
 			}
 
 IL_00c3_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:249>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_41 = V_6;
 				NullCheck(L_41);
 				intptr_t L_42;
@@ -15033,19 +15608,20 @@ IL_00c3_1:
 
 IL_00df:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:251>
 		intptr_t L_44 = V_7;
 		return L_44;
 	}
 }
-// Method Definition Index: 55337
+// Method Definition Index: 55497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidJavaProxy_equals_mC390139E035408E858940EB523D45ED3C8377110 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t G_B3_0;
 	memset((&G_B3_0), 0, sizeof(G_B3_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:257>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_0 = ___0_obj;
 		if (!L_0)
 		{
@@ -15069,6 +15645,7 @@ IL_000b:
 IL_0010:
 	{
 		V_0 = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:258>
 		intptr_t L_3 = __this->___proxyObject;
 		intptr_t L_4 = V_0;
 		bool L_5;
@@ -15076,7 +15653,7 @@ IL_0010:
 		return L_5;
 	}
 }
-// Method Definition Index: 55338
+// Method Definition Index: 55498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJavaProxy_hashCode_m7991233D3D6D5F994E7BC59C3CB65DBBEDF8CA93 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15087,10 +15664,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJavaProxy_hashCode_m7991233D3D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticInit);
-	//<source_info:<no-source>:1>
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:263>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(1,NULL));
 		uint32_t L_1 = sizeof(jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225);
 		if ((uintptr_t)L_0 * (uintptr_t)L_1 > (uintptr_t)kIl2CppUIntPtrMax)
@@ -15110,11 +15687,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJavaProxy_hashCode_m7991233D3D
 		memset((&L_4), 0, sizeof(L_4));
 		Span_1__ctor_mA426411A0F5450BCD564C621BB663B1273773B99_inline((&L_4), (void*)L_3, 1, NULL);
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:264>
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_5;
 		L_5 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&V_0))->____pointer))->value, (0), ((&V_0))->____length);
 		intptr_t L_6;
 		L_6 = AndroidJavaProxy_GetRawProxy_m685E066A4D378B596CD88385B954AE90CBF328A9(__this, NULL);
 		L_5->___l = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:265>
 		CHECKED_LOCAL_INIT(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticInit,(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_7 = ((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticFields*)il2cpp_codegen_static_fields_for(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var))->___s_JavaLangSystemClass;
 		intptr_t L_8;
@@ -15126,7 +15705,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidJavaProxy_hashCode_m7991233D3D
 		return L_11;
 	}
 }
-// Method Definition Index: 55339
+// Method Definition Index: 55499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJavaProxy_toString_mF77EEDD3BB413F1273D9970BFB0D7C388366B256 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15135,11 +15714,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidJavaProxy_toString_mF77EEDD3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDE8FE1BF738214730B2CD0936CFF2E177313C385);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* G_B2_0 = NULL;
 	AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* G_B1_0 = NULL;
 	String_t* G_B3_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:270>
 		if (__this)
 		{
 			G_B2_0 = __this;
@@ -15167,11 +15746,11 @@ IL_000d:
 		return L_1;
 	}
 }
-// Method Definition Index: 55340
+// Method Definition Index: 55500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidJavaProxy_GetProxyObject_mBFD2FBEF9ED9D4AE23DECF5836E5C73A886E2109 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:276>
 		intptr_t L_0;
 		L_0 = AndroidJavaProxy_GetRawProxy_m685E066A4D378B596CD88385B954AE90CBF328A9(__this, NULL);
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_1;
@@ -15179,14 +15758,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		return L_1;
 	}
 }
-// Method Definition Index: 55341
+// Method Definition Index: 55501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_GetRawProxy_m685E066A4D378B596CD88385B954AE90CBF328A9 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:281>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:282>
 		intptr_t L_0 = __this->___proxyObject;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -15196,10 +15776,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_GetRawProxy_m685E06
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:284>
 		intptr_t L_2 = __this->___proxyObject;
 		intptr_t L_3;
 		L_3 = AndroidJNI_NewLocalRef_m286E59F912B94D07D1CE54DFE93A631B2162CD65(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:285>
 		intptr_t L_4 = V_0;
 		bool L_5;
 		L_5 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_4, 0, NULL);
@@ -15209,13 +15791,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaProxy_GetRawProxy_m685E06
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:287>
 		intptr_t L_6 = __this->___proxyObject;
 		AndroidJNI_DeleteWeakGlobalRef_mA1F19C1656B86A22A339497C335C156648736E6D(L_6, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:288>
 		__this->___proxyObject = 0;
 	}
 
 IL_0047:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:291>
 		intptr_t L_7 = V_0;
 		bool L_8;
 		L_8 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_7, 0, NULL);
@@ -15225,9 +15810,11 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:293>
 		intptr_t L_9;
 		L_9 = AndroidJNIHelper_CreateJavaProxy_m75CA3C0BF15517CD52658E08F9FCBA1022822E6F(__this, NULL);
 		V_0 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:294>
 		intptr_t L_10 = V_0;
 		intptr_t L_11;
 		L_11 = AndroidJNI_NewWeakGlobalRef_m27D74DAC1D1F0A11796E4FA669D8CB8DBB1AF2BA(L_10, NULL);
@@ -15236,11 +15823,12 @@ IL_0047:
 
 IL_0067:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:296>
 		intptr_t L_12 = V_0;
 		return L_12;
 	}
 }
-// Method Definition Index: 55342
+// Method Definition Index: 55502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy__cctor_m44B4074B6A6D8193D86E65DB4C165C2371615D63 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15253,14 +15841,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy__cctor_m44B4074B6A6D819
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAFC4A16FF7AEE06FF380F93BBF26ACF1014CFB82);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:299>
 		intptr_t L_0;
 		L_0 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(_stringLiteralA7BDDC7501EECF3151484AEBEF8627D03E365077, NULL);
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_1 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_1, L_0, NULL);
 		((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticFields*)il2cpp_codegen_static_fields_for(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var))->___s_JavaLangSystemClass = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticFields*)il2cpp_codegen_static_fields_for(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var))->___s_JavaLangSystemClass), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:300>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_2 = ((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_StaticFields*)il2cpp_codegen_static_fields_for(AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var))->___s_JavaLangSystemClass;
 		intptr_t L_3;
 		L_3 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_2, NULL);
@@ -15278,7 +15867,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaProxy__cctor_m44B4074B6A6D819
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55343
+// Method Definition Index: 55503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mB47CA3FC88F645DAB31FB0FAAA32E9159B1DB19E (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_className, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15287,9 +15876,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mB47CA3FC88F645D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:306>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:308>
 		String_t* L_0 = ___0_className;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
@@ -15298,10 +15888,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mB47CA3FC88F645D
 		ArrayElementTypeCheck (L_2, L_3);
 		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
 		AndroidJavaObject__AndroidJavaObject_m1284CB7198514B8C06A2BF794ACDC909DC26443F(__this, L_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:309>
 		return;
 	}
 }
-// Method Definition Index: 55344
+// Method Definition Index: 55504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m1F1F88504475490860A246714F36205FB7D53362 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_className, AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15310,9 +15901,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m1F1F88504475490
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:311>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:313>
 		String_t* L_0 = ___0_className;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
@@ -15321,10 +15913,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m1F1F88504475490
 		ArrayElementTypeCheck (L_2, L_3);
 		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
 		AndroidJavaObject__AndroidJavaObject_m1284CB7198514B8C06A2BF794ACDC909DC26443F(__this, L_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:314>
 		return;
 	}
 }
-// Method Definition Index: 55345
+// Method Definition Index: 55505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m262439771D3A3EFBD18E5D06188D11989D562635 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_className, AndroidJavaClassU5BU5D_tB6BC38ADA4C92011CA743CEDAB23DFCDB926385E* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15333,9 +15926,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m262439771D3A3EF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:316>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:318>
 		String_t* L_0 = ___0_className;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
@@ -15344,10 +15938,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m262439771D3A3EF
 		ArrayElementTypeCheck (L_2, L_3);
 		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
 		AndroidJavaObject__AndroidJavaObject_m1284CB7198514B8C06A2BF794ACDC909DC26443F(__this, L_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:319>
 		return;
 	}
 }
-// Method Definition Index: 55346
+// Method Definition Index: 55506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m0F50ADD04B4BEA5ACB6B614BB206EBFA9353CF6B (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_className, AndroidJavaProxyU5BU5D_tBFB42844DE08989EA61BC170AFFD4D529C8D7C4E* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15356,9 +15951,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m0F50ADD04B4BEA5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:321>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:323>
 		String_t* L_0 = ___0_className;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
@@ -15367,10 +15963,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m0F50ADD04B4BEA5
 		ArrayElementTypeCheck (L_2, L_3);
 		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
 		AndroidJavaObject__AndroidJavaObject_m1284CB7198514B8C06A2BF794ACDC909DC26443F(__this, L_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:324>
 		return;
 	}
 }
-// Method Definition Index: 55347
+// Method Definition Index: 55507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mA61E481C9C0F990FF9BEBFE9E1299612BC174E0E (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_className, AndroidJavaRunnableU5BU5D_t9EBCDF531874F884ECA1EE5C6B4D2F44CF8534FA* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15379,9 +15976,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mA61E481C9C0F990
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:326>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:328>
 		String_t* L_0 = ___0_className;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = L_1;
@@ -15390,22 +15988,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mA61E481C9C0F990
 		ArrayElementTypeCheck (L_2, L_3);
 		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(0), (RuntimeObject*)L_3);
 		AndroidJavaObject__AndroidJavaObject_m1284CB7198514B8C06A2BF794ACDC909DC26443F(__this, L_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:329>
 		return;
 	}
 }
-// Method Definition Index: 55348
+// Method Definition Index: 55508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m5A65B5D325C2CEFAC4097A0D3813F8E158178DD7 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_className, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:331>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:333>
 		String_t* L_0 = ___0_className;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_args;
 		AndroidJavaObject__AndroidJavaObject_m1284CB7198514B8C06A2BF794ACDC909DC26443F(__this, L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:334>
 		return;
 	}
 }
-// Method Definition Index: 55349
+// Method Definition Index: 55509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m0CEE7D570807333CE2C193A82AB3AB8D4F873A6B (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, intptr_t ___0_jobject, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15414,11 +16015,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m0CEE7D570807333
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:336>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:338>
 		intptr_t L_0 = ___0_jobject;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -15428,6 +16030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m0CEE7D570807333
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:340>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA39614FE650CC59501DA62392479CBAD5E59947A)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidJavaObject__ctor_m0CEE7D570807333CE2C193A82AB3AB8D4F873A6B_RuntimeMethod_var)));
@@ -15435,26 +16038,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m0CEE7D570807333
 
 IL_001e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:343>
 		intptr_t L_3 = ___0_jobject;
 		intptr_t L_4;
 		L_4 = AndroidJNISafe_GetObjectClass_m6FD815CB0F9760199ACD03D16FC88FED055BC9F3(L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:344>
 		intptr_t L_5 = ___0_jobject;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_6 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_6, L_5, NULL);
 		__this->___m_jobject = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_jobject), (void*)L_6);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:345>
 		intptr_t L_7 = V_0;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_8 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_8, L_7, NULL);
 		__this->___m_jclass = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_jclass), (void*)L_8);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:346>
 		intptr_t L_9 = V_0;
 		AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_9, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:347>
 		return;
 	}
 }
-// Method Definition Index: 55350
+// Method Definition Index: 55510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mF4FA101CAFFEAA5DC312E9A536C907DC54BEB0B4 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, intptr_t ___0_clazz, intptr_t ___1_constructorID, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___2_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15463,21 +16071,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_mF4FA101CAFFEAA5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:349>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:351>
 		intptr_t L_0 = ___0_clazz;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_1 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_1, L_0, NULL);
 		__this->___m_jclass = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_jclass), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:352>
 		intptr_t L_2 = ___1_constructorID;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = ___2_args;
 		AndroidJavaObject__AndroidJavaObject_m19164C456D01B4A1B0D4B186A0E38C12C956ABE5(__this, L_2, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:353>
 		return;
 	}
 }
-// Method Definition Index: 55351
+// Method Definition Index: 55511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_Dispose_m2B1593C20B3CE1C8FF95982F638F50985F9DD9E6 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15487,79 +16098,85 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_Dispose_m2B1593C20B3CE
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:360>
 		VirtualActionInvoker1< bool >::Invoke(5, __this, (bool)1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:361>
 		CHECKED_LOCAL_INIT(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit,(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:362>
 		return;
 	}
 }
-// Method Definition Index: 55354
+// Method Definition Index: 55514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_Call_mDEF7846E2AB1C5379069BB21049ED55A9D837B1C (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_methodName, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:379>
 		String_t* L_0 = ___0_methodName;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_args;
 		AndroidJavaObject__Call_m4C4D7D7287030773175BDF47681EA018DFA4DF1A(__this, L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:380>
 		return;
 	}
 }
-// Method Definition Index: 55355
+// Method Definition Index: 55515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_Call_m5B4E5F1C11B70F16B4526DCAC2E008AEE791612F (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, intptr_t ___0_methodID, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:384>
 		intptr_t L_0 = ___0_methodID;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_args;
 		AndroidJavaObject__Call_m2126160FB635069207535BD0E700C3605FDB3308(__this, L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:385>
 		return;
 	}
 }
-// Method Definition Index: 55358
+// Method Definition Index: 55518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_CallStatic_mB677DE04369EDD8E6DECAF2F233116EE1F06555C (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_methodName, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:402>
 		String_t* L_0 = ___0_methodName;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_args;
 		AndroidJavaObject__CallStatic_mD63902D30CD5626DAEAD1D6484AF7A9ACA85590E(__this, L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:403>
 		return;
 	}
 }
-// Method Definition Index: 55359
+// Method Definition Index: 55519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_CallStatic_m49C3058426CE1F766EBE911D5E127E565806043D (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, intptr_t ___0_methodID, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:407>
 		intptr_t L_0 = ___0_methodID;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_args;
 		AndroidJavaObject__CallStatic_mE917E474DB9801610FB7ABE5BE749DF84CEFD48A(__this, L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:408>
 		return;
 	}
 }
-// Method Definition Index: 55368
+// Method Definition Index: 55528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaObject_GetRawObject_m536F043B5CE2C21369FF6173C9D2A9A62136BC48 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:463>
 		intptr_t L_0;
 		L_0 = AndroidJavaObject__GetRawObject_mC5B8B60BEF515F5EE2A113D60991A433DA740C69(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 55369
+// Method Definition Index: 55529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaObject_GetRawClass_mE4FB4DC4F856A52E10C6AAD0B65BEBF47B5071F5 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:469>
 		intptr_t L_0;
 		L_0 = AndroidJavaObject__GetRawClass_m470EAEBF8B0BD365FD13F1C6F55119836452FDFA(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 55370
+// Method Definition Index: 55530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidJavaObject_CloneReference_m6DF6E2BF8D91804B303C93C2026E4A39977E8428 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15570,8 +16187,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:476>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = __this->___m_jclass;
 		if (L_0)
 		{
@@ -15579,6 +16196,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:477>
 		Exception_t* L_1 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral945F3EB6E235C8C80D168F83ABD921BF06F0EA78)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidJavaObject_CloneReference_m6DF6E2BF8D91804B303C93C2026E4A39977E8428_RuntimeMethod_var)));
@@ -15586,6 +16204,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:479>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_2 = __this->___m_jobject;
 		if (!L_2)
 		{
@@ -15593,8 +16212,10 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:481>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_3 = (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)il2cpp_codegen_object_new(AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var);
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:482>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_4 = L_3;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_5 = __this->___m_jobject;
 		intptr_t L_6;
@@ -15604,6 +16225,7 @@ IL_0013:
 		NullCheck(L_4);
 		L_4->___m_jobject = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&L_4->___m_jobject), (void*)L_7);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:483>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_8 = L_4;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_9 = __this->___m_jclass;
 		intptr_t L_10;
@@ -15613,11 +16235,13 @@ IL_0013:
 		NullCheck(L_8);
 		L_8->___m_jclass = L_11;
 		Il2CppCodeGenWriteBarrier((void**)(&L_8->___m_jclass), (void*)L_11);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:484>
 		return L_8;
 	}
 
 IL_004d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:487>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_12 = __this->___m_jclass;
 		intptr_t L_13;
 		L_13 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_12, NULL);
@@ -15626,7 +16250,7 @@ IL_004d:
 		return L_14;
 	}
 }
-// Method Definition Index: 55379
+// Method Definition Index: 55539
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_DebugPrint_m047934BF3D1E6676FDDBDA038E1AF387C5413533 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_msg, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15637,8 +16261,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_DebugPrint_m047934BF3D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:540>
 		bool L_0 = ((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_StaticFields*)il2cpp_codegen_static_fields_for(AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var))->___enableDebugPrints;
 		if (L_0)
 		{
@@ -15646,18 +16270,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_DebugPrint_m047934BF3D
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:541>
 		return;
 	}
 
 IL_0008:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:542>
 		String_t* L_1 = ___0_msg;
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:543>
 		return;
 	}
 }
-// Method Definition Index: 55380
+// Method Definition Index: 55540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_DebugPrint_m41CA713464E773016D31C1B6C1489AC34A542CE6 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_call, String_t* ___1_methodName, String_t* ___2_signature, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___3_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15674,7 +16301,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_DebugPrint_m41CA713464
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_1 = NULL;
 	int32_t V_2 = 0;
@@ -15696,6 +16322,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_DebugPrint_m41CA713464
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B11_2 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B11_3 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:547>
 		bool L_0 = ((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_StaticFields*)il2cpp_codegen_static_fields_for(AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var))->___enableDebugPrints;
 		if (L_0)
 		{
@@ -15703,14 +16330,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_DebugPrint_m41CA713464
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:548>
 		return;
 	}
 
 IL_0008:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:549>
 		StringBuilder_t* L_1 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_1, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:550>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = ___3_args;
 		V_1 = L_2;
 		V_2 = 0;
@@ -15719,16 +16349,19 @@ IL_0008:
 
 IL_0015:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:550>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = V_1;
 		int32_t L_4 = V_2;
 		NullCheck(L_3);
 		int32_t L_5 = L_4;
 		RuntimeObject* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
 		V_3 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:552>
 		StringBuilder_t* L_7 = V_0;
 		NullCheck(L_7);
 		StringBuilder_t* L_8;
 		L_8 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_7, _stringLiteral758733BDBED83CBFF4F635AC26CA92AAE477F75D, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:553>
 		StringBuilder_t* L_9 = V_0;
 		RuntimeObject* L_10 = V_3;
 		if (!L_10)
@@ -15768,6 +16401,7 @@ IL_003b:
 
 IL_0045:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:550>
 		int32_t L_16 = V_2;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_17 = V_1;
 		NullCheck(L_17);
@@ -15778,6 +16412,7 @@ IL_0045:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:555>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_19 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)7);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_20 = L_19;
 		String_t* L_21 = ___0_call;
@@ -15843,10 +16478,11 @@ IL_0078:
 		L_33 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_31, NULL);
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_33, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:556>
 		return;
 	}
 }
-// Method Definition Index: 55381
+// Method Definition Index: 55541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__AndroidJavaObject_m1284CB7198514B8C06A2BF794ACDC909DC26443F (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_className, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15856,16 +16492,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__AndroidJavaObject_m12
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA38BB5AAC6BE96538C93F39E86053E620B41407D);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:562>
 		String_t* L_0 = ___0_className;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralA38BB5AAC6BE96538C93F39E86053E620B41407D, L_0, NULL);
 		AndroidJavaObject_DebugPrint_m047934BF3D1E6676FDDBDA038E1AF387C5413533(__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:563>
 		String_t* L_2 = ___0_className;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -15873,13 +16510,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__AndroidJavaObject_m12
 		intptr_t L_4;
 		L_4 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:564>
 		intptr_t L_5 = V_0;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_6 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_6, L_5, NULL);
 		__this->___m_jclass = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_jclass), (void*)L_6);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:565>
 		intptr_t L_7 = V_0;
 		AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_7, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:566>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_8 = __this->___m_jclass;
 		intptr_t L_9;
 		L_9 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_8, NULL);
@@ -15887,13 +16527,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__AndroidJavaObject_m12
 		intptr_t L_11;
 		L_11 = AndroidJNIHelper_GetConstructorID_m0FDAC24E463246206BA8FBDE44B4A73D6CBF3D40(L_9, L_10, NULL);
 		V_1 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:567>
 		intptr_t L_12 = V_1;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_13 = ___1_args;
 		AndroidJavaObject__AndroidJavaObject_m19164C456D01B4A1B0D4B186A0E38C12C956ABE5(__this, L_12, L_13, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:568>
 		return;
 	}
 }
-// Method Definition Index: 55382
+// Method Definition Index: 55542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__AndroidJavaObject_m19164C456D01B4A1B0D4B186A0E38C12C956ABE5 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, intptr_t ___0_constructorID, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -15903,7 +16545,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__AndroidJavaObject_m19
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
@@ -15912,6 +16553,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__AndroidJavaObject_m19
 	intptr_t V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:572>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___1_args;
 		if (!L_0)
 		{
@@ -15966,6 +16608,7 @@ IL_0027:
 	{
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_11 = V_1;
 		V_0 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:573>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = ___1_args;
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_13 = V_0;
 		AndroidJNIHelper_CreateJNIArgArray_mD8E0CA2404E31F155EDE1A028EC686C17B17730F(L_12, L_13, NULL);
@@ -15976,14 +16619,17 @@ IL_0027:
 
 FINALLY_0057:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:582>
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = ___1_args;
 				Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_15 = V_0;
 				AndroidJNIHelper_DeleteJNIArgArray_m4FC468F2AD104C5B159A0EF496BF215C7260DCC9(L_14, L_15, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:583>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:576>
 			GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_16 = __this->___m_jclass;
 			intptr_t L_17;
 			L_17 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_16, NULL);
@@ -15992,13 +16638,16 @@ FINALLY_0057:
 			intptr_t L_20;
 			L_20 = AndroidJNISafe_NewObject_m0DEC2DAD0835B99FC58E6B44F14994A7EE05565E(L_17, L_18, L_19, NULL);
 			V_3 = L_20;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:577>
 			intptr_t L_21 = V_3;
 			GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_22 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 			GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_22, L_21, NULL);
 			__this->___m_jobject = L_22;
 			Il2CppCodeGenWriteBarrier((void**)(&__this->___m_jobject), (void*)L_22);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:578>
 			intptr_t L_23 = V_3;
 			AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_23, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:579>
 			goto IL_005f;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -16013,34 +16662,37 @@ FINALLY_0057:
 
 IL_005f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:584>
 		return;
 	}
 }
-// Method Definition Index: 55383
+// Method Definition Index: 55543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:586>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 55384
+// Method Definition Index: 55544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_Finalize_m87374EE46B27BE3559CACED8A1B62475200AB5AA (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:593>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:592>
 			VirtualActionInvoker1< bool >::Invoke(5, __this, (bool)0);
 			goto IL_0010;
 		}
@@ -16056,14 +16708,15 @@ FINALLY_0009:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:593>
 		return;
 	}
 }
-// Method Definition Index: 55385
+// Method Definition Index: 55545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_Dispose_m87886676A84FA079C0FE45E6C31D790D764652BE (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:597>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = __this->___m_jobject;
 		if (!L_0)
 		{
@@ -16071,15 +16724,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject_Dispose_m87886676A84FA
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:599>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_1 = __this->___m_jobject;
 		NullCheck(L_1);
 		GlobalJavaObjectRef_Dispose_m45E67345587866D5A50D250D1C17425110703520(L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:600>
 		__this->___m_jobject = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_jobject), (void*)(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL);
 	}
 
 IL_001a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:602>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_2 = __this->___m_jclass;
 		if (!L_2)
 		{
@@ -16087,25 +16743,28 @@ IL_001a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:604>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_3 = __this->___m_jclass;
 		NullCheck(L_3);
 		GlobalJavaObjectRef_Dispose_m45E67345587866D5A50D250D1C17425110703520(L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:605>
 		__this->___m_jclass = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_jclass), (void*)(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL);
 	}
 
 IL_0034:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:607>
 		return;
 	}
 }
-// Method Definition Index: 55386
+// Method Definition Index: 55546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__Call_m4C4D7D7287030773175BDF47681EA018DFA4DF1A (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_methodName, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:613>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = __this->___m_jclass;
 		intptr_t L_1;
 		L_1 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_0, NULL);
@@ -16114,13 +16773,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__Call_m4C4D7D728703077
 		intptr_t L_4;
 		L_4 = AndroidJNIHelper_GetMethodID_m283E294AA8DD3F6721A4173CE4C31038B98AA7E5(L_1, L_2, L_3, (bool)0, NULL);
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:614>
 		intptr_t L_5 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = ___1_args;
 		AndroidJavaObject__Call_m2126160FB635069207535BD0E700C3605FDB3308(__this, L_5, L_6, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:615>
 		return;
 	}
 }
-// Method Definition Index: 55387
+// Method Definition Index: 55547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__Call_m2126160FB635069207535BD0E700C3605FDB3308 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, intptr_t ___0_methodID, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16129,13 +16790,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__Call_m2126160FB635069
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject__Call_m2126160FB635069207535BD0E700C3605FDB3308_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	int32_t V_2 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:619>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___1_args;
 		if (!L_0)
 		{
@@ -16190,6 +16851,7 @@ IL_0027:
 	{
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_11 = V_1;
 		V_0 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:620>
 		int32_t L_12;
 		L_12 = Span_1_get_Length_m9C7E8DECAA7368617C319A866C6A9E960F140BF7_inline((&V_0), NULL);
 		if ((((int32_t)L_12) <= ((int32_t)0)))
@@ -16198,9 +16860,11 @@ IL_0027:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:622>
 		int32_t L_13;
 		L_13 = Span_1_get_Length_m9C7E8DECAA7368617C319A866C6A9E960F140BF7_inline((&V_0), NULL);
 		AndroidJNISafe_PushLocalFrame_mBD80F37B9AA8EF3360C22C260458B0B8CAC0876B(L_13, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:623>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = ___1_args;
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_15 = V_0;
 		AndroidJNIHelper_CreateJNIArgArray_mD8E0CA2404E31F155EDE1A028EC686C17B17730F(L_14, L_15, NULL);
@@ -16216,6 +16880,7 @@ IL_0046:
 FINALLY_005b:
 			{
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:631>
 					int32_t L_16;
 					L_16 = Span_1_get_Length_m9C7E8DECAA7368617C319A866C6A9E960F140BF7_inline((&V_0), NULL);
 					if ((((int32_t)L_16) <= ((int32_t)0)))
@@ -16224,24 +16889,28 @@ FINALLY_005b:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:632>
 					intptr_t L_17;
 					L_17 = AndroidJNI_PopLocalFrame_m32AF6F9065F09D80BFDD3F573B62C782F392E609(0, NULL);
 				}
 
 IL_0070:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:633>
 					return;
 				}
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:627>
 			GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_18 = __this->___m_jobject;
 			intptr_t L_19;
 			L_19 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_18, NULL);
 			intptr_t L_20 = ___0_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_21 = V_0;
 			AndroidJNISafe_CallVoidMethod_mC5385EEE65AD90278C00FE8DD589A63EB2CF32FB(L_19, L_20, L_21, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:628>
 			goto IL_0071;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -16256,16 +16925,17 @@ IL_0070:
 
 IL_0071:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:634>
 		return;
 	}
 }
-// Method Definition Index: 55394
+// Method Definition Index: 55554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__CallStatic_mD63902D30CD5626DAEAD1D6484AF7A9ACA85590E (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, String_t* ___0_methodName, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:823>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = __this->___m_jclass;
 		intptr_t L_1;
 		L_1 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_0, NULL);
@@ -16274,13 +16944,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__CallStatic_mD63902D30
 		intptr_t L_4;
 		L_4 = AndroidJNIHelper_GetMethodID_m283E294AA8DD3F6721A4173CE4C31038B98AA7E5(L_1, L_2, L_3, (bool)1, NULL);
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:824>
 		intptr_t L_5 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = ___1_args;
 		AndroidJavaObject__CallStatic_mE917E474DB9801610FB7ABE5BE749DF84CEFD48A(__this, L_5, L_6, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:825>
 		return;
 	}
 }
-// Method Definition Index: 55395
+// Method Definition Index: 55555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__CallStatic_mE917E474DB9801610FB7ABE5BE749DF84CEFD48A (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, intptr_t ___0_methodID, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16289,13 +16961,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaObject__CallStatic_mE917E474D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject__CallStatic_mE917E474DB9801610FB7ABE5BE749DF84CEFD48A_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	int32_t V_2 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:829>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___1_args;
 		if (!L_0)
 		{
@@ -16350,6 +17022,7 @@ IL_0027:
 	{
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_11 = V_1;
 		V_0 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:830>
 		int32_t L_12;
 		L_12 = Span_1_get_Length_m9C7E8DECAA7368617C319A866C6A9E960F140BF7_inline((&V_0), NULL);
 		if ((((int32_t)L_12) <= ((int32_t)0)))
@@ -16358,9 +17031,11 @@ IL_0027:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:832>
 		int32_t L_13;
 		L_13 = Span_1_get_Length_m9C7E8DECAA7368617C319A866C6A9E960F140BF7_inline((&V_0), NULL);
 		AndroidJNISafe_PushLocalFrame_mBD80F37B9AA8EF3360C22C260458B0B8CAC0876B(L_13, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:833>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = ___1_args;
 		Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_15 = V_0;
 		AndroidJNIHelper_CreateJNIArgArray_mD8E0CA2404E31F155EDE1A028EC686C17B17730F(L_14, L_15, NULL);
@@ -16376,6 +17051,7 @@ IL_0046:
 FINALLY_005b:
 			{
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:841>
 					int32_t L_16;
 					L_16 = Span_1_get_Length_m9C7E8DECAA7368617C319A866C6A9E960F140BF7_inline((&V_0), NULL);
 					if ((((int32_t)L_16) <= ((int32_t)0)))
@@ -16384,24 +17060,28 @@ FINALLY_005b:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:842>
 					intptr_t L_17;
 					L_17 = AndroidJNI_PopLocalFrame_m32AF6F9065F09D80BFDD3F573B62C782F392E609(0, NULL);
 				}
 
 IL_0070:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:843>
 					return;
 				}
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:837>
 			GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_18 = __this->___m_jclass;
 			intptr_t L_19;
 			L_19 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_18, NULL);
 			intptr_t L_20 = ___0_methodID;
 			Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 L_21 = V_0;
 			AndroidJNISafe_CallStaticVoidMethod_m6550C24C8D4E39C18D1D9C97FD2DBEED5452DFC2(L_19, L_20, L_21, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:838>
 			goto IL_0071;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -16416,10 +17096,11 @@ IL_0070:
 
 IL_0071:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:844>
 		return;
 	}
 }
-// Method Definition Index: 55402
+// Method Definition Index: 55562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* AndroidJavaObject_AndroidJavaObjectDeleteLocalRef_m2ECEEAF6389ABB9D6B963B8A98568ECD9413DF3C (intptr_t ___0_jobject, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16428,7 +17109,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -16436,13 +17116,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1030>
 				intptr_t L_0 = ___0_jobject;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_0, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1030>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1030>
 			intptr_t L_1 = ___0_jobject;
 			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_2 = (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)il2cpp_codegen_object_new(AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var);
 			AndroidJavaObject__ctor_m0CEE7D570807333CE2C193A82AB3AB8D4F873A6B(L_2, L_1, NULL);
@@ -16461,11 +17144,12 @@ FINALLY_0009:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1031>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55403
+// Method Definition Index: 55563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* AndroidJavaObject_AndroidJavaClassDeleteLocalRef_m56C84D7516BCB51A84E8AFDB3FCA46BAF494548F (intptr_t ___0_jclass, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16474,7 +17158,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaClass_tE6296B30CC4BF84434A9B765267
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_0 = NULL;
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
@@ -16482,13 +17165,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaClass_tE6296B30CC4BF84434A9B765267
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1035>
 				intptr_t L_0 = ___0_jclass;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_0, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1035>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1035>
 			intptr_t L_1 = ___0_jclass;
 			AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_2 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
 			AndroidJavaClass__ctor_mB206D3CB990755BD56E308F61CD43BB9EA4421D0(L_2, L_1, NULL);
@@ -16507,15 +17193,16 @@ FINALLY_0009:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1036>
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_3 = V_0;
 		return L_3;
 	}
 }
-// Method Definition Index: 55406
+// Method Definition Index: 55566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaObject__GetRawObject_mC5B8B60BEF515F5EE2A113D60991A433DA740C69 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1060>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = __this->___m_jobject;
 		if (!L_0)
 		{
@@ -16534,11 +17221,11 @@ IL_0014:
 		return 0;
 	}
 }
-// Method Definition Index: 55407
+// Method Definition Index: 55567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaObject__GetRawClass_m470EAEBF8B0BD365FD13F1C6F55119836452FDFA (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1061>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = __this->___m_jclass;
 		intptr_t L_1;
 		L_1 = GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline(L_0, NULL);
@@ -16553,18 +17240,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidJavaObject__GetRawClass_m470E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55408
+// Method Definition Index: 55568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389 (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* __this, String_t* ___0_className, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1083>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1085>
 		String_t* L_0 = ___0_className;
 		AndroidJavaClass__AndroidJavaClass_mF481A9584D78F32C64219FDA49CB84B6F0A017DD(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1086>
 		return;
 	}
 }
-// Method Definition Index: 55409
+// Method Definition Index: 55569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__AndroidJavaClass_mF481A9584D78F32C64219FDA49CB84B6F0A017DD (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* __this, String_t* ___0_className, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16574,14 +17263,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__AndroidJavaClass_mF481
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral204582C83E45E7B0A9BD3FA17ADE77EFC4EC4D6A);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1090>
 		String_t* L_0 = ___0_className;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral204582C83E45E7B0A9BD3FA17ADE77EFC4EC4D6A, L_0, NULL);
 		AndroidJavaObject_DebugPrint_m047934BF3D1E6676FDDBDA038E1AF387C5413533(__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1091>
 		String_t* L_2 = ___0_className;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -16589,19 +17279,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__AndroidJavaClass_mF481
 		intptr_t L_4;
 		L_4 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1092>
 		intptr_t L_5 = V_0;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_6 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_6, L_5, NULL);
 		((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jclass = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jclass), (void*)L_6);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1093>
 		((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jobject = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jobject), (void*)(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1094>
 		intptr_t L_7 = V_0;
 		AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_7, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1095>
 		return;
 	}
 }
-// Method Definition Index: 55410
+// Method Definition Index: 55570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__ctor_mB206D3CB990755BD56E308F61CD43BB9EA4421D0 (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* __this, intptr_t ___0_jclass, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16610,9 +17304,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__ctor_mB206D3CB990755BD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1097>
 		AndroidJavaObject__ctor_m67B4EEAB015B123D5A3EDCAD914B4795A3B67F04(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1099>
 		intptr_t L_0 = ___0_jclass;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -16622,6 +17317,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__ctor_mB206D3CB990755BD
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1101>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral65572413F78A98D745AF7C2CCAF152BD2C90FF88)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidJavaClass__ctor_mB206D3CB990755BD56E308F61CD43BB9EA4421D0_RuntimeMethod_var)));
@@ -16629,13 +17325,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidJavaClass__ctor_mB206D3CB990755BD
 
 IL_001e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1104>
 		intptr_t L_3 = ___0_jclass;
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_4 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_4, L_3, NULL);
 		((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jclass = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jclass), (void*)L_4);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1105>
 		((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jobject = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)__this)->___m_jobject), (void*)(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1106>
 		return;
 	}
 }
@@ -16647,11 +17346,11 @@ IL_001e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55411
+// Method Definition Index: 55571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidReflection_IsPrimitive_mA41A9ECECE3D73679C79DC8B0FDD32B59570DF25 (Type_t* ___0_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1113>
 		Type_t* L_0 = ___0_t;
 		NullCheck(L_0);
 		bool L_1;
@@ -16659,11 +17358,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidReflection_IsPrimitive_mA41A9ECEC
 		return L_1;
 	}
 }
-// Method Definition Index: 55412
+// Method Definition Index: 55572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidReflection_IsAssignableFrom_mBAE0D5121AD208959B89E9BDAF62F0E0BAB917C6 (Type_t* ___0_t, Type_t* ___1_from, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1118>
 		Type_t* L_0 = ___0_t;
 		Type_t* L_1 = ___1_from;
 		NullCheck(L_0);
@@ -16672,15 +17371,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool AndroidReflection_IsAssignableFrom_mBAE0
 		return L_2;
 	}
 }
-// Method Definition Index: 55413
+// Method Definition Index: 55573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetStaticMethodID_mF8378F28D71354360CA9F8AAF8EAF24A3B9594CF (String_t* ___0_clazz, String_t* ___1_methodName, String_t* ___2_signature, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1123>
 		String_t* L_0 = ___0_clazz;
 		intptr_t L_1;
 		L_1 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(L_0, NULL);
@@ -16692,13 +17391,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetStaticMethodID_
 
 FINALLY_0012:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1130>
 				intptr_t L_2 = V_0;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_2, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1131>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1126>
 			intptr_t L_3 = V_0;
 			String_t* L_4 = ___1_methodName;
 			String_t* L_5 = ___2_signature;
@@ -16719,19 +17421,20 @@ FINALLY_0012:
 
 IL_0019:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1132>
 		intptr_t L_7 = V_1;
 		return L_7;
 	}
 }
-// Method Definition Index: 55414
+// Method Definition Index: 55574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetMethodID_m4318CE3C372444B966909092BF046833A9733EE7 (String_t* ___0_clazz, String_t* ___1_methodName, String_t* ___2_signature, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1136>
 		String_t* L_0 = ___0_clazz;
 		intptr_t L_1;
 		L_1 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(L_0, NULL);
@@ -16743,13 +17446,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetMethodID_m4318C
 
 FINALLY_0012:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1143>
 				intptr_t L_2 = V_0;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_2, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1144>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1139>
 			intptr_t L_3 = V_0;
 			String_t* L_4 = ___1_methodName;
 			String_t* L_5 = ___2_signature;
@@ -16770,11 +17476,12 @@ FINALLY_0012:
 
 IL_0019:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1145>
 		intptr_t L_7 = V_1;
 		return L_7;
 	}
 }
-// Method Definition Index: 55415
+// Method Definition Index: 55575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetConstructorMember_m6380904C6B5AF39F973E79B13B3C2B53DFD759B3 (intptr_t ___0_jclass, String_t* ___1_signature, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16785,11 +17492,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetConstructorMemb
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_0 = NULL;
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1159>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_0 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var, (uint32_t)2);
 		V_0 = L_0;
 	}
@@ -16799,25 +17506,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetConstructorMemb
 
 FINALLY_003e:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1168>
 				jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_1 = V_0;
 				NullCheck(L_1);
 				intptr_t L_2 = ((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___l;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_2, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1169>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1162>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_3 = V_0;
 			NullCheck(L_3);
 			intptr_t L_4 = ___0_jclass;
 			((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___l = L_4;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1163>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_5 = V_0;
 			NullCheck(L_5);
 			String_t* L_6 = ___1_signature;
 			intptr_t L_7;
 			L_7 = AndroidJNISafe_NewString_m6A9EC18D8B122E7B901DB6BF469BFD38D1E8FE5A(L_6, NULL);
 			((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___l = L_7;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1164>
 			CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_8 = ((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass;
 			intptr_t L_9;
@@ -16841,11 +17553,12 @@ FINALLY_003e:
 
 IL_0050:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1170>
 		intptr_t L_13 = V_1;
 		return L_13;
 	}
 }
-// Method Definition Index: 55416
+// Method Definition Index: 55576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetMethodMember_m2871C6DC2BA1AE5FF3FA448AC36022CC8B19C9EA (intptr_t ___0_jclass, String_t* ___1_methodName, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16856,11 +17569,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetMethodMember_m2
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_0 = NULL;
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1174>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_0 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var, (uint32_t)4);
 		V_0 = L_0;
 	}
@@ -16870,39 +17583,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetMethodMember_m2
 
 FINALLY_005d:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1185>
 				jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_1 = V_0;
 				NullCheck(L_1);
 				intptr_t L_2 = ((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___l;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_2, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1186>
 				jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_3 = V_0;
 				NullCheck(L_3);
 				intptr_t L_4 = ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(2)))->___l;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_4, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1187>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1177>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_5 = V_0;
 			NullCheck(L_5);
 			intptr_t L_6 = ___0_jclass;
 			((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___l = L_6;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1178>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_7 = V_0;
 			NullCheck(L_7);
 			String_t* L_8 = ___1_methodName;
 			intptr_t L_9;
 			L_9 = AndroidJNISafe_NewString_m6A9EC18D8B122E7B901DB6BF469BFD38D1E8FE5A(L_8, NULL);
 			((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___l = L_9;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1179>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_10 = V_0;
 			NullCheck(L_10);
 			String_t* L_11 = ___2_signature;
 			intptr_t L_12;
 			L_12 = AndroidJNISafe_NewString_m6A9EC18D8B122E7B901DB6BF469BFD38D1E8FE5A(L_11, NULL);
 			((L_10)->GetAddressAt(static_cast<il2cpp_array_size_t>(2)))->___l = L_12;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1180>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_13 = V_0;
 			NullCheck(L_13);
 			bool L_14 = ___3_isStatic;
 			((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(3)))->___z = L_14;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1181>
 			CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_15 = ((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass;
 			intptr_t L_16;
@@ -16926,11 +17647,12 @@ FINALLY_005d:
 
 IL_0080:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1188>
 		intptr_t L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 55417
+// Method Definition Index: 55577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetFieldMember_m6E589FB4DEDCFEE84B2CFD9C416D0C21EDB09D2F (intptr_t ___0_jclass, String_t* ___1_fieldName, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -16941,11 +17663,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetFieldMember_m6E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_0 = NULL;
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1192>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_0 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var, (uint32_t)4);
 		V_0 = L_0;
 	}
@@ -16955,39 +17677,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetFieldMember_m6E
 
 FINALLY_005d:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1203>
 				jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_1 = V_0;
 				NullCheck(L_1);
 				intptr_t L_2 = ((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___l;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_2, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1204>
 				jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_3 = V_0;
 				NullCheck(L_3);
 				intptr_t L_4 = ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(2)))->___l;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_4, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1205>
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1195>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_5 = V_0;
 			NullCheck(L_5);
 			intptr_t L_6 = ___0_jclass;
 			((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___l = L_6;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1196>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_7 = V_0;
 			NullCheck(L_7);
 			String_t* L_8 = ___1_fieldName;
 			intptr_t L_9;
 			L_9 = AndroidJNISafe_NewString_m6A9EC18D8B122E7B901DB6BF469BFD38D1E8FE5A(L_8, NULL);
 			((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___l = L_9;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1197>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_10 = V_0;
 			NullCheck(L_10);
 			String_t* L_11 = ___2_signature;
 			intptr_t L_12;
 			L_12 = AndroidJNISafe_NewString_m6A9EC18D8B122E7B901DB6BF469BFD38D1E8FE5A(L_11, NULL);
 			((L_10)->GetAddressAt(static_cast<il2cpp_array_size_t>(2)))->___l = L_12;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1198>
 			jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_13 = V_0;
 			NullCheck(L_13);
 			bool L_14 = ___3_isStatic;
 			((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(3)))->___z = L_14;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1199>
 			CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_15 = ((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass;
 			intptr_t L_16;
@@ -17011,11 +17741,12 @@ FINALLY_005d:
 
 IL_0080:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1206>
 		intptr_t L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 55418
+// Method Definition Index: 55578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetFieldClass_m88D4993FF662A0EF387AADD915A4FD8054F0DF27 (intptr_t ___0_field, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17025,8 +17756,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetFieldClass_m88D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1210>
 		intptr_t L_0 = ___0_field;
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_1 = ((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_FieldGetDeclaringClass;
@@ -17035,7 +17766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_GetFieldClass_m88D
 		return L_2;
 	}
 }
-// Method Definition Index: 55419
+// Method Definition Index: 55579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidReflection_GetFieldSignature_mF36DDDDB3E57742AD66487E2D7CECBE81736B259 (intptr_t ___0_field, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17046,15 +17777,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidReflection_GetFieldSignature
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1215>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_0 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var, (uint32_t)1);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1216>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_1 = V_0;
 		NullCheck(L_1);
 		intptr_t L_2 = ___0_field;
 		((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___l = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1217>
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_3 = ((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass;
 		intptr_t L_4;
@@ -17066,7 +17799,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidReflection_GetFieldSignature
 		return L_7;
 	}
 }
-// Method Definition Index: 55420
+// Method Definition Index: 55580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_NewProxyInstance_m052E9828C670A85F3B9DD9D4632A9A6B52FB5EDF (intptr_t ___0_player, intptr_t ___1_delegateHandle, intptr_t ___2_interfaze, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17077,24 +17810,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_NewProxyInstance_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1222>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_0 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var, (uint32_t)3);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1223>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_1 = V_0;
 		NullCheck(L_1);
 		intptr_t L_2 = ___0_player;
 		((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___l = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1224>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_3 = V_0;
 		NullCheck(L_3);
 		int64_t L_4;
 		L_4 = IntPtr_ToInt64_m0F81FB6FB08014074D4F5B915EDAB06A08552032((&___1_delegateHandle), NULL);
 		((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___j = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1225>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_5 = V_0;
 		NullCheck(L_5);
 		intptr_t L_6 = ___2_interfaze;
 		((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(2)))->___l = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1226>
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_7 = ((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass;
 		intptr_t L_8;
@@ -17106,7 +17843,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_NewProxyInstance_m
 		return L_11;
 	}
 }
-// Method Definition Index: 55421
+// Method Definition Index: 55581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_CreateInvocationError_m20254A88DCE4AEE011AAC3D42B94DC7B588AB20F (Exception_t* ___0_ex, bool ___1_methodNotFound, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17117,13 +17854,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_CreateInvocationEr
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* V_0 = NULL;
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1231>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_0 = (jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F*)SZArrayNew(jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F_il2cpp_TypeInfo_var, (uint32_t)2);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1232>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_1 = V_0;
 		NullCheck(L_1);
 		Exception_t* L_2 = ___0_ex;
@@ -17135,10 +17873,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_CreateInvocationEr
 		int64_t L_5;
 		L_5 = IntPtr_ToInt64_m0F81FB6FB08014074D4F5B915EDAB06A08552032((&V_1), NULL);
 		((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)))->___j = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1233>
 		jvalueU5BU5D_t2232DC04C2D2643358141038962889D92D3B5E6F* L_6 = V_0;
 		NullCheck(L_6);
 		bool L_7 = ___1_methodNotFound;
 		((L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(1)))->___z = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1234>
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_8 = ((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass;
 		intptr_t L_9;
@@ -17150,7 +17890,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidReflection_CreateInvocationEr
 		return L_12;
 	}
 }
-// Method Definition Index: 55422
+// Method Definition Index: 55582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReflection__cctor_m59365F63F057115EA8FBCB0AFBAF94012DAAC622 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17176,32 +17916,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReflection__cctor_m59365F63F05711
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF0C6BCBD6A21B83CD30A85140E181D764C4E1198);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1148>
 		intptr_t L_0;
 		L_0 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(_stringLiteralC963684A2BAB3B6684B4D82B4781E59FECC45904, NULL);
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_1 = (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8*)il2cpp_codegen_object_new(GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8_il2cpp_TypeInfo_var);
 		GlobalJavaObjectRef__ctor_mFE5679D1B51F51CBF11721773C0D767286AC22E8(L_1, L_0, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperClass), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1149>
 		intptr_t L_2;
 		L_2 = AndroidReflection_GetStaticMethodID_mF8378F28D71354360CA9F8AAF8EAF24A3B9594CF(_stringLiteralC963684A2BAB3B6684B4D82B4781E59FECC45904, _stringLiteralF0C6BCBD6A21B83CD30A85140E181D764C4E1198, _stringLiteralB40004C0135CEF645A079B4A245A04F302EA80F2, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperGetConstructorID = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1150>
 		intptr_t L_3;
 		L_3 = AndroidReflection_GetStaticMethodID_mF8378F28D71354360CA9F8AAF8EAF24A3B9594CF(_stringLiteralC963684A2BAB3B6684B4D82B4781E59FECC45904, _stringLiteral95743D14EBFB666745B1AE894875A26AD08F3552, _stringLiteral721D70DB4B32A2AEDC1FCA8FD3B608ED50CE0156, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperGetMethodID = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1151>
 		intptr_t L_4;
 		L_4 = AndroidReflection_GetStaticMethodID_mF8378F28D71354360CA9F8AAF8EAF24A3B9594CF(_stringLiteralC963684A2BAB3B6684B4D82B4781E59FECC45904, _stringLiteral7300AD57DB611A5D85FBD10E00B41B82F2DC677F, _stringLiteralCE42F595933CDB601C52327F32C83017C908C430, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperGetFieldID = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1152>
 		intptr_t L_5;
 		L_5 = AndroidReflection_GetStaticMethodID_mF8378F28D71354360CA9F8AAF8EAF24A3B9594CF(_stringLiteralC963684A2BAB3B6684B4D82B4781E59FECC45904, _stringLiteral997CC228CD49CB51A21F3301055CBEE380042055, _stringLiteral42B0C97654CB0F536C2C643B8D4D9C2C7B8D71AF, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperGetFieldSignature = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1153>
 		intptr_t L_6;
 		L_6 = AndroidReflection_GetStaticMethodID_mF8378F28D71354360CA9F8AAF8EAF24A3B9594CF(_stringLiteralC963684A2BAB3B6684B4D82B4781E59FECC45904, _stringLiteral77E7609799DC0A299115C3AE174DEE8AEDDCBC05, _stringLiteralD907BF066F60C9788357C51002DD677DA3E090C5, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperNewProxyInstance = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1154>
 		intptr_t L_7;
 		L_7 = AndroidReflection_GetStaticMethodID_mF8378F28D71354360CA9F8AAF8EAF24A3B9594CF(_stringLiteralC963684A2BAB3B6684B4D82B4781E59FECC45904, _stringLiteral202CA4DAEA660693DEF70762203498B061B399AA, _stringLiteral127155DB5E5A9BE62DE47A1029D153D3625B3D06, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_ReflectionHelperCeateInvocationError = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1155>
 		intptr_t L_8;
 		L_8 = AndroidReflection_GetMethodID_m4318CE3C372444B966909092BF046833A9733EE7(_stringLiteralAD2FC71AE60261B73977F0195D3744E79CCC12B9, _stringLiteral29533AC1D363321ECFB96B50441B9418763D4176, _stringLiteralBE3E2515DEF82B38D4ACFEBDC9D69E894CA05BBE, NULL);
 		((AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticFields*)il2cpp_codegen_static_fields_for(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))->___s_FieldGetDeclaringClass = L_8;
@@ -17216,7 +17963,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidReflection__cctor_m59365F63F05711
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55423
+// Method Definition Index: 55583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_CreateJavaProxy_mAC059F7C2716D4E9099EA7268F5378260E6DDF36 (intptr_t ___0_player, intptr_t ___1_delegateHandle, AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* ___2_proxy, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17226,8 +17973,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_CreateJavaProxy_mA
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1243>
 		intptr_t L_0 = ___0_player;
 		intptr_t L_1 = ___1_delegateHandle;
 		AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* L_2 = ___2_proxy;
@@ -17242,7 +17989,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_CreateJavaProxy_mA
 		return L_5;
 	}
 }
-// Method Definition Index: 55424
+// Method Definition Index: 55584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_CreateJavaRunnable_m25981D4249F420FA78240CDC2F7E53B9EAD5F31A (AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* ___0_jrunnable, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17251,8 +17998,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_CreateJavaRunnable
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaRunnableProxy_t547CDA51566934F90B55642DCD5824DB5FC388F1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1248>
 		AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* L_0 = ___0_jrunnable;
 		AndroidJavaRunnableProxy_t547CDA51566934F90B55642DCD5824DB5FC388F1* L_1 = (AndroidJavaRunnableProxy_t547CDA51566934F90B55642DCD5824DB5FC388F1*)il2cpp_codegen_object_new(AndroidJavaRunnableProxy_t547CDA51566934F90B55642DCD5824DB5FC388F1_il2cpp_TypeInfo_var);
 		AndroidJavaRunnableProxy__ctor_mB173256AF7629962B226343C4F6F94FFFF7317C3(L_1, L_0, NULL);
@@ -17261,16 +18008,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_CreateJavaRunnable
 		return L_2;
 	}
 }
-// Method Definition Index: 55425
+// Method Definition Index: 55585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_InvokeJavaProxyMethod_mCA9BD35B5AE99B6DFABBFE9968DD1EBE931F70C2 (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* ___0_proxy, intptr_t ___1_jmethodName, intptr_t ___2_jargs, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	try
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1256>
 		AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D* L_0 = ___0_proxy;
 		intptr_t L_1 = ___1_jmethodName;
 		String_t* L_2;
@@ -17295,6 +18042,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_InvokeJavaProxyMet
 CATCH_0010:
 	{
 		Exception_t* L_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1260>
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_6;
 		L_6 = AndroidReflection_CreateInvocationError_m20254A88DCE4AEE011AAC3D42B94DC7B588AB20F(L_5, (bool)0, NULL);
@@ -17305,11 +18053,12 @@ CATCH_0010:
 
 IL_0019:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1262>
 		intptr_t L_7 = V_0;
 		return L_7;
 	}
 }
-// Method Definition Index: 55426
+// Method Definition Index: 55586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper_CreateJNIArgArray_mA3976C6F68E0BF29442CB20FBD69CBA72EAB9D45 (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___1_ret, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17328,7 +18077,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper_CreateJNIArgArray_mA39
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_1 = NULL;
 	int32_t V_2 = 0;
@@ -17340,7 +18088,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper_CreateJNIArgArray_mA39
 	String_t* G_B37_0 = NULL;
 	String_t* G_B37_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1266>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1267>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		V_1 = L_0;
 		V_2 = 0;
@@ -17349,12 +18099,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper_CreateJNIArgArray_mA39
 
 IL_000b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1267>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = V_1;
 		int32_t L_2 = V_2;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		RuntimeObject* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_3 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1269>
 		RuntimeObject* L_5 = V_3;
 		if (L_5)
 		{
@@ -17362,6 +18114,7 @@ IL_000b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1270>
 		int32_t L_6 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_7;
 		L_7 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_6), ((&___1_ret))->____length);
@@ -17371,6 +18124,7 @@ IL_000b:
 
 IL_0029:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1271>
 		RuntimeObject* L_8 = V_3;
 		NullCheck(L_8);
 		Type_t* L_9;
@@ -17384,6 +18138,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1273>
 		RuntimeObject* L_11 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_11, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))
 		{
@@ -17391,6 +18146,7 @@ IL_0029:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1274>
 		int32_t L_12 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_13;
 		L_13 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_12), ((&___1_ret))->____length);
@@ -17401,6 +18157,7 @@ IL_0029:
 
 IL_0059:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1275>
 		RuntimeObject* L_15 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_15, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -17408,6 +18165,7 @@ IL_0059:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1276>
 		int32_t L_16 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_17;
 		L_17 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_16), ((&___1_ret))->____length);
@@ -17418,6 +18176,7 @@ IL_0059:
 
 IL_0079:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1277>
 		RuntimeObject* L_19 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_19, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var)))
 		{
@@ -17425,8 +18184,10 @@ IL_0079:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1279>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralD956959ACBEB8436506C180DF3D8E268AAA4C614, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1280>
 		int32_t L_20 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_21;
 		L_21 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_20), ((&___1_ret))->____length);
@@ -17438,6 +18199,7 @@ IL_0079:
 
 IL_00a4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1282>
 		RuntimeObject* L_24 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_24, SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var)))
 		{
@@ -17445,6 +18207,7 @@ IL_00a4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1283>
 		int32_t L_25 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_26;
 		L_26 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_25), ((&___1_ret))->____length);
@@ -17455,6 +18218,7 @@ IL_00a4:
 
 IL_00c4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1284>
 		RuntimeObject* L_28 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_28, Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var)))
 		{
@@ -17462,6 +18226,7 @@ IL_00c4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1285>
 		int32_t L_29 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_30;
 		L_30 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_29), ((&___1_ret))->____length);
@@ -17472,6 +18237,7 @@ IL_00c4:
 
 IL_00e4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1286>
 		RuntimeObject* L_32 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_32, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -17479,6 +18245,7 @@ IL_00e4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1287>
 		int32_t L_33 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_34;
 		L_34 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_33), ((&___1_ret))->____length);
@@ -17489,6 +18256,7 @@ IL_00e4:
 
 IL_0104:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1288>
 		RuntimeObject* L_36 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_36, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
 		{
@@ -17496,6 +18264,7 @@ IL_0104:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1289>
 		int32_t L_37 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_38;
 		L_38 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_37), ((&___1_ret))->____length);
@@ -17506,6 +18275,7 @@ IL_0104:
 
 IL_0124:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1290>
 		RuntimeObject* L_40 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_40, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -17513,6 +18283,7 @@ IL_0124:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1291>
 		int32_t L_41 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_42;
 		L_42 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_41), ((&___1_ret))->____length);
@@ -17523,6 +18294,7 @@ IL_0124:
 
 IL_0144:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1292>
 		RuntimeObject* L_44 = V_3;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_44, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)))
 		{
@@ -17530,6 +18302,7 @@ IL_0144:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1293>
 		int32_t L_45 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_46;
 		L_46 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_45), ((&___1_ret))->____length);
@@ -17540,6 +18313,7 @@ IL_0144:
 
 IL_0167:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1295>
 		RuntimeObject* L_48 = V_3;
 		if (!((String_t*)IsInstSealed((RuntimeObject*)L_48, String_t_il2cpp_TypeInfo_var)))
 		{
@@ -17547,6 +18321,7 @@ IL_0167:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1297>
 		int32_t L_49 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_50;
 		L_50 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_49), ((&___1_ret))->____length);
@@ -17559,6 +18334,7 @@ IL_0167:
 
 IL_018c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1299>
 		RuntimeObject* L_53 = V_3;
 		if (!((AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)IsInstClass((RuntimeObject*)L_53, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var)))
 		{
@@ -17566,6 +18342,7 @@ IL_018c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1301>
 		int32_t L_54 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_55;
 		L_55 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_54), ((&___1_ret))->____length);
@@ -17579,6 +18356,7 @@ IL_018c:
 
 IL_01b1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1303>
 		RuntimeObject* L_58 = V_3;
 		if (!((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)IsInstClass((RuntimeObject*)L_58, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var)))
 		{
@@ -17586,6 +18364,7 @@ IL_01b1:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1305>
 		int32_t L_59 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_60;
 		L_60 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_59), ((&___1_ret))->____length);
@@ -17599,6 +18378,7 @@ IL_01b1:
 
 IL_01d6:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1307>
 		RuntimeObject* L_63 = V_3;
 		if (!((RuntimeArray*)IsInstClass((RuntimeObject*)L_63, RuntimeArray_il2cpp_TypeInfo_var)))
 		{
@@ -17606,6 +18386,7 @@ IL_01d6:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1309>
 		int32_t L_64 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_65;
 		L_65 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_64), ((&___1_ret))->____length);
@@ -17619,6 +18400,7 @@ IL_01d6:
 
 IL_01f8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1311>
 		RuntimeObject* L_68 = V_3;
 		if (!((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D*)IsInstClass((RuntimeObject*)L_68, AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var)))
 		{
@@ -17626,6 +18408,7 @@ IL_01f8:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1313>
 		int32_t L_69 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_70;
 		L_70 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_69), ((&___1_ret))->____length);
@@ -17639,6 +18422,7 @@ IL_01f8:
 
 IL_021a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1315>
 		RuntimeObject* L_73 = V_3;
 		if (!((AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F*)IsInstSealed((RuntimeObject*)L_73, AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F_il2cpp_TypeInfo_var)))
 		{
@@ -17646,6 +18430,7 @@ IL_021a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1317>
 		int32_t L_74 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_75;
 		L_75 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_ret))->____pointer))->value, (L_74), ((&___1_ret))->____length);
@@ -17658,6 +18443,7 @@ IL_021a:
 
 IL_023c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1321>
 		RuntimeObject* L_78 = V_3;
 		NullCheck(L_78);
 		Type_t* L_79;
@@ -17698,6 +18484,7 @@ IL_0253:
 
 IL_0263:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1323>
 		int32_t L_84 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_84, 1));
 		int32_t L_85 = V_2;
@@ -17706,6 +18493,7 @@ IL_0263:
 
 IL_026b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1267>
 		int32_t L_86 = V_2;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_87 = V_1;
 		NullCheck(L_87);
@@ -17716,10 +18504,11 @@ IL_026b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1325>
 		return;
 	}
 }
-// Method Definition Index: 55427
+// Method Definition Index: 55587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* _AndroidJNIHelper_UnboxArray_m5A46896F07017C9B0908AE3D72DA1285071DEA4A (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -17765,7 +18554,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* _AndroidJNIHelper_UnboxArray_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* V_0 = NULL;
 	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -17773,6 +18561,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* _AndroidJNIHelper_UnboxArray_m
 	RuntimeArray* V_4 = NULL;
 	int32_t V_5 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1329>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -17780,26 +18569,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* _AndroidJNIHelper_UnboxArray_m
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1330>
 		return NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1332>
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_1 = (AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)il2cpp_codegen_object_new(AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var);
 		AndroidJavaClass__ctor_mB5466169E1151B8CC44C8FED234D79984B431389(L_1, _stringLiteral9BC1A16BF700ED5325C6B4FD49819E1C48ECC035, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1333>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_2 = ___0_obj;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3;
 		L_3 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
 		NullCheck(L_2);
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_4;
 		L_4 = AndroidJavaObject_Call_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m020246E0988293B6126B690BD6CE4D894276AA3D(L_2, _stringLiteral306716C9D6B9595061CC04B314471DA1BEBAA9BE, L_3, AndroidJavaObject_Call_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m020246E0988293B6126B690BD6CE4D894276AA3D_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1334>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5;
 		L_5 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
 		NullCheck(L_4);
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_6;
 		L_6 = AndroidJavaObject_Call_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m020246E0988293B6126B690BD6CE4D894276AA3D(L_4, _stringLiteral61B6DDF2435F416EB6E75E0A742D181B32C37FDF, L_5, AndroidJavaObject_Call_TisAndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_m020246E0988293B6126B690BD6CE4D894276AA3D_RuntimeMethod_var);
 		V_1 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1335>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_7 = V_1;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_8;
 		L_8 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -17807,6 +18601,7 @@ IL_0005:
 		String_t* L_9;
 		L_9 = AndroidJavaObject_Call_TisString_t_m67FC2931E81004C3F259008314180511C3D2AF40(L_7, _stringLiteral58BB47D89B96E4992A8CEB702213DCC616635297, L_8, AndroidJavaObject_Call_TisString_t_m67FC2931E81004C3F259008314180511C3D2AF40_RuntimeMethod_var);
 		V_2 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1337>
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_10 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_11 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = L_11;
@@ -17818,6 +18613,7 @@ IL_0005:
 		int32_t L_14;
 		L_14 = AndroidJavaObject_CallStatic_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6619B03C8DA4F5A66785845A2E5B39DAEF36642A(L_10, _stringLiteral81AB20ED8D2182D1A0D3ECAA43335FF4D94E66E1, L_12, AndroidJavaObject_CallStatic_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6619B03C8DA4F5A66785845A2E5B39DAEF36642A_RuntimeMethod_var);
 		V_3 = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1339>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_15 = V_1;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16;
 		L_16 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -17830,6 +18626,7 @@ IL_0005:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1341>
 		String_t* L_18 = V_2;
 		bool L_19;
 		L_19 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral0BA8CB3B900ECEF5E697192B8CDA6B626EB0CE72, L_18, NULL);
@@ -17839,6 +18636,7 @@ IL_0005:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1342>
 		int32_t L_20 = V_3;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_21 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)L_20);
 		V_4 = (RuntimeArray*)L_21;
@@ -17847,6 +18645,7 @@ IL_0005:
 
 IL_0086:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1343>
 		String_t* L_22 = V_2;
 		bool L_23;
 		L_23 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteralEC8D2B1EC3E954083D64BF4DDCCC9E46BE24B490, L_22, NULL);
@@ -17856,6 +18655,7 @@ IL_0086:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1344>
 		int32_t L_24 = V_3;
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_25 = (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)SZArrayNew(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var, (uint32_t)L_24);
 		V_4 = (RuntimeArray*)L_25;
@@ -17864,6 +18664,7 @@ IL_0086:
 
 IL_00a0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1345>
 		String_t* L_26 = V_2;
 		bool L_27;
 		L_27 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteralE1E5CE10BE86E259146E8ADE82FB423C65C3FFD7, L_26, NULL);
@@ -17873,6 +18674,7 @@ IL_00a0:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1346>
 		int32_t L_28 = V_3;
 		SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913* L_29 = (SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)SZArrayNew(SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var, (uint32_t)L_28);
 		V_4 = (RuntimeArray*)L_29;
@@ -17881,6 +18683,7 @@ IL_00a0:
 
 IL_00ba:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1347>
 		String_t* L_30 = V_2;
 		bool L_31;
 		L_31 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral115036F179EA48E7662F9BE55E0E00A42DDE6DA7, L_30, NULL);
@@ -17890,6 +18693,7 @@ IL_00ba:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1348>
 		int32_t L_32 = V_3;
 		Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB* L_33 = (Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB*)(Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB*)SZArrayNew(Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB_il2cpp_TypeInfo_var, (uint32_t)L_32);
 		V_4 = (RuntimeArray*)L_33;
@@ -17898,6 +18702,7 @@ IL_00ba:
 
 IL_00d4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1349>
 		String_t* L_34 = V_2;
 		bool L_35;
 		L_35 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteralD890B2BC5E5200965CD02403ABB6C221A614A1B7, L_34, NULL);
@@ -17907,6 +18712,7 @@ IL_00d4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1350>
 		int32_t L_36 = V_3;
 		Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* L_37 = (Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D*)(Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D*)SZArrayNew(Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D_il2cpp_TypeInfo_var, (uint32_t)L_36);
 		V_4 = (RuntimeArray*)L_37;
@@ -17915,6 +18721,7 @@ IL_00d4:
 
 IL_00ee:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1351>
 		String_t* L_38 = V_2;
 		bool L_39;
 		L_39 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteralE3DFC065B6A6D9931B797808DD066491AAB82B29, L_38, NULL);
@@ -17924,6 +18731,7 @@ IL_00ee:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1352>
 		int32_t L_40 = V_3;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_41 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var, (uint32_t)L_40);
 		V_4 = (RuntimeArray*)L_41;
@@ -17932,6 +18740,7 @@ IL_00ee:
 
 IL_0105:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1353>
 		String_t* L_42 = V_2;
 		bool L_43;
 		L_43 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral007174B876FA7EECC4152046B9308966D3E2B5B8, L_42, NULL);
@@ -17941,6 +18750,7 @@ IL_0105:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1354>
 		int32_t L_44 = V_3;
 		DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE* L_45 = (DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE*)(DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE*)SZArrayNew(DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE_il2cpp_TypeInfo_var, (uint32_t)L_44);
 		V_4 = (RuntimeArray*)L_45;
@@ -17949,6 +18759,7 @@ IL_0105:
 
 IL_011c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1355>
 		String_t* L_46 = V_2;
 		bool L_47;
 		L_47 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral38FB386B58970DA493E868CAC2AC6550E559B5D7, L_46, NULL);
@@ -17958,6 +18769,7 @@ IL_011c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1356>
 		int32_t L_48 = V_3;
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_49 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)L_48);
 		V_4 = (RuntimeArray*)L_49;
@@ -17966,6 +18778,7 @@ IL_011c:
 
 IL_0133:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1358>
 		String_t* L_50 = V_2;
 		String_t* L_51;
 		L_51 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAED680D6EF3BE92ADBBED1552BB70280D27D120B)), L_50, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral42646B33B50B6AA15E22733C8900716F0FE19E1D)), NULL);
@@ -17976,6 +18789,7 @@ IL_0133:
 
 IL_0149:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1360>
 		String_t* L_53 = V_2;
 		bool L_54;
 		L_54 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral6139DAA93E5F3831FAE16E66A26D39B54342887C, L_53, NULL);
@@ -17985,6 +18799,7 @@ IL_0149:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1361>
 		int32_t L_55 = V_3;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_56 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)L_55);
 		V_4 = (RuntimeArray*)L_56;
@@ -17993,6 +18808,7 @@ IL_0149:
 
 IL_0160:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1362>
 		String_t* L_57 = V_2;
 		bool L_58;
 		L_58 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral4377BD0CB5AA33032D96FCC5148ABEDB0BD8CC10, L_57, NULL);
@@ -18002,6 +18818,7 @@ IL_0160:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1363>
 		int32_t L_59 = V_3;
 		AndroidJavaClassU5BU5D_tB6BC38ADA4C92011CA743CEDAB23DFCDB926385E* L_60 = (AndroidJavaClassU5BU5D_tB6BC38ADA4C92011CA743CEDAB23DFCDB926385E*)(AndroidJavaClassU5BU5D_tB6BC38ADA4C92011CA743CEDAB23DFCDB926385E*)SZArrayNew(AndroidJavaClassU5BU5D_tB6BC38ADA4C92011CA743CEDAB23DFCDB926385E_il2cpp_TypeInfo_var, (uint32_t)L_59);
 		V_4 = (RuntimeArray*)L_60;
@@ -18010,6 +18827,7 @@ IL_0160:
 
 IL_0177:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1365>
 		int32_t L_61 = V_3;
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_62 = (AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001*)(AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001*)SZArrayNew(AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001_il2cpp_TypeInfo_var, (uint32_t)L_61);
 		V_4 = (RuntimeArray*)L_62;
@@ -18017,12 +18835,14 @@ IL_0177:
 
 IL_017f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1367>
 		V_5 = 0;
 		goto IL_01b7;
 	}
 
 IL_0184:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1368>
 		RuntimeArray* L_63 = V_4;
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_64 = V_0;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_65 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)2);
@@ -18047,12 +18867,14 @@ IL_0184:
 		int32_t L_74 = V_5;
 		NullCheck(L_63);
 		Array_SetValue_mE9507B366ED84E91E92BF32649D36916F96C67B8(L_63, L_73, L_74, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1367>
 		int32_t L_75 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_75, 1));
 	}
 
 IL_01b7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1367>
 		int32_t L_76 = V_5;
 		int32_t L_77 = V_3;
 		if ((((int32_t)L_76) < ((int32_t)L_77)))
@@ -18061,14 +18883,16 @@ IL_01b7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1370>
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_78 = V_0;
 		NullCheck(L_78);
 		AndroidJavaObject_Dispose_m2B1593C20B3CE1C8FF95982F638F50985F9DD9E6(L_78, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1371>
 		RuntimeArray* L_79 = V_4;
 		return L_79;
 	}
 }
-// Method Definition Index: 55428
+// Method Definition Index: 55588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* _AndroidJNIHelper_Unbox_m7D786B14E4A90E5411FC9AA7F985451DEBC95731 (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18113,11 +18937,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* _AndroidJNIHelper_Unbox_m7D786
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_0 = NULL;
 	String_t* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1376>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -18125,11 +18949,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* _AndroidJNIHelper_Unbox_m7D786
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1377>
 		return NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1379>
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_1 = ___0_obj;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2;
 		L_2 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18166,6 +18992,7 @@ IL_01c7:
 		try
 		{
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1381>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_6 = V_0;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_7;
 				L_7 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18173,6 +19000,7 @@ IL_01c7:
 				String_t* L_8;
 				L_8 = AndroidJavaObject_Call_TisString_t_m67FC2931E81004C3F259008314180511C3D2AF40(L_6, _stringLiteral58BB47D89B96E4992A8CEB702213DCC616635297, L_7, AndroidJavaObject_Call_TisString_t_m67FC2931E81004C3F259008314180511C3D2AF40_RuntimeMethod_var);
 				V_1 = L_8;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1382>
 				String_t* L_9 = V_1;
 				bool L_10;
 				L_10 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteralE2666F1B1EF39D348E39EC6CC2DDE8F96EBEEA0E, L_9, NULL);
@@ -18182,6 +19010,7 @@ IL_01c7:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1383>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_11 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12;
 				L_12 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18196,6 +19025,7 @@ IL_01c7:
 
 IL_004f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1384>
 				String_t* L_16 = V_1;
 				bool L_17;
 				L_17 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral1C58321BD3C0DE4662E8E68A19634DEAC58F3251, L_16, NULL);
@@ -18205,6 +19035,7 @@ IL_004f_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1385>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_18 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19;
 				L_19 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18219,6 +19050,7 @@ IL_004f_1:
 
 IL_0077_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1386>
 				String_t* L_23 = V_1;
 				bool L_24;
 				L_24 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral3869C7DBCD094A6000BF07A9FAC6332A50AEEFBE, L_23, NULL);
@@ -18228,6 +19060,7 @@ IL_0077_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1387>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_25 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_26;
 				L_26 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18242,6 +19075,7 @@ IL_0077_1:
 
 IL_009f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1388>
 				String_t* L_30 = V_1;
 				bool L_31;
 				L_31 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral70E7C8827E971A1A7DEECE0C662165AF9F4E8845, L_30, NULL);
@@ -18251,6 +19085,7 @@ IL_009f_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1389>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_32 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_33;
 				L_33 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18265,6 +19100,7 @@ IL_009f_1:
 
 IL_00c7_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1390>
 				String_t* L_37 = V_1;
 				bool L_38;
 				L_38 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral8D72771221931EA82C15C15FDE3ED02FC39BD069, L_37, NULL);
@@ -18274,6 +19110,7 @@ IL_00c7_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1391>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_39 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_40;
 				L_40 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18288,6 +19125,7 @@ IL_00c7_1:
 
 IL_00ef_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1392>
 				String_t* L_44 = V_1;
 				bool L_45;
 				L_45 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral0A06530F3DEED5B3FCAB0F2A287E32BD8B25F2D4, L_44, NULL);
@@ -18297,6 +19135,7 @@ IL_00ef_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1393>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_46 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_47;
 				L_47 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18311,6 +19150,7 @@ IL_00ef_1:
 
 IL_0117_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1394>
 				String_t* L_51 = V_1;
 				bool L_52;
 				L_52 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteralBB8F0908585792018E468F1010A23CFD167A686C, L_51, NULL);
@@ -18320,6 +19160,7 @@ IL_0117_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1395>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_53 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_54;
 				L_54 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18334,6 +19175,7 @@ IL_0117_1:
 
 IL_013f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1396>
 				String_t* L_58 = V_1;
 				bool L_59;
 				L_59 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteralB67B6D43B97430C37AE65F7A05E78E358F2B6A95, L_58, NULL);
@@ -18343,6 +19185,7 @@ IL_013f_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1397>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_60 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_61;
 				L_61 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18357,6 +19200,7 @@ IL_013f_1:
 
 IL_0164_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1398>
 				String_t* L_65 = V_1;
 				bool L_66;
 				L_66 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral6139DAA93E5F3831FAE16E66A26D39B54342887C, L_65, NULL);
@@ -18366,6 +19210,7 @@ IL_0164_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1399>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_67 = ___0_obj;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_68;
 				L_68 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18378,6 +19223,7 @@ IL_0164_1:
 
 IL_0184_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1400>
 				String_t* L_70 = V_1;
 				bool L_71;
 				L_71 = String_op_Equality_m030E1B219352228970A076136E455C4E568C02C1(_stringLiteral4377BD0CB5AA33032D96FCC5148ABEDB0BD8CC10, L_70, NULL);
@@ -18387,6 +19233,7 @@ IL_0184_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1401>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_72 = ___0_obj;
 				NullCheck(L_72);
 				intptr_t L_73;
@@ -18399,6 +19246,7 @@ IL_0184_1:
 
 IL_019f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1402>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_75 = V_0;
 				ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_76;
 				L_76 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -18411,6 +19259,7 @@ IL_019f_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1403>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_78 = ___0_obj;
 				CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				RuntimeObject* L_79;
@@ -18421,6 +19270,7 @@ IL_019f_1:
 
 IL_01ba_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1405>
 				AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_80 = ___0_obj;
 				V_2 = L_80;
 				goto IL_01c8;
@@ -18438,11 +19288,12 @@ IL_01ba_1:
 
 IL_01c8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1407>
 		RuntimeObject* L_81 = V_2;
 		return L_81;
 	}
 }
-// Method Definition Index: 55429
+// Method Definition Index: 55589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* _AndroidJNIHelper_Box_mA0B7B8444C6AC2BABBDC7B1A7FACDA3EA6F816B0 (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18468,7 +19319,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* G_B23_0 = NULL;
 	String_t* G_B23_1 = NULL;
 	Type_t* G_B22_0 = NULL;
@@ -18482,6 +19332,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 	String_t* G_B40_0 = NULL;
 	String_t* G_B40_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1411>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -18489,11 +19340,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidJavaObject_t8FFB930F335C1178405B82AC2B
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1412>
 		return (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)NULL;
 	}
 
 IL_0005:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1413>
 		RuntimeObject* L_1 = ___0_obj;
 		NullCheck(L_1);
 		Type_t* L_2;
@@ -18507,6 +19360,7 @@ IL_0005:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1415>
 		RuntimeObject* L_4 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_4, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)))
 		{
@@ -18514,6 +19368,7 @@ IL_0005:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1416>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = L_5;
 		RuntimeObject* L_7 = ___0_obj;
@@ -18529,6 +19384,7 @@ IL_0005:
 
 IL_003c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1417>
 		RuntimeObject* L_11 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_11, Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_il2cpp_TypeInfo_var)))
 		{
@@ -18536,6 +19392,7 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1418>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_12 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_13 = L_12;
 		RuntimeObject* L_14 = ___0_obj;
@@ -18551,6 +19408,7 @@ IL_003c:
 
 IL_0063:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1419>
 		RuntimeObject* L_18 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_18, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var)))
 		{
@@ -18558,6 +19416,7 @@ IL_0063:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1420>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_19 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = L_19;
 		RuntimeObject* L_21 = ___0_obj;
@@ -18573,6 +19432,7 @@ IL_0063:
 
 IL_008a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1421>
 		RuntimeObject* L_25 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_25, SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_il2cpp_TypeInfo_var)))
 		{
@@ -18580,6 +19440,7 @@ IL_008a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1422>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_26 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_27 = L_26;
 		RuntimeObject* L_28 = ___0_obj;
@@ -18595,6 +19456,7 @@ IL_008a:
 
 IL_00b1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1423>
 		RuntimeObject* L_32 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_32, Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_il2cpp_TypeInfo_var)))
 		{
@@ -18602,6 +19464,7 @@ IL_00b1:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1424>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_33 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_34 = L_33;
 		RuntimeObject* L_35 = ___0_obj;
@@ -18617,6 +19480,7 @@ IL_00b1:
 
 IL_00d8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1425>
 		RuntimeObject* L_39 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_39, Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_il2cpp_TypeInfo_var)))
 		{
@@ -18624,6 +19488,7 @@ IL_00d8:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1426>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_40 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_41 = L_40;
 		RuntimeObject* L_42 = ___0_obj;
@@ -18639,6 +19504,7 @@ IL_00d8:
 
 IL_00ff:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1427>
 		RuntimeObject* L_46 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_46, Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_il2cpp_TypeInfo_var)))
 		{
@@ -18646,6 +19512,7 @@ IL_00ff:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1428>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_47 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_48 = L_47;
 		RuntimeObject* L_49 = ___0_obj;
@@ -18661,6 +19528,7 @@ IL_00ff:
 
 IL_0126:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1429>
 		RuntimeObject* L_53 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_53, Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_il2cpp_TypeInfo_var)))
 		{
@@ -18668,6 +19536,7 @@ IL_0126:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1430>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_54 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_55 = L_54;
 		RuntimeObject* L_56 = ___0_obj;
@@ -18683,6 +19552,7 @@ IL_0126:
 
 IL_014d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1431>
 		RuntimeObject* L_60 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_60, Char_t521A6F19B456D956AF452D926C32709DC03D6B17_il2cpp_TypeInfo_var)))
 		{
@@ -18690,6 +19560,7 @@ IL_014d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1432>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_61 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_62 = L_61;
 		RuntimeObject* L_63 = ___0_obj;
@@ -18705,6 +19576,7 @@ IL_014d:
 
 IL_0174:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1434>
 		RuntimeObject* L_67 = ___0_obj;
 		NullCheck(L_67);
 		Type_t* L_68;
@@ -18745,6 +19617,7 @@ IL_018b:
 
 IL_019b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1436>
 		RuntimeObject* L_73 = ___0_obj;
 		if (!((String_t*)IsInstSealed((RuntimeObject*)L_73, String_t_il2cpp_TypeInfo_var)))
 		{
@@ -18752,6 +19625,7 @@ IL_019b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1438>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_74 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)1);
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_75 = L_74;
 		RuntimeObject* L_76 = ___0_obj;
@@ -18765,6 +19639,7 @@ IL_019b:
 
 IL_01bd:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1440>
 		RuntimeObject* L_78 = ___0_obj;
 		if (!((AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)IsInstClass((RuntimeObject*)L_78, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var)))
 		{
@@ -18772,6 +19647,7 @@ IL_01bd:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1442>
 		RuntimeObject* L_79 = ___0_obj;
 		NullCheck(((AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)CastclassClass((RuntimeObject*)L_79, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var)));
 		intptr_t L_80;
@@ -18783,6 +19659,7 @@ IL_01bd:
 
 IL_01d6:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1444>
 		RuntimeObject* L_82 = ___0_obj;
 		if (!((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)IsInstClass((RuntimeObject*)L_82, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var)))
 		{
@@ -18790,12 +19667,14 @@ IL_01d6:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1446>
 		RuntimeObject* L_83 = ___0_obj;
 		return ((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)CastclassClass((RuntimeObject*)L_83, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var));
 	}
 
 IL_01e5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1448>
 		RuntimeObject* L_84 = ___0_obj;
 		if (!((RuntimeArray*)IsInstClass((RuntimeObject*)L_84, RuntimeArray_il2cpp_TypeInfo_var)))
 		{
@@ -18803,6 +19682,7 @@ IL_01e5:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1450>
 		RuntimeObject* L_85 = ___0_obj;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		intptr_t L_86;
@@ -18814,6 +19694,7 @@ IL_01e5:
 
 IL_01fe:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1452>
 		RuntimeObject* L_88 = ___0_obj;
 		if (!((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D*)IsInstClass((RuntimeObject*)L_88, AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var)))
 		{
@@ -18821,6 +19702,7 @@ IL_01fe:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1454>
 		RuntimeObject* L_89 = ___0_obj;
 		NullCheck(((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D*)CastclassClass((RuntimeObject*)L_89, AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var)));
 		AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_90;
@@ -18830,6 +19712,7 @@ IL_01fe:
 
 IL_0212:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1456>
 		RuntimeObject* L_91 = ___0_obj;
 		if (!((AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F*)IsInstSealed((RuntimeObject*)L_91, AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F_il2cpp_TypeInfo_var)))
 		{
@@ -18837,6 +19720,7 @@ IL_0212:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1458>
 		RuntimeObject* L_92 = ___0_obj;
 		intptr_t L_93;
 		L_93 = AndroidJNIHelper_CreateJavaRunnable_mBEE8C5060C69EE5C6922D4BA06C261055A3FF99F(((AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F*)CastclassSealed((RuntimeObject*)L_92, AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F_il2cpp_TypeInfo_var)), NULL);
@@ -18847,6 +19731,7 @@ IL_0212:
 
 IL_022b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1462>
 		RuntimeObject* L_95 = ___0_obj;
 		NullCheck(L_95);
 		Type_t* L_96;
@@ -18885,7 +19770,7 @@ IL_0242:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_100, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_AndroidJNIHelper_Box_mA0B7B8444C6AC2BABBDC7B1A7FACDA3EA6F816B0_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 55430
+// Method Definition Index: 55590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper_DeleteJNIArgArray_m44D912ADAF5C0E49A914AD7B1DE776C13AC4F61A (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, Span_1_t968992D6F95715A2C7F64EDDA83CD37C8C7CBCD7 ___1_jniArgs, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18895,12 +19780,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper_DeleteJNIArgArray_m44D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_1 = NULL;
 	int32_t V_2 = 0;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1468>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		if (L_0)
 		{
@@ -18908,12 +19793,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper_DeleteJNIArgArray_m44D
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1469>
 		return;
 	}
 
 IL_0004:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1470>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1471>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___0_args;
 		V_1 = L_1;
 		V_2 = 0;
@@ -18922,12 +19810,14 @@ IL_0004:
 
 IL_000c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1471>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = V_1;
 		int32_t L_3 = V_2;
 		NullCheck(L_2);
 		int32_t L_4 = L_3;
 		RuntimeObject* L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
 		V_3 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1473>
 		RuntimeObject* L_6 = V_3;
 		if (((String_t*)IsInstSealed((RuntimeObject*)L_6, String_t_il2cpp_TypeInfo_var)))
 		{
@@ -18958,6 +19848,7 @@ IL_000c:
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1474>
 		int32_t L_10 = V_0;
 		jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225* L_11;
 		L_11 = il2cpp_span_get_item((jvalue_t1756CE401EE222450C9AD0B98CB30E213D4A3225*)((Il2CppByReference*)&(((&___1_jniArgs))->____pointer))->value, (L_10), ((&___1_jniArgs))->____length);
@@ -18967,6 +19858,7 @@ IL_0030:
 
 IL_0042:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1476>
 		int32_t L_13 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 		int32_t L_14 = V_2;
@@ -18975,6 +19867,7 @@ IL_0042:
 
 IL_004a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1471>
 		int32_t L_15 = V_2;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = V_1;
 		NullCheck(L_16);
@@ -18985,10 +19878,11 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1478>
 		return;
 	}
 }
-// Method Definition Index: 55431
+// Method Definition Index: 55591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_ConvertToJNIArray_m6E451CD0C15DE2812F103C604CB1EF1D358D1213 (RuntimeArray* ___0_array, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19019,7 +19913,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_ConvertToJNIArray_
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -19061,6 +19954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_ConvertToJNIArray_
 	String_t* G_B62_0 = NULL;
 	String_t* G_B62_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1484>
 		RuntimeArray* L_0 = ___0_array;
 		NullCheck(L_0);
 		Type_t* L_1;
@@ -19069,6 +19963,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_ConvertToJNIArray_
 		Type_t* L_2;
 		L_2 = VirtualFuncInvoker0< Type_t* >::Invoke(46, L_1);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1485>
 		Type_t* L_3 = V_0;
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
@@ -19079,6 +19974,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_ConvertToJNIArray_
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1487>
 		Type_t* L_5 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_6 = { reinterpret_cast<intptr_t> (Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19092,6 +19988,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_ConvertToJNIArray_
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1488>
 		RuntimeArray* L_9 = ___0_array;
 		intptr_t L_10;
 		L_10 = AndroidJNISafe_ToIntArray_mE4647AC18D85206D98121752C3B8CD7D52A321EB(((Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)Castclass((RuntimeObject*)L_9, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var)), NULL);
@@ -19100,6 +19997,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_ConvertToJNIArray_
 
 IL_0035:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1489>
 		Type_t* L_11 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_12 = { reinterpret_cast<intptr_t> (Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19113,6 +20011,7 @@ IL_0035:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1490>
 		RuntimeArray* L_15 = ___0_array;
 		intptr_t L_16;
 		L_16 = AndroidJNISafe_ToBooleanArray_m94630C7B69D819D7BE683691B46879C6154B5F3A(((BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)Castclass((RuntimeObject*)L_15, BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4_il2cpp_TypeInfo_var)), NULL);
@@ -19121,6 +20020,7 @@ IL_0035:
 
 IL_0053:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1491>
 		Type_t* L_17 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_18 = { reinterpret_cast<intptr_t> (Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19134,8 +20034,10 @@ IL_0053:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1493>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral831D7CED62F1BBB173BA1CEEEB6F169BFC6B02A3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1495>
 		RuntimeArray* L_21 = ___0_array;
 		intptr_t L_22;
 		L_22 = AndroidJNISafe_ToByteArray_mB36D6ABE2FF31844554A353E136B2153BFDF0F65(((ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)Castclass((RuntimeObject*)L_21, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var)), NULL);
@@ -19144,6 +20046,7 @@ IL_0053:
 
 IL_007b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1498>
 		Type_t* L_23 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_24 = { reinterpret_cast<intptr_t> (SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19157,6 +20060,7 @@ IL_007b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1499>
 		RuntimeArray* L_27 = ___0_array;
 		intptr_t L_28;
 		L_28 = AndroidJNISafe_ToSByteArray_m10BD1D36C8D2D7F764FD8C87742FD700DB48665C(((SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913*)Castclass((RuntimeObject*)L_27, SByteU5BU5D_t88116DA68378C3333DB73E7D36C1A06AFAA91913_il2cpp_TypeInfo_var)), NULL);
@@ -19165,6 +20069,7 @@ IL_007b:
 
 IL_0099:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1500>
 		Type_t* L_29 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_30 = { reinterpret_cast<intptr_t> (Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19178,6 +20083,7 @@ IL_0099:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1501>
 		RuntimeArray* L_33 = ___0_array;
 		intptr_t L_34;
 		L_34 = AndroidJNISafe_ToShortArray_m170C4D2D7D1ED3A02B4C707FB666BF4F2A9D02ED(((Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB*)Castclass((RuntimeObject*)L_33, Int16U5BU5D_t8175CE8DD9C9F9FB0CF4F58E45BC570575B43CFB_il2cpp_TypeInfo_var)), NULL);
@@ -19186,6 +20092,7 @@ IL_0099:
 
 IL_00b7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1502>
 		Type_t* L_35 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_36 = { reinterpret_cast<intptr_t> (Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19199,6 +20106,7 @@ IL_00b7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1503>
 		RuntimeArray* L_39 = ___0_array;
 		intptr_t L_40;
 		L_40 = AndroidJNISafe_ToLongArray_m67486F6D1F467D2354EEB74DACFDA79A1F3F7E0C(((Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D*)Castclass((RuntimeObject*)L_39, Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D_il2cpp_TypeInfo_var)), NULL);
@@ -19207,6 +20115,7 @@ IL_00b7:
 
 IL_00d5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1504>
 		Type_t* L_41 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_42 = { reinterpret_cast<intptr_t> (Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19220,6 +20129,7 @@ IL_00d5:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1505>
 		RuntimeArray* L_45 = ___0_array;
 		intptr_t L_46;
 		L_46 = AndroidJNISafe_ToFloatArray_m18207119C3AC0C5D71DA537B2CEB21D11301B732(((SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)Castclass((RuntimeObject*)L_45, SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C_il2cpp_TypeInfo_var)), NULL);
@@ -19228,6 +20138,7 @@ IL_00d5:
 
 IL_00f3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1506>
 		Type_t* L_47 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_48 = { reinterpret_cast<intptr_t> (Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19241,6 +20152,7 @@ IL_00f3:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1507>
 		RuntimeArray* L_51 = ___0_array;
 		intptr_t L_52;
 		L_52 = AndroidJNISafe_ToDoubleArray_m6C1716EFF6DCA1AE3E04D292EB38A31E4132C1C1(((DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE*)Castclass((RuntimeObject*)L_51, DoubleU5BU5D_tCC308475BD3B8229DB2582938669EF2F9ECC1FEE_il2cpp_TypeInfo_var)), NULL);
@@ -19249,6 +20161,7 @@ IL_00f3:
 
 IL_0111:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1508>
 		Type_t* L_53 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_54 = { reinterpret_cast<intptr_t> (Char_t521A6F19B456D956AF452D926C32709DC03D6B17_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19262,6 +20175,7 @@ IL_0111:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1509>
 		RuntimeArray* L_57 = ___0_array;
 		intptr_t L_58;
 		L_58 = AndroidJNISafe_ToCharArray_mFBF42A984F1C5D618CD0366B3B344E2BF8856B12(((CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)Castclass((RuntimeObject*)L_57, CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var)), NULL);
@@ -19270,6 +20184,7 @@ IL_0111:
 
 IL_0132:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1511>
 		Type_t* L_59 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_60 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19283,7 +20198,9 @@ IL_0132:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1513>
 		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1514>
 		V_2 = (bool)0;
 	}
 	{
@@ -19293,6 +20210,7 @@ IL_0132:
 FINALLY_01f0:
 			{
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1549>
 					bool L_63 = V_2;
 					if (!L_63)
 					{
@@ -19300,12 +20218,14 @@ FINALLY_01f0:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1550>
 					intptr_t L_64;
 					L_64 = AndroidJNI_PopLocalFrame_m32AF6F9065F09D80BFDD3F573B62C782F392E609(0, NULL);
 				}
 
 IL_01fe:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1551>
 					return;
 				}
 			}
@@ -19313,15 +20233,19 @@ IL_01fe:
 		try
 		{
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1517>
 				RuntimeArray* L_65 = ___0_array;
 				V_3 = ((StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)Castclass((RuntimeObject*)L_65, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var));
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1518>
 				RuntimeArray* L_66 = ___0_array;
 				NullCheck(L_66);
 				int32_t L_67;
 				L_67 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935(L_66, 0, NULL);
 				V_4 = L_67;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1519>
 				int32_t L_68 = V_4;
 				V_5 = L_68;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1520>
 				int32_t L_69 = V_5;
 				CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				int32_t L_70 = ((_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticFields*)il2cpp_codegen_static_fields_for(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var))->___FRAME_SIZE_FOR_ARRAYS;
@@ -19331,6 +20255,7 @@ IL_01fe:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1521>
 				CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				int32_t L_71 = ((_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticFields*)il2cpp_codegen_static_fields_for(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var))->___FRAME_SIZE_FOR_ARRAYS;
 				V_5 = L_71;
@@ -19338,16 +20263,20 @@ IL_01fe:
 
 IL_0173_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1523>
 				intptr_t L_72;
 				L_72 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(_stringLiteral6F7F7B4F6009074DEBEA1316DB8BDEC4E57CA185, NULL);
 				V_6 = L_72;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1524>
 				int32_t L_73 = V_4;
 				intptr_t L_74 = V_6;
 				intptr_t L_75;
 				L_75 = AndroidJNI_NewObjectArray_m4EAB5EA40119977AAD41793C78A3C19FF19A7043(L_73, L_74, 0, NULL);
 				V_7 = L_75;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1525>
 				intptr_t L_76 = V_6;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_76, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1526>
 				int32_t L_77 = V_5;
 				if ((((int32_t)L_77) <= ((int32_t)0)))
 				{
@@ -19355,19 +20284,23 @@ IL_0173_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1528>
 				int32_t L_78 = V_5;
 				AndroidJNISafe_PushLocalFrame_mBD80F37B9AA8EF3360C22C260458B0B8CAC0876B(L_78, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1529>
 				V_2 = (bool)1;
 			}
 
 IL_01a4_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1531>
 				V_8 = 0;
 				goto IL_01e5_1;
 			}
 
 IL_01a9_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1533>
 				int32_t L_79 = V_8;
 				CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				int32_t L_80 = ((_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticFields*)il2cpp_codegen_static_fields_for(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var))->___FRAME_SIZE_FOR_ARRAYS;
@@ -19377,16 +20310,21 @@ IL_01a9_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1535>
 				intptr_t L_81;
 				L_81 = AndroidJNI_PopLocalFrame_m32AF6F9065F09D80BFDD3F573B62C782F392E609(0, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1536>
 				V_2 = (bool)0;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1537>
 				int32_t L_82 = V_5;
 				AndroidJNISafe_PushLocalFrame_mBD80F37B9AA8EF3360C22C260458B0B8CAC0876B(L_82, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1538>
 				V_2 = (bool)1;
 			}
 
 IL_01c9_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1541>
 				StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_83 = V_3;
 				int32_t L_84 = V_8;
 				NullCheck(L_83);
@@ -19395,16 +20333,19 @@ IL_01c9_1:
 				intptr_t L_87;
 				L_87 = AndroidJNISafe_NewString_m6A9EC18D8B122E7B901DB6BF469BFD38D1E8FE5A(L_86, NULL);
 				V_9 = L_87;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1542>
 				intptr_t L_88 = V_7;
 				int32_t L_89 = V_8;
 				intptr_t L_90 = V_9;
 				AndroidJNI_SetObjectArrayElement_mAEA12A91B1C20BF46CBFB5DC3B1D5AF95AA463B2(L_88, L_89, L_90, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1531>
 				int32_t L_91 = V_8;
 				V_8 = ((int32_t)il2cpp_codegen_add(L_91, 1));
 			}
 
 IL_01e5_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1531>
 				int32_t L_92 = V_8;
 				int32_t L_93 = V_4;
 				if ((((int32_t)L_92) < ((int32_t)L_93)))
@@ -19413,8 +20354,10 @@ IL_01e5_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1545>
 				intptr_t L_94 = V_7;
 				V_1 = L_94;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1546>
 				goto IL_01ff;
 			}
 		}
@@ -19430,12 +20373,14 @@ IL_01e5_1:
 
 IL_01ff:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1552>
 		intptr_t L_95 = V_1;
 		return L_95;
 	}
 
 IL_0201:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1554>
 		Type_t* L_96 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_97 = { reinterpret_cast<intptr_t> (AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19449,26 +20394,33 @@ IL_0201:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1556>
 		RuntimeArray* L_100 = ___0_array;
 		V_10 = ((AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001*)Castclass((RuntimeObject*)L_100, AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001_il2cpp_TypeInfo_var));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1557>
 		RuntimeArray* L_101 = ___0_array;
 		NullCheck(L_101);
 		int32_t L_102;
 		L_102 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935(L_101, 0, NULL);
 		V_11 = L_102;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1558>
 		int32_t L_103 = V_11;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_104 = (IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*)(IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*)SZArrayNew(IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832_il2cpp_TypeInfo_var, (uint32_t)L_103);
 		V_12 = L_104;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1559>
 		intptr_t L_105;
 		L_105 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(_stringLiteral94DFCFD5DDE6D7CBBBB5D3176A4B2A5C7CD26D8E, NULL);
 		V_13 = L_105;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1560>
 		V_14 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1562>
 		V_15 = 0;
 		goto IL_02aa;
 	}
 
 IL_0248:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1564>
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_106 = V_10;
 		int32_t L_107 = V_15;
 		NullCheck(L_106);
@@ -19480,6 +20432,7 @@ IL_0248:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1566>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_110 = V_12;
 		int32_t L_111 = V_15;
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_112 = V_10;
@@ -19492,6 +20445,7 @@ IL_0248:
 		L_116 = AndroidJavaObject_GetRawObject_m536F043B5CE2C21369FF6173C9D2A9A62136BC48(L_115, NULL);
 		NullCheck(L_110);
 		(L_110)->SetAt(static_cast<il2cpp_array_size_t>(L_111), (intptr_t)L_116);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1567>
 		AndroidJavaObjectU5BU5D_tBCEB142050F282B940177011644246618E002001* L_117 = V_10;
 		int32_t L_118 = V_15;
 		NullCheck(L_117);
@@ -19501,6 +20455,7 @@ IL_0248:
 		intptr_t L_121;
 		L_121 = AndroidJavaObject_GetRawClass_mE4FB4DC4F856A52E10C6AAD0B65BEBF47B5071F5(L_120, NULL);
 		V_16 = L_121;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1568>
 		intptr_t L_122 = V_14;
 		bool L_123;
 		L_123 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_122, 0, NULL);
@@ -19510,6 +20465,7 @@ IL_0248:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1570>
 		intptr_t L_124 = V_16;
 		V_14 = L_124;
 		goto IL_02a4;
@@ -19517,6 +20473,7 @@ IL_0248:
 
 IL_027e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1572>
 		intptr_t L_125 = V_14;
 		intptr_t L_126 = V_13;
 		bool L_127;
@@ -19537,6 +20494,7 @@ IL_027e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1574>
 		intptr_t L_131 = V_13;
 		V_14 = L_131;
 		goto IL_02a4;
@@ -19544,6 +20502,7 @@ IL_027e:
 
 IL_029a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1579>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_132 = V_12;
 		int32_t L_133 = V_15;
 		NullCheck(L_132);
@@ -19552,12 +20511,14 @@ IL_029a:
 
 IL_02a4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1562>
 		int32_t L_134 = V_15;
 		V_15 = ((int32_t)il2cpp_codegen_add(L_134, 1));
 	}
 
 IL_02aa:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1562>
 		int32_t L_135 = V_15;
 		int32_t L_136 = V_11;
 		if ((((int32_t)L_135) < ((int32_t)L_136)))
@@ -19566,17 +20527,21 @@ IL_02aa:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1583>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_137 = V_12;
 		intptr_t L_138 = V_14;
 		intptr_t L_139;
 		L_139 = AndroidJNISafe_ToObjectArray_m4C95D999242E900D9C70891E44100A5EB5020C5F(L_137, L_138, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1584>
 		intptr_t L_140 = V_13;
 		AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_140, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1585>
 		return L_139;
 	}
 
 IL_02c1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1587>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_141 = { reinterpret_cast<intptr_t> (AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_142;
@@ -19591,26 +20556,33 @@ IL_02c1:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1589>
 		RuntimeArray* L_145 = ___0_array;
 		V_17 = ((AndroidJavaProxyU5BU5D_tBFB42844DE08989EA61BC170AFFD4D529C8D7C4E*)Castclass((RuntimeObject*)L_145, AndroidJavaProxyU5BU5D_tBFB42844DE08989EA61BC170AFFD4D529C8D7C4E_il2cpp_TypeInfo_var));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1590>
 		RuntimeArray* L_146 = ___0_array;
 		NullCheck(L_146);
 		int32_t L_147;
 		L_147 = Array_GetLength_mFE7A9FE891DE1E07795230BE09854441CDD0E935(L_146, 0, NULL);
 		V_18 = L_147;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1591>
 		int32_t L_148 = V_18;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_149 = (IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*)(IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*)SZArrayNew(IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832_il2cpp_TypeInfo_var, (uint32_t)L_148);
 		V_19 = L_149;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1592>
 		intptr_t L_150;
 		L_150 = AndroidJNISafe_FindClass_m2E8072B600873B4D87B2197C1168967050208D1B(_stringLiteral94DFCFD5DDE6D7CBBBB5D3176A4B2A5C7CD26D8E, NULL);
 		V_20 = L_150;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1593>
 		V_21 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1595>
 		V_22 = 0;
 		goto IL_036f;
 	}
 
 IL_0308:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1597>
 		AndroidJavaProxyU5BU5D_tBFB42844DE08989EA61BC170AFFD4D529C8D7C4E* L_151 = V_17;
 		int32_t L_152 = V_22;
 		NullCheck(L_151);
@@ -19622,6 +20594,7 @@ IL_0308:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1599>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_155 = V_19;
 		int32_t L_156 = V_22;
 		AndroidJavaProxyU5BU5D_tBFB42844DE08989EA61BC170AFFD4D529C8D7C4E* L_157 = V_17;
@@ -19634,6 +20607,7 @@ IL_0308:
 		L_161 = AndroidJavaProxy_GetRawProxy_m685E066A4D378B596CD88385B954AE90CBF328A9(L_160, NULL);
 		NullCheck(L_155);
 		(L_155)->SetAt(static_cast<il2cpp_array_size_t>(L_156), (intptr_t)L_161);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1600>
 		AndroidJavaProxyU5BU5D_tBFB42844DE08989EA61BC170AFFD4D529C8D7C4E* L_162 = V_17;
 		int32_t L_163 = V_22;
 		NullCheck(L_162);
@@ -19645,6 +20619,7 @@ IL_0308:
 		intptr_t L_167;
 		L_167 = AndroidJavaObject_GetRawClass_mE4FB4DC4F856A52E10C6AAD0B65BEBF47B5071F5(L_166, NULL);
 		V_23 = L_167;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1601>
 		intptr_t L_168 = V_21;
 		bool L_169;
 		L_169 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_168, 0, NULL);
@@ -19654,6 +20629,7 @@ IL_0308:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1603>
 		intptr_t L_170 = V_23;
 		V_21 = L_170;
 		goto IL_0369;
@@ -19661,6 +20637,7 @@ IL_0308:
 
 IL_0343:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1605>
 		intptr_t L_171 = V_21;
 		intptr_t L_172 = V_20;
 		bool L_173;
@@ -19681,6 +20658,7 @@ IL_0343:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1607>
 		intptr_t L_177 = V_20;
 		V_21 = L_177;
 		goto IL_0369;
@@ -19688,6 +20666,7 @@ IL_0343:
 
 IL_035f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1612>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_178 = V_19;
 		int32_t L_179 = V_22;
 		NullCheck(L_178);
@@ -19696,12 +20675,14 @@ IL_035f:
 
 IL_0369:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1595>
 		int32_t L_180 = V_22;
 		V_22 = ((int32_t)il2cpp_codegen_add(L_180, 1));
 	}
 
 IL_036f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1595>
 		int32_t L_181 = V_22;
 		int32_t L_182 = V_18;
 		if ((((int32_t)L_181) < ((int32_t)L_182)))
@@ -19710,17 +20691,21 @@ IL_036f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1616>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_183 = V_19;
 		intptr_t L_184 = V_21;
 		intptr_t L_185;
 		L_185 = AndroidJNISafe_ToObjectArray_m4C95D999242E900D9C70891E44100A5EB5020C5F(L_183, L_184, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1617>
 		intptr_t L_186 = V_20;
 		AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_186, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1618>
 		return L_185;
 	}
 
 IL_0386:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1623>
 		Type_t* L_187 = V_0;
 		Type_t* L_188 = L_187;
 		if (L_188)
@@ -19758,10 +20743,11 @@ IL_0398:
 
 IL_03a8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1625>
 		return 0;
 	}
 }
-// Method Definition Index: 55433
+// Method Definition Index: 55593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetConstructorID_mD9CF17C7FA280BED12A8BB5D6F12E0D2C6778C3F (intptr_t ___0_jclass, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___1_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19771,8 +20757,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetConstructorID_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1728>
 		intptr_t L_0 = ___0_jclass;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = ___1_args;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -19783,7 +20769,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetConstructorID_m
 		return L_3;
 	}
 }
-// Method Definition Index: 55434
+// Method Definition Index: 55594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodID_m185ABE7B65325FA580775AF81FE17687994C98DD (intptr_t ___0_jclass, String_t* ___1_methodName, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___2_args, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19793,8 +20779,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodID_m185AB
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1733>
 		intptr_t L_0 = ___0_jclass;
 		String_t* L_1 = ___1_methodName;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_2 = ___2_args;
@@ -19807,7 +20793,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodID_m185AB
 		return L_5;
 	}
 }
-// Method Definition Index: 55437
+// Method Definition Index: 55597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetConstructorID_m89A45100B1A05DEBF6586AB234A7DBE2044B2490 (intptr_t ___0_jclass, String_t* ___1_signature, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19817,7 +20803,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetConstructorID_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
@@ -19827,6 +20812,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetConstructorID_m
 	memset((&V_3), 0, sizeof(V_3));
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1748>
 		V_0 = 0;
 	}
 	{
@@ -19835,8 +20821,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetConstructorID_m
 
 FINALLY_0038:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1763>
 				intptr_t L_0 = V_0;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_0, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1764>
 				return;
 			}
 		});
@@ -19844,12 +20832,14 @@ FINALLY_0038:
 		{
 			try
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1751>
 				intptr_t L_1 = ___0_jclass;
 				String_t* L_2 = ___1_signature;
 				CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				intptr_t L_3;
 				L_3 = AndroidReflection_GetConstructorMember_m6380904C6B5AF39F973E79B13B3C2B53DFD759B3(L_1, L_2, NULL);
 				V_0 = L_3;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1752>
 				intptr_t L_4 = V_0;
 				intptr_t L_5;
 				L_5 = AndroidJNISafe_FromReflectedMethod_mED131988778BF0267C4CE711854D4BC26D0D960B(L_4, NULL);
@@ -19870,12 +20860,15 @@ CATCH_0017_1:
 			{
 				{
 					Exception_t* L_6 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1754>
 					V_2 = L_6;
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1756>
 					intptr_t L_7 = ___0_jclass;
 					String_t* L_8 = ___1_signature;
 					intptr_t L_9;
 					L_9 = AndroidJNISafe_GetMethodID_mF095B57A77BE529D51F369D94B66D14C2BC88536(L_7, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE1AC4D20161E303D304EC6B1002667BE658488EE)), L_8, NULL);
 					V_3 = L_9;
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1757>
 					intptr_t L_10 = V_3;
 					bool L_11;
 					L_11 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_10, 0, NULL);
@@ -19885,6 +20878,7 @@ CATCH_0017_1:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1758>
 					intptr_t L_12 = V_3;
 					V_1 = L_12;
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -19893,6 +20887,7 @@ CATCH_0017_1:
 
 IL_0036_1:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1759>
 					Exception_t* L_13 = V_2;
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					IL2CPP_RAISE_MANAGED_EXCEPTION(L_13, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_AndroidJNIHelper_GetConstructorID_m89A45100B1A05DEBF6586AB234A7DBE2044B2490_RuntimeMethod_var)));
@@ -19911,11 +20906,12 @@ IL_0036_1:
 
 IL_003f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1765>
 		intptr_t L_14 = V_1;
 		return L_14;
 	}
 }
-// Method Definition Index: 55438
+// Method Definition Index: 55598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodID_mECADE8D5FC2712DED913CDECBB9D7E8C46812184 (intptr_t ___0_jclass, String_t* ___1_methodName, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -19926,7 +20922,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodID_mECADE
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	intptr_t V_1;
@@ -19936,6 +20931,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodID_mECADE
 	memset((&V_3), 0, sizeof(V_3));
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1769>
 		V_0 = 0;
 	}
 	{
@@ -19944,8 +20940,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodID_mECADE
 
 FINALLY_0037:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1785>
 				intptr_t L_0 = V_0;
 				AndroidJNISafe_DeleteLocalRef_m20303564C88A1B90E3D8D7A7D893392E18967094(L_0, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1786>
 				return;
 			}
 		});
@@ -19953,6 +20951,7 @@ FINALLY_0037:
 		{
 			try
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1772>
 				intptr_t L_1 = ___0_jclass;
 				String_t* L_2 = ___1_methodName;
 				String_t* L_3 = ___2_signature;
@@ -19961,6 +20960,7 @@ FINALLY_0037:
 				intptr_t L_5;
 				L_5 = AndroidReflection_GetMethodMember_m2871C6DC2BA1AE5FF3FA448AC36022CC8B19C9EA(L_1, L_2, L_3, L_4, NULL);
 				V_0 = L_5;
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1773>
 				intptr_t L_6 = V_0;
 				intptr_t L_7;
 				L_7 = AndroidJNISafe_FromReflectedMethod_mED131988778BF0267C4CE711854D4BC26D0D960B(L_6, NULL);
@@ -19981,7 +20981,9 @@ CATCH_0019_1:
 			{
 				{
 					Exception_t* L_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1775>
 					V_2 = L_8;
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1778>
 					intptr_t L_9 = ___0_jclass;
 					String_t* L_10 = ___1_methodName;
 					String_t* L_11 = ___2_signature;
@@ -19990,6 +20992,7 @@ CATCH_0019_1:
 					intptr_t L_13;
 					L_13 = _AndroidJNIHelper_GetMethodIDFallback_m7155B2DE7C4F4E71C6AE29F856A1A9618ADAAD4F(L_9, L_10, L_11, L_12, NULL);
 					V_3 = L_13;
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1779>
 					intptr_t L_14 = V_3;
 					bool L_15;
 					L_15 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_14, 0, NULL);
@@ -19999,6 +21002,7 @@ CATCH_0019_1:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1780>
 					intptr_t L_16 = V_3;
 					V_1 = L_16;
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
@@ -20007,6 +21011,7 @@ CATCH_0019_1:
 
 IL_0035_1:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1781>
 					Exception_t* L_17 = V_2;
 					IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 					IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_AndroidJNIHelper_GetMethodID_mECADE8D5FC2712DED913CDECBB9D7E8C46812184_RuntimeMethod_var)));
@@ -20025,14 +21030,14 @@ IL_0035_1:
 
 IL_003e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1787>
 		intptr_t L_18 = V_1;
 		return L_18;
 	}
 }
-// Method Definition Index: 55439
+// Method Definition Index: 55599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodIDFallback_m7155B2DE7C4F4E71C6AE29F856A1A9618ADAAD4F (intptr_t ___0_jclass, String_t* ___1_methodName, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	intptr_t V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
@@ -20041,6 +21046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetMethodIDFallbac
 	try
 	{
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1793>
 			bool L_0 = ___3_isStatic;
 			if (L_0)
 			{
@@ -20086,22 +21092,26 @@ IL_0015_1:
 CATCH_0018:
 	{
 		Exception_t* L_9 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1797>
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1800>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_001b;
 	}
 
 IL_001b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1801>
 		return 0;
 	}
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1802>
 		intptr_t L_10 = V_0;
 		return L_10;
 	}
 }
-// Method Definition Index: 55440
+// Method Definition Index: 55600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetFieldID_m698CE89D968CF7A131861E95FF72272A6A14FB95 (intptr_t ___0_jclass, String_t* ___1_fieldName, String_t* ___2_signature, bool ___3_isStatic, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20111,7 +21121,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetFieldID_m698CE8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit);
-	//<source_info:<no-source>:1>
 	Exception_t* V_0 = NULL;
 	intptr_t V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -20129,13 +21138,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetFieldID_m698CE8
 	intptr_t G_B11_0;
 	memset((&G_B11_0), 0, sizeof(G_B11_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1806>
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1807>
 		V_0 = (Exception_t*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1808>
 		int32_t L_0;
 		L_0 = AndroidJNI_PushLocalFrame_m2D8050A3799AEBB4A7E506E6790839EB66932E10(((int32_t)10), NULL);
 	}
 	try
 	{
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1811>
 			intptr_t L_1 = ___0_jclass;
 			String_t* L_2 = ___1_fieldName;
 			String_t* L_3 = ___2_signature;
@@ -20144,6 +21157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetFieldID_m698CE8
 			intptr_t L_5;
 			L_5 = AndroidReflection_GetFieldMember_m6E589FB4DEDCFEE84B2CFD9C416D0C21EDB09D2F(L_1, L_2, L_3, L_4, NULL);
 			V_1 = L_5;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1812>
 			bool L_6 = ___3_isStatic;
 			if (L_6)
 			{
@@ -20151,6 +21165,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetFieldID_m698CE8
 			}
 		}
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1813>
 			intptr_t L_7 = V_1;
 			CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			intptr_t L_8;
@@ -20160,11 +21175,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t _AndroidJNIHelper_GetFieldID_m698CE8
 
 IL_0025_1:
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1814>
 			intptr_t L_9 = V_1;
 			CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 			String_t* L_10;
 			L_10 = AndroidReflection_GetFieldSignature_mF36DDDDB3E57742AD66487E2D7CECBE81736B259(L_9, NULL);
 			___2_signature = L_10;
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1815>
 			goto IL_0032;
 		}
 	}
@@ -20181,7 +21198,9 @@ IL_0025_1:
 CATCH_002f:
 	{
 		Exception_t* L_11 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1818>
 		V_0 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1819>
 		IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 		goto IL_0032;
 	}
@@ -20195,14 +21214,17 @@ IL_0032:
 
 FINALLY_006f:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1836>
 				intptr_t L_12;
 				L_12 = AndroidJNI_PopLocalFrame_m32AF6F9065F09D80BFDD3F573B62C782F392E609(0, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1837>
 				return;
 			}
 		});
 		try
 		{
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1823>
 				bool L_13 = ___3_isStatic;
 				if (L_13)
 				{
@@ -20231,6 +21253,7 @@ IL_0040_1:
 
 IL_0048_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1826>
 				intptr_t L_22 = G_B9_0;
 				bool L_23;
 				L_23 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_22, 0, NULL);
@@ -20242,6 +21265,7 @@ IL_0048_1:
 				G_B10_0 = L_22;
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1828>
 				Exception_t* L_24 = V_0;
 				if (!L_24)
 				{
@@ -20251,12 +21275,14 @@ IL_0048_1:
 				G_B11_0 = G_B10_0;
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1829>
 				Exception_t* L_25 = V_0;
 				IL2CPP_RAISE_MANAGED_EXCEPTION(L_25, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_AndroidJNIHelper_GetFieldID_m698CE89D968CF7A131861E95FF72272A6A14FB95_RuntimeMethod_var)));
 			}
 
 IL_005a_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1830>
 				String_t* L_26 = ___1_fieldName;
 				String_t* L_27 = ___2_signature;
 				String_t* L_28;
@@ -20268,6 +21294,7 @@ IL_005a_1:
 
 IL_006c_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1832>
 				V_2 = G_B13_0;
 				goto IL_007b;
 			}
@@ -20284,11 +21311,12 @@ IL_006c_1:
 
 IL_007b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1838>
 		intptr_t L_30 = V_2;
 		return L_30;
 	}
 }
-// Method Definition Index: 55441
+// Method Definition Index: 55601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* _AndroidJNIHelper_GetSignature_m414A7A6B98FB5565075E4C51F22C482F2BCEEF5F (RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -20330,7 +21358,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* _AndroidJNIHelper_GetSignature_m414
 	CHECKED_LOCAL(Type_t_StaticInit);
 	CHECKED_LOCAL(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit);
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* V_1 = NULL;
 	String_t* V_2 = NULL;
@@ -20370,6 +21397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* _AndroidJNIHelper_GetSignature_m414
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B65_2 = NULL;
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B65_3 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1842>
 		RuntimeObject* L_0 = ___0_obj;
 		if (L_0)
 		{
@@ -20377,11 +21405,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* _AndroidJNIHelper_GetSignature_m414
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1843>
 		return _stringLiteral21A5AA703D97ABA8DE2D0B5CBC3B8548E0023E8E;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1844>
 		RuntimeObject* L_1 = ___0_obj;
 		if (((Type_t*)IsInstClass((RuntimeObject*)L_1, Type_t_il2cpp_TypeInfo_var)))
 		{
@@ -20406,6 +21436,7 @@ IL_0019:
 IL_001f:
 	{
 		V_0 = G_B5_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1845>
 		Type_t* L_5 = V_0;
 		CHECKED_LOCAL_INIT(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_StaticInit,(AndroidReflection_tD59014B286F902906DBB75DA3473897D35684908_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_6;
@@ -20416,6 +21447,7 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1847>
 		Type_t* L_7 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_8 = { reinterpret_cast<intptr_t> (Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20430,11 +21462,13 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1848>
 		return _stringLiteral6CB05FD18E12F98F81A204339D25DD82BC993FDD;
 	}
 
 IL_0043:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1849>
 		Type_t* L_11 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_12 = { reinterpret_cast<intptr_t> (Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20449,11 +21483,13 @@ IL_0043:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1850>
 		return _stringLiteral234D19ACC97DBDDB4C2351D9B583DDC8AD958380;
 	}
 
 IL_005b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1851>
 		Type_t* L_15 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_16 = { reinterpret_cast<intptr_t> (Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20468,13 +21504,16 @@ IL_005b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1853>
 		CHECKED_LOCAL_INIT(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_StaticInit,(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralD924CAE09D47CDF0481655AE527E8ADF940FF10E, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1854>
 		return _stringLiteralAB69FA1AB6BB831506EFCAD83900FEE751E85F6F;
 	}
 
 IL_007d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1856>
 		Type_t* L_19 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_20 = { reinterpret_cast<intptr_t> (SByte_tFEFFEF5D2FEBF5207950AE6FAC150FC53B668DB5_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20489,11 +21528,13 @@ IL_007d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1857>
 		return _stringLiteralAB69FA1AB6BB831506EFCAD83900FEE751E85F6F;
 	}
 
 IL_0095:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1858>
 		Type_t* L_23 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_24 = { reinterpret_cast<intptr_t> (Int16_tB8EF286A9C33492FA6E6D6E67320BE93E794A175_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20508,11 +21549,13 @@ IL_0095:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1859>
 		return _stringLiteral09684B67A5909FD48E1F14A8AF8DDD483C620B10;
 	}
 
 IL_00ad:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1860>
 		Type_t* L_27 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_28 = { reinterpret_cast<intptr_t> (Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20527,11 +21570,13 @@ IL_00ad:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1861>
 		return _stringLiteral0EBD646B60E1C3FCE0203770591ED3C3D63537DC;
 	}
 
 IL_00c5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1862>
 		Type_t* L_31 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_32 = { reinterpret_cast<intptr_t> (Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20546,11 +21591,13 @@ IL_00c5:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1863>
 		return _stringLiteralFD60316EE3ADB7B16A998DF8AE0D68C293F6622E;
 	}
 
 IL_00dd:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1864>
 		Type_t* L_35 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_36 = { reinterpret_cast<intptr_t> (Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20565,11 +21612,13 @@ IL_00dd:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1865>
 		return _stringLiteralA019FB7F17AA36A9743C530E1F11D5613B8B1158;
 	}
 
 IL_00f5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1866>
 		Type_t* L_39 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_40 = { reinterpret_cast<intptr_t> (Char_t521A6F19B456D956AF452D926C32709DC03D6B17_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20584,11 +21633,13 @@ IL_00f5:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1867>
 		return _stringLiteralBF86C9E9E7FE0EF09A2EAE8066CDC31F859254CC;
 	}
 
 IL_0110:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1869>
 		Type_t* L_43 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_44 = { reinterpret_cast<intptr_t> (String_t_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20603,11 +21654,13 @@ IL_0110:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1871>
 		return _stringLiteral90B5C222ABA0160226196AA2D9E75E9C0A6B3D39;
 	}
 
 IL_0128:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1873>
 		RuntimeObject* L_47 = ___0_obj;
 		if (!((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D*)IsInstClass((RuntimeObject*)L_47, AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var)))
 		{
@@ -20615,6 +21668,7 @@ IL_0128:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1875>
 		RuntimeObject* L_48 = ___0_obj;
 		NullCheck(((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D*)CastclassClass((RuntimeObject*)L_48, AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var)));
 		AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03* L_49 = ((AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D*)CastclassClass((RuntimeObject*)L_48, AndroidJavaProxy_tE5521F9761F7B95444B9C39FB15FDFC23F80A78D_il2cpp_TypeInfo_var))->___javaInterface;
@@ -20652,6 +21706,7 @@ IL_0174:
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1877>
 			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_54 = V_1;
 			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_55;
 			L_55 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -20675,6 +21730,7 @@ IL_0174:
 
 IL_0175:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1880>
 		RuntimeObject* L_58 = ___0_obj;
 		Type_t* L_59 = V_0;
 		if ((!(((RuntimeObject*)(RuntimeObject*)L_58) == ((RuntimeObject*)(Type_t*)L_59))))
@@ -20697,11 +21753,13 @@ IL_0175:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1885>
 		return _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 	}
 
 IL_0191:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1887>
 		Type_t* L_64 = V_0;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_65 = { reinterpret_cast<intptr_t> (AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -20716,11 +21774,13 @@ IL_0191:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1889>
 		return _stringLiteral9D9409152ADEE0D2A5BE9C04915D8BF65B6B929A;
 	}
 
 IL_01a9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1891>
 		RuntimeObject* L_68 = ___0_obj;
 		if (((AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03*)IsInstClass((RuntimeObject*)L_68, AndroidJavaClass_tE6296B30CC4BF84434A9B765267F3FD0DD8DDB03_il2cpp_TypeInfo_var)))
 		{
@@ -20752,11 +21812,13 @@ IL_01a9:
 
 IL_01c7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1893>
 		return _stringLiteral672EA443B619B60F88713BFAFFF2A3A7433C6827;
 	}
 
 IL_01cd:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1895>
 		RuntimeObject* L_75 = ___0_obj;
 		if (!((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)IsInstClass((RuntimeObject*)L_75, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var)))
 		{
@@ -20764,7 +21826,9 @@ IL_01cd:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1897>
 		RuntimeObject* L_76 = ___0_obj;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1898>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_77;
 		L_77 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
 		NullCheck(((AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0*)CastclassClass((RuntimeObject*)L_76, AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0_il2cpp_TypeInfo_var)));
@@ -20799,6 +21863,7 @@ IL_0219:
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1900>
 			AndroidJavaObject_t8FFB930F335C1178405B82AC2BF512BB1EEF9EB0* L_81 = V_3;
 			ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_82;
 			L_82 = Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_inline(Array_Empty_TisRuntimeObject_mFB8A63D602BB6974D31E20300D9EB89C6FE7C278_RuntimeMethod_var);
@@ -20822,6 +21887,7 @@ IL_0219:
 
 IL_021a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1903>
 		RuntimeObject* L_85 = ___0_obj;
 		Type_t* L_86 = V_0;
 		if ((!(((RuntimeObject*)(RuntimeObject*)L_85) == ((RuntimeObject*)(Type_t*)L_86))))
@@ -20844,11 +21910,13 @@ IL_021a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1905>
 		return _stringLiteral21A5AA703D97ABA8DE2D0B5CBC3B8548E0023E8E;
 	}
 
 IL_0236:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1907>
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_91 = { reinterpret_cast<intptr_t> (RuntimeArray_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Type_t* L_92;
@@ -20863,6 +21931,7 @@ IL_0236:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1909>
 		Type_t* L_95 = V_0;
 		NullCheck(L_95);
 		int32_t L_96;
@@ -20873,6 +21942,7 @@ IL_0236:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1911>
 		Exception_t* L_97 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_97, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0F9959D6967BF0405610B0041D446B892A631997)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_97, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_AndroidJNIHelper_GetSignature_m414A7A6B98FB5565075E4C51F22C482F2BCEEF5F_RuntimeMethod_var)));
@@ -20880,13 +21950,16 @@ IL_0236:
 
 IL_025c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1913>
 		StringBuilder_t* L_98 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_98, NULL);
 		V_4 = L_98;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1914>
 		StringBuilder_t* L_99 = V_4;
 		NullCheck(L_99);
 		StringBuilder_t* L_100;
 		L_100 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_99, ((int32_t)91), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1915>
 		StringBuilder_t* L_101 = V_4;
 		Type_t* L_102 = V_0;
 		NullCheck(L_102);
@@ -20898,6 +21971,7 @@ IL_025c:
 		NullCheck(L_101);
 		StringBuilder_t* L_105;
 		L_105 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_101, L_104, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1916>
 		StringBuilder_t* L_106 = V_4;
 		NullCheck(L_106);
 		int32_t L_107;
@@ -20922,6 +21996,7 @@ IL_0290:
 
 IL_0298:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1920>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_110 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)6);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_111 = L_110;
 		NullCheck(L_111);
@@ -21051,16 +22126,18 @@ IL_02e7:
 
 IL_02f3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1922>
 		return _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 	}
 
 IL_02f9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1923>
 		String_t* L_127 = V_2;
 		return L_127;
 	}
 }
-// Method Definition Index: 55442
+// Method Definition Index: 55602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* _AndroidJNIHelper_GetSignature_m309D35CC998B59CFEDA2D6EB5D0E221B3F1374F7 (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___0_args, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21072,12 +22149,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* _AndroidJNIHelper_GetSignature_m309
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit);
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_1 = NULL;
 	int32_t V_2 = 0;
 	RuntimeObject* V_3 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1927>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_0 = ___0_args;
 		if (!L_0)
 		{
@@ -21095,18 +22172,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* _AndroidJNIHelper_GetSignature_m309
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1928>
 		return _stringLiteral00DCAF10AB031EC7D7077B627288147A71E45F07;
 	}
 
 IL_000d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1929>
 		StringBuilder_t* L_2 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_2, NULL);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1930>
 		StringBuilder_t* L_3 = V_0;
 		NullCheck(L_3);
 		StringBuilder_t* L_4;
 		L_4 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_3, ((int32_t)40), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1931>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_5 = ___0_args;
 		V_1 = L_5;
 		V_2 = 0;
@@ -21115,12 +22196,14 @@ IL_000d:
 
 IL_0022:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1931>
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = V_1;
 		int32_t L_7 = V_2;
 		NullCheck(L_6);
 		int32_t L_8 = L_7;
 		RuntimeObject* L_9 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
 		V_3 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1933>
 		StringBuilder_t* L_10 = V_0;
 		RuntimeObject* L_11 = V_3;
 		CHECKED_LOCAL_INIT(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticInit,(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -21135,6 +22218,7 @@ IL_0022:
 
 IL_0037:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1931>
 		int32_t L_15 = V_2;
 		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_16 = V_1;
 		NullCheck(L_16);
@@ -21145,10 +22229,12 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1935>
 		StringBuilder_t* L_18 = V_0;
 		NullCheck(L_18);
 		StringBuilder_t* L_19;
 		L_19 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_18, _stringLiteralD533C8C15007D85807A5FE481182C225E6A86D08, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1936>
 		StringBuilder_t* L_20 = V_0;
 		NullCheck(L_20);
 		String_t* L_21;
@@ -21156,7 +22242,7 @@ IL_0037:
 		return L_21;
 	}
 }
-// Method Definition Index: 55444
+// Method Definition Index: 55604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper__ctor_m0535562F59B589E117E57B8EA07ECE900848F509 (_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21165,7 +22251,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper__ctor_m0535562F59B589E
 		return;
 	}
 }
-// Method Definition Index: 55445
+// Method Definition Index: 55605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper__cctor_m80566B34A0D0D19B2C7ACFAE733727D97DC0060A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21174,8 +22260,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper__cctor_m80566B34A0D0D1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:1480>
 		((_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_StaticFields*)il2cpp_codegen_static_fields_for(_AndroidJNIHelper_tA796944DDB1B1459DF68C9FFA518F452C81364F3_il2cpp_TypeInfo_var))->___FRAME_SIZE_FOR_ARRAYS = ((int32_t)100);
 		return;
 	}
@@ -21188,7 +22274,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void _AndroidJNIHelper__cctor_m80566B34A0D0D1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55446
+// Method Definition Index: 55606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidApplication_get_UnityPlayerRaw_mBCFB4385E5B54A6D6AA9A67360F70A081664CD04 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -21199,7 +22285,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AndroidApplication_get_UnityPlayerRa
 	intptr_t icallRetVal = _il2cpp_icall_func();
 	return icallRetVal;
 }
-// Method Definition Index: 55447
+// Method Definition Index: 55607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_AcquireMainThreadSynchronizationContext_m524DF239BD064EB12903BEF7F8EFB524CFA3C3E6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21208,12 +22294,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_AcquireMainThreadSync
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:23>
 		SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* L_0;
 		L_0 = SynchronizationContext_get_Current_m8DE6D3020745B7955249A2470A23EC0ECBB02A82(NULL);
 		((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_MainThreadSynchronizationContext = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_MainThreadSynchronizationContext), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:24>
 		SynchronizationContext_tCDB842BBE53B050802CBBB59C6E6DC45B5B06DC0* L_1 = ((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_MainThreadSynchronizationContext;
 		if (L_1)
 		{
@@ -21221,6 +22308,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_AcquireMainThreadSync
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:25>
 		Exception_t* L_2 = (Exception_t*)il2cpp_codegen_object_new(Exception_t_il2cpp_TypeInfo_var);
 		Exception__ctor_m9B2BD92CD68916245A75109105D9071C9D430E7F(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC07512FF425B7C72105BED72A1DBBFA98F8C9618)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AndroidApplication_AcquireMainThreadSynchronizationContext_m524DF239BD064EB12903BEF7F8EFB524CFA3C3E6_RuntimeMethod_var)));
@@ -21228,10 +22316,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_AcquireMainThreadSync
 
 IL_001c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:26>
 		return;
 	}
 }
-// Method Definition Index: 55448
+// Method Definition Index: 55608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_SetCurrentConfiguration_m1BC4863097BAAE24D1F48FBE8A46FD373F3F8435 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* ___0_config, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21240,15 +22329,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_SetCurrentConfigurati
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:79>
 		AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* L_0 = ___0_config;
 		((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_CurrentConfiguration = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_CurrentConfiguration), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:80>
 		return;
 	}
 }
-// Method Definition Index: 55449
+// Method Definition Index: 55609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* AndroidApplication_GetCurrentConfiguration_m74AF41ECE40DD1AE7534F1A9B6990C316C115F99 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21257,13 +22347,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidConfiguration_t7D5E737292DAE79648D18ED
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:85>
 		AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* L_0 = ((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_CurrentConfiguration;
 		return L_0;
 	}
 }
-// Method Definition Index: 55450
+// Method Definition Index: 55610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_DispatchConfigurationChanged_m02C77E3BF4C539FDC955495406FC6B80990D554E (bool ___0_notifySubscribers, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21272,10 +22362,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_DispatchConfiguration
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Action_1_tB44F32ACA513C61A3FB120ABF3B543A334ABB0A0* G_B3_0 = NULL;
 	Action_1_tB44F32ACA513C61A3FB120ABF3B543A334ABB0A0* G_B2_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:91>
 		bool L_0 = ___0_notifySubscribers;
 		if (!L_0)
 		{
@@ -21283,6 +22373,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_DispatchConfiguration
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:92>
 		Action_1_tB44F32ACA513C61A3FB120ABF3B543A334ABB0A0* L_1 = ((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___onConfigurationChanged;
 		Action_1_tB44F32ACA513C61A3FB120ABF3B543A334ABB0A0* L_2 = L_1;
 		if (L_2)
@@ -21305,10 +22396,11 @@ IL_000d:
 
 IL_0017:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:93>
 		return;
 	}
 }
-// Method Definition Index: 55451
+// Method Definition Index: 55611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_SetCurrentWindowInsets_m93FAA62F35824F7CEE2569F080C07B097811672C (AndroidWindowInsets_tF0EDA8A534C89F639D3DEEC3500727687B1C3E08* ___0_insets, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21317,15 +22409,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_SetCurrentWindowInset
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:98>
 		AndroidWindowInsets_tF0EDA8A534C89F639D3DEEC3500727687B1C3E08* L_0 = ___0_insets;
 		((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_CurrentWindowInsets = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_CurrentWindowInsets), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:99>
 		return;
 	}
 }
-// Method Definition Index: 55452
+// Method Definition Index: 55612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidWindowInsets_tF0EDA8A534C89F639D3DEEC3500727687B1C3E08* AndroidApplication_GetCurrentWindowInsets_mE0A937A33BD465BC08161D05495EAE10AD53E256 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21334,13 +22427,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidWindowInsets_tF0EDA8A534C89F639D3DEEC3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:104>
 		AndroidWindowInsets_tF0EDA8A534C89F639D3DEEC3500727687B1C3E08* L_0 = ((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_CurrentWindowInsets;
 		return L_0;
 	}
 }
-// Method Definition Index: 55453
+// Method Definition Index: 55613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_DispatchWindowInsetsChanged_m9D5DFDEDD24F268173904EACF7729BC94F637060 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21349,10 +22442,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_DispatchWindowInsetsC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Action_1_t2A2B86132C281A1A88EC02EF460C9B7D8EE69021* G_B2_0 = NULL;
 	Action_1_t2A2B86132C281A1A88EC02EF460C9B7D8EE69021* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:110>
 		Action_1_t2A2B86132C281A1A88EC02EF460C9B7D8EE69021* L_0 = ((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___onWindowInsetsChanged;
 		Action_1_t2A2B86132C281A1A88EC02EF460C9B7D8EE69021* L_1 = L_0;
 		if (L_1)
@@ -21371,10 +22464,11 @@ IL_000a:
 		AndroidWindowInsets_tF0EDA8A534C89F639D3DEEC3500727687B1C3E08* L_2 = ((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___m_CurrentWindowInsets;
 		NullCheck(G_B2_0);
 		Action_1_Invoke_m7044C2A134E98A0B167FE5245BB848A8C8C1B98E_inline(G_B2_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:111>
 		return;
 	}
 }
-// Method Definition Index: 55454
+// Method Definition Index: 55614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_DispatchOnMultiWindowModeChanged_m3D186FE6AB8D276AB07487ABCE850CD4EF5D9927 (bool ___0_newValue, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21383,10 +22477,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidApplication_DispatchOnMultiWindow
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* G_B2_0 = NULL;
 	Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:122>
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_0 = ((AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_StaticFields*)il2cpp_codegen_static_fields_for(AndroidApplication_t565D1853B1B9F221B2DF9BD3E2CF396A81EA4809_il2cpp_TypeInfo_var))->___onMultiWindowModeChanged;
 		Action_1_t10DCB0C07D0D3C565CEACADC80D1152B35A45F6C* L_1 = L_0;
 		if (L_1)
@@ -21405,6 +22499,7 @@ IL_000a:
 		bool L_2 = ___0_newValue;
 		NullCheck(G_B2_0);
 		Action_1_Invoke_m69C8773D6967F3B224777183E24EA621CE056F8F_inline(G_B2_0, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidApplication.bindings.cs:123>
 		return;
 	}
 }
@@ -21416,17 +22511,18 @@ IL_000a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55455
+// Method Definition Index: 55615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidWindowInsets_SetNativeHandle_m1941ABFCC877F9D6921BE5BDF75E1CBB7DDF4B03 (AndroidWindowInsets_tF0EDA8A534C89F639D3DEEC3500727687B1C3E08* __this, intptr_t ___0_ptr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidWindowInsets.bindings.cs:47>
 		intptr_t L_0 = ___0_ptr;
 		__this->___m_NativeHandle = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidWindowInsets.bindings.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 55456
+// Method Definition Index: 55616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* AndroidWindowInsets_GetSupportedInsets_m17AA7A2C128D630FE14D63B362FF0B700D9D5E3A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21436,12 +22532,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t48EAADCF3E84F1C27A495A03952363B43F750500_StaticFields____42183E5ADFB18A57973908BE5A4B787B3F64F97CEB3ACAF48CF1158D21B71C9A_RVAStorage);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidWindowInsets.bindings.cs:56>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C_il2cpp_TypeInfo_var, (uint32_t)4);
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = L_0;
 		Il2CppFieldRvaData L_2 = {U3CPrivateImplementationDetailsU3E_t48EAADCF3E84F1C27A495A03952363B43F750500_StaticFields____42183E5ADFB18A57973908BE5A4B787B3F64F97CEB3ACAF48CF1158D21B71C9A_RVAStorage, sizeof(__StaticArrayInitTypeSizeU3D16_t3D782C60929CEB18453A286483F27C27DE92AE9A)};
-		il2cpp_codegen_runtime_helpers_initialize_array((RuntimeArray*)L_1, L_2);
+		il2cpp_codegen_runtime_helpers_initialize_array(L_1, L_2);
 		return L_1;
 	}
 }
@@ -21469,36 +22565,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 55457
+// Method Definition Index: 55617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_country_m4CF55D4A3CFD71553C727DB60A539CBD1D732456 (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:11>
 		String_t* L_0 = __this->___U3CcountryU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55458
+// Method Definition Index: 55618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_language_m78BC34CC08937A1B4B6B70518179902C0824AA73 (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:12>
 		String_t* L_0 = __this->___U3ClanguageU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55459
+// Method Definition Index: 55619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AndroidLocale__ctor_m9E07C7046CD091CDB042C5D34B156C71DCAB38B2 (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, String_t* ___0__country, String_t* ___1__language, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:14>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:16>
 		String_t* L_0 = ___0__country;
 		__this->___U3CcountryU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CcountryU3Ek__BackingField), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:17>
 		String_t* L_1 = ___1__language;
 		__this->___U3ClanguageU3Ek__BackingField = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3ClanguageU3Ek__BackingField), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:18>
 		return;
 	}
 }
@@ -21692,187 +22791,187 @@ IL2CPP_EXTERN_C void AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2
 	il2cpp_codegen_marshal_free_bstring(marshaled.___U3CprimaryLocaleLanguageU3Ek__BackingField);
 	marshaled.___U3CprimaryLocaleLanguageU3Ek__BackingField = NULL;
 }
-// Method Definition Index: 55460
+// Method Definition Index: 55620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:38>
 		int32_t L_0 = __this->___U3CcolorModeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55461
+// Method Definition Index: 55621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_densityDpi_m6DCB1B6665634092B927CB51572C6C906B70A8C9 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:39>
 		int32_t L_0 = __this->___U3CdensityDpiU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55462
+// Method Definition Index: 55622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float AndroidConfiguration_get_fontScale_m22CED04AD4608BB978F7332836F19FE43095484B (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:40>
 		float L_0 = __this->___U3CfontScaleU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55463
+// Method Definition Index: 55623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_fontWeightAdjustment_mE46C6D355401711B3048E9FE63003D6BD7083B04 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:41>
 		int32_t L_0 = __this->___U3CfontWeightAdjustmentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55464
+// Method Definition Index: 55624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboard_mE9C11E5BB3F8EC3599A296CD137A09F998C1052C (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:42>
 		int32_t L_0 = __this->___U3CkeyboardU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55465
+// Method Definition Index: 55625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_hardKeyboardHidden_mE3102E5F9769936ACB6151FF777F4EF372EB8A34 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:43>
 		int32_t L_0 = __this->___U3ChardKeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55466
+// Method Definition Index: 55626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboardHidden_m0BAEC76E37F070768AF06E39BEB9B2F654D89007 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:44>
 		int32_t L_0 = __this->___U3CkeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55467
+// Method Definition Index: 55627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileCountryCode_m9CA2BB13341BBDC11E5B650CF1B85B6D40303728 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:45>
 		int32_t L_0 = __this->___U3CmobileCountryCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55468
+// Method Definition Index: 55628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileNetworkCode_mC013A6F34F638F8F401A239441D1DB8C5918EF63 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:46>
 		int32_t L_0 = __this->___U3CmobileNetworkCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55469
+// Method Definition Index: 55629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigation_m60398238358F9FB7E2859FC0E906FB2E10316431 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:47>
 		int32_t L_0 = __this->___U3CnavigationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55470
+// Method Definition Index: 55630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigationHidden_m6FDF5368AF77535033F4039A0D31A304A87D9F5E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:48>
 		int32_t L_0 = __this->___U3CnavigationHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55471
+// Method Definition Index: 55631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_orientation_mB50EB15E1DCAD234EC7921E8F41F8AF5678F7207 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:49>
 		int32_t L_0 = __this->___U3CorientationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55472
+// Method Definition Index: 55632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenHeightDp_m50773C7C10A7C117D47C651570138D4322D07FD1 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:50>
 		int32_t L_0 = __this->___U3CscreenHeightDpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55473
+// Method Definition Index: 55633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenWidthDp_m20B096B98845195E74BEB7CBCC80B2FD7A164AD9 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:51>
 		int32_t L_0 = __this->___U3CscreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55474
+// Method Definition Index: 55634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_smallestScreenWidthDp_mDA11BF662C316CA2DAD21D113C22AEFD5CF75645 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:52>
 		int32_t L_0 = __this->___U3CsmallestScreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55475
+// Method Definition Index: 55635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:53>
 		int32_t L_0 = __this->___U3CscreenLayoutU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55476
+// Method Definition Index: 55636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_touchScreen_m88019DA5E4BF5F1425386D3A537615EAA777F583 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:54>
 		int32_t L_0 = __this->___U3CtouchScreenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55477
+// Method Definition Index: 55637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:55>
 		int32_t L_0 = __this->___U3CuiModeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55478
+// Method Definition Index: 55638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleCountry_m3BF98232E5121A9957EE0771B2FE96D59A07FED9 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:56>
 		String_t* L_0 = __this->___U3CprimaryLocaleCountryU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55479
+// Method Definition Index: 55639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleLanguage_m6036D7716067E3C52579AEF10AB67FA5E2AF034F (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:57>
 		String_t* L_0 = __this->___U3CprimaryLocaleLanguageU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55480
+// Method Definition Index: 55640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -21883,8 +22982,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_Empty_TisAndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075_m78C6467506C0F53E354CC173D2BED13A5BFE2A93_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:64>
 		String_t* L_0;
 		L_0 = AndroidConfiguration_get_primaryLocaleCountry_m3BF98232E5121A9957EE0771B2FE96D59A07FED9_inline(__this, NULL);
 		if (L_0)
@@ -21901,6 +23000,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:65>
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_2;
 		L_2 = Array_Empty_TisAndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075_m78C6467506C0F53E354CC173D2BED13A5BFE2A93_inline(Array_Empty_TisAndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075_m78C6467506C0F53E354CC173D2BED13A5BFE2A93_RuntimeMethod_var);
 		return L_2;
@@ -21908,6 +23008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C
 
 IL_0016:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:66>
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_3 = (AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1*)(AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1*)SZArrayNew(AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1_il2cpp_TypeInfo_var, (uint32_t)1);
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_4 = L_3;
 		String_t* L_5;
@@ -21922,87 +23023,87 @@ IL_0016:
 		return L_4;
 	}
 }
-// Method Definition Index: 55481
+// Method Definition Index: 55641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorModeHdr_mDA12A1054FBF6C71ED9FF1884E4E86FAA485714E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:71>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)12))));
 	}
 }
-// Method Definition Index: 55482
+// Method Definition Index: 55642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorModeWideColorGamut_m7062BAD7638613D42A5265ADF40EA2F05C7FF630 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:72>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&3)));
 	}
 }
-// Method Definition Index: 55483
+// Method Definition Index: 55643
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutDirection_mF0650B4F3641A6167FF33D7EA519C4EB7B7990BA (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:73>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)192))));
 	}
 }
-// Method Definition Index: 55484
+// Method Definition Index: 55644
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutLong_m4BF5DEC402CC76D24A77B2AE05FB80A6FEB49E2E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:74>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)48))));
 	}
 }
-// Method Definition Index: 55485
+// Method Definition Index: 55645
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutRound_m98C9A129BAE1454BB9BD605D84217A06B09BC008 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:75>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)768))));
 	}
 }
-// Method Definition Index: 55486
+// Method Definition Index: 55646
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayoutSize_mA18253406CBD702D355073E0FA1A182AA428BA71 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:76>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)15))));
 	}
 }
-// Method Definition Index: 55487
+// Method Definition Index: 55647
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiModeNight_m3561F470AF4D4BC9AFC6583DE93F861CF8FFEFEC (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:77>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)48))));
 	}
 }
-// Method Definition Index: 55488
+// Method Definition Index: 55648
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiModeType_mCC57F1E35C09495E9A3FD7CBD57778131E4A4D8E (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:78>
 		int32_t L_0;
 		L_0 = AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339_inline(__this, NULL);
 		return (int32_t)(((int32_t)(L_0&((int32_t)15))));
 	}
 }
-// Method Definition Index: 55489
+// Method Definition Index: 55649
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4EDDA524358A9BD9D83833DD2A0124DEADB45 (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -22050,14 +23151,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF3741E00506888E2217B171870EFBC8D81CDBC4D);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:116>
 		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:118>
 		StringBuilder_t* L_1 = V_0;
 		int32_t L_2;
 		L_2 = AndroidConfiguration_get_colorModeHdr_mDA12A1054FBF6C71ED9FF1884E4E86FAA485714E(__this, NULL);
@@ -22068,6 +23170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_1);
 		StringBuilder_t* L_6;
 		L_6 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_1, L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:119>
 		StringBuilder_t* L_7 = V_0;
 		int32_t L_8;
 		L_8 = AndroidConfiguration_get_colorModeWideColorGamut_m7062BAD7638613D42A5265ADF40EA2F05C7FF630(__this, NULL);
@@ -22078,6 +23181,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_7);
 		StringBuilder_t* L_12;
 		L_12 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_7, L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:120>
 		StringBuilder_t* L_13 = V_0;
 		int32_t L_14;
 		L_14 = AndroidConfiguration_get_densityDpi_m6DCB1B6665634092B927CB51572C6C906B70A8C9_inline(__this, NULL);
@@ -22088,6 +23192,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_13);
 		StringBuilder_t* L_18;
 		L_18 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_13, L_17, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:121>
 		StringBuilder_t* L_19 = V_0;
 		float L_20;
 		L_20 = AndroidConfiguration_get_fontScale_m22CED04AD4608BB978F7332836F19FE43095484B_inline(__this, NULL);
@@ -22098,6 +23203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_19);
 		StringBuilder_t* L_24;
 		L_24 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_19, L_23, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:122>
 		StringBuilder_t* L_25 = V_0;
 		int32_t L_26;
 		L_26 = AndroidConfiguration_get_fontWeightAdjustment_mE46C6D355401711B3048E9FE63003D6BD7083B04_inline(__this, NULL);
@@ -22108,6 +23214,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_25);
 		StringBuilder_t* L_30;
 		L_30 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_25, L_29, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:123>
 		StringBuilder_t* L_31 = V_0;
 		int32_t L_32;
 		L_32 = AndroidConfiguration_get_keyboard_mE9C11E5BB3F8EC3599A296CD137A09F998C1052C_inline(__this, NULL);
@@ -22118,6 +23225,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_31);
 		StringBuilder_t* L_36;
 		L_36 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_31, L_35, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:124>
 		StringBuilder_t* L_37 = V_0;
 		int32_t L_38;
 		L_38 = AndroidConfiguration_get_hardKeyboardHidden_mE3102E5F9769936ACB6151FF777F4EF372EB8A34_inline(__this, NULL);
@@ -22128,6 +23236,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_37);
 		StringBuilder_t* L_42;
 		L_42 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_37, L_41, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:125>
 		StringBuilder_t* L_43 = V_0;
 		int32_t L_44;
 		L_44 = AndroidConfiguration_get_keyboardHidden_m0BAEC76E37F070768AF06E39BEB9B2F654D89007_inline(__this, NULL);
@@ -22138,6 +23247,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_43);
 		StringBuilder_t* L_48;
 		L_48 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_43, L_47, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:126>
 		StringBuilder_t* L_49 = V_0;
 		int32_t L_50;
 		L_50 = AndroidConfiguration_get_mobileCountryCode_m9CA2BB13341BBDC11E5B650CF1B85B6D40303728_inline(__this, NULL);
@@ -22148,6 +23258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_49);
 		StringBuilder_t* L_54;
 		L_54 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_49, L_53, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:127>
 		StringBuilder_t* L_55 = V_0;
 		int32_t L_56;
 		L_56 = AndroidConfiguration_get_mobileNetworkCode_mC013A6F34F638F8F401A239441D1DB8C5918EF63_inline(__this, NULL);
@@ -22158,6 +23269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_55);
 		StringBuilder_t* L_60;
 		L_60 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_55, L_59, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:128>
 		StringBuilder_t* L_61 = V_0;
 		int32_t L_62;
 		L_62 = AndroidConfiguration_get_navigation_m60398238358F9FB7E2859FC0E906FB2E10316431_inline(__this, NULL);
@@ -22168,6 +23280,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_61);
 		StringBuilder_t* L_66;
 		L_66 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_61, L_65, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:129>
 		StringBuilder_t* L_67 = V_0;
 		int32_t L_68;
 		L_68 = AndroidConfiguration_get_navigationHidden_m6FDF5368AF77535033F4039A0D31A304A87D9F5E_inline(__this, NULL);
@@ -22178,6 +23291,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_67);
 		StringBuilder_t* L_72;
 		L_72 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_67, L_71, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:130>
 		StringBuilder_t* L_73 = V_0;
 		int32_t L_74;
 		L_74 = AndroidConfiguration_get_orientation_mB50EB15E1DCAD234EC7921E8F41F8AF5678F7207_inline(__this, NULL);
@@ -22188,6 +23302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_73);
 		StringBuilder_t* L_78;
 		L_78 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_73, L_77, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:131>
 		StringBuilder_t* L_79 = V_0;
 		int32_t L_80;
 		L_80 = AndroidConfiguration_get_screenHeightDp_m50773C7C10A7C117D47C651570138D4322D07FD1_inline(__this, NULL);
@@ -22198,6 +23313,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_79);
 		StringBuilder_t* L_84;
 		L_84 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_79, L_83, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:132>
 		StringBuilder_t* L_85 = V_0;
 		int32_t L_86;
 		L_86 = AndroidConfiguration_get_screenWidthDp_m20B096B98845195E74BEB7CBCC80B2FD7A164AD9_inline(__this, NULL);
@@ -22208,6 +23324,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_85);
 		StringBuilder_t* L_90;
 		L_90 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_85, L_89, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:133>
 		StringBuilder_t* L_91 = V_0;
 		int32_t L_92;
 		L_92 = AndroidConfiguration_get_smallestScreenWidthDp_mDA11BF662C316CA2DAD21D113C22AEFD5CF75645_inline(__this, NULL);
@@ -22218,6 +23335,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_91);
 		StringBuilder_t* L_96;
 		L_96 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_91, L_95, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:134>
 		StringBuilder_t* L_97 = V_0;
 		int32_t L_98;
 		L_98 = AndroidConfiguration_get_screenLayoutDirection_mF0650B4F3641A6167FF33D7EA519C4EB7B7990BA(__this, NULL);
@@ -22228,6 +23346,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_97);
 		StringBuilder_t* L_102;
 		L_102 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_97, L_101, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:135>
 		StringBuilder_t* L_103 = V_0;
 		int32_t L_104;
 		L_104 = AndroidConfiguration_get_screenLayoutSize_mA18253406CBD702D355073E0FA1A182AA428BA71(__this, NULL);
@@ -22238,6 +23357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_103);
 		StringBuilder_t* L_108;
 		L_108 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_103, L_107, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:136>
 		StringBuilder_t* L_109 = V_0;
 		int32_t L_110;
 		L_110 = AndroidConfiguration_get_screenLayoutLong_m4BF5DEC402CC76D24A77B2AE05FB80A6FEB49E2E(__this, NULL);
@@ -22248,6 +23368,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_109);
 		StringBuilder_t* L_114;
 		L_114 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_109, L_113, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:137>
 		StringBuilder_t* L_115 = V_0;
 		int32_t L_116;
 		L_116 = AndroidConfiguration_get_screenLayoutRound_m98C9A129BAE1454BB9BD605D84217A06B09BC008(__this, NULL);
@@ -22258,6 +23379,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_115);
 		StringBuilder_t* L_120;
 		L_120 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_115, L_119, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:138>
 		StringBuilder_t* L_121 = V_0;
 		int32_t L_122;
 		L_122 = AndroidConfiguration_get_touchScreen_m88019DA5E4BF5F1425386D3A537615EAA777F583_inline(__this, NULL);
@@ -22268,6 +23390,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_121);
 		StringBuilder_t* L_126;
 		L_126 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_121, L_125, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:139>
 		StringBuilder_t* L_127 = V_0;
 		int32_t L_128;
 		L_128 = AndroidConfiguration_get_uiModeNight_m3561F470AF4D4BC9AFC6583DE93F861CF8FFEFEC(__this, NULL);
@@ -22278,6 +23401,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_127);
 		StringBuilder_t* L_132;
 		L_132 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_127, L_131, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:140>
 		StringBuilder_t* L_133 = V_0;
 		int32_t L_134;
 		L_134 = AndroidConfiguration_get_uiModeType_mCC57F1E35C09495E9A3FD7CBD57778131E4A4D8E(__this, NULL);
@@ -22288,6 +23412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_133);
 		StringBuilder_t* L_138;
 		L_138 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_133, L_137, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:142>
 		StringBuilder_t* L_139 = V_0;
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_140;
 		L_140 = AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E(__this, NULL);
@@ -22300,12 +23425,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_ToString_mFCA4
 		NullCheck(L_139);
 		StringBuilder_t* L_145;
 		L_145 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_139, L_144, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:143>
 		V_1 = 0;
 		goto IL_02dc;
 	}
 
 IL_02ac:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:145>
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_146;
 		L_146 = AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E(__this, NULL);
 		int32_t L_147 = V_1;
@@ -22313,6 +23440,7 @@ IL_02ac:
 		int32_t L_148 = L_147;
 		AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* L_149 = (L_146)->GetAt(static_cast<il2cpp_array_size_t>(L_148));
 		V_2 = L_149;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:146>
 		StringBuilder_t* L_150 = V_0;
 		int32_t L_151 = V_1;
 		int32_t L_152 = L_151;
@@ -22330,12 +23458,14 @@ IL_02ac:
 		NullCheck(L_150);
 		StringBuilder_t* L_159;
 		L_159 = StringBuilder_AppendLine_mF75744CE941C63E33188E22E936B71A24D3CBF88(L_150, L_158, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:143>
 		int32_t L_160 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_160, 1));
 	}
 
 IL_02dc:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:143>
 		int32_t L_161 = V_1;
 		AndroidLocaleU5BU5D_t0E48A0AED90A441E8095AB2C52153ED85AD634C1* L_162;
 		L_162 = AndroidConfiguration_get_locales_m553A090728CB5588C2C3446B9049EFC48829992E(__this, NULL);
@@ -22347,6 +23477,7 @@ IL_02dc:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:149>
 		StringBuilder_t* L_164 = V_0;
 		NullCheck(L_164);
 		String_t* L_165;
@@ -22484,11 +23615,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_m7126A54DACA72
 	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 58882
+// Method Definition Index: 59056
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool StringMarshaller_TryMarshalEmptyOrNullString_mA7E06E9C8BEF97EC745F7DE392C854F5F5B49999_inline (String_t* ___0_s, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_managedSpanWrapper, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:13>
 		String_t* L_0 = ___0_s;
 		if (L_0)
 		{
@@ -22496,13 +23627,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool StringMarshaller_TryMarshalE
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:15>
 		ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* L_1 = ___1_managedSpanWrapper;
 		il2cpp_codegen_initobj(L_1, sizeof(ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:16>
 		return (bool)1;
 	}
 
 IL_000c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:18>
 		String_t* L_2 = ___0_s;
 		NullCheck(L_2);
 		int32_t L_3;
@@ -22513,6 +23647,7 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:21>
 		ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* L_4 = ___1_managedSpanWrapper;
 		int64_t L_5 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		uintptr_t L_6;
@@ -22523,11 +23658,13 @@ IL_000c:
 		memset((&L_8), 0, sizeof(L_8));
 		ManagedSpanWrapper__ctor_m64EF660BE4BF42BC17706387C68D2BCE779802EF((&L_8), L_7, 0, NULL);
 		*(ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455*)L_4 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:22>
 		return (bool)1;
 	}
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/StringMarshalling.cs:24>
 		return (bool)0;
 	}
 }
@@ -22586,7 +23723,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 55321
+// Method Definition Index: 55481
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AndroidJavaRunnable_Invoke_m98CFB1479B942F71BF29F53CFDAC1CB9DAFAEBE1_inline (AndroidJavaRunnable_tF23B9BBDA8C99A48BCEEA6335A47DA3C0EF34A7F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -22602,211 +23739,211 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Exception_t* Exception_get_InnerE
 		return L_0;
 	}
 }
-// Method Definition Index: 55326
+// Method Definition Index: 55486
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t GlobalJavaObjectRef_op_Implicit_m444B263750F9B778C87C30EA918CDC0B62271F24_inline (GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/AndroidJava.cs:42>
 		GlobalJavaObjectRef_t20D8E5AAFC2EB2518FCABBF40465855E797FF0D8* L_0 = ___0_obj;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_jobject;
 		return L_1;
 	}
 }
-// Method Definition Index: 55478
+// Method Definition Index: 55638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleCountry_m3BF98232E5121A9957EE0771B2FE96D59A07FED9_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:56>
 		String_t* L_0 = __this->___U3CprimaryLocaleCountryU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55479
+// Method Definition Index: 55639
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidConfiguration_get_primaryLocaleLanguage_m6036D7716067E3C52579AEF10AB67FA5E2AF034F_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:57>
 		String_t* L_0 = __this->___U3CprimaryLocaleLanguageU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55460
+// Method Definition Index: 55620
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_colorMode_m700935DC2CE77048A2A0C85C3A8110C7447BCFDA_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:38>
 		int32_t L_0 = __this->___U3CcolorModeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55475
+// Method Definition Index: 55635
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenLayout_m11128E91C2918F74228B7A75CD553CBDD0DEE4C0_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:53>
 		int32_t L_0 = __this->___U3CscreenLayoutU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55477
+// Method Definition Index: 55637
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_uiMode_mE108E6B5938F07F4A2EBC69EE162A6574B731339_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:55>
 		int32_t L_0 = __this->___U3CuiModeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55461
+// Method Definition Index: 55621
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_densityDpi_m6DCB1B6665634092B927CB51572C6C906B70A8C9_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:39>
 		int32_t L_0 = __this->___U3CdensityDpiU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55462
+// Method Definition Index: 55622
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float AndroidConfiguration_get_fontScale_m22CED04AD4608BB978F7332836F19FE43095484B_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:40>
 		float L_0 = __this->___U3CfontScaleU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55463
+// Method Definition Index: 55623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_fontWeightAdjustment_mE46C6D355401711B3048E9FE63003D6BD7083B04_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:41>
 		int32_t L_0 = __this->___U3CfontWeightAdjustmentU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55464
+// Method Definition Index: 55624
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboard_mE9C11E5BB3F8EC3599A296CD137A09F998C1052C_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:42>
 		int32_t L_0 = __this->___U3CkeyboardU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55465
+// Method Definition Index: 55625
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_hardKeyboardHidden_mE3102E5F9769936ACB6151FF777F4EF372EB8A34_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:43>
 		int32_t L_0 = __this->___U3ChardKeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55466
+// Method Definition Index: 55626
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_keyboardHidden_m0BAEC76E37F070768AF06E39BEB9B2F654D89007_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:44>
 		int32_t L_0 = __this->___U3CkeyboardHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55467
+// Method Definition Index: 55627
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileCountryCode_m9CA2BB13341BBDC11E5B650CF1B85B6D40303728_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:45>
 		int32_t L_0 = __this->___U3CmobileCountryCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55468
+// Method Definition Index: 55628
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_mobileNetworkCode_mC013A6F34F638F8F401A239441D1DB8C5918EF63_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:46>
 		int32_t L_0 = __this->___U3CmobileNetworkCodeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55469
+// Method Definition Index: 55629
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigation_m60398238358F9FB7E2859FC0E906FB2E10316431_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:47>
 		int32_t L_0 = __this->___U3CnavigationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55470
+// Method Definition Index: 55630
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_navigationHidden_m6FDF5368AF77535033F4039A0D31A304A87D9F5E_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:48>
 		int32_t L_0 = __this->___U3CnavigationHiddenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55471
+// Method Definition Index: 55631
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_orientation_mB50EB15E1DCAD234EC7921E8F41F8AF5678F7207_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:49>
 		int32_t L_0 = __this->___U3CorientationU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55472
+// Method Definition Index: 55632
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenHeightDp_m50773C7C10A7C117D47C651570138D4322D07FD1_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:50>
 		int32_t L_0 = __this->___U3CscreenHeightDpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55473
+// Method Definition Index: 55633
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_screenWidthDp_m20B096B98845195E74BEB7CBCC80B2FD7A164AD9_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:51>
 		int32_t L_0 = __this->___U3CscreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55474
+// Method Definition Index: 55634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_smallestScreenWidthDp_mDA11BF662C316CA2DAD21D113C22AEFD5CF75645_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:52>
 		int32_t L_0 = __this->___U3CsmallestScreenWidthDpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55476
+// Method Definition Index: 55636
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t AndroidConfiguration_get_touchScreen_m88019DA5E4BF5F1425386D3A537615EAA777F583_inline (AndroidConfiguration_t7D5E737292DAE79648D18ED1EC44801762FD2821* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:54>
 		int32_t L_0 = __this->___U3CtouchScreenU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55457
+// Method Definition Index: 55617
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_country_m4CF55D4A3CFD71553C727DB60A539CBD1D732456_inline (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:11>
 		String_t* L_0 = __this->___U3CcountryU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 55458
+// Method Definition Index: 55618
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AndroidLocale_get_language_m78BC34CC08937A1B4B6B70518179902C0824AA73_inline (AndroidLocale_tD3DD517AF81D48109C281C82B6ABEBB2A91E5075* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/AndroidJNI/Configuration/AndroidConfiguration.cs:12>
 		String_t* L_0 = __this->___U3ClanguageU3Ek__BackingField;
 		return L_0;
 	}
@@ -23032,72 +24169,84 @@ IL_0037:
 		return;
 	}
 }
-// Method Definition Index: 58861
+// Method Definition Index: 59035
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BlittableArrayWrapper_Unmarshal_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m7C39430F57DFCDEFAE9903F7BC4E2BD8406A98D1_inline (BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* __this, BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4** ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
-	//<source_info:<no-source>:1>
 	ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:21>
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4** L_0 = ___0_array;
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_1 = *(L_0);
 		ArrayByRefMarshallingAccessor_2__ctor_m17FDD38D13D0E282B3016FFE5324A9C0D4BEEBB0_inline((&V_0), L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:22>
 		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_2 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
 		MarshalledArray_UnmarshalBlittable_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_TisArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E_m2BBDF5E2A0D01CB9B2C3D3592F61BF98AF971B39_inline(L_2, (&V_0), il2cpp_rgctx_method(method->rgctx_data, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:23>
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4** L_3 = ___0_array;
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_4;
 		L_4 = ArrayByRefMarshallingAccessor_2_GetArray_m11700AAF8C71F7A5C6EDBA0AFA975CAA06316D9A_inline((&V_0), NULL);
 		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_4));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:24>
 		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_5 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
 		MarshalledArray_Free_mD3F20B29A68C32C48883B6D9666BED8D0876BF15_inline(L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 58861
+// Method Definition Index: 59035
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BlittableArrayWrapper_Unmarshal_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m0708CC5570F6B5143A4BC5A9FF8B5AAFECA1F190_inline (BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
-	//<source_info:<no-source>:1>
 	ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:21>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_0 = ___0_array;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = *(L_0);
 		ArrayByRefMarshallingAccessor_2__ctor_mF5F59B101739380B2A9A7DB91F6F220353D449B4_inline((&V_0), L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:22>
 		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_2 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
 		MarshalledArray_UnmarshalBlittable_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_TisArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0_m1CFB06BA4AA7B42603796C3557F8F2AA86EF7EA5_inline(L_2, (&V_0), il2cpp_rgctx_method(method->rgctx_data, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:23>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_3 = ___0_array;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
 		L_4 = ArrayByRefMarshallingAccessor_2_GetArray_m08928EA987E17F47CE513D11CA53D0AE9A4733F2_inline((&V_0), NULL);
 		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_4));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:24>
 		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_5 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
 		MarshalledArray_Free_mD3F20B29A68C32C48883B6D9666BED8D0876BF15_inline(L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 58861
+// Method Definition Index: 59035
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BlittableArrayWrapper_Unmarshal_TisIntPtr_t_m738E8BB3AA4A4B2EDECB60174EA0C492D8212A06_inline (BlittableArrayWrapper_t0A2B64A4A3E855FE9177EDF07099F1006B9F3589* __this, IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832** ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
-	//<source_info:<no-source>:1>
 	ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:21>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832** L_0 = ___0_array;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_1 = *(L_0);
 		ArrayByRefMarshallingAccessor_2__ctor_mE92D935F93D58B9810D3BEFD1D1798FAFC76CC1F_inline((&V_0), L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:22>
 		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_2 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
 		MarshalledArray_UnmarshalBlittable_TisIntPtr_t_TisArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF_mAFB2D6B08884D5CBFE9A2DBB1F28B3C17DE5073E_inline(L_2, (&V_0), il2cpp_rgctx_method(method->rgctx_data, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:23>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832** L_3 = ___0_array;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_4;
 		L_4 = ArrayByRefMarshallingAccessor_2_GetArray_m693C93DE01F9F5F1719566DE4BAFF89431A947C1_inline((&V_0), NULL);
 		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_4));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:24>
 		MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* L_5 = (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536*)(&__this->___arrayWrapper);
 		MarshalledArray_Free_mD3F20B29A68C32C48883B6D9666BED8D0876BF15_inline(L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BlittableArrayWrapper.cs:25>
 		return;
 	}
 }
@@ -23160,12 +24309,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint8_t* Array_GetRawSzArrayData_
 		return L_1;
 	}
 }
-// Method Definition Index: 58852
+// Method Definition Index: 59026
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_Free_mD3F20B29A68C32C48883B6D9666BED8D0876BF15_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:308>
 		int32_t L_0 = __this->___dataOwner;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -23207,26 +24356,32 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_Free_mD3F20B
 
 IL_002b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:317>
 		void* L_2 = __this->___data;
 		BindingsAllocator_Free_m3D757414A787767EE8BB9119071408A830E21835(L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:318>
 		return;
 	}
 
 IL_0037:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:322>
 		void* L_3 = __this->___data;
 		BindingsAllocator_FreeNativeOwnedMemory_m2D5B34DB9B5653DEF78C118221D29AF5DD483ED9(L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:323>
 		return;
 	}
 
 IL_0043:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:325>
 		int32_t L_4 = __this->___dataOwner;
 		MarshalledArray_ThrowUnimplementedDataOwnerCase_m2C657ACD8D66C1D47CB0880CE2AD37D7385A5538(L_4, NULL);
 	}
 
 IL_004e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:328>
 		return;
 	}
 }
@@ -23245,29 +24400,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ReadOnlySpan_1__ctor_mFA6EE5
 		return;
 	}
 }
-// Method Definition Index: 58864
+// Method Definition Index: 59038
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2__ctor_m17FDD38D13D0E282B3016FFE5324A9C0D4BEEBB0_inline (ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* __this, BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:99>
 		CollectionMarshallingAccessorsAsserts_AssertElementTypePunning_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_m8F2CC24B91A70780230A445844860DF8FEE6EFF1(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:100>
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_0 = ___0_array;
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_1;
 		L_1 = il2cpp_unsafe_as<BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*>((RuntimeObject*)L_0);
 		__this->___array = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:101>
 		return;
 	}
 }
-// Method Definition Index: 58851
+// Method Definition Index: 59025
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBlittable_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_TisArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E_m2BBDF5E2A0D01CB9B2C3D3592F61BF98AF971B39_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* ___0_collectionAccessor, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ReadOnlySpan_1_t1CABD9AC48FDD39B6D2C26BCA3D87FCA5F94F1C2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:250>
 		int32_t L_0 = __this->___dataOwner;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -23309,9 +24466,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBli
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:256>
 		ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* L_2 = ___0_collectionAccessor;
 		int32_t L_3 = __this->___size;
 		ArrayByRefMarshallingAccessor_2_CollectionChanged_m1CE8D4B6BE917EA9930C107F8948EA2CA510AD31_inline(L_2, L_3, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:257>
 		void* L_4 = __this->___data;
 		int32_t L_5 = __this->___size;
 		ReadOnlySpan_1_t1CABD9AC48FDD39B6D2C26BCA3D87FCA5F94F1C2 L_6;
@@ -23322,14 +24481,17 @@ IL_002e:
 		Span_1_t087F0E3724EBFD3A74A84E3F9E3F027249F37B51 L_8;
 		L_8 = ArrayByRefMarshallingAccessor_2_AsSpan_m826CA9A4E2A7E63D87F7DF9EB9957908B2CED5CB_inline(L_7, NULL);
 		ReadOnlySpan_1_CopyTo_m68979CB9768517F7CB54FD06A135229BD67116EA((&V_1), L_8, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:258>
 		return;
 	}
 
 IL_0066:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:260>
 		ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* L_9 = ___0_collectionAccessor;
 		int32_t L_10 = __this->___size;
 		ArrayByRefMarshallingAccessor_2_CollectionChanged_m1CE8D4B6BE917EA9930C107F8948EA2CA510AD31_inline(L_9, L_10, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:261>
 		void* L_11 = __this->___data;
 		void* L_12;
 		L_12 = BindingsAllocator_GetNativeOwnedDataPointer_m3668639A4B328ECC1DBB756D0217BEAFE136F25A_inline(L_11, NULL);
@@ -23342,68 +24504,77 @@ IL_0066:
 		Span_1_t087F0E3724EBFD3A74A84E3F9E3F027249F37B51 L_16;
 		L_16 = ArrayByRefMarshallingAccessor_2_AsSpan_m826CA9A4E2A7E63D87F7DF9EB9957908B2CED5CB_inline(L_15, NULL);
 		ReadOnlySpan_1_CopyTo_m68979CB9768517F7CB54FD06A135229BD67116EA((&V_1), L_16, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:262>
 		return;
 	}
 
 IL_00a3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:264>
 		ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* L_17 = ___0_collectionAccessor;
 		ArrayByRefMarshallingAccessor_2_SetEmpty_m60FFE220073ABADAC87978C5C3CCD9B3299FE79A_inline(L_17, il2cpp_rgctx_method(method->rgctx_data, 6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:265>
 		return;
 	}
 
 IL_00b0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:267>
 		ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* L_18 = ___0_collectionAccessor;
 		ArrayByRefMarshallingAccessor_2_SetNull_m42A14C2D394C092D5D50C3AD505E48CAEDE4D0AC_inline(L_18, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:268>
 		return;
 	}
 
 IL_00bd:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:270>
 		int32_t L_19 = __this->___dataOwner;
 		MarshalledArray_ThrowUnimplementedDataOwnerCase_m2C657ACD8D66C1D47CB0880CE2AD37D7385A5538(L_19, NULL);
 	}
 
 IL_00c8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:273>
 		return;
 	}
 }
-// Method Definition Index: 58869
+// Method Definition Index: 59043
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayByRefMarshallingAccessor_2_GetArray_m70D493520CB453BEA5D9C5165408D7DDF4624DAC_fshared_inline (ArrayByRefMarshallingAccessor_2_t5211CE1F2E5184B1830924CF77F67297CD759D78* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:127>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = __this->___array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1;
 		L_1 = il2cpp_unsafe_as<__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*>((RuntimeObject*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 58864
+// Method Definition Index: 59038
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2__ctor_mF5F59B101739380B2A9A7DB91F6F220353D449B4_inline (ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:99>
 		CollectionMarshallingAccessorsAsserts_AssertElementTypePunning_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m1B189FB6B34DD0268407EF721EAC500E3CB20BB7(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:100>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_array;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
 		L_1 = il2cpp_unsafe_as<ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*>((RuntimeObject*)L_0);
 		__this->___array = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:101>
 		return;
 	}
 }
-// Method Definition Index: 58851
+// Method Definition Index: 59025
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBlittable_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_TisArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0_m1CFB06BA4AA7B42603796C3557F8F2AA86EF7EA5_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* ___0_collectionAccessor, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ReadOnlySpan_1_tA850A6C0E88ABBA37646A078ACBC24D6D5FD9B4D V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:250>
 		int32_t L_0 = __this->___dataOwner;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -23445,9 +24616,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBli
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:256>
 		ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* L_2 = ___0_collectionAccessor;
 		int32_t L_3 = __this->___size;
 		ArrayByRefMarshallingAccessor_2_CollectionChanged_m0D0975420202F0017326C36CC95E56A57AE294F2_inline(L_2, L_3, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:257>
 		void* L_4 = __this->___data;
 		int32_t L_5 = __this->___size;
 		ReadOnlySpan_1_tA850A6C0E88ABBA37646A078ACBC24D6D5FD9B4D L_6;
@@ -23458,14 +24631,17 @@ IL_002e:
 		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_8;
 		L_8 = ArrayByRefMarshallingAccessor_2_AsSpan_mA600CECBC03EA29908A09367D9952F0CF1AC3B47_inline(L_7, NULL);
 		ReadOnlySpan_1_CopyTo_m8144AA3941DF7B7C2C665680221977E1D15D1462((&V_1), L_8, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:258>
 		return;
 	}
 
 IL_0066:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:260>
 		ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* L_9 = ___0_collectionAccessor;
 		int32_t L_10 = __this->___size;
 		ArrayByRefMarshallingAccessor_2_CollectionChanged_m0D0975420202F0017326C36CC95E56A57AE294F2_inline(L_9, L_10, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:261>
 		void* L_11 = __this->___data;
 		void* L_12;
 		L_12 = BindingsAllocator_GetNativeOwnedDataPointer_m3668639A4B328ECC1DBB756D0217BEAFE136F25A_inline(L_11, NULL);
@@ -23478,57 +24654,66 @@ IL_0066:
 		Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 L_16;
 		L_16 = ArrayByRefMarshallingAccessor_2_AsSpan_mA600CECBC03EA29908A09367D9952F0CF1AC3B47_inline(L_15, NULL);
 		ReadOnlySpan_1_CopyTo_m8144AA3941DF7B7C2C665680221977E1D15D1462((&V_1), L_16, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:262>
 		return;
 	}
 
 IL_00a3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:264>
 		ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* L_17 = ___0_collectionAccessor;
 		ArrayByRefMarshallingAccessor_2_SetEmpty_m4636644F33A58DFB168657325517EADC83CA5BCA_inline(L_17, il2cpp_rgctx_method(method->rgctx_data, 6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:265>
 		return;
 	}
 
 IL_00b0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:267>
 		ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* L_18 = ___0_collectionAccessor;
 		ArrayByRefMarshallingAccessor_2_SetNull_m103AFAA770B7D209C05D3EEEDFDF20C4FAE231A8_inline(L_18, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:268>
 		return;
 	}
 
 IL_00bd:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:270>
 		int32_t L_19 = __this->___dataOwner;
 		MarshalledArray_ThrowUnimplementedDataOwnerCase_m2C657ACD8D66C1D47CB0880CE2AD37D7385A5538(L_19, NULL);
 	}
 
 IL_00c8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:273>
 		return;
 	}
 }
-// Method Definition Index: 58864
+// Method Definition Index: 59038
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2__ctor_mE92D935F93D58B9810D3BEFD1D1798FAFC76CC1F_inline (ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* __this, IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___0_array, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:99>
 		CollectionMarshallingAccessorsAsserts_AssertElementTypePunning_TisIntPtr_t_TisIntPtr_t_m04ACF0A549EDB8AB210376F7DC2F9D5A83953C25(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:100>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0 = ___0_array;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_1;
 		L_1 = il2cpp_unsafe_as<IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*>((RuntimeObject*)L_0);
 		__this->___array = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:101>
 		return;
 	}
 }
-// Method Definition Index: 58851
+// Method Definition Index: 59025
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBlittable_TisIntPtr_t_TisArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF_mAFB2D6B08884D5CBFE9A2DBB1F28B3C17DE5073E_inline (MarshalledArray_t6AEAFB9F03F350E0CCFF93A3CA6C14A99D3F3536* __this, ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* ___0_collectionAccessor, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	ReadOnlySpan_1_t5ABA69DB1374E0A938EDAFD0CCB02440A9926FBC V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:250>
 		int32_t L_0 = __this->___dataOwner;
 		V_0 = L_0;
 		int32_t L_1 = V_0;
@@ -23570,9 +24755,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MarshalledArray_UnmarshalBli
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:256>
 		ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* L_2 = ___0_collectionAccessor;
 		int32_t L_3 = __this->___size;
 		ArrayByRefMarshallingAccessor_2_CollectionChanged_m7932556A1EFB3187714B1F3B1E99BBF9EA13AF2F_inline(L_2, L_3, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:257>
 		void* L_4 = __this->___data;
 		int32_t L_5 = __this->___size;
 		ReadOnlySpan_1_t5ABA69DB1374E0A938EDAFD0CCB02440A9926FBC L_6;
@@ -23583,14 +24770,17 @@ IL_002e:
 		Span_1_t1E317EB665016139E9E9B38B97D6EE8270DF7B68 L_8;
 		L_8 = ArrayByRefMarshallingAccessor_2_AsSpan_m06B7CCE1289DA9342795532E5F8C4070E156D894_inline(L_7, NULL);
 		ReadOnlySpan_1_CopyTo_mB801D5F5515FFEF4546460DBACA99CCD2A75FEB9((&V_1), L_8, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:258>
 		return;
 	}
 
 IL_0066:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:260>
 		ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* L_9 = ___0_collectionAccessor;
 		int32_t L_10 = __this->___size;
 		ArrayByRefMarshallingAccessor_2_CollectionChanged_m7932556A1EFB3187714B1F3B1E99BBF9EA13AF2F_inline(L_9, L_10, il2cpp_rgctx_method(method->rgctx_data, 0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:261>
 		void* L_11 = __this->___data;
 		void* L_12;
 		L_12 = BindingsAllocator_GetNativeOwnedDataPointer_m3668639A4B328ECC1DBB756D0217BEAFE136F25A_inline(L_11, NULL);
@@ -23603,51 +24793,58 @@ IL_0066:
 		Span_1_t1E317EB665016139E9E9B38B97D6EE8270DF7B68 L_16;
 		L_16 = ArrayByRefMarshallingAccessor_2_AsSpan_m06B7CCE1289DA9342795532E5F8C4070E156D894_inline(L_15, NULL);
 		ReadOnlySpan_1_CopyTo_mB801D5F5515FFEF4546460DBACA99CCD2A75FEB9((&V_1), L_16, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:262>
 		return;
 	}
 
 IL_00a3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:264>
 		ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* L_17 = ___0_collectionAccessor;
 		ArrayByRefMarshallingAccessor_2_SetEmpty_m309F9253DED5BFC3766F9FBF1F8E39E82DA9660D_inline(L_17, il2cpp_rgctx_method(method->rgctx_data, 6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:265>
 		return;
 	}
 
 IL_00b0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:267>
 		ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* L_18 = ___0_collectionAccessor;
 		ArrayByRefMarshallingAccessor_2_SetNull_m1EB8778CDB0DCAF9F42C64CD3FB308923E9E63B2_inline(L_18, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:268>
 		return;
 	}
 
 IL_00bd:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:270>
 		int32_t L_19 = __this->___dataOwner;
 		MarshalledArray_ThrowUnimplementedDataOwnerCase_m2C657ACD8D66C1D47CB0880CE2AD37D7385A5538(L_19, NULL);
 	}
 
 IL_00c8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/ArrayMarshalling.cs:273>
 		return;
 	}
 }
-// Method Definition Index: 58857
+// Method Definition Index: 59031
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* BindingsAllocator_GetNativeOwnedDataPointer_m3668639A4B328ECC1DBB756D0217BEAFE136F25A_inline (void* ___0_ptr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/BindingsHelpers.bindings.cs:83>
 		void* L_0 = ___0_ptr;
 		NullCheck(L_0);
 		void* L_1 = ((NativeOwnedMemory_t78EF0D467F14059891C564355B0AEFDE81175B2B*)L_0)->___data;
 		return L_1;
 	}
 }
-// Method Definition Index: 58866
+// Method Definition Index: 59040
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_CollectionChanged_m1CE8D4B6BE917EA9930C107F8948EA2CA510AD31_inline (ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* __this, int32_t ___0_newSize, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:121>
 		int32_t L_0 = ___0_newSize;
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_1 = (BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)(BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4*)SZArrayNew(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 2), (uint32_t)L_0);
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_2;
@@ -23691,13 +24888,13 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 58865
+// Method Definition Index: 59039
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t087F0E3724EBFD3A74A84E3F9E3F027249F37B51 ArrayByRefMarshallingAccessor_2_AsSpan_m826CA9A4E2A7E63D87F7DF9EB9957908B2CED5CB_inline (ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* G_B2_0 = NULL;
 	BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:107>
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_0 = __this->___array;
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_1 = L_0;
 		if (L_1)
@@ -23718,12 +24915,12 @@ IL_000b:
 		return L_2;
 	}
 }
-// Method Definition Index: 58868
+// Method Definition Index: 59042
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetEmpty_m60FFE220073ABADAC87978C5C3CCD9B3299FE79A_inline (ArrayByRefMarshallingAccessor_2_t1500C45D81AB9815E54A7EB1FEDB81F63880570E* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:125>
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_0;
 		L_0 = Array_Empty_TisBoolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_mAB215C445888719BD89809D99C3DBD3135C2B1E7_inline(il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 3));
 		BooleanU5BU5D_tD317D27C31DB892BE79FAE3AEBC0B3FFB73DE9B4* L_1;
@@ -23733,22 +24930,22 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccesso
 		return;
 	}
 }
-// Method Definition Index: 58867
+// Method Definition Index: 59041
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetNull_mF96754572BA5C2C2B2648427DFCF6AC70A7A9A0B_fshared_inline (ArrayByRefMarshallingAccessor_2_t5211CE1F2E5184B1830924CF77F67297CD759D78* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:123>
 		__this->___array = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___array), (void*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL);
 		return;
 	}
 }
-// Method Definition Index: 58866
+// Method Definition Index: 59040
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_CollectionChanged_m0D0975420202F0017326C36CC95E56A57AE294F2_inline (ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* __this, int32_t ___0_newSize, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:121>
 		int32_t L_0 = ___0_newSize;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 2), (uint32_t)L_0);
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2;
@@ -23792,13 +24989,13 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 58865
+// Method Definition Index: 59039
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 ArrayByRefMarshallingAccessor_2_AsSpan_mA600CECBC03EA29908A09367D9952F0CF1AC3B47_inline (ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* G_B2_0 = NULL;
 	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:107>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___array;
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
 		if (L_1)
@@ -23819,12 +25016,12 @@ IL_000b:
 		return L_2;
 	}
 }
-// Method Definition Index: 58868
+// Method Definition Index: 59042
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetEmpty_m4636644F33A58DFB168657325517EADC83CA5BCA_inline (ArrayByRefMarshallingAccessor_2_t5B8C4231E8A8CB45045C660222CB587ABD3A94D0* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:125>
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0;
 		L_0 = Array_Empty_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m6080CA526758F4FA182A066B2780D1761CD36ED5_inline(il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 3));
 		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
@@ -23834,12 +25031,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccesso
 		return;
 	}
 }
-// Method Definition Index: 58866
+// Method Definition Index: 59040
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_CollectionChanged_m7932556A1EFB3187714B1F3B1E99BBF9EA13AF2F_inline (ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* __this, int32_t ___0_newSize, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:121>
 		int32_t L_0 = ___0_newSize;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_1 = (IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*)(IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*)SZArrayNew(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 2), (uint32_t)L_0);
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_2;
@@ -23883,13 +25080,13 @@ IL_001f:
 		return;
 	}
 }
-// Method Definition Index: 58865
+// Method Definition Index: 59039
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Span_1_t1E317EB665016139E9E9B38B97D6EE8270DF7B68 ArrayByRefMarshallingAccessor_2_AsSpan_m06B7CCE1289DA9342795532E5F8C4070E156D894_inline (ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* G_B2_0 = NULL;
 	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:107>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0 = __this->___array;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_1 = L_0;
 		if (L_1)
@@ -23910,12 +25107,12 @@ IL_000b:
 		return L_2;
 	}
 }
-// Method Definition Index: 58868
+// Method Definition Index: 59042
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ArrayByRefMarshallingAccessor_2_SetEmpty_m309F9253DED5BFC3766F9FBF1F8E39E82DA9660D_inline (ArrayByRefMarshallingAccessor_2_t9BBEC5672FD8660313196842C0A26DAC2773ABFF* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Marshalling/CollectionMarshallerAccessors.cs:125>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0;
 		L_0 = Array_Empty_TisIntPtr_t_m1686875222864A49C32BCAEBB2953B28D153D6F0_inline(il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 3));
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_1;

@@ -548,7 +548,7 @@ extern "C" void CDECL ReversePInvokeWrapper_BurstedSpriteSkinUtilities_SetVertex
 	BurstedSpriteSkinUtilities_SetVertexPositionFromByteBufferU24BurstManaged_m6AE31BDEE33E5E3FD3E2EB37F37A400EBF4FF45C_inline(___0_buffer, ___1_indices, ___2_vertices, ___3_stride, NULL);
 
 }
-// Method Definition Index: 54218
+// Method Definition Index: 54378
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstedSpriteSkinUtilities_ValidateBoneWeights_m5E7F9120E9D22F0A097DD5B296BE3E9336D45017 (NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* ___0_boneWeights, int32_t ___1_bindPoseCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -560,7 +560,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstedSpriteSkinUtilities_ValidateBoneW
 		return L_2;
 	}
 }
-// Method Definition Index: 54219
+// Method Definition Index: 54379
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstedSpriteSkinUtilities_SetVertexPositionFromByteBuffer_m6D9016B821006BB68DA3C0FEDAD7238BB18A287C (NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* ___0_buffer, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_indices, NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* ___2_vertices, int32_t ___3_stride, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -573,10 +573,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstedSpriteSkinUtilities_SetVertexPosi
 		return;
 	}
 }
-// Method Definition Index: 54220
+// Method Definition Index: 54380
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstedSpriteSkinUtilities_ValidateBoneWeightsU24BurstManaged_m21CC2B3A2D0773D4D06FC7A380277502C103AC44 (NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* ___0_boneWeights, int32_t ___1_bindPoseCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -588,18 +587,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BurstedSpriteSkinUtilities_ValidateBoneW
 	int32_t V_6 = 0;
 	int32_t V_7 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:454>
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* L_0 = ___0_boneWeights;
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B L_1 = (*(NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B*)L_0);
 		V_1 = L_1;
 		int32_t L_2;
 		L_2 = NativeCustomSlice_1_get_Length_mFC0D207566FFDB4E7D20E59D623332BB89D5546A_inline((&V_1), NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:455>
 		V_2 = 0;
 		goto IL_0075;
 	}
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:457>
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* L_3 = ___0_boneWeights;
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B L_4 = (*(NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B*)L_3);
 		V_1 = L_4;
@@ -607,18 +609,26 @@ IL_0013:
 		BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F L_6;
 		L_6 = NativeCustomSlice_1_get_Item_m919AB235334EDE2634581FAFA23C705CA42A9823((&V_1), L_5, NULL);
 		V_3 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:458>
 		int32_t L_7;
 		L_7 = BoneWeight_get_boneIndex0_m45EB0601DB11679A351C7F253558873C80F10612_inline((&V_3), NULL);
 		V_4 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:459>
 		int32_t L_8;
 		L_8 = BoneWeight_get_boneIndex1_mEC07EAC4229FBEB80D0387EE94EE927FC4A8FE18_inline((&V_3), NULL);
 		V_5 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:460>
 		int32_t L_9;
 		L_9 = BoneWeight_get_boneIndex2_m838DE1CFED71082282E00E4F83C24170B1D81310_inline((&V_3), NULL);
 		V_6 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:461>
 		int32_t L_10;
 		L_10 = BoneWeight_get_boneIndex3_m9CA9ACCF8AFEE88EAFC99F6B29365447656F086F_inline((&V_3), NULL);
 		V_7 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:463>
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:464>
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:465>
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:466>
 		int32_t L_11 = V_4;
 		if ((((int32_t)L_11) < ((int32_t)0)))
 		{
@@ -681,17 +691,20 @@ IL_0013:
 
 IL_006f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:467>
 		return (bool)0;
 	}
 
 IL_0071:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:455>
 		int32_t L_23 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_0075:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:455>
 		int32_t L_24 = V_2;
 		int32_t L_25 = V_0;
 		if ((((int32_t)L_24) < ((int32_t)L_25)))
@@ -700,13 +713,13 @@ IL_0075:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:470>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 54221
+// Method Definition Index: 54381
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstedSpriteSkinUtilities_SetVertexPositionFromByteBufferU24BurstManaged_m6AE31BDEE33E5E3FD3E2EB37F37A400EBF4FF45C (NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* ___0_buffer, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_indices, NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* ___2_vertices, int32_t ___3_stride, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -714,17 +727,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstedSpriteSkinUtilities_SetVertexPosi
 	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:478>
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* L_0 = ___0_buffer;
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_1 = (*(NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF*)L_0);
 		void* L_2;
 		L_2 = NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m3DF14FFECC3CE4E179B56AB77F3BCC0FF90E92BF_inline(L_1, NULL);
 		V_0 = (uint8_t*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:479>
 		V_1 = 0;
 		goto IL_0038;
 	}
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:481>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_3 = ___1_indices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_4 = (*(NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)L_3);
 		V_4 = L_4;
@@ -732,21 +748,25 @@ IL_0010:
 		int32_t L_6;
 		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_4))->___m_Buffer, L_5);
 		V_2 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:482>
 		uint8_t* L_7 = V_0;
 		int32_t L_8 = V_2;
 		int32_t L_9 = ___3_stride;
 		V_3 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_7, ((int32_t)il2cpp_codegen_multiply(L_8, L_9))));
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:483>
 		NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* L_10 = ___2_vertices;
 		int32_t L_11 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_12 = V_3;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = (*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_12);
 		IL2CPP_NATIVEARRAY_SET_ITEM(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, (L_10)->___m_Buffer, L_11, (L_13));
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:479>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0038:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:479>
 		int32_t L_15 = V_1;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_16 = ___1_indices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_17 = (*(NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)L_16);
@@ -759,6 +779,7 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:486>
 		return;
 	}
 }
@@ -801,7 +822,7 @@ IL2CPP_EXTERN_C  bool DelegatePInvokeWrapper_ValidateBoneWeights_000001BCU24Post
 
 	return static_cast<bool>(returnValue);
 }
-// Method Definition Index: 54222
+// Method Definition Index: 54382
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValidateBoneWeights_000001BCU24PostfixBurstDelegate__ctor_m9E213AE9DDFB0C7007CDC9BFD400C405BD01C8A4 (ValidateBoneWeights_000001BCU24PostfixBurstDelegate_t27B9ED6EC905B3DE9F6F4F8CA0745C8887F51D53* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -844,14 +865,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValidateBoneWeights_000001BCU24PostfixBu
 	}
 	__this->___extra_arg = (intptr_t)ValidateBoneWeights_000001BCU24PostfixBurstDelegate_Invoke_mE422904C81FBC86C8A6D117607F1CF4A4DA6661D_Multicast;
 }
-// Method Definition Index: 54223
+// Method Definition Index: 54383
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValidateBoneWeights_000001BCU24PostfixBurstDelegate_Invoke_mE422904C81FBC86C8A6D117607F1CF4A4DA6661D (ValidateBoneWeights_000001BCU24PostfixBurstDelegate_t27B9ED6EC905B3DE9F6F4F8CA0745C8887F51D53* __this, NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* ___0_boneWeights, int32_t ___1_bindPoseCount, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef bool (*FunctionPointerType) (RuntimeObject*, NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B*, int32_t, const RuntimeMethod*);
 	return ((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_boneWeights, ___1_bindPoseCount, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 54224
+// Method Definition Index: 54384
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ValidateBoneWeights_000001BCU24PostfixBurstDelegate_BeginInvoke_mD9FD8A152A494942AAB8BA0CDAB7D891493ABF94 (ValidateBoneWeights_000001BCU24PostfixBurstDelegate_t27B9ED6EC905B3DE9F6F4F8CA0745C8887F51D53* __this, NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* ___0_boneWeights, int32_t ___1_bindPoseCount, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_p, RuntimeObject* ___3_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -866,7 +887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ValidateBoneWeights_000001BCU2
 	__d_args[1] = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &___1_bindPoseCount);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_p, (RuntimeObject*)___3_p);
 }
-// Method Definition Index: 54225
+// Method Definition Index: 54385
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValidateBoneWeights_000001BCU24PostfixBurstDelegate_EndInvoke_mB2D5314BF099AB4B451E783F0D2E70E911BDF98C (ValidateBoneWeights_000001BCU24PostfixBurstDelegate_t27B9ED6EC905B3DE9F6F4F8CA0745C8887F51D53* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -881,7 +902,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValidateBoneWeights_000001BCU24PostfixBu
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54226
+// Method Definition Index: 54386
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValidateBoneWeights_000001BCU24BurstDirectCall_ClearFunctionPointer_m1D124F9839F739C63C38B092610E0DC89EA810C2 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -896,7 +917,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValidateBoneWeights_000001BCU24BurstDire
 		return;
 	}
 }
-// Method Definition Index: 54227
+// Method Definition Index: 54387
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ValidateBoneWeights_000001BCU24BurstDirectCall_GetFunctionPointerDiscard_m55A587ECE1C2B4EE3805D152A3FF78D9CAF661D0 (intptr_t* ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -939,7 +960,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 54228
+// Method Definition Index: 54388
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t ValidateBoneWeights_000001BCU24BurstDirectCall_GetFunctionPointer_m79E293416BE93F589B015C7E456576CB0DC35F87 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -953,7 +974,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t ValidateBoneWeights_000001BCU24Burst
 		return L_1;
 	}
 }
-// Method Definition Index: 54229
+// Method Definition Index: 54389
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValidateBoneWeights_000001BCU24BurstDirectCall_Invoke_m3FA7F78ADFBD52C7E533DDAEA46148BC9261299E (NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* ___0_boneWeights, int32_t ___1_bindPoseCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1039,7 +1060,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_SetVertexPositionFromByteBuffer_000
 	il2cppPInvokeFunc(___0_buffer, ___1_indices, ___2_vertices, ___3_stride);
 
 }
-// Method Definition Index: 54230
+// Method Definition Index: 54390
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate__ctor_m53F31B7CD07DB8FCB6EA47DFAA8ADDA8577FAB83 (SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_t92A62471616196AE0084E3A93319B4F23F1D062D* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1082,14 +1103,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BD
 	}
 	__this->___extra_arg = (intptr_t)SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_Invoke_mF0AD871671D73266D7D37ECA6DE209F2C23062B2_Multicast;
 }
-// Method Definition Index: 54231
+// Method Definition Index: 54391
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_Invoke_mF0AD871671D73266D7D37ECA6DE209F2C23062B2 (SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_t92A62471616196AE0084E3A93319B4F23F1D062D* __this, NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* ___0_buffer, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_indices, NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* ___2_vertices, int32_t ___3_stride, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF*, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*, NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_buffer, ___1_indices, ___2_vertices, ___3_stride, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 54232
+// Method Definition Index: 54392
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_BeginInvoke_m95F5127521E1B32736CC8369C68AD9F935E2106E (SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_t92A62471616196AE0084E3A93319B4F23F1D062D* __this, NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* ___0_buffer, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_indices, NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* ___2_vertices, int32_t ___3_stride, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___4_p, RuntimeObject* ___5_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1108,7 +1129,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SetVertexPositionFromByteBuffe
 	__d_args[3] = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &___3_stride);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___4_p, (RuntimeObject*)___5_p);
 }
-// Method Definition Index: 54233
+// Method Definition Index: 54393
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_EndInvoke_m9E65C20FB685B7B472198150CED30478408C20E2 (SetVertexPositionFromByteBuffer_000001BDU24PostfixBurstDelegate_t92A62471616196AE0084E3A93319B4F23F1D062D* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1122,7 +1143,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54234
+// Method Definition Index: 54394
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BDU24BurstDirectCall_ClearFunctionPointer_m5855C1618BEB3298B2EFBD8E93472E550466686A (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1137,7 +1158,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BD
 		return;
 	}
 }
-// Method Definition Index: 54235
+// Method Definition Index: 54395
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BDU24BurstDirectCall_GetFunctionPointerDiscard_mC7666588DD0F75AF7FC1B70277FE50E0A1F95CE0 (intptr_t* ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1180,7 +1201,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 54236
+// Method Definition Index: 54396
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SetVertexPositionFromByteBuffer_000001BDU24BurstDirectCall_GetFunctionPointer_mFD35DCB198566725EC4CE072DA20E9D186448BC4 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1194,7 +1215,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t SetVertexPositionFromByteBuffer_0000
 		return L_1;
 	}
 }
-// Method Definition Index: 54237
+// Method Definition Index: 54397
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SetVertexPositionFromByteBuffer_000001BDU24BurstDirectCall_Invoke_m97F6FB7108ACC50504C778DA7413A2AB16FD1FB7 (NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* ___0_buffer, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_indices, NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* ___2_vertices, int32_t ___3_stride, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1263,7 +1284,7 @@ IL_0021:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54238
+// Method Definition Index: 54398
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__12640072059193112690_CreateJobReflectionData_mA063968188DB2EF135AC7DB46CC2EB45A360EBB8 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1324,7 +1345,7 @@ IL_0048:
 		return;
 	}
 }
-// Method Definition Index: 54239
+// Method Definition Index: 54399
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__12640072059193112690_EarlyInit_mCF112CAD6822389D903F18CEB4D464A1EDE4C3FC (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1341,7 +1362,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__12640
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54240
+// Method Definition Index: 54400
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoresAccessChecksToAttribute__ctor_mAB8AFDA211B930D8A50A08FD650C14FFD8DF3CBE (IgnoresAccessChecksToAttribute_tB4EF8736375E611116C88BBEACE8072CCA7BCF92* __this, String_t* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1353,7 +1374,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoresAccessChecksToAttribute__ctor_mAB
 		return;
 	}
 }
-// Method Definition Index: 54241
+// Method Definition Index: 54401
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoresAccessChecksToAttribute_get_AssemblyName_mE10E9B43F000CDAC417EEE0754FAC33E074F0C97 (IgnoresAccessChecksToAttribute_tB4EF8736375E611116C88BBEACE8072CCA7BCF92* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1370,7 +1391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoresAccessChecksToAttribute_get_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54242
+// Method Definition Index: 54402
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U24BurstDirectCallInitializer_Initialize_m3D7699F95291919D3D61A7D414F04C3C9703A382 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1392,10 +1413,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U24BurstDirectCallInitializer_Initialize
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 54220
+// Method Definition Index: 54380
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BurstedSpriteSkinUtilities_ValidateBoneWeightsU24BurstManaged_m21CC2B3A2D0773D4D06FC7A380277502C103AC44_inline (NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* ___0_boneWeights, int32_t ___1_bindPoseCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -1407,18 +1427,21 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool BurstedSpriteSkinUtilities_V
 	int32_t V_6 = 0;
 	int32_t V_7 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:454>
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* L_0 = ___0_boneWeights;
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B L_1 = (*(NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B*)L_0);
 		V_1 = L_1;
 		int32_t L_2;
 		L_2 = NativeCustomSlice_1_get_Length_mFC0D207566FFDB4E7D20E59D623332BB89D5546A_inline((&V_1), NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:455>
 		V_2 = 0;
 		goto IL_0075;
 	}
 
 IL_0013:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:457>
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B* L_3 = ___0_boneWeights;
 		NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B L_4 = (*(NativeCustomSlice_1_t00144D7121E64139E2BBFAEB4BA01FB646F1A71B*)L_3);
 		V_1 = L_4;
@@ -1426,18 +1449,26 @@ IL_0013:
 		BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F L_6;
 		L_6 = NativeCustomSlice_1_get_Item_m919AB235334EDE2634581FAFA23C705CA42A9823((&V_1), L_5, NULL);
 		V_3 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:458>
 		int32_t L_7;
 		L_7 = BoneWeight_get_boneIndex0_m45EB0601DB11679A351C7F253558873C80F10612_inline((&V_3), NULL);
 		V_4 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:459>
 		int32_t L_8;
 		L_8 = BoneWeight_get_boneIndex1_mEC07EAC4229FBEB80D0387EE94EE927FC4A8FE18_inline((&V_3), NULL);
 		V_5 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:460>
 		int32_t L_9;
 		L_9 = BoneWeight_get_boneIndex2_m838DE1CFED71082282E00E4F83C24170B1D81310_inline((&V_3), NULL);
 		V_6 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:461>
 		int32_t L_10;
 		L_10 = BoneWeight_get_boneIndex3_m9CA9ACCF8AFEE88EAFC99F6B29365447656F086F_inline((&V_3), NULL);
 		V_7 = L_10;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:463>
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:464>
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:465>
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:466>
 		int32_t L_11 = V_4;
 		if ((((int32_t)L_11) < ((int32_t)0)))
 		{
@@ -1500,17 +1531,20 @@ IL_0013:
 
 IL_006f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:467>
 		return (bool)0;
 	}
 
 IL_0071:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:455>
 		int32_t L_23 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_0075:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:455>
 		int32_t L_24 = V_2;
 		int32_t L_25 = V_0;
 		if ((((int32_t)L_24) < ((int32_t)L_25)))
@@ -1519,13 +1553,13 @@ IL_0075:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:470>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 54221
+// Method Definition Index: 54381
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BurstedSpriteSkinUtilities_SetVertexPositionFromByteBufferU24BurstManaged_m6AE31BDEE33E5E3FD3E2EB37F37A400EBF4FF45C_inline (NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* ___0_buffer, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_indices, NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* ___2_vertices, int32_t ___3_stride, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	uint8_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -1533,17 +1567,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void BurstedSpriteSkinUtilities_S
 	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:478>
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF* L_0 = ___0_buffer;
 		NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF L_1 = (*(NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF*)L_0);
 		void* L_2;
 		L_2 = NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m3DF14FFECC3CE4E179B56AB77F3BCC0FF90E92BF_inline(L_1, NULL);
 		V_0 = (uint8_t*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:479>
 		V_1 = 0;
 		goto IL_0038;
 	}
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:481>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_3 = ___1_indices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_4 = (*(NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)L_3);
 		V_4 = L_4;
@@ -1551,21 +1588,25 @@ IL_0010:
 		int32_t L_6;
 		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_4))->___m_Buffer, L_5);
 		V_2 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:482>
 		uint8_t* L_7 = V_0;
 		int32_t L_8 = V_2;
 		int32_t L_9 = ___3_stride;
 		V_3 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)((uint8_t*)il2cpp_codegen_add((intptr_t)L_7, ((int32_t)il2cpp_codegen_multiply(L_8, L_9))));
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:483>
 		NativeArray_1_t97E2BFD61E13EEF2CDE34A313415FAD03AB993FD* L_10 = ___2_vertices;
 		int32_t L_11 = V_2;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_12 = V_3;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13 = (*(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)L_12);
 		IL2CPP_NATIVEARRAY_SET_ITEM(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2, (L_10)->___m_Buffer, L_11, (L_13));
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:479>
 		int32_t L_14 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0038:
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:479>
 		int32_t L_15 = V_1;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_16 = ___1_indices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_17 = (*(NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)L_16);
@@ -1578,69 +1619,70 @@ IL_0038:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/SpriteSkinUtility.cs:486>
 		return;
 	}
 }
-// Method Definition Index: 33265
+// Method Definition Index: 33301
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BoneWeight_get_boneIndex0_m45EB0601DB11679A351C7F253558873C80F10612_inline (BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Mesh.cs:1857>
 		int32_t L_0 = __this->___m_BoneIndex0;
 		return L_0;
 	}
 }
-// Method Definition Index: 33266
+// Method Definition Index: 33302
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BoneWeight_get_boneIndex1_mEC07EAC4229FBEB80D0387EE94EE927FC4A8FE18_inline (BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Mesh.cs:1858>
 		int32_t L_0 = __this->___m_BoneIndex1;
 		return L_0;
 	}
 }
-// Method Definition Index: 33267
+// Method Definition Index: 33303
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BoneWeight_get_boneIndex2_m838DE1CFED71082282E00E4F83C24170B1D81310_inline (BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Mesh.cs:1859>
 		int32_t L_0 = __this->___m_BoneIndex2;
 		return L_0;
 	}
 }
-// Method Definition Index: 33268
+// Method Definition Index: 33304
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BoneWeight_get_boneIndex3_m9CA9ACCF8AFEE88EAFC99F6B29365447656F086F_inline (BoneWeight_t7E7DACA0D0F56698E05EBBD839D1D343502EA11F* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Graphics/Mesh.cs:1860>
 		int32_t L_0 = __this->___m_BoneIndex3;
 		return L_0;
 	}
 }
-// Method Definition Index: 53929
+// Method Definition Index: 54089
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeCustomSlice_1_get_Length_m89C15360BCC138E20A6767261AD5ECCDCB95BAAF_fshared_inline (NativeCustomSlice_1_t0137487955FC6CADD769AA682A3697B5237812B7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.2d.animation@899988b542b9/Runtime/NativeCustomSlice.cs:47>
 		int32_t L_0 = __this->___length;
 		return L_0;
 	}
 }
-// Method Definition Index: 31770
+// Method Definition Index: 31803
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisIl2CppFullySharedGenericStruct_m13C618FD69BBAB7D8C77632BF8A9116FCD17D234_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1212>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 57052
+// Method Definition Index: 57217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline (FunctionPointer_1_t8F9F55036C9757966AA570D1DB1FADC59D4C7547* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Burst/Managed/FunctionPointer.cs:45>
 		intptr_t L_0 = __this->____ptr;
 		return L_0;
 	}

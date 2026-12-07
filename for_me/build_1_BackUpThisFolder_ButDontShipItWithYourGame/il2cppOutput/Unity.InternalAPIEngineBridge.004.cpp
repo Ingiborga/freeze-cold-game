@@ -113,14 +113,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UIModuleHelpURL__ctor_m2DB495CCC60ACCC50
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 60180
+// Method Definition Index: 60423
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectUtilsBridge_MarkDirty_m806D9A6DB8982C962721D9E4B974BBC23B38B5EE (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/InternalBridge/ObjectUtilsBridge.cs:11>
 		Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* L_0 = ___0_obj;
 		NullCheck(L_0);
 		Object_MarkDirty_mDD84118E8E823F03DFAE1CEEDB7D6E003FAB78E8(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/InternalBridge/ObjectUtilsBridge.cs:12>
 		return;
 	}
 }
@@ -132,7 +133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ObjectUtilsBridge_MarkDirty_m806D9A6DB89
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 60181
+// Method Definition Index: 60424
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPHelpURL__ctor_m7C42784B8848234D4344E83F18520D6523857D6C (TMPHelpURL_t8DC2B4A929F46C3F7E5809052038FB7BD9BC0AA4* __this, String_t* ___0_pageName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -141,12 +142,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TMPHelpURL__ctor_m7C42784B8848234D4344E8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8D831953437178E747E963C4D0C0B4B193912365);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/InternalBridge/TMPHelpURL.cs:10>
 		String_t* L_0 = ___0_pageName;
 		String_t* L_1;
 		L_1 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral8D831953437178E747E963C4D0C0B4B193912365, L_0, NULL);
 		UIModuleHelpURL__ctor_m2DB495CCC60ACCC504006ADACBBABB204B98820C(__this, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.ugui@94a7352bff9c/Runtime/InternalBridge/TMPHelpURL.cs:10>
 		return;
 	}
 }

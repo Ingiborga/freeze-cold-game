@@ -18,6 +18,8 @@ extern void IMGUITextHandle_GetTextSettingsFontAssetAndFontSize_m3B51DF6F0073C88
 extern void IMGUITextHandle_GetATGTextHandle_mD1BA1487E2E32E4A4FB6C0D1D244F722542B94F3 (void);
 extern void IMGUITextHandle_GetATGTextHandle_m69FC72CCEFA0514D7269D54095DF32A6198A9179 (void);
 extern void IMGUITextHandle_GetATGTextHandle_m33AE1D96E3129F4F474327871C75033870659328 (void);
+extern void IMGUITextHandle_HasKey_mD402A72727774825C7D24634D0917E3C96929F39 (void);
+extern void IMGUITextHandle_EvictTextHandle_m1EE4265032A2A6576E5F827813B1D481C4F490C2 (void);
 extern void IMGUITextHandle_ComputeMeshInfos_mDE7DB34637558920F5D51795EF9EFDEE143E6F11 (void);
 extern void IMGUITextHandle_PopulateGlyphs_m8F9395868DF31A5C9A637B1335FE3EB0699CD521 (void);
 extern void IMGUITextHandle_AddToPermanentCacheAndGenerateMesh_mB103F0DE1D8CB840C03AFDFF44091C39540452A4 (void);
@@ -462,7 +464,7 @@ extern void TextEditor_UpdateTextHandle_m2AC449E0917F90F2D9F0EABDDA1C89DEE98F707
 extern void TextEditor_UpdateScrollOffset_mD3F056830FF3FFC3461ED965EB0B7E306536FC3B (void);
 extern void TextEditor_OnCursorIndexChange_m9B9C472B0F62917E96E5E27F15A76C9E4E493012 (void);
 extern void TextEditor_OnSelectIndexChange_m99E1BBDFC6398F47F3170A6A46C5428F292FEE21 (void);
-static Il2CppMethodPointer s_methodPointers[455] = 
+static Il2CppMethodPointer s_methodPointers[457] = 
 {
 	EmbeddedAttribute__ctor_m32464F005A899BBFD3A7ED0C42A8301E317034C2,
 	RefSafetyRulesAttribute__ctor_m20297421F5BF24F43F0D53845DE1E49E5A404D5A,
@@ -475,6 +477,8 @@ static Il2CppMethodPointer s_methodPointers[455] =
 	IMGUITextHandle_GetATGTextHandle_mD1BA1487E2E32E4A4FB6C0D1D244F722542B94F3,
 	IMGUITextHandle_GetATGTextHandle_m69FC72CCEFA0514D7269D54095DF32A6198A9179,
 	IMGUITextHandle_GetATGTextHandle_m33AE1D96E3129F4F474327871C75033870659328,
+	IMGUITextHandle_HasKey_mD402A72727774825C7D24634D0917E3C96929F39,
+	IMGUITextHandle_EvictTextHandle_m1EE4265032A2A6576E5F827813B1D481C4F490C2,
 	IMGUITextHandle_ComputeMeshInfos_mDE7DB34637558920F5D51795EF9EFDEE143E6F11,
 	IMGUITextHandle_PopulateGlyphs_m8F9395868DF31A5C9A637B1335FE3EB0699CD521,
 	IMGUITextHandle_AddToPermanentCacheAndGenerateMesh_mB103F0DE1D8CB840C03AFDFF44091C39540452A4,
@@ -923,13 +927,13 @@ static Il2CppMethodPointer s_methodPointers[455] =
 extern void ParentClipScope_Dispose_m39F5E11A8E9346D5ADE850A5A600A675589E786D_AdjustorThunk (void);
 static Il2CppTokenAdjustorThunkPair s_adjustorThunks[1] = 
 {
-	{ 0x060000A2, ParentClipScope_Dispose_m39F5E11A8E9346D5ADE850A5A600A675589E786D_AdjustorThunk },
+	{ 0x060000A4, ParentClipScope_Dispose_m39F5E11A8E9346D5ADE850A5A600A675589E786D_AdjustorThunk },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_IMGUIModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_IMGUIModule_CodeGenModule = 
 {
 	"UnityEngine.IMGUIModule.dll",
-	455,
+	457,
 	s_methodPointers,
 	1,
 	s_adjustorThunks,

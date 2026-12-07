@@ -1843,7 +1843,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint8_t* Array_GetRawSzArrayData_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59281
+// Method Definition Index: 59465
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mBEB579BA6CE1E5989F6BCD6A92FB20B1BE6CE1A9 (EmbeddedAttribute_t8F3DB42A8EBDE32BC5B3F7D3277651B0B4B6647C* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1860,7 +1860,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mBEB579BA6CE1E59
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59282
+// Method Definition Index: 59466
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IsUnmanagedAttribute__ctor_m4900A280630A806FFA80D5A66584F13E382D47BD (IsUnmanagedAttribute_tF7B94B7441AB687B71FCD6B6FB72B7BC2929A47F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1877,7 +1877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IsUnmanagedAttribute__ctor_m4900A280630A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59283
+// Method Definition Index: 59467
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_mF59B6F847470EE8D3C2E0AC3F76D34B3F2E58E37 (RefSafetyRulesAttribute_t22831D62D99A76A2B49B8D0FB8E2E086BAA77B4A* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1954,23 +1954,23 @@ IL2CPP_EXTERN_C void HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEE
 IL2CPP_EXTERN_C void HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_marshal_com_cleanup(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59284
+// Method Definition Index: 59468
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_Initialize_mBCC2B7409E2EA40D1FF40BA2D9359F07D7E87E8A (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:113>
 		return;
 	}
 }
-// Method Definition Index: 59285
+// Method Definition Index: 59469
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_Dispose_m8D478D9F37EF17AD35A806D798C1307ED3FF7829 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:121>
 		return;
 	}
 }
-// Method Definition Index: 59286
+// Method Definition Index: 59470
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNodeTypeHandlerBase_GetNodeTypeName_m241DDF39580C2AD29F9BBF6B39314799DACB0524 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2042,7 +2042,7 @@ IL_0021:
 		return L_4;
 	}
 }
-// Method Definition Index: 59287
+// Method Definition Index: 59471
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t HierarchyNodeTypeHandlerBase_GetDefaultNodeFlags_m47E9A691B588C6AC4270012A68BDB708D5D2398D (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___0_node, uint32_t ___1_defaultFlags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2083,7 +2083,7 @@ IL_000f:
 		return L_4;
 	}
 }
-// Method Definition Index: 59288
+// Method Definition Index: 59472
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 HierarchyNodeTypeHandlerBase_GetNodeFromEntityId_m0661649D6041D33B9E0EB40064F18E8C89402C3B (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___0_entityId, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2124,7 +2124,7 @@ IL_000f:
 		return L_2;
 	}
 }
-// Method Definition Index: 59289
+// Method Definition Index: 59473
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetNodesFromEntityIds_mD482BEB889C1067A01B7828CB7A9C645C61D598A (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, ReadOnlySpan_1_t48362DFB63F63089AE9628BE8FD9AAEE1B48D686 ___0_entityIds, Span_1_t4160468FA952AB0B913B4266664FBF615F7BBA0C ___1_outNodes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2197,7 +2197,7 @@ IL_000f:
 		return L_12;
 	}
 }
-// Method Definition Index: 59290
+// Method Definition Index: 59474
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 HierarchyNodeTypeHandlerBase_GetEntityIdFromNode_m28A97BBC02D08CB7F41B6C53B7F3FDA28B3A9E99 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___0_node, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2239,7 +2239,7 @@ IL_000f:
 		return L_3;
 	}
 }
-// Method Definition Index: 59291
+// Method Definition Index: 59475
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetEntityIdsFromNodes_mD9012F7F13E3647FA397D89ACEC16EE7BA30EF7B (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, ReadOnlySpan_1_tFC59241F668A3345A28B285A021DEF96D5FBDD97 ___0_nodes, Span_1_t5D7E7A039DDB174888A2AC5552AF592E3B641F6A ___1_outEntityIds, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2312,103 +2312,106 @@ IL_000f:
 		return L_12;
 	}
 }
-// Method Definition Index: 59292
+// Method Definition Index: 59476
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_SearchBegin_mE08F1B376D6E9ACBC65B157B1C610E3DF9162F66 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* ___0_query, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___1_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:195>
 		HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* L_0 = ___0_query;
 		VirtualActionInvoker1< HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* >::Invoke(23, __this, L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:197>
 		return;
 	}
 }
-// Method Definition Index: 59293
+// Method Definition Index: 59477
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_SearchMatch_m9CA55CBEFD8AC9E6435F113F100088936B25205C (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___0_node, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___1_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:208>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* L_0 = ___0_node;
 		bool L_1;
 		L_1 = VirtualFuncInvoker1< bool, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* >::Invoke(24, __this, L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 59294
+// Method Definition Index: 59478
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_SearchEnd_m73225E54326231CB856646ED52C1D7A8292A8445 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___0_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:219>
 		VirtualActionInvoker0::Invoke(25, __this);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:221>
 		return;
 	}
 }
-// Method Definition Index: 59295
+// Method Definition Index: 59479
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_UpdateBegin_m241C88165C1B108A31CF8B365531DCE062C03A94 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:234>
 		return;
 	}
 }
-// Method Definition Index: 59296
+// Method Definition Index: 59480
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_UpdateEnd_m43C30785CECC5C39335B538BAC73066AB143A9E2 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:241>
 		return;
 	}
 }
-// Method Definition Index: 59297
+// Method Definition Index: 59481
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_ViewModelPostUpdate_m4054C0BDCF8A181029DF320B9DA9013CC71250F5 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___0_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:249>
 		return;
 	}
 }
-// Method Definition Index: 59298
+// Method Definition Index: 59482
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_ViewModelPostSetState_mDD6619412D7F439544769B57F283B5C3E3A1653A (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___0_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:257>
 		return;
 	}
 }
-// Method Definition Index: 59299
+// Method Definition Index: 59483
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_GetUIDInfo_mA4CA39C85A518E6C5986ACD59400C5E7AC019B8E (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* ___0_info, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:265>
 		HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* L_0 = ___0_info;
 		il2cpp_codegen_initobj(L_0, sizeof(HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:265>
 		return;
 	}
 }
-// Method Definition Index: 59300
+// Method Definition Index: 59484
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_WriteUIDs_mA98BC419144D10624FF5092AEFDDFB6DB1C07353 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, ReadOnlySpan_1_tFC59241F668A3345A28B285A021DEF96D5FBDD97 ___0_nodes, Span_1_tDADAC65069DFE6B57C458109115ECD795ED39305 ___1_outUIDs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:273>
 		return;
 	}
 }
-// Method Definition Index: 59301
+// Method Definition Index: 59485
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_ReadUIDs_mAB1F48A3F2D249FB39B64E2BD6393B7B3D796CAD (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* ___0_info, ReadOnlySpan_1_tA850A6C0E88ABBA37646A078ACBC24D6D5FD9B4D ___1_uids, Span_1_t4160468FA952AB0B913B4266664FBF615F7BBA0C ___2_outNodes, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:282>
 		return;
 	}
 }
-// Method Definition Index: 59302
+// Method Definition Index: 59486
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_UndoRedoSupported_m39C7A6E076A25F6F3407D06BFAD9B8F855378750 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:292>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 59303
+// Method Definition Index: 59487
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* HierarchyNodeTypeHandlerBase_FromIntPtr_m267C97E11A9C666435EC622B34524D5C51040057 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2417,10 +2420,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA400
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:296>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -2444,18 +2447,18 @@ IL_000f:
 		return ((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9*)CastclassClass((RuntimeObject*)L_4, HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59304
+// Method Definition Index: 59488
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_Internal_SearchBegin_m5083C61885F02262CFB5DB9260511D6158DADF74 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* ___0_query, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___1_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:299>
 		HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* L_0 = ___0_query;
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_1 = ___1_viewModel;
 		VirtualActionInvoker2< HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9*, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* >::Invoke(12, __this, L_0, L_1);
 		return;
 	}
 }
-// Method Definition Index: 59305
+// Method Definition Index: 59489
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyNodeTypeHandlerBase_CreateNodeTypeHandlerFromType_mCD0807A5478C9DB9602E575DF2018906059C8DCA (intptr_t ___0_nativePtr, Type_t* ___1_handlerType, intptr_t ___2_hierarchyPtr, intptr_t ___3_cmdListPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2464,7 +2467,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyNodeTypeHandlerBase_CreateN
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* V_0 = NULL;
 	HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* V_1 = NULL;
 	ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392 V_2;
@@ -2474,6 +2476,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyNodeTypeHandlerBase_CreateN
 	intptr_t V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:311>
 		intptr_t L_0 = ___0_nativePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -2483,6 +2486,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyNodeTypeHandlerBase_CreateN
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:312>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral053DD6D448CA09EC66BD7CCF095132AC4E674728)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&HierarchyNodeTypeHandlerBase_CreateNodeTypeHandlerFromType_mCD0807A5478C9DB9602E575DF2018906059C8DCA_RuntimeMethod_var)));
@@ -2490,6 +2494,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyNodeTypeHandlerBase_CreateN
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:313>
 		intptr_t L_3 = ___2_hierarchyPtr;
 		bool L_4;
 		L_4 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_3, 0, NULL);
@@ -2499,6 +2504,7 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:314>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_5 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4EE9CC9E507757A2C6B4A1591702986C19B857B1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&HierarchyNodeTypeHandlerBase_CreateNodeTypeHandlerFromType_mCD0807A5478C9DB9602E575DF2018906059C8DCA_RuntimeMethod_var)));
@@ -2506,6 +2512,7 @@ IL_0018:
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:315>
 		intptr_t L_6 = ___3_cmdListPtr;
 		bool L_7;
 		L_7 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_6, 0, NULL);
@@ -2515,6 +2522,7 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:316>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_8 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral534CE4F0EBF9C4438893BAEE96CCAB666B93F13E)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&HierarchyNodeTypeHandlerBase_CreateNodeTypeHandlerFromType_mCD0807A5478C9DB9602E575DF2018906059C8DCA_RuntimeMethod_var)));
@@ -2522,14 +2530,17 @@ IL_0030:
 
 IL_0048:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:318>
 		intptr_t L_9 = ___2_hierarchyPtr;
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_10;
 		L_10 = Hierarchy_FromIntPtr_m8E935E3D910488B516DD7B087EB778458136D8C7_inline(L_9, NULL);
 		V_0 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:319>
 		intptr_t L_11 = ___3_cmdListPtr;
 		HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* L_12;
 		L_12 = HierarchyCommandList_FromIntPtr_m3FA698CC8809DA9CAC1571CE27AA2F5CBB404518_inline(L_11, NULL);
 		V_1 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:320>
 		intptr_t L_13 = ___0_nativePtr;
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_14 = V_0;
 		HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* L_15 = V_1;
@@ -2548,12 +2559,15 @@ FINALLY_0091:
 		try
 		{
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:322>
 				V_3 = ((int32_t)52);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:323>
 				Type_t* L_16 = ___1_handlerType;
 				int32_t L_17 = V_3;
 				RuntimeObject* L_18;
 				L_18 = Activator_CreateInstance_m0DFAA1415ABA9B28430FDC70A9915BE437C04B04(L_16, L_17, (Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235*)NULL, (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)NULL, (CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0*)NULL, NULL);
 				V_4 = ((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9*)CastclassClass((RuntimeObject*)L_18, HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var));
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:324>
 				HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_19 = V_4;
 				if (L_19)
 				{
@@ -2561,12 +2575,14 @@ FINALLY_0091:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:325>
 				V_5 = 0;
 				goto IL_009f;
 			}
 
 IL_0081_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:327>
 				HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_20 = V_4;
 				GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_21;
 				L_21 = GCHandle_Alloc_m845AB5ED62859B099C023F34C05BEAEDB4AFE27D(L_20, NULL);
@@ -2588,11 +2604,12 @@ IL_0081_1:
 
 IL_009f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:329>
 		intptr_t L_23 = V_5;
 		return L_23;
 	}
 }
-// Method Definition Index: 59306
+// Method Definition Index: 59490
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_TryGetStaticNodeType_mC2806FA44F0055F7A303FD9251F920E0BD03D6B3 (Type_t* ___0_handlerType, int32_t* ___1_nodeType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2605,9 +2622,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_TryGetStati
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	MethodInfo_t* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:334>
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_t384D2A0FF42BF1302A3F513FC32DB105F1CD5455* L_0 = ((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var))->___s_NodeTypes;
 		Type_t* L_1 = ___0_handlerType;
@@ -2621,16 +2638,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_TryGetStati
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:335>
 		return (bool)1;
 	}
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:337>
 		Type_t* L_4 = ___0_handlerType;
 		NullCheck(L_4);
 		MethodInfo_t* L_5;
 		L_5 = Type_GetMethod_m9E66B5053F150537A74C490C1DA5174A7875189D(L_4, _stringLiteralC4698185C2A75DDA7F6F9F71751EA0AEB9C4AB83, ((int32_t)40), NULL);
 		V_0 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:338>
 		MethodInfo_t* L_6 = V_0;
 		bool L_7;
 		L_7 = MethodInfo_op_Inequality_mB73597A1FCC2F906DBCADDEC68A1B7D5B7E89FA8(L_6, (MethodInfo_t*)NULL, NULL);
@@ -2640,12 +2660,14 @@ IL_0010:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:340>
 		int32_t* L_8 = ___1_nodeType;
 		MethodInfo_t* L_9 = V_0;
 		NullCheck(L_9);
 		RuntimeObject* L_10;
 		L_10 = MethodBase_Invoke_mEEF3218648F111A8C338001A7804091A0747C826(L_9, NULL, (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)NULL, NULL);
 		*(L_8) = ((*(int32_t*)UnBox(L_10, Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var)));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:341>
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_t384D2A0FF42BF1302A3F513FC32DB105F1CD5455* L_11 = ((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var))->___s_NodeTypes;
 		Type_t* L_12 = ___0_handlerType;
@@ -2653,17 +2675,20 @@ IL_0010:
 		int32_t L_14 = *(L_13);
 		NullCheck(L_11);
 		Dictionary_2_Add_mD091A436B1895D7A2D6C1848C6C84487C5873904(L_11, L_12, L_14, Dictionary_2_Add_mD091A436B1895D7A2D6C1848C6C84487C5873904_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:342>
 		return (bool)1;
 	}
 
 IL_0045:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:345>
 		int32_t* L_15 = ___1_nodeType;
 		*(L_15) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:346>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 59307
+// Method Definition Index: 59491
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeInitialize_mC35776E8018BC80D2359F7B55C877099DBA2EBF2 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2673,8 +2698,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeIniti
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:350>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2684,7 +2709,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeIniti
 		return;
 	}
 }
-// Method Definition Index: 59308
+// Method Definition Index: 59492
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeDispose_mD93A95E912C04DD3E2A4AB8579CD089FEF3432A2 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2696,21 +2721,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeDispo
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
 	CHECKED_LOCAL(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:355>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
 		L_1 = HierarchyNodeTypeHandlerBase_FromIntPtr_m267C97E11A9C666435EC622B34524D5C51040057_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:356>
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_2 = L_1;
 		NullCheck(L_2);
 		VirtualActionInvoker1< bool >::Invoke(5, L_2, (bool)1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:357>
 		CHECKED_LOCAL_INIT(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit,(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:358>
 		return;
 	}
 }
-// Method Definition Index: 59309
+// Method Definition Index: 59493
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNodeTypeHandlerBase_InvokeGetNodeTypeName_mDC3E4800AC4842DD651424CB4E6E44AE2BD08C41 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2720,8 +2748,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNodeTypeHandlerBase_Invoke
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:361>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2732,7 +2760,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNodeTypeHandlerBase_Invoke
 		return L_2;
 	}
 }
-// Method Definition Index: 59310
+// Method Definition Index: 59494
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_InvokeGetNodeHashCode_m97B326346C98173699B0DEDA4E75DFBF4904A0FA (intptr_t ___0_handlePtr, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2742,8 +2770,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_InvokeGe
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:365>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2755,7 +2783,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_InvokeGe
 		return L_3;
 	}
 }
-// Method Definition Index: 59311
+// Method Definition Index: 59495
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_InvokeGetDefaultNodeFlags_m7512DBD136EECC3382FDFCD48C4EC70225A2B122 (intptr_t ___0_handlePtr, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, uint32_t ___2_defaultFlags, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2765,8 +2793,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_InvokeGe
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:369>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2779,7 +2807,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_InvokeGe
 		return L_4;
 	}
 }
-// Method Definition Index: 59312
+// Method Definition Index: 59496
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeSearchMatch_mFE4B3E143D4B0B9AAC5EE7089A7B1F11BC95DAD5 (intptr_t ___0_handlePtr, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2789,8 +2817,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeSearc
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:373>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2802,7 +2830,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeSearc
 		return L_3;
 	}
 }
-// Method Definition Index: 59313
+// Method Definition Index: 59497
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeSearchEnd_m52015ED0E86A21E98CAF84067CB86E3141E9B18E (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2812,8 +2840,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeSearc
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:376>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2823,7 +2851,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeSearc
 		return;
 	}
 }
-// Method Definition Index: 59314
+// Method Definition Index: 59498
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeSearchMatchViewModel_m8B4A9CFD8EC61C91E2FA0E8B15864C16AB412918 (intptr_t ___0_handlePtr, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, intptr_t ___2_viewModelHandlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2833,8 +2861,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeSearc
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:381>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2849,7 +2877,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeSearc
 		return L_5;
 	}
 }
-// Method Definition Index: 59315
+// Method Definition Index: 59499
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeSearchEndViewModel_mE86A5B1924286A4809ED42D6C2F41F736BD16871 (intptr_t ___0_handlePtr, intptr_t ___1_viewModelHandlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2859,8 +2887,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeSearc
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:385>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2873,7 +2901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeSearc
 		return;
 	}
 }
-// Method Definition Index: 59316
+// Method Definition Index: 59500
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeUpdateBegin_mFA5E7F241E221F44A83745CCBB323A06313467B2 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2883,8 +2911,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeUpdat
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:388>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2894,7 +2922,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeUpdat
 		return;
 	}
 }
-// Method Definition Index: 59317
+// Method Definition Index: 59501
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeUpdateEnd_mCC7A9ADBCCC8EB3F1FED2B5BCB13F46C1D6B9B72 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2904,8 +2932,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeUpdat
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:391>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2915,7 +2943,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeUpdat
 		return;
 	}
 }
-// Method Definition Index: 59318
+// Method Definition Index: 59502
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeViewModelPostUpdate_m35F97A0FC3A51E6E67756BB83DFFC34A42DD24AB (intptr_t ___0_handlePtr, intptr_t ___1_viewModelPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2925,8 +2953,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeViewM
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:394>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2939,7 +2967,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeViewM
 		return;
 	}
 }
-// Method Definition Index: 59319
+// Method Definition Index: 59503
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeViewModelPostSetState_mBB404F196201FFE3D7006D430AD747B8997BBA58 (intptr_t ___0_handlePtr, intptr_t ___1_viewModelPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2949,8 +2977,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeViewM
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:397>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -2963,7 +2991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeViewM
 		return;
 	}
 }
-// Method Definition Index: 59320
+// Method Definition Index: 59504
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetNodeFromEntityId_mF8B7CD389D4B4CCE6AE6550A8EC8CE0488149E0E (intptr_t ___0_handlePtr, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* ___1_entityId, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___2_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2973,8 +3001,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetNo
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:401>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* L_0 = ___2_result;
 		intptr_t L_1 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -2989,7 +3017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetNo
 		return;
 	}
 }
-// Method Definition Index: 59321
+// Method Definition Index: 59505
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetNodesFromEntityIds_mD3AF33DECD23597AA726B427DC565BAC226B7222 (intptr_t ___0_handlePtr, intptr_t ___1_entityIds, int32_t ___2_count, intptr_t ___3_outNodes, int32_t* ___4_remaining, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2999,8 +3027,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetNo
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:405>
 		int32_t* L_0 = ___4_remaining;
 		intptr_t L_1 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3027,7 +3055,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetNo
 		return;
 	}
 }
-// Method Definition Index: 59322
+// Method Definition Index: 59506
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetEntityIdFromNode_m694DDEBAAF373586BA80DC447B013162DF5B8C9E (intptr_t ___0_handlePtr, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* ___2_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3037,8 +3065,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetEn
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:411>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_0 = ___2_result;
 		intptr_t L_1 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3052,7 +3080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetEn
 		return;
 	}
 }
-// Method Definition Index: 59323
+// Method Definition Index: 59507
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetEntityIdsFromNodes_mBFDE086FC7959151C3B79FC2E2090485EF45B5F1 (intptr_t ___0_handlePtr, intptr_t ___1_nodes, int32_t ___2_count, intptr_t ___3_outEntityIds, int32_t* ___4_remaining, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3062,8 +3090,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetEn
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:415>
 		int32_t* L_0 = ___4_remaining;
 		intptr_t L_1 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -3090,7 +3118,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetEn
 		return;
 	}
 }
-// Method Definition Index: 59324
+// Method Definition Index: 59508
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetUIDInfo_mB106DDDEE29E584DD0F3FE2469142785453D8FBB (intptr_t ___0_handlePtr, HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* ___1_info, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3100,8 +3128,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetUI
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:422>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -3109,10 +3137,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeGetUI
 		HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* L_2 = ___1_info;
 		NullCheck(L_1);
 		VirtualActionInvoker1< HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* >::Invoke(19, L_1, L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:423>
 		return;
 	}
 }
-// Method Definition Index: 59325
+// Method Definition Index: 59509
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeWriteUIDs_mE3F7A7A31E9A18DD3D5CA32E3BCCF08665289C10 (intptr_t ___0_handlePtr, intptr_t ___1_nodes, int32_t ___2_count, intptr_t ___3_outUIDs, HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* ___4_info, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3122,8 +3151,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeWrite
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:427>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -3150,7 +3179,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeWrite
 		return;
 	}
 }
-// Method Definition Index: 59326
+// Method Definition Index: 59510
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeReadUIDs_m99905FE74E924AF108F65CFDD30A9BA55C106D68 (intptr_t ___0_handlePtr, intptr_t ___1_uids, HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* ___2_info, intptr_t ___3_outNodes, int32_t ___4_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3160,8 +3189,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeReadU
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:433>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -3189,7 +3218,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_InvokeReadU
 		return;
 	}
 }
-// Method Definition Index: 59327
+// Method Definition Index: 59511
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeUndoRedoSupported_mE1AAC483EECDCDA4DA03981190D62166726A2112 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3199,8 +3228,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeUndoR
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:439>
 		intptr_t L_0 = ___0_handlePtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_1;
@@ -3211,31 +3240,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_InvokeUndoR
 		return L_2;
 	}
 }
-// Method Definition Index: 59328
+// Method Definition Index: 59512
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_SearchBegin_m421AF9A267AAD8CCD7F881AA6064A84213590BF9 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* ___0_query, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:484>
 		return;
 	}
 }
-// Method Definition Index: 59329
+// Method Definition Index: 59513
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeTypeHandlerBase_SearchMatch_m699075573AC2EF98E0500AC25FB987FF952E4DFB (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___0_node, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:495>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 59330
+// Method Definition Index: 59514
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_SearchEnd_mADFAE1C0BCB7E5FEA7BC0D5438B5B3480D269B68 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:505>
 		return;
 	}
 }
-// Method Definition Index: 59331
+// Method Definition Index: 59515
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetNodeHashCode_mEC233B40557A9307FB31F65B6D31ABEEE5071F6A (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___0_node, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3275,7 +3304,7 @@ IL_000f:
 		return L_3;
 	}
 }
-// Method Definition Index: 59332
+// Method Definition Index: 59516
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_m1A7658568F7D4C3072524FC78AA2DE1D512C5137 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3285,16 +3314,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase___AutoStati
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/Unity.Hierarchy.HierarchyNodeTypeHandlerBase.autocleanup.generated.cs:29>
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Dictionary_2_t384D2A0FF42BF1302A3F513FC32DB105F1CD5455* L_0 = ((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var))->___s_NodeTypes;
 		NullCheck(L_0);
 		Dictionary_2_Clear_m1E0BB398DE5617721552A4372C09547826FB46DC(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/Unity.Hierarchy.HierarchyNodeTypeHandlerBase.autocleanup.generated.cs:30>
 		return;
 	}
 }
-// Method Definition Index: 59333
+// Method Definition Index: 59517
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase__cctor_mC2F99B7C9238AF39EEDDA4F8B8F8DB6CD5DE8E04 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3310,12 +3340,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase__cctor_mC2F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:65>
 		Dictionary_2_t384D2A0FF42BF1302A3F513FC32DB105F1CD5455* L_0 = (Dictionary_2_t384D2A0FF42BF1302A3F513FC32DB105F1CD5455*)il2cpp_codegen_object_new(Dictionary_2_t384D2A0FF42BF1302A3F513FC32DB105F1CD5455_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m0AF6A9E01056850C9F7AE464B4099CA3F6D5E8EC(L_0, Dictionary_2__ctor_m0AF6A9E01056850C9F7AE464B4099CA3F6D5E8EC_RuntimeMethod_var);
 		((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var))->___s_NodeTypes = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var))->___s_NodeTypes), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/artifacts/Android/Modules/Release_IL2CPP/Unprocessed/Unity.Analyzers.Common/Unity.Analyzers.Common.AutoStaticsCleanup.AutoStaticsCleanupCodeGenerator/Unity.Hierarchy.HierarchyNodeTypeHandlerBase.autocleanup.generated.cs:32>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
 		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_1, NULL, (intptr_t)((void*)HierarchyNodeTypeHandlerBase___AutoStaticsCleanup_Unity_Scripting_LifecycleManagement_CodeLoadedScope_Exiting_m1A7658568F7D4C3072524FC78AA2DE1D512C5137_RuntimeMethod_var), NULL);
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_2 = { reinterpret_cast<intptr_t> (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var) };
@@ -3329,7 +3360,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase__cctor_mC2F
 		return;
 	}
 }
-// Method Definition Index: 59334
+// Method Definition Index: 59518
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_GetNodeTypeName_Injected_m6DE6382F51F965F311746F9362D009A8B34D060E (intptr_t ___0__unity_self, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3339,7 +3370,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_GetNodeType
 	_il2cpp_icall_func = (HierarchyNodeTypeHandlerBase_GetNodeTypeName_Injected_m6DE6382F51F965F311746F9362D009A8B34D060E_ftn)il2cpp_codegen_resolve_icall ("Unity.Hierarchy.HierarchyNodeTypeHandlerBase::GetNodeTypeName_Injected(System.IntPtr,UnityEngine.Bindings.ManagedSpanWrapper&)");
 	_il2cpp_icall_func(___0__unity_self, ___1_ret);
 }
-// Method Definition Index: 59335
+// Method Definition Index: 59519
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t HierarchyNodeTypeHandlerBase_GetDefaultNodeFlags_Injected_m4485DF09CD5C4F15C7FAE4C3FB935191B9BBE403 (intptr_t ___0__unity_self, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, uint32_t ___2_defaultFlags, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3350,7 +3381,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t HierarchyNodeTypeHandlerBase_GetDefa
 	uint32_t icallRetVal = _il2cpp_icall_func(___0__unity_self, ___1_node, ___2_defaultFlags);
 	return icallRetVal;
 }
-// Method Definition Index: 59336
+// Method Definition Index: 59520
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_GetNodeFromEntityId_Injected_m593F8ABF78FAB458350348C743C04879CA8DA4C8 (intptr_t ___0__unity_self, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* ___1_entityId, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___2_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3360,7 +3391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_GetNodeFrom
 	_il2cpp_icall_func = (HierarchyNodeTypeHandlerBase_GetNodeFromEntityId_Injected_m593F8ABF78FAB458350348C743C04879CA8DA4C8_ftn)il2cpp_codegen_resolve_icall ("Unity.Hierarchy.HierarchyNodeTypeHandlerBase::GetNodeFromEntityId_Injected(System.IntPtr,UnityEngine.EntityId&,Unity.Hierarchy.HierarchyNode&)");
 	_il2cpp_icall_func(___0__unity_self, ___1_entityId, ___2_ret);
 }
-// Method Definition Index: 59337
+// Method Definition Index: 59521
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetNodesFromEntityIds_Injected_m16506628E50170F34E371D8F6F74C18AA9143256 (intptr_t ___0__unity_self, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_entityIds, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_outNodes, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3371,7 +3402,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetNodes
 	int32_t icallRetVal = _il2cpp_icall_func(___0__unity_self, ___1_entityIds, ___2_outNodes);
 	return icallRetVal;
 }
-// Method Definition Index: 59338
+// Method Definition Index: 59522
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_GetEntityIdFromNode_Injected_m6D059B6177B3C874B7C038277416A1DAC0AD25D4 (intptr_t ___0__unity_self, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* ___2_ret, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3381,7 +3412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_GetEntityId
 	_il2cpp_icall_func = (HierarchyNodeTypeHandlerBase_GetEntityIdFromNode_Injected_m6D059B6177B3C874B7C038277416A1DAC0AD25D4_ftn)il2cpp_codegen_resolve_icall ("Unity.Hierarchy.HierarchyNodeTypeHandlerBase::GetEntityIdFromNode_Injected(System.IntPtr,Unity.Hierarchy.HierarchyNode&,UnityEngine.EntityId&)");
 	_il2cpp_icall_func(___0__unity_self, ___1_node, ___2_ret);
 }
-// Method Definition Index: 59339
+// Method Definition Index: 59523
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetEntityIdsFromNodes_Injected_m22E784A34D9254F817B86007A23BCC41E24465DC (intptr_t ___0__unity_self, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_nodes, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___2_outEntityIds, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3392,7 +3423,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetEntit
 	int32_t icallRetVal = _il2cpp_icall_func(___0__unity_self, ___1_nodes, ___2_outEntityIds);
 	return icallRetVal;
 }
-// Method Definition Index: 59340
+// Method Definition Index: 59524
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetNodeHashCode_Injected_m3225A1BB25E5D7A7AF830A86EBBF7B2AAAE1DAD3 (intptr_t ___0__unity_self, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_node, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3411,11 +3442,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeTypeHandlerBase_GetNodeH
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59341
+// Method Definition Index: 59525
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t BindingsMarshaller_ConvertToUnmanaged_m9246A64428256DB379922AEDEBB6CC6DF65BDA06 (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* ___0_handler, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:24>
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_0 = ___0_handler;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_Ptr;
@@ -3430,7 +3461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t BindingsMarshaller_ConvertToUnmanage
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59342
+// Method Definition Index: 59526
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope_set_Ptr_m8D6008088DEE97BDE40CE073816B08843054999E (intptr_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3439,14 +3470,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope_set_Ptr_m8D6008088DEE97
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:41>
 		intptr_t L_0 = ___0_value;
 		((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_Ptr = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59343
+// Method Definition Index: 59527
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope_set_Hierarchy_m288E75AB12EA1E687120E6B4E982BDF0709F5414 (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3455,15 +3486,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope_set_Hierarchy_m288E75AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:42>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = ___0_value;
 		((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_Hierarchy = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_Hierarchy), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59344
+// Method Definition Index: 59528
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope_set_CommandList_mDCAC16E11D8320D299A51DAE39487FB3380E3FF9 (HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3472,36 +3503,42 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope_set_CommandList_mDCAC16
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:43>
 		HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* L_0 = ___0_value;
 		((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_CommandList = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_CommandList), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59345
+// Method Definition Index: 59529
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope__ctor_m5206FF1B0BC7B354ADDBB032498DECC069DCBF60 (ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392* __this, intptr_t ___0_nativePtr, Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___1_hierarchy, HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* ___2_cmdList, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:47>
 		intptr_t L_0 = ___0_nativePtr;
 		ConstructorScope_set_Ptr_m8D6008088DEE97BDE40CE073816B08843054999E_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:48>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_1 = ___1_hierarchy;
 		ConstructorScope_set_Hierarchy_m288E75AB12EA1E687120E6B4E982BDF0709F5414_inline(L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:49>
 		HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* L_2 = ___2_cmdList;
 		ConstructorScope_set_CommandList_mDCAC16E11D8320D299A51DAE39487FB3380E3FF9_inline(L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:50>
 		return;
 	}
 }
-// Method Definition Index: 59346
+// Method Definition Index: 59530
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConstructorScope_Dispose_m6C9839EFB1F77810EA89AB6FA98CE076D508889C (ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:54>
 		ConstructorScope_set_Ptr_m8D6008088DEE97BDE40CE073816B08843054999E_inline(0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:55>
 		ConstructorScope_set_Hierarchy_m288E75AB12EA1E687120E6B4E982BDF0709F5414_inline((Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E*)NULL, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:56>
 		ConstructorScope_set_CommandList_mDCAC16E11D8320D299A51DAE39487FB3380E3FF9_inline((HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8*)NULL, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:57>
 		return;
 	}
 }
@@ -3567,22 +3604,23 @@ IL2CPP_EXTERN_C void HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_marshal_com_cleanup(*marshaled.___m_Hierarchy);
 	}
 }
-// Method Definition Index: 59347
+// Method Definition Index: 59531
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBaseEnumerable__ctor_m74A6F14CF8E83EF2018C457BDD801C6BCCC0BCBF (HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83* __this, Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___0_hierarchy, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:16>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = ___0_hierarchy;
 		__this->___m_Hierarchy = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Hierarchy), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:17>
 		return;
 	}
 }
-// Method Definition Index: 59348
+// Method Definition Index: 59532
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26 HierarchyNodeTypeHandlerBaseEnumerable_GetEnumerator_mC4238937FE4C1B682BC937ECDF43E8B55C3A5782 (HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:23>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = __this->___m_Hierarchy;
 		Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -3642,7 +3680,7 @@ IL2CPP_EXTERN_C void Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26_marsha
 	il2cpp_codegen_com_destroy_safe_array(marshaled.___m_Handlers);
 	marshaled.___m_Handlers = NULL;
 }
-// Method Definition Index: 59349
+// Method Definition Index: 59533
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m483CE9122BDCE84FCD5256E925C0F2B760524683 (Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26* __this, Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___0_hierarchy, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3653,16 +3691,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m483CE9122BDCE84FCD5256
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Span_1_t1E317EB665016139E9E9B38B97D6EE8270DF7B68 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:36>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = ___0_hierarchy;
 		NullCheck(L_0);
 		int32_t L_1;
 		L_1 = Hierarchy_GetNodeTypeHandlersBaseCount_m4C2585D0ABD80E9984DED8A5BCA614B970248BC1(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:37>
 		CHECKED_LOCAL_INIT(ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F_StaticInit,(ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F* L_2;
 		L_2 = ArrayPool_1_get_Shared_m01E9432D29815346900BFD3339D3B819DDA3A1E6_inline(ArrayPool_1_get_Shared_m01E9432D29815346900BFD3339D3B819DDA3A1E6_RuntimeMethod_var);
@@ -3672,6 +3711,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m483CE9122BDCE84FCD5256
 		L_4 = VirtualFuncInvoker1< IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*, int32_t >::Invoke(4, L_2, L_3);
 		__this->___m_Handlers = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Handlers), (void*)L_4);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:38>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_5 = ___0_hierarchy;
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_6 = __this->___m_Handlers;
 		Span_1_t1E317EB665016139E9E9B38B97D6EE8270DF7B68 L_7;
@@ -3684,11 +3724,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m483CE9122BDCE84FCD5256
 		int32_t L_10;
 		L_10 = Hierarchy_GetNodeTypeHandlersBaseSpan_m1F0E2D06E09CE7C7FAFC9265E8026CC616ADF655(L_5, L_9, NULL);
 		__this->___m_Count = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:39>
 		__this->___m_Index = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 59350
+// Method Definition Index: 59534
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_m4279DC1C5317D178525B7AC9A0768DE254C547F5 (Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3699,14 +3741,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_m4279DC1C5317D178525B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:47>
 		CHECKED_LOCAL_INIT(ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F_StaticInit,(ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ArrayPool_1_t04C7B68EBEA52B8FFBF7FA0A89431A1245DDC94F* L_0;
 		L_0 = ArrayPool_1_get_Shared_m01E9432D29815346900BFD3339D3B819DDA3A1E6_inline(ArrayPool_1_get_Shared_m01E9432D29815346900BFD3339D3B819DDA3A1E6_RuntimeMethod_var);
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_1 = __this->___m_Handlers;
 		NullCheck(L_0);
 		VirtualActionInvoker2< IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832*, bool >::Invoke(5, L_0, L_1, (bool)0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:48>
 		return;
 	}
 }
@@ -3716,7 +3759,7 @@ IL2CPP_EXTERN_C  void Enumerator_Dispose_m4279DC1C5317D178525B7AC9A0768DE254C547
 	_thisAdjusted = il2cpp_codegen_get_raw_data<Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26>(__this);
 	Enumerator_Dispose_m4279DC1C5317D178525B7AC9A0768DE254C547F5(_thisAdjusted, method);
 }
-// Method Definition Index: 59351
+// Method Definition Index: 59535
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* Enumerator_get_Current_m7D70CAF47D0A1020791233A20ED007CBC386DD64 (Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3726,8 +3769,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA400
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:56>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0 = __this->___m_Handlers;
 		int32_t L_1 = __this->___m_Index;
 		NullCheck(L_0);
@@ -3739,12 +3782,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA400
 		return L_4;
 	}
 }
-// Method Definition Index: 59352
+// Method Definition Index: 59536
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mF41149CF855F3F56B56FACE2CE8AB69C6393DC1A (Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:64>
 		int32_t L_0 = __this->___m_Index;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_0, 1));
 		int32_t L_1 = V_0;
@@ -3762,7 +3805,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mF41149CF855F3F56B56
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59353
+// Method Definition Index: 59537
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultHierarchySearchQueryParser__ctor_m34B870A817DCCCE6D243F045E5C83774B7054F8C (DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3771,7 +3814,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultHierarchySearchQueryParser__ctor_
 		return;
 	}
 }
-// Method Definition Index: 59354
+// Method Definition Index: 59538
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultHierarchySearchQueryParser__cctor_m97BD1DDF1CEFB6A082B927C3D110373761BED2E0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3782,8 +3825,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultHierarchySearchQueryParser__cctor
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD0C4AD581A126780F285AD6725A06E3F4CE79B59);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchySearch.cs:15>
 		Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* L_0 = (Regex_tE773142C2BE45C5D362B0F815AFF831707A51772*)il2cpp_codegen_object_new(Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
 		Regex__ctor_mE3996C71B04A4A6845745D01C93B1D27423D0621(L_0, _stringLiteralD0C4AD581A126780F285AD6725A06E3F4CE79B59, 8, NULL);
 		((DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06_StaticFields*)il2cpp_codegen_static_fields_for(DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06_il2cpp_TypeInfo_var))->___s_Filter = L_0;
@@ -3873,38 +3916,44 @@ IL2CPP_EXTERN_C void Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_marshal
 IL2CPP_EXTERN_C void Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_marshal_com_cleanup(Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59356
+// Method Definition Index: 59540
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy__ctor_m8F2658812447A8376BAF5D8D67CBFF3683E1BBEC (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* __this, intptr_t ___0_nativePtr, intptr_t ___1_rootPtr, intptr_t ___2_versionPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:132>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:134>
 		intptr_t L_0 = ___0_nativePtr;
 		__this->___m_Ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:135>
 		intptr_t L_1 = ___1_rootPtr;
 		__this->___m_RootPtr = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:136>
 		intptr_t L_2 = ___2_versionPtr;
 		__this->___m_VersionPtr = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:137>
 		__this->___m_IsOwner = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:138>
 		return;
 	}
 }
-// Method Definition Index: 59357
+// Method Definition Index: 59541
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Finalize_m66E78AF7356EF9E9D3C3C3C0D127B88DC256341E (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:143>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:142>
 			Hierarchy_Dispose_m4AF286C061ED1F8B5241F2E0732B95B91AF551C4(__this, (bool)0, NULL);
 			goto IL_0010;
 		}
@@ -3920,10 +3969,11 @@ FINALLY_0009:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:143>
 		return;
 	}
 }
-// Method Definition Index: 59358
+// Method Definition Index: 59542
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Dispose_m6FB935EC693289B6CB873B375CD4BCE0C725FB9D (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3933,19 +3983,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Dispose_m6FB935EC693289B6CB873
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:150>
 		Hierarchy_Dispose_m4AF286C061ED1F8B5241F2E0732B95B91AF551C4(__this, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:151>
 		CHECKED_LOCAL_INIT(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit,(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:152>
 		return;
 	}
 }
-// Method Definition Index: 59359
+// Method Definition Index: 59543
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Dispose_m4AF286C061ED1F8B5241F2E0732B95B91AF551C4 (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:156>
 		intptr_t L_0 = __this->___m_Ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -3955,6 +4007,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Dispose_m4AF286C061ED1F8B5241F
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:158>
 		bool L_2 = __this->___m_IsOwner;
 		if (!L_2)
 		{
@@ -3962,32 +4015,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Dispose_m4AF286C061ED1F8B5241F
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:159>
 		intptr_t L_3 = __this->___m_Ptr;
 		Hierarchy_Destroy_m2E764C18383AB7C8840D3EAF672DAE9CF317D701(L_3, NULL);
 	}
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:161>
 		__this->___m_Ptr = 0;
 	}
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:163>
 		return;
 	}
 }
-// Method Definition Index: 59360
+// Method Definition Index: 59544
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83 Hierarchy_EnumerateNodeTypeHandlersBase_mDFE78F2FB5594A507A528850C08C9B1458C89EB2 (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:197>
 		HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		HierarchyNodeTypeHandlerBaseEnumerable__ctor_m74A6F14CF8E83EF2018C457BDD801C6BCCC0BCBF_inline((&L_0), __this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 59361
+// Method Definition Index: 59545
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* Hierarchy_FromIntPtr_m8E935E3D910488B516DD7B087EB778458136D8C7 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3996,10 +4052,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:644>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -4023,7 +4079,7 @@ IL_000f:
 		return ((Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E*)CastclassSealed((RuntimeObject*)L_4, Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59362
+// Method Definition Index: 59546
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Destroy_m2E764C18383AB7C8840D3EAF672DAE9CF317D701 (intptr_t ___0_nativePtr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4033,7 +4089,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_Destroy_m2E764C18383AB7C8840D3
 	_il2cpp_icall_func = (Hierarchy_Destroy_m2E764C18383AB7C8840D3EAF672DAE9CF317D701_ftn)il2cpp_codegen_resolve_icall ("Unity.Hierarchy.Hierarchy::Destroy(System.IntPtr)");
 	_il2cpp_icall_func(___0_nativePtr);
 }
-// Method Definition Index: 59363
+// Method Definition Index: 59547
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Hierarchy_GetNodeTypeHandlersBaseCount_m4C2585D0ABD80E9984DED8A5BCA614B970248BC1 (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4064,7 +4120,7 @@ IL_000f:
 		return L_2;
 	}
 }
-// Method Definition Index: 59364
+// Method Definition Index: 59548
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Hierarchy_GetNodeTypeHandlersBaseSpan_m1F0E2D06E09CE7C7FAFC9265E8026CC616ADF655 (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* __this, Span_1_t1E317EB665016139E9E9B38B97D6EE8270DF7B68 ___0_outHandlers, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4112,7 +4168,7 @@ IL_000f:
 		return L_7;
 	}
 }
-// Method Definition Index: 59365
+// Method Definition Index: 59549
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Hierarchy_CreateHierarchy_m5D652213629F06002F238A103F87856DAEC9DECE (intptr_t ___0_nativePtr, intptr_t ___1_rootPtr, intptr_t ___2_versionPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4121,8 +4177,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Hierarchy_CreateHierarchy_m5D6522136
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:733>
 		intptr_t L_0 = ___0_nativePtr;
 		intptr_t L_1 = ___1_rootPtr;
 		intptr_t L_2 = ___2_versionPtr;
@@ -4135,7 +4191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Hierarchy_CreateHierarchy_m5D6522136
 		return L_5;
 	}
 }
-// Method Definition Index: 59366
+// Method Definition Index: 59550
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_InvokeHandlerCreated_m362BDAD06C3212DC42C5A94A7AB31D1549C2D56B (intptr_t ___0_hierarchyPtr, intptr_t ___1_handlerPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4145,19 +4201,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Hierarchy_InvokeHandlerCreated_m362BDAD0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* V_0 = NULL;
 	HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954* G_B2_0 = NULL;
 	HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:738>
 		intptr_t L_0 = ___0_hierarchyPtr;
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_1;
 		L_1 = Hierarchy_FromIntPtr_m8E935E3D910488B516DD7B087EB778458136D8C7_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:739>
 		intptr_t L_2 = ___1_handlerPtr;
 		CHECKED_LOCAL_INIT(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit,(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_3;
 		L_3 = HierarchyNodeTypeHandlerBase_FromIntPtr_m267C97E11A9C666435EC622B34524D5C51040057_inline(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:740>
 		NullCheck(L_1);
 		HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954* L_4 = L_1->___HandlerCreated;
 		HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954* L_5 = L_4;
@@ -4177,10 +4235,11 @@ IL_0017:
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_6 = V_0;
 		NullCheck(G_B2_0);
 		HandlerCreatedEventHandler_Invoke_mB7854DC8A22AA8AD7667FA627F0CC27C11418A59_inline(G_B2_0, L_6, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:741>
 		return;
 	}
 }
-// Method Definition Index: 59367
+// Method Definition Index: 59551
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Hierarchy_GetNodeTypeHandlersBaseCount_Injected_mF3DB3C1CDB0AD663307E6618AAFB91210B86ECCD (intptr_t ___0__unity_self, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4191,7 +4250,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Hierarchy_GetNodeTypeHandlersBaseCoun
 	int32_t icallRetVal = _il2cpp_icall_func(___0__unity_self);
 	return icallRetVal;
 }
-// Method Definition Index: 59368
+// Method Definition Index: 59552
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Hierarchy_GetNodeTypeHandlersBaseSpan_Injected_m30ADCDBCA2810B25DB09D820710284013A67B240 (intptr_t ___0__unity_self, ManagedSpanWrapper_tE5AE0420F9CEEE99A6586A5D9E7E73C92BC01455* ___1_outHandlers, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4210,11 +4269,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Hierarchy_GetNodeTypeHandlersBaseSpan
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59369
+// Method Definition Index: 59553
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t BindingsMarshaller_ConvertToUnmanaged_mC3E475AD08E91CADD158522F66375780E9F0E6F0 (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___0_hierarchy, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:24>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = ___0_hierarchy;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_Ptr;
@@ -4271,7 +4330,7 @@ void HandlerCreatedEventHandler_Invoke_mB7854DC8A22AA8AD7667FA627F0CC27C11418A59
 	NullCheck(___0_handler);
 	GenericInterfaceActionInvoker0::Invoke(method, ___0_handler);
 }
-// Method Definition Index: 59370
+// Method Definition Index: 59554
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandlerCreatedEventHandler__ctor_m20EC8F8F94D606C04AA405DC2275FC90DF52218C (HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4330,7 +4389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandlerCreatedEventHandler__ctor_m20EC8F
 	}
 	__this->___extra_arg = (intptr_t)HandlerCreatedEventHandler_Invoke_mB7854DC8A22AA8AD7667FA627F0CC27C11418A59_Multicast;
 }
-// Method Definition Index: 59371
+// Method Definition Index: 59555
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandlerCreatedEventHandler_Invoke_mB7854DC8A22AA8AD7667FA627F0CC27C11418A59 (HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954* __this, HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* ___0_handler, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4381,34 +4440,38 @@ IL2CPP_EXTERN_C void HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA3588
 IL2CPP_EXTERN_C void HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_marshal_com_cleanup(HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59372
+// Method Definition Index: 59556
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList__ctor_m24496A8E3B7E98108D78D8D5A9FC6B7FCE2FEDF2 (HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* __this, intptr_t ___0_nativePtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:84>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:86>
 		intptr_t L_0 = ___0_nativePtr;
 		__this->___m_Ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:87>
 		__this->___m_IsOwner = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:88>
 		return;
 	}
 }
-// Method Definition Index: 59373
+// Method Definition Index: 59557
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Finalize_mD5A4446A3126075000424DF400AD6D1C15C33FD8 (HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:93>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:92>
 			HierarchyCommandList_Dispose_mFA65FE8E02BEE9CA04C626E68E4CD80EA891C09E(__this, (bool)0, NULL);
 			goto IL_0010;
 		}
@@ -4424,10 +4487,11 @@ FINALLY_0009:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:93>
 		return;
 	}
 }
-// Method Definition Index: 59374
+// Method Definition Index: 59558
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Dispose_mFCCDB6883C8645E3859178B3BE5DE32E9495B0E3 (HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4437,19 +4501,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Dispose_mFCCDB6883C
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:100>
 		HierarchyCommandList_Dispose_mFA65FE8E02BEE9CA04C626E68E4CD80EA891C09E(__this, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:101>
 		CHECKED_LOCAL_INIT(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit,(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:102>
 		return;
 	}
 }
-// Method Definition Index: 59375
+// Method Definition Index: 59559
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Dispose_mFA65FE8E02BEE9CA04C626E68E4CD80EA891C09E (HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:106>
 		intptr_t L_0 = __this->___m_Ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -4459,6 +4525,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Dispose_mFA65FE8E02
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:108>
 		bool L_2 = __this->___m_IsOwner;
 		if (!L_2)
 		{
@@ -4466,21 +4533,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Dispose_mFA65FE8E02
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:109>
 		intptr_t L_3 = __this->___m_Ptr;
 		HierarchyCommandList_Destroy_mC8A8EBF8AA2C14819F9CAE01B2B2EA276606AA42(L_3, NULL);
 	}
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:111>
 		__this->___m_Ptr = 0;
 	}
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:113>
 		return;
 	}
 }
-// Method Definition Index: 59376
+// Method Definition Index: 59560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* HierarchyCommandList_FromIntPtr_m3FA698CC8809DA9CAC1571CE27AA2F5CBB404518 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4489,10 +4559,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:344>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -4516,7 +4586,7 @@ IL_000f:
 		return ((HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8*)CastclassSealed((RuntimeObject*)L_4, HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59377
+// Method Definition Index: 59561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Destroy_mC8A8EBF8AA2C14819F9CAE01B2B2EA276606AA42 (intptr_t ___0_nativePtr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4526,7 +4596,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyCommandList_Destroy_mC8A8EBF8AA
 	_il2cpp_icall_func = (HierarchyCommandList_Destroy_mC8A8EBF8AA2C14819F9CAE01B2B2EA276606AA42_ftn)il2cpp_codegen_resolve_icall ("Unity.Hierarchy.HierarchyCommandList::Destroy(System.IntPtr)");
 	_il2cpp_icall_func(___0_nativePtr);
 }
-// Method Definition Index: 59378
+// Method Definition Index: 59562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyCommandList_CreateCommandList_m3B3A1407ACE8093E22B8B7A13022DEB47AEEFA51 (intptr_t ___0_nativePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4535,8 +4605,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyCommandList_CreateCommandLi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:375>
 		intptr_t L_0 = ___0_nativePtr;
 		HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* L_1 = (HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8*)il2cpp_codegen_object_new(HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_il2cpp_TypeInfo_var);
 		HierarchyCommandList__ctor_m24496A8E3B7E98108D78D8D5A9FC6B7FCE2FEDF2(L_1, L_0, NULL);
@@ -4639,45 +4709,52 @@ IL2CPP_EXTERN_C void HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74B
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_marshal_com_cleanup(*marshaled.___m_Hierarchy);
 	}
 }
-// Method Definition Index: 59379
+// Method Definition Index: 59563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened__ctor_m0CFBF5E2CC4D4A9B94340A4E27FF6ED875E40FAD (HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* __this, intptr_t ___0_nativePtr, Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___1_hierarchy, intptr_t ___2_flattenedNodesPtr, int32_t ___3_flattenedNodesCount, uint32_t ___4_version, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:95>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:97>
 		intptr_t L_0 = ___0_nativePtr;
 		__this->___m_Ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:98>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_1 = ___1_hierarchy;
 		__this->___m_Hierarchy = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Hierarchy), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:99>
 		intptr_t L_2 = ___2_flattenedNodesPtr;
 		int32_t L_3 = ___3_flattenedNodesCount;
 		ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E L_4;
 		memset((&L_4), 0, sizeof(L_4));
 		ReadOnlyNativeVector_1__ctor_mF7DD618935CE0A1EC2A43B7352BA3B629146BA34((&L_4), L_2, L_3, NULL);
 		__this->___m_FlattenedNodes = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:100>
 		uint32_t L_5 = ___4_version;
 		__this->___m_Version = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:101>
 		__this->___m_IsOwner = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:102>
 		return;
 	}
 }
-// Method Definition Index: 59380
+// Method Definition Index: 59564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Finalize_mAF96882DFEB0B43F80BF842ABEA05931DA093EDA (HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:107>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:106>
 			HierarchyFlattened_Dispose_m9E4DA3F7853EFA0288877576909A4DA2D0D3844B(__this, (bool)0, NULL);
 			goto IL_0010;
 		}
@@ -4693,10 +4770,11 @@ FINALLY_0009:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:107>
 		return;
 	}
 }
-// Method Definition Index: 59381
+// Method Definition Index: 59565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Dispose_m1314C20974F2460774D8DDD134A7F025E01F732F (HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4706,19 +4784,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Dispose_m1314C20974F2
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:114>
 		HierarchyFlattened_Dispose_m9E4DA3F7853EFA0288877576909A4DA2D0D3844B(__this, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:115>
 		CHECKED_LOCAL_INIT(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit,(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:116>
 		return;
 	}
 }
-// Method Definition Index: 59382
+// Method Definition Index: 59566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Dispose_m9E4DA3F7853EFA0288877576909A4DA2D0D3844B (HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:120>
 		intptr_t L_0 = __this->___m_Ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -4728,6 +4808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Dispose_m9E4DA3F7853E
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:122>
 		bool L_2 = __this->___m_IsOwner;
 		if (!L_2)
 		{
@@ -4735,23 +4816,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Dispose_m9E4DA3F7853E
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:123>
 		intptr_t L_3 = __this->___m_Ptr;
 		HierarchyFlattened_Destroy_m342950E43F6BC7FC0F8EC41B9C0630DFB056F9FA(L_3, NULL);
 	}
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:125>
 		__this->___m_Ptr = 0;
 	}
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:128>
 		ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E* L_4 = (ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E*)(&__this->___m_FlattenedNodes);
 		il2cpp_codegen_initobj(L_4, sizeof(ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:129>
 		return;
 	}
 }
-// Method Definition Index: 59383
+// Method Definition Index: 59567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* HierarchyFlattened_FromIntPtr_m056568C851831B34FDEF288EB6283D9412D0C150 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4760,10 +4845,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyFlattened_t465DE25ECB06310A69E88D6BE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:297>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -4787,7 +4872,7 @@ IL_000f:
 		return ((HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD*)CastclassSealed((RuntimeObject*)L_4, HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59384
+// Method Definition Index: 59568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Destroy_m342950E43F6BC7FC0F8EC41B9C0630DFB056F9FA (intptr_t ___0_nativePtr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4797,7 +4882,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_Destroy_m342950E43F6B
 	_il2cpp_icall_func = (HierarchyFlattened_Destroy_m342950E43F6BC7FC0F8EC41B9C0630DFB056F9FA_ftn)il2cpp_codegen_resolve_icall ("Unity.Hierarchy.HierarchyFlattened::Destroy(System.IntPtr)");
 	_il2cpp_icall_func(___0_nativePtr);
 }
-// Method Definition Index: 59385
+// Method Definition Index: 59569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyFlattened_CreateHierarchyFlattened_m22C1C0FB48D2ACD3B5236F89036BE8A8DD2232BB (intptr_t ___0_nativePtr, intptr_t ___1_hierarchyPtr, intptr_t ___2_flattenedNodesPtr, int32_t ___3_flattenedNodesCount, uint32_t ___4_version, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4806,8 +4891,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyFlattened_CreateHierarchyFl
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:308>
 		intptr_t L_0 = ___0_nativePtr;
 		intptr_t L_1 = ___1_hierarchyPtr;
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_2;
@@ -4824,14 +4909,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyFlattened_CreateHierarchyFl
 		return L_8;
 	}
 }
-// Method Definition Index: 59386
+// Method Definition Index: 59570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_UpdateHierarchyFlattened_mD728344DBE68E6EF7F5E48658ED82C82A82989AA (intptr_t ___0_handlePtr, intptr_t ___1_flattenedNodesPtr, int32_t ___2_flattenedNodesCount, uint32_t ___3_version, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:313>
 		intptr_t L_0 = ___0_handlePtr;
 		HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* L_1;
 		L_1 = HierarchyFlattened_FromIntPtr_m056568C851831B34FDEF288EB6283D9412D0C150_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:314>
 		HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* L_2 = L_1;
 		intptr_t L_3 = ___1_flattenedNodesPtr;
 		int32_t L_4 = ___2_flattenedNodesCount;
@@ -4840,9 +4926,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_UpdateHierarchyFlatte
 		ReadOnlyNativeVector_1__ctor_mF7DD618935CE0A1EC2A43B7352BA3B629146BA34((&L_5), L_3, L_4, NULL);
 		NullCheck(L_2);
 		L_2->___m_FlattenedNodes = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:315>
 		uint32_t L_6 = ___3_version;
 		NullCheck(L_2);
 		L_2->___m_Version = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:316>
 		return;
 	}
 }
@@ -4854,7 +4942,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattened_UpdateHierarchyFlatte
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59387
+// Method Definition Index: 59571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* HierarchyFlattenedNode_get_Null_mB560C4A856498FD30CEEB6E332CAE07C203D035C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4863,51 +4951,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyFlattenedNode_t793C747B4D66D72DE9957
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:29>
 		return (&((HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_il2cpp_TypeInfo_var))->___s_Null);
 	}
 }
-// Method Definition Index: 59388
+// Method Definition Index: 59572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 HierarchyFlattenedNode_get_Node_m3300E071E1C9AE0841FF14B78F87529A3F0270A7 (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:34>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 L_0 = __this->___m_Node;
 		return L_0;
 	}
 }
-// Method Definition Index: 59389
+// Method Definition Index: 59573
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyFlattenedNode__ctor_m2E635590F8550F10E6C52FBB7EB37BAAA983F3B3 (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:71>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* L_0;
 		L_0 = HierarchyNode_get_Null_mD35B2ECC1C0479D2621B81F92A3816ACDB5D2DAB(NULL);
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 L_1 = (*(HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704*)L_0);
 		__this->___m_Node = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:72>
 		HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* L_2;
 		L_2 = HierarchyNodeType_get_Null_m953BE84EE135D1E9A33A4F5609510A151FF60DF1(NULL);
 		HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3 L_3 = (*(HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3*)L_2);
 		__this->___m_Type = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:73>
 		__this->___m_SelfVersion = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:74>
 		__this->___m_ParentOffset = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:75>
 		__this->___m_NextSiblingOffset = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:76>
 		__this->___m_ChildIndex = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:77>
 		__this->___m_ChildrenCount = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:78>
 		__this->___m_Depth = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 59390
+// Method Definition Index: 59574
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyFlattenedNode_op_Equality_m9B962D1F7DD49ABA2007173EDEA58C088D100146 (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* ___0_lhs, HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:82>
 		HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* L_0 = ___0_lhs;
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 L_1;
 		L_1 = HierarchyFlattenedNode_get_Node_m3300E071E1C9AE0841FF14B78F87529A3F0270A7_inline(L_0, NULL);
@@ -4921,15 +5017,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyFlattenedNode_op_Equality_m9B96
 		return L_4;
 	}
 }
-// Method Definition Index: 59391
+// Method Definition Index: 59575
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyFlattenedNode_Equals_m84AF827EDEE1DF08FB68E4A246E13D2D6E49FFCC (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* __this, HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:86>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 L_0;
 		L_0 = HierarchyFlattenedNode_get_Node_m3300E071E1C9AE0841FF14B78F87529A3F0270A7_inline((&___0_other), NULL);
 		V_0 = L_0;
@@ -4949,7 +5045,7 @@ IL2CPP_EXTERN_C  bool HierarchyFlattenedNode_Equals_m84AF827EDEE1DF08FB68E4A246E
 	_returnValue = HierarchyFlattenedNode_Equals_m84AF827EDEE1DF08FB68E4A246E13D2D6E49FFCC(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 59392
+// Method Definition Index: 59576
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyFlattenedNode_ToString_m5DB9A1AE3A137B8A693A65BF67E4629000833560 (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4961,7 +5057,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyFlattenedNode_ToString_m5D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA4BE0F963380DB493604E9CA0B0B54F040F58C9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	String_t* G_B2_0 = NULL;
@@ -4969,6 +5064,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyFlattenedNode_ToString_m5D
 	String_t* G_B3_0 = NULL;
 	String_t* G_B3_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:88>
 		HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* L_0;
 		L_0 = HierarchyFlattenedNode_get_Null_mB560C4A856498FD30CEEB6E332CAE07C203D035C(NULL);
 		bool L_1;
@@ -5023,7 +5119,7 @@ IL2CPP_EXTERN_C  String_t* HierarchyFlattenedNode_ToString_m5DB9A1AE3A137B8A693A
 	_returnValue = HierarchyFlattenedNode_ToString_m5DB9A1AE3A137B8A693A65BF67E4629000833560(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 59393
+// Method Definition Index: 59577
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyFlattenedNode_Equals_mD7CCECE4687CAB017FF646FB26A63118B3E8EF1F (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5032,10 +5128,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyFlattenedNode_Equals_mD7CCECE46
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:90>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300_il2cpp_TypeInfo_var)))
 		{
@@ -5064,13 +5160,13 @@ IL2CPP_EXTERN_C  bool HierarchyFlattenedNode_Equals_mD7CCECE4687CAB017FF646FB26A
 	_returnValue = HierarchyFlattenedNode_Equals_mD7CCECE4687CAB017FF646FB26A63118B3E8EF1F(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 59394
+// Method Definition Index: 59578
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyFlattenedNode_GetHashCode_mC788C5FBAEA281CB55C888350D7F74B8FA4ACE55 (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:92>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 L_0;
 		L_0 = HierarchyFlattenedNode_get_Node_m3300E071E1C9AE0841FF14B78F87529A3F0270A7_inline(__this, NULL);
 		V_0 = L_0;
@@ -5095,7 +5191,7 @@ IL2CPP_EXTERN_C  int32_t HierarchyFlattenedNode_GetHashCode_mC788C5FBAEA281CB55C
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59395
+// Method Definition Index: 59579
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* HierarchyNode_get_Null_mD35B2ECC1C0479D2621B81F92A3816ACDB5D2DAB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5104,44 +5200,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:25>
 		return (&((HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_il2cpp_TypeInfo_var))->___s_Null);
 	}
 }
-// Method Definition Index: 59396
+// Method Definition Index: 59580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNode_get_Id_mF2B5D36F53FAD484A8B5BCF36BB70BD85B0D06C8 (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:30>
 		int32_t L_0 = __this->___m_Id;
 		return L_0;
 	}
 }
-// Method Definition Index: 59397
+// Method Definition Index: 59581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNode_get_Version_m0A17AB68CE616656EFF72AB94A5B02824CCD0DEF (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:35>
 		int32_t L_0 = __this->___m_Version;
 		return L_0;
 	}
 }
-// Method Definition Index: 59398
+// Method Definition Index: 59582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyNode__ctor_mD501006228CB122DDF2CAA27F940D1BAADB000B9 (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:42>
 		__this->___m_Id = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:43>
 		__this->___m_Version = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 59399
+// Method Definition Index: 59583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNode_op_Equality_mCEB92910CAB26F3D4BCC81AD2DA49AFCDD8DDA59 (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___0_lhs, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:47>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* L_0 = ___0_lhs;
 		int32_t L_1;
 		L_1 = HierarchyNode_get_Id_mF2B5D36F53FAD484A8B5BCF36BB70BD85B0D06C8_inline(L_0, NULL);
@@ -5168,11 +5266,11 @@ IL_001d:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 59400
+// Method Definition Index: 59584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNode_Equals_m21AA316B1263A399682DD3DF95419B0EE699B9AC (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:51>
 		int32_t L_0;
 		L_0 = HierarchyNode_get_Id_mF2B5D36F53FAD484A8B5BCF36BB70BD85B0D06C8_inline((&___0_other), NULL);
 		int32_t L_1;
@@ -5203,7 +5301,7 @@ IL2CPP_EXTERN_C  bool HierarchyNode_Equals_m21AA316B1263A399682DD3DF95419B0EE699
 	_returnValue = HierarchyNode_Equals_m21AA316B1263A399682DD3DF95419B0EE699B9AC(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 59401
+// Method Definition Index: 59585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNode_ToString_m393B16519275D2F761A5664F62F1F89C7576EE83 (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5215,12 +5313,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNode_ToString_m393B1651927
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA4BE0F963380DB493604E9CA0B0B54F040F58C9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	String_t* G_B1_0 = NULL;
 	String_t* G_B3_0 = NULL;
 	String_t* G_B3_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:53>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* L_0;
 		L_0 = HierarchyNode_get_Null_mD35B2ECC1C0479D2621B81F92A3816ACDB5D2DAB(NULL);
 		bool L_1;
@@ -5269,7 +5367,7 @@ IL2CPP_EXTERN_C  String_t* HierarchyNode_ToString_m393B16519275D2F761A5664F62F1F
 	_returnValue = HierarchyNode_ToString_m393B16519275D2F761A5664F62F1F89C7576EE83(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 59402
+// Method Definition Index: 59586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNode_Equals_m0FF62873EFA0A0B67F63D93DAA27F370B7460AA2 (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5278,10 +5376,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNode_Equals_m0FF62873EFA0A0B67F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:55>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704_il2cpp_TypeInfo_var)))
 		{
@@ -5310,7 +5408,7 @@ IL2CPP_EXTERN_C  bool HierarchyNode_Equals_m0FF62873EFA0A0B67F63D93DAA27F370B746
 	_returnValue = HierarchyNode_Equals_m0FF62873EFA0A0B67F63D93DAA27F370B7460AA2(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 59403
+// Method Definition Index: 59587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNode_GetHashCode_m4942E49DB4DAABA2353958AB4BE213B7FA546574 (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5320,8 +5418,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNode_GetHashCode_m4942E49DB4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:57>
 		int32_t L_0;
 		L_0 = HierarchyNode_get_Id_mF2B5D36F53FAD484A8B5BCF36BB70BD85B0D06C8_inline(__this, NULL);
 		int32_t L_1;
@@ -5356,7 +5454,7 @@ IL2CPP_EXTERN_C  int32_t HierarchyNode_GetHashCode_m4942E49DB4DAABA2353958AB4BE2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59404
+// Method Definition Index: 59588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* HierarchyNodeType_get_Null_m953BE84EE135D1E9A33A4F5609510A151FF60DF1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5365,25 +5463,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:23>
 		return (&((HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_StaticFields*)il2cpp_codegen_static_fields_for(HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_il2cpp_TypeInfo_var))->___s_Null);
 	}
 }
-// Method Definition Index: 59405
+// Method Definition Index: 59589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeType_get_Id_mB584AF3C7EE66323EE1C3CFDEFF400B5E30CFB2E (HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:28>
 		int32_t L_0 = __this->___m_Id;
 		return L_0;
 	}
 }
-// Method Definition Index: 59406
+// Method Definition Index: 59590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeType_op_Equality_mE4D552A0E85E1869F846FA7146DA80340A75B585 (HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* ___0_lhs, HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:44>
 		HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* L_0 = ___0_lhs;
 		int32_t L_1;
 		L_1 = HierarchyNodeType_get_Id_mB584AF3C7EE66323EE1C3CFDEFF400B5E30CFB2E_inline(L_0, NULL);
@@ -5393,11 +5491,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeType_op_Equality_mE4D552A0E
 		return (bool)((((int32_t)L_1) == ((int32_t)L_3))? 1 : 0);
 	}
 }
-// Method Definition Index: 59407
+// Method Definition Index: 59591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeType_Equals_mC1ABF19667AE18B967EAA0087E8ACCB00FB09B86 (HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* __this, HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3 ___0_other, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:48>
 		int32_t L_0;
 		L_0 = HierarchyNodeType_get_Id_mB584AF3C7EE66323EE1C3CFDEFF400B5E30CFB2E_inline((&___0_other), NULL);
 		int32_t L_1;
@@ -5413,7 +5511,7 @@ IL2CPP_EXTERN_C  bool HierarchyNodeType_Equals_mC1ABF19667AE18B967EAA0087E8ACCB0
 	_returnValue = HierarchyNodeType_Equals_mC1ABF19667AE18B967EAA0087E8ACCB00FB09B86(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 59408
+// Method Definition Index: 59592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNodeType_ToString_mF1B22CBC191CD587C3C6744430C6B88CA1CBD6A9 (HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5424,7 +5522,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNodeType_ToString_mF1B22CB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA4BE0F963380DB493604E9CA0B0B54F040F58C9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* G_B2_0 = NULL;
 	String_t* G_B2_1 = NULL;
 	String_t* G_B1_0 = NULL;
@@ -5433,6 +5530,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchyNodeType_ToString_mF1B22CB
 	String_t* G_B3_1 = NULL;
 	String_t* G_B3_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:50>
 		HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* L_0;
 		L_0 = HierarchyNodeType_get_Null_m953BE84EE135D1E9A33A4F5609510A151FF60DF1(NULL);
 		bool L_1;
@@ -5479,7 +5577,7 @@ IL2CPP_EXTERN_C  String_t* HierarchyNodeType_ToString_mF1B22CBC191CD587C3C674443
 	_returnValue = HierarchyNodeType_ToString_mF1B22CBC191CD587C3C6744430C6B88CA1CBD6A9(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 59409
+// Method Definition Index: 59593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeType_Equals_mC28897DB00E62C8F91EF555751869853AA42568B (HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5488,10 +5586,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchyNodeType_Equals_mC28897DB00E62C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:52>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3_il2cpp_TypeInfo_var)))
 		{
@@ -5520,12 +5618,12 @@ IL2CPP_EXTERN_C  bool HierarchyNodeType_Equals_mC28897DB00E62C8F91EF555751869853
 	_returnValue = HierarchyNodeType_Equals_mC28897DB00E62C8F91EF555751869853AA42568B(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 59410
+// Method Definition Index: 59594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyNodeType_GetHashCode_mD56E6A6C18B5602DD3EB1E77DDF0C4ADB8BA04CA (HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:54>
 		int32_t L_0;
 		L_0 = HierarchyNodeType_get_Id_mB584AF3C7EE66323EE1C3CFDEFF400B5E30CFB2E_inline(__this, NULL);
 		V_0 = L_0;
@@ -5612,7 +5710,7 @@ IL2CPP_EXTERN_C void HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123
 	il2cpp_codegen_marshal_free_bstring(marshaled.___U3CValueU3Ek__BackingField);
 	marshaled.___U3CValueU3Ek__BackingField = NULL;
 }
-// Method Definition Index: 59411
+// Method Definition Index: 59595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* HierarchySearchFilter_get_Invalid_m70ED0C85C26D95074AA1346B22472AA1682EF05E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5622,13 +5720,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchySearchFilter_tF29BB2EAA1077E1A1F070C
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:65>
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		return (&((HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var))->___s_Invalid);
 	}
 }
-// Method Definition Index: 59412
+// Method Definition Index: 59596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchySearchFilter_get_IsValid_m57196B68CAD2B3A2F36094A71BD2D8510B4EDF29 (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5638,8 +5736,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchySearchFilter_get_IsValid_m57196
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:70>
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0;
 		L_0 = HierarchySearchFilter_get_Name_m0669ABA00F5156E06B704544AE30B70FF059CF2D_inline(__this, NULL);
@@ -5648,34 +5746,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool HierarchySearchFilter_get_IsValid_m57196
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 59413
+// Method Definition Index: 59597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_get_Name_m0669ABA00F5156E06B704544AE30B70FF059CF2D (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:75>
 		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59414
+// Method Definition Index: 59598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_get_Value_mD9D097264FAFD84679DFF24EBB7A5DDAF0422CE9 (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:80>
 		String_t* L_0 = __this->___U3CValueU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59415
+// Method Definition Index: 59599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchySearchFilter_get_Op_m6075B3B7DC8D0E011EC76F929D7CB05E01E16A94 (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:94>
 		int32_t L_0 = __this->___U3COpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59416
+// Method Definition Index: 59600
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_ToString_mC3ACC2548C0E6810E70400920B69FC4CF5C6BF87 (int32_t ___0_op, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5691,7 +5789,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_ToString_mC3A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFDAAB9944D2BDD67EF768F807537202334A02D27);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_op;
 		switch (L_0)
@@ -5736,46 +5833,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_ToString_mC3A
 
 IL_0028:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:106>
 		return _stringLiteral1FA13CA565DC9B5105D70A528D26A6FC7A57049E;
 	}
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:108>
 		return _stringLiteral876C4B39B6E4D0187090400768899C71D99DE90D;
 	}
 
 IL_0034:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:110>
 		return _stringLiteralEF8AE9E6CBCFDABA932FBEB4C85964F450F724F5;
 	}
 
 IL_003a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:112>
 		return _stringLiteral30C11F235EC8D2FDE84472B846C07998425FC47B;
 	}
 
 IL_0040:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:114>
 		return _stringLiteral725B1CAFF9B49E1231FDA15B85166BBEFAA36A11;
 	}
 
 IL_0046:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:116>
 		return _stringLiteral2EA5D901C719F51450F4027DF0FEC259DBE56C69;
 	}
 
 IL_004c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:118>
 		return _stringLiteralFDAAB9944D2BDD67EF768F807537202334A02D27;
 	}
 
 IL_0052:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:120>
 		return _stringLiteral3B2C1C62D4D1C2A0C8A9AC42DB00D33C654F9AD0;
 	}
 
 IL_0058:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:122>
 		int32_t L_1 = ___0_op;
 		int32_t L_2 = L_1;
 		RuntimeObject* L_3 = Box(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&HierarchySearchFilterOperator_t2A969B6F137B3E37A5EAB8E5830A27EA631C618D_il2cpp_TypeInfo_var)), &L_2);
@@ -5786,7 +5892,7 @@ IL_0058:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&HierarchySearchFilter_ToString_mC3ACC2548C0E6810E70400920B69FC4CF5C6BF87_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 59417
+// Method Definition Index: 59601
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_ToString_mE726A902E60DDDD1E51502ECB14F64171B9CD2A3 (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5796,8 +5902,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_ToString_mE72
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:162>
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0;
 		L_0 = HierarchySearchFilter_get_Name_m0669ABA00F5156E06B704544AE30B70FF059CF2D_inline(__this, NULL);
@@ -5822,7 +5928,7 @@ IL2CPP_EXTERN_C  String_t* HierarchySearchFilter_ToString_mE726A902E60DDDD1E5150
 	_returnValue = HierarchySearchFilter_ToString_mE726A902E60DDDD1E51502ECB14F64171B9CD2A3(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 59418
+// Method Definition Index: 59602
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_QuoteStringIfNeeded_m56A25E25CBD369AAE246D5FA8F7B35C22AA82729 (String_t* ___0_s, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5833,8 +5939,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_QuoteStringIf
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:182>
 		String_t* L_0 = ___0_s;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -5867,6 +5973,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_QuoteStringIf
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:184>
 		String_t* L_7 = ___0_s;
 		String_t* L_8;
 		L_8 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralC62C64F00567C5368CAE37F4E64E1E82FF785677, L_7, _stringLiteralC62C64F00567C5368CAE37F4E64E1E82FF785677, NULL);
@@ -5875,11 +5982,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_QuoteStringIf
 
 IL_0033:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:186>
 		String_t* L_9 = ___0_s;
 		return L_9;
 	}
 }
-// Method Definition Index: 59419
+// Method Definition Index: 59603
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchFilter__cctor_mB8B44ADFCAC006A798CC15253EEB8030878A390B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5890,12 +5998,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchFilter__cctor_mB8B44ADFCA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t6241FC279C08882424D89EFBAC324C6901E534F1_StaticFields____E09F1B9774E7BD16FF4AA0F427CA8BA3FE2FCD832454BB60E741311C9CBB2F43_RVAStorage);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:58>
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_0 = (CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB*)SZArrayNew(CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB_il2cpp_TypeInfo_var, (uint32_t)3);
 		CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* L_1 = L_0;
 		Il2CppFieldRvaData L_2 = {U3CPrivateImplementationDetailsU3E_t6241FC279C08882424D89EFBAC324C6901E534F1_StaticFields____E09F1B9774E7BD16FF4AA0F427CA8BA3FE2FCD832454BB60E741311C9CBB2F43_RVAStorage, sizeof(__StaticArrayInitTypeSizeU3D6_t3F7E002845CFD62E198EEE5A8D415CF5E997E024)};
-		il2cpp_codegen_runtime_helpers_initialize_array((RuntimeArray*)L_1, L_2);
+		il2cpp_codegen_runtime_helpers_initialize_array(L_1, L_2);
 		((HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var))->___s_WhiteSpaces = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var))->___s_WhiteSpaces), (void*)L_1);
 		return;
@@ -5967,87 +6075,87 @@ IL2CPP_EXTERN_C void HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229B
 IL2CPP_EXTERN_C void HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_marshal_com_cleanup(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59420
+// Method Definition Index: 59604
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* HierarchySearchQueryDescriptor_get_SystemFilters_m2EE3E917292F2FFBE7BE3947825D96835ADEDC6E (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:220>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = __this->___U3CSystemFiltersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59421
+// Method Definition Index: 59605
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_SystemFilters_m6968284953A186AEAC1DA6C04526EE41A173F600 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:220>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = ___0_value;
 		__this->___U3CSystemFiltersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSystemFiltersU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59422
+// Method Definition Index: 59606
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* HierarchySearchQueryDescriptor_get_Filters_m7D26A9BFC776A25580D0D3E0204D29596CE6D1BE (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:225>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = __this->___U3CFiltersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59423
+// Method Definition Index: 59607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_Filters_m71FBF5269CD15DB9C64D9ACD31F70E476CD00A8D (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:225>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = ___0_value;
 		__this->___U3CFiltersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFiltersU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59424
+// Method Definition Index: 59608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* HierarchySearchQueryDescriptor_get_TextValues_mC857F86AE79D60D505D14D6789F6C6B3B5FD0DA5 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:230>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = __this->___U3CTextValuesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59425
+// Method Definition Index: 59609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_TextValues_m017B6DB0FF641AFE378EA2ECAE545975F4964471 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:230>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = ___0_value;
 		__this->___U3CTextValuesU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTextValuesU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59426
+// Method Definition Index: 59610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_Strict_m7239912F9481C8EC715361DDB68D220E6762868F (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:235>
 		bool L_0 = ___0_value;
 		__this->___U3CStrictU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59427
+// Method Definition Index: 59611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_Invalid_mB39F85C58907EA8D6E5B81A172D3F8296FD1EB94 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:240>
 		bool L_0 = ___0_value;
 		__this->___U3CInvalidU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59428
+// Method Definition Index: 59612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_get_Query_m4C7E1D7B25C29815D6F496893F0A6E43EFF7CC1B (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6056,8 +6164,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_get_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:264>
 		String_t* L_0 = __this->___m_Query;
 		if (!L_0)
 		{
@@ -6103,6 +6211,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_get_
 
 IL_0035:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:267>
 		String_t* L_6;
 		L_6 = HierarchySearchQueryDescriptor_BuildQuery_m64EAC5227F72467FCCD0EA9D34B87842C1BD6CC2(__this, NULL);
 		__this->___m_Query = L_6;
@@ -6111,11 +6220,12 @@ IL_0035:
 
 IL_0041:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:269>
 		String_t* L_7 = __this->___m_Query;
 		return L_7;
 	}
 }
-// Method Definition Index: 59429
+// Method Definition Index: 59613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__ctor_m7C24033C1656B46818ED2DF492D08ACEB590B3DF (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* ___0_filters, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___1_textValues, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6137,7 +6247,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__ctor_m7C
 	CHECKED_LOCAL(U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_StaticInit);
 	CHECKED_LOCAL(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticInit);
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* V_1 = NULL;
@@ -6165,7 +6274,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__ctor_m7C
 	int32_t G_B16_0 = 0;
 	HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* G_B16_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:278>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:280>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = ___0_filters;
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_1 = L_0;
 		if (L_1)
@@ -6184,6 +6295,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__ctor_m7C
 IL_0010:
 	{
 		___0_filters = G_B2_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:281>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = ___1_textValues;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = L_3;
 		if (L_4)
@@ -6202,6 +6314,7 @@ IL_0010:
 IL_001c:
 	{
 		___1_textValues = G_B4_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:282>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_6 = ___0_filters;
 		CHECKED_LOCAL_INIT(U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_StaticInit,(U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Func_2_t9B89706B140B2C8C11C5924E6D37B90B350B3821* L_7 = ((U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_il2cpp_TypeInfo_var))->___U3CU3E9__36_0;
@@ -6237,6 +6350,7 @@ IL_003f:
 		L_12 = HierarchySearchQueryDescriptor_Where_TisHierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_m5D8D884B77367543993C898ADB642A10763E07A3((RuntimeObject*)G_B6_1, G_B6_0, HierarchySearchQueryDescriptor_Where_TisHierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_m5D8D884B77367543993C898ADB642A10763E07A3_RuntimeMethod_var);
 		NullCheck(G_B6_2);
 		HierarchySearchQueryDescriptor_set_Filters_m71FBF5269CD15DB9C64D9ACD31F70E476CD00A8D_inline(G_B6_2, L_12, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:283>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_13 = ___0_filters;
 		CHECKED_LOCAL_INIT(U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_StaticInit,(U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Func_2_t9B89706B140B2C8C11C5924E6D37B90B350B3821* L_14 = ((U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_StaticFields*)il2cpp_codegen_static_fields_for(U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6_il2cpp_TypeInfo_var))->___U3CU3E9__36_1;
@@ -6272,13 +6386,16 @@ IL_006a:
 		L_19 = HierarchySearchQueryDescriptor_Where_TisHierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_m5D8D884B77367543993C898ADB642A10763E07A3((RuntimeObject*)G_B8_1, G_B8_0, HierarchySearchQueryDescriptor_Where_TisHierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_m5D8D884B77367543993C898ADB642A10763E07A3_RuntimeMethod_var);
 		NullCheck(G_B8_2);
 		HierarchySearchQueryDescriptor_set_SystemFilters_m6968284953A186AEAC1DA6C04526EE41A173F600_inline(G_B8_2, L_19, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:284>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_20 = ___1_textValues;
 		HierarchySearchQueryDescriptor_set_TextValues_m017B6DB0FF641AFE378EA2ECAE545975F4964471_inline(__this, L_20, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:285>
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* L_21;
 		L_21 = HierarchySearchFilter_get_Invalid_m70ED0C85C26D95074AA1346B22472AA1682EF05E(NULL);
 		HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65 L_22 = (*(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65*)L_21);
 		V_0 = L_22;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:286>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_23;
 		L_23 = HierarchySearchQueryDescriptor_get_SystemFilters_m2EE3E917292F2FFBE7BE3947825D96835ADEDC6E_inline(__this, NULL);
 		V_1 = L_23;
@@ -6288,12 +6405,14 @@ IL_006a:
 
 IL_0091:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:286>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_24 = V_1;
 		int32_t L_25 = V_2;
 		NullCheck(L_24);
 		int32_t L_26 = L_25;
 		HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65 L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
 		V_3 = L_27;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:288>
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_28;
 		L_28 = HierarchySearchFilter_get_Name_m0669ABA00F5156E06B704544AE30B70FF059CF2D_inline((&V_3), NULL);
@@ -6305,8 +6424,10 @@ IL_0091:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:290>
 		HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65 L_30 = V_3;
 		V_0 = L_30;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:291>
 		goto IL_00ba;
 	}
 
@@ -6318,6 +6439,7 @@ IL_00b0:
 
 IL_00b4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:286>
 		int32_t L_32 = V_2;
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_33 = V_1;
 		NullCheck(L_33);
@@ -6330,7 +6452,9 @@ IL_00b4:
 
 IL_00ba:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:295>
 		HierarchySearchQueryDescriptor_set_Invalid_mB39F85C58907EA8D6E5B81A172D3F8296FD1EB94_inline(__this, (bool)0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:296>
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_35;
 		L_35 = HierarchySearchFilter_get_IsValid_m57196B68CAD2B3A2F36094A71BD2D8510B4EDF29((&V_0), NULL);
@@ -6362,20 +6486,21 @@ IL_00df:
 	{
 		NullCheck(G_B16_1);
 		HierarchySearchQueryDescriptor_set_Strict_m7239912F9481C8EC715361DDB68D220E6762868F_inline(G_B16_1, (bool)G_B16_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:297>
 		return;
 	}
 }
-// Method Definition Index: 59430
+// Method Definition Index: 59614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_ToString_m93930794C65D2F97EB21E143D18373E2F763F4F3 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:321>
 		String_t* L_0;
 		L_0 = HierarchySearchQueryDescriptor_get_Query_m4C7E1D7B25C29815D6F496893F0A6E43EFF7CC1B(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 59431
+// Method Definition Index: 59615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_BuildFilterQuery_mEA76C67D0718F63CD633E2B708B0B0174A6211A7 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6385,8 +6510,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:326>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0;
 		L_0 = HierarchySearchQueryDescriptor_get_Filters_m7D26A9BFC776A25580D0D3E0204D29596CE6D1BE_inline(__this, NULL);
 		String_t* L_1;
@@ -6394,7 +6519,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 		return L_1;
 	}
 }
-// Method Definition Index: 59432
+// Method Definition Index: 59616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_BuildSystemFilterQuery_mCA55E38ED2C160F00E9168365D727F1AEF1804A3 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6404,8 +6529,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:331>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0;
 		L_0 = HierarchySearchQueryDescriptor_get_SystemFilters_m2EE3E917292F2FFBE7BE3947825D96835ADEDC6E_inline(__this, NULL);
 		String_t* L_1;
@@ -6413,7 +6538,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 		return L_1;
 	}
 }
-// Method Definition Index: 59433
+// Method Definition Index: 59617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_BuildTextQuery_m8EC7ABED08D68C37BB2C264027F6D8EAAAAF3636 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6425,22 +6550,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:336>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0;
 		L_0 = HierarchySearchQueryDescriptor_get_TextValues_mC857F86AE79D60D505D14D6789F6C6B3B5FD0DA5_inline(__this, NULL);
 		NullCheck(L_0);
 		int32_t L_1 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_0)->max_length),NULL));
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)L_1);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:337>
 		V_1 = 0;
 		goto IL_0026;
 	}
 
 IL_0012:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:338>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = V_0;
 		int32_t L_4 = V_1;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_5;
@@ -6454,12 +6581,14 @@ IL_0012:
 		L_9 = HierarchySearchFilter_QuoteStringIfNeeded_m56A25E25CBD369AAE246D5FA8F7B35C22AA82729(L_8, NULL);
 		NullCheck(L_3);
 		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_4), (String_t*)L_9);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:337>
 		int32_t L_10 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:337>
 		int32_t L_11 = V_1;
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12 = V_0;
 		NullCheck(L_12);
@@ -6470,13 +6599,14 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:339>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = V_0;
 		String_t* L_15;
 		L_15 = String_Join_m557B6B554B87C1742FA0B128500073B421ED0BFD(_stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745, L_14, NULL);
 		return L_15;
 	}
 }
-// Method Definition Index: 59434
+// Method Definition Index: 59618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_BuildQuery_m64EAC5227F72467FCCD0EA9D34B87842C1BD6CC2 (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6486,10 +6616,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:344>
 		V_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:345>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0;
 		L_0 = HierarchySearchQueryDescriptor_get_SystemFilters_m2EE3E917292F2FFBE7BE3947825D96835ADEDC6E_inline(__this, NULL);
 		NullCheck(L_0);
@@ -6499,6 +6630,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:347>
 		String_t* L_1 = V_0;
 		String_t* L_2;
 		L_2 = HierarchySearchQueryDescriptor_BuildSystemFilterQuery_mCA55E38ED2C160F00E9168365D727F1AEF1804A3(__this, NULL);
@@ -6509,6 +6641,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* HierarchySearchQueryDescriptor_Buil
 
 IL_001c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:350>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_4;
 		L_4 = HierarchySearchQueryDescriptor_get_Filters_m7D26A9BFC776A25580D0D3E0204D29596CE6D1BE_inline(__this, NULL);
 		NullCheck(L_4);
@@ -6518,6 +6651,7 @@ IL_001c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:352>
 		String_t* L_5 = V_0;
 		NullCheck(L_5);
 		int32_t L_6;
@@ -6528,6 +6662,7 @@ IL_001c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:353>
 		String_t* L_7 = V_0;
 		String_t* L_8;
 		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_7, _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745, NULL);
@@ -6536,6 +6671,7 @@ IL_001c:
 
 IL_003a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:354>
 		String_t* L_9 = V_0;
 		String_t* L_10;
 		L_10 = HierarchySearchQueryDescriptor_BuildFilterQuery_mEA76C67D0718F63CD633E2B708B0B0174A6211A7(__this, NULL);
@@ -6546,6 +6682,7 @@ IL_003a:
 
 IL_0047:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:357>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_12;
 		L_12 = HierarchySearchQueryDescriptor_get_TextValues_mC857F86AE79D60D505D14D6789F6C6B3B5FD0DA5_inline(__this, NULL);
 		NullCheck(L_12);
@@ -6555,6 +6692,7 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:359>
 		String_t* L_13 = V_0;
 		NullCheck(L_13);
 		int32_t L_14;
@@ -6565,6 +6703,7 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:360>
 		String_t* L_15 = V_0;
 		String_t* L_16;
 		L_16 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_15, _stringLiteral2386E77CF610F786B06A91AF2C1B3FD2282D2745, NULL);
@@ -6573,6 +6712,7 @@ IL_0047:
 
 IL_0065:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:361>
 		String_t* L_17 = V_0;
 		String_t* L_18;
 		L_18 = HierarchySearchQueryDescriptor_BuildTextQuery_m8EC7ABED08D68C37BB2C264027F6D8EAAAAF3636(__this, NULL);
@@ -6583,11 +6723,12 @@ IL_0065:
 
 IL_0072:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:364>
 		String_t* L_20 = V_0;
 		return L_20;
 	}
 }
-// Method Definition Index: 59436
+// Method Definition Index: 59620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__cctor_m8EF8E8298F1EA50C2AE1C4069DD7780A1035BDFB (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6601,8 +6742,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__cctor_m8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC9B542871435950D7EDFFD12840CC31D2330CB29);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:199>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)2);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = L_0;
 		NullCheck(L_1);
@@ -6614,10 +6755,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__cctor_m8
 		HashSet_1__ctor_m9F8CD04799346CDC14E5D227FCC28B5A151A7C62(L_3, (RuntimeObject*)L_2, HashSet_1__ctor_m9F8CD04799346CDC14E5D227FCC28B5A151A7C62_RuntimeMethod_var);
 		((HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var))->___s_SystemFilters = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&((HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var))->___s_SystemFilters), (void*)L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:201>
 		HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* L_4 = (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9*)il2cpp_codegen_object_new(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var);
 		HierarchySearchQueryDescriptor__ctor_m7C24033C1656B46818ED2DF492D08ACEB590B3DF(L_4, (HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7*)NULL, (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)NULL, NULL);
 		((HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var))->___s_Empty = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&((HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var))->___s_Empty), (void*)L_4);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:203>
 		HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* L_5 = (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9*)il2cpp_codegen_object_new(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var);
 		HierarchySearchQueryDescriptor__ctor_m7C24033C1656B46818ED2DF492D08ACEB590B3DF(L_5, (HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7*)NULL, (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)NULL, NULL);
 		HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* L_6 = L_5;
@@ -6636,7 +6779,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor__cctor_m8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59437
+// Method Definition Index: 59621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m9D4224C3FD337D1F8712605036E3BF92F37A3959 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6654,7 +6797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__cctor_m9D4224C3FD337D1F87126050
 		return;
 	}
 }
-// Method Definition Index: 59438
+// Method Definition Index: 59622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m63E6DDFB1EC4295E0603D4F0CC0AA9365B345117 (U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6663,7 +6806,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__ctor_m63E6DDFB1EC4295E0603D4F0C
 		return;
 	}
 }
-// Method Definition Index: 59439
+// Method Definition Index: 59623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3C_ctorU3Eb__36_0_mEF6C3ED9361220C4A047FCA3C46C26096CE22942 (U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6* __this, HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65 ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6676,8 +6819,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3C_ctorU3Eb__36_0_mEF6C3ED93612
 	}
 	CHECKED_LOCAL(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticInit);
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:282>
 		CHECKED_LOCAL_INIT(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticInit,(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_0 = ((HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var))->___s_SystemFilters;
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -6689,7 +6832,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3C_ctorU3Eb__36_0_mEF6C3ED93612
 		return (bool)((((int32_t)L_2) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 59440
+// Method Definition Index: 59624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3C_ctorU3Eb__36_1_m8ECFE68178B688EEA0352C2BDEAF2C77B7B0BF19 (U3CU3Ec_t330619C4AB181465DB7944259F6D94901EC570C6* __this, HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65 ___0_f, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6702,8 +6845,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3C_ctorU3Eb__36_1_m8ECFE68178B6
 	}
 	CHECKED_LOCAL(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticInit);
 	CHECKED_LOCAL(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:283>
 		CHECKED_LOCAL_INIT(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticInit,(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		HashSet_1_tEFC6605F7DE53F71946C33FD371E53C3100F2178* L_0 = ((HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_StaticFields*)il2cpp_codegen_static_fields_for(HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9_il2cpp_TypeInfo_var))->___s_SystemFilters;
 		CHECKED_LOCAL_INIT(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_StaticInit,(HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -6723,11 +6866,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec_U3C_ctorU3Eb__36_1_m8ECFE68178B6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59441
+// Method Definition Index: 59625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t HierarchyUIDInfo_get_Size_m61DAD00A3BC8B9D1FD53A0AE1A95AAE7E7D86B6C (HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyUIDInfo.bindings.cs:26>
 		int32_t L_0 = __this->___m_Size;
 		return L_0;
 	}
@@ -6798,18 +6941,18 @@ IL2CPP_EXTERN_C void HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA31
 IL2CPP_EXTERN_C void HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_marshal_com_cleanup(HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 59442
+// Method Definition Index: 59626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_set_QueryParser_mB43B16415C0D0208DD5C4CEDE4BFE5A7F9CFA708 (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:114>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CQueryParserU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CQueryParserU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59443
+// Method Definition Index: 59627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* HierarchyViewModel_get_Query_mDA3284F8F7587BB8F1EE1B4EB10649622DB51E8E (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6840,7 +6983,7 @@ IL_000f:
 		return L_2;
 	}
 }
-// Method Definition Index: 59444
+// Method Definition Index: 59628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel__ctor_mF1A15D864B5DDB5C627681FBE1ECA0C1D5FA1C14 (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, intptr_t ___0_nativePtr, HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* ___1_hierarchyFlattened, intptr_t ___2_flattenedNodesPtr, int32_t ___3_flattenedNodesCount, intptr_t ___4_nodesPtr, int32_t ___5_nodesCount, uint32_t ___6_version, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6849,56 +6992,66 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel__ctor_mF1A15D864B5DDB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:156>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:158>
 		intptr_t L_0 = ___0_nativePtr;
 		__this->___m_Ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:159>
 		HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* L_1 = ___1_hierarchyFlattened;
 		NullCheck(L_1);
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_2 = L_1->___m_Hierarchy;
 		__this->___m_Hierarchy = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Hierarchy), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:160>
 		HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* L_3 = ___1_hierarchyFlattened;
 		__this->___m_HierarchyFlattened = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_HierarchyFlattened), (void*)L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:161>
 		intptr_t L_4 = ___2_flattenedNodesPtr;
 		int32_t L_5 = ___3_flattenedNodesCount;
 		ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E L_6;
 		memset((&L_6), 0, sizeof(L_6));
 		ReadOnlyNativeVector_1__ctor_mF7DD618935CE0A1EC2A43B7352BA3B629146BA34((&L_6), L_4, L_5, NULL);
 		__this->___m_FlattenedNodes = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:162>
 		intptr_t L_7 = ___4_nodesPtr;
 		int32_t L_8 = ___5_nodesCount;
 		ReadOnlyNativeVector_1_t53A6814B9ECC2D21CA860DE85D9AEB86D11F6F17 L_9;
 		memset((&L_9), 0, sizeof(L_9));
 		ReadOnlyNativeVector_1__ctor_m3E6D67CE32EF6A24BB28C7323BC21559AC743B18((&L_9), L_7, L_8, NULL);
 		__this->___m_Nodes = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:163>
 		uint32_t L_10 = ___6_version;
 		__this->___m_Version = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:164>
 		__this->___m_IsOwner = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:166>
 		DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06* L_11 = (DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06*)il2cpp_codegen_object_new(DefaultHierarchySearchQueryParser_t650A707671879288E1220306A75432DAC121CF06_il2cpp_TypeInfo_var);
 		DefaultHierarchySearchQueryParser__ctor_m34B870A817DCCCE6D243F045E5C83774B7054F8C(L_11, NULL);
 		HierarchyViewModel_set_QueryParser_mB43B16415C0D0208DD5C4CEDE4BFE5A7F9CFA708_inline(__this, L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:167>
 		return;
 	}
 }
-// Method Definition Index: 59445
+// Method Definition Index: 59629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Finalize_m8C8B86BC9957F69A15265E29D1F8DD0667C41704 (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		auto __finallyBlock = il2cpp::utils::Finally([&]
 		{
 
 FINALLY_0009:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:172>
 				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
 				return;
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:171>
 			HierarchyViewModel_Dispose_mC4D49DBFE5C0AF4AD436E84FD4FF66DC8F039CA0(__this, (bool)0, NULL);
 			goto IL_0010;
 		}
@@ -6914,10 +7067,11 @@ FINALLY_0009:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:172>
 		return;
 	}
 }
-// Method Definition Index: 59446
+// Method Definition Index: 59630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Dispose_m04F833515685BDDE10B411655AB31BF96FB48E1B (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6927,16 +7081,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Dispose_m04F833515685
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:179>
 		HierarchyViewModel_DestroyHandlerStates_m6144CD973EB315DA4E4C8DD67A57FC5291617F66(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:180>
 		HierarchyViewModel_Dispose_mC4D49DBFE5C0AF4AD436E84FD4FF66DC8F039CA0(__this, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:181>
 		CHECKED_LOCAL_INIT(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_StaticInit,(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:182>
 		return;
 	}
 }
-// Method Definition Index: 59447
+// Method Definition Index: 59631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_DestroyHandlerStates_m6144CD973EB315DA4E4C8DD67A57FC5291617F66 (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6946,12 +7103,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_DestroyHandlerStates_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Enumerator_tB7A4CBBEC7B56F4E2DADC323D049DF86365A37D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	RuntimeObject* G_B6_0 = NULL;
 	RuntimeObject* G_B5_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:236>
 		Dictionary_2_t2B0219D97818C66F021FE241CEC58951C7AA1345* L_0 = __this->___m_HandlerStates;
 		if (L_0)
 		{
@@ -6959,11 +7116,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_DestroyHandlerStates_
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:237>
 		return;
 	}
 
 IL_0009:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:239>
 		Dictionary_2_t2B0219D97818C66F021FE241CEC58951C7AA1345* L_1 = __this->___m_HandlerStates;
 		NullCheck(L_1);
 		ValueCollection_tC209C01D6142F8F2B9D3C0373F677D1E408D7802* L_2;
@@ -6991,8 +7150,10 @@ FINALLY_0039:
 
 IL_001c_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:239>
 				RuntimeObject* L_4;
 				L_4 = Enumerator_get_Current_m85256C351E55C2DE9B3F60F9841535EA1D897CCC_inline((&V_0), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:240>
 				RuntimeObject* L_5 = L_4;
 				if (L_5)
 				{
@@ -7013,6 +7174,7 @@ IL_0029_1:
 
 IL_002e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:239>
 				bool L_6;
 				L_6 = Enumerator_MoveNext_m0DCD4B7348B6500B962CDD477389353601314358((&V_0), NULL);
 				if (L_6)
@@ -7036,17 +7198,19 @@ IL_002e_1:
 
 IL_0047:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:242>
 		Dictionary_2_t2B0219D97818C66F021FE241CEC58951C7AA1345* L_7 = __this->___m_HandlerStates;
 		NullCheck(L_7);
 		Dictionary_2_Clear_m4DC84FF88DADC29A6420857D5BE3B5335401DB5B(L_7, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:243>
 		return;
 	}
 }
-// Method Definition Index: 59448
+// Method Definition Index: 59632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Dispose_mC4D49DBFE5C0AF4AD436E84FD4FF66DC8F039CA0 (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, bool ___0_disposing, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:247>
 		intptr_t L_0 = __this->___m_Ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -7056,6 +7220,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Dispose_mC4D49DBFE5C0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:249>
 		bool L_2 = __this->___m_IsOwner;
 		if (!L_2)
 		{
@@ -7063,25 +7228,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Dispose_mC4D49DBFE5C0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:250>
 		intptr_t L_3 = __this->___m_Ptr;
 		HierarchyViewModel_Destroy_m98A8D09575380A0F312FBA377F7049926BB00ECE(L_3, NULL);
 	}
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:252>
 		__this->___m_Ptr = 0;
 	}
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:255>
 		ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E* L_4 = (ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E*)(&__this->___m_FlattenedNodes);
 		il2cpp_codegen_initobj(L_4, sizeof(ReadOnlyNativeVector_1_t0DE13C6BA89CEDB2D828D3F45AA93F7EC7AD4A0E));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:256>
 		ReadOnlyNativeVector_1_t53A6814B9ECC2D21CA860DE85D9AEB86D11F6F17* L_5 = (ReadOnlyNativeVector_1_t53A6814B9ECC2D21CA860DE85D9AEB86D11F6F17*)(&__this->___m_Nodes);
 		il2cpp_codegen_initobj(L_5, sizeof(ReadOnlyNativeVector_1_t53A6814B9ECC2D21CA860DE85D9AEB86D11F6F17));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:257>
 		return;
 	}
 }
-// Method Definition Index: 59449
+// Method Definition Index: 59633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* HierarchyViewModel_FromIntPtr_m10B188DEE8064F7B36E08E3AAEB5F846CAD7C89D (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7090,10 +7260,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchyViewModel_t818D495B7E4AFC2E498598998
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1020>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -7117,7 +7287,7 @@ IL_000f:
 		return ((HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317*)CastclassSealed((RuntimeObject*)L_4, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59450
+// Method Definition Index: 59634
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Destroy_m98A8D09575380A0F312FBA377F7049926BB00ECE (intptr_t ___0_nativePtr, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7127,7 +7297,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_Destroy_m98A8D0957538
 	_il2cpp_icall_func = (HierarchyViewModel_Destroy_m98A8D09575380A0F312FBA377F7049926BB00ECE_ftn)il2cpp_codegen_resolve_icall ("Unity.Hierarchy.HierarchyViewModel::Destroy(System.IntPtr)");
 	_il2cpp_icall_func(___0_nativePtr);
 }
-// Method Definition Index: 59451
+// Method Definition Index: 59635
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyViewModel_CreateHierarchyViewModel_m011881197172C491EC012C2DC1C43B38F5AE0C49 (intptr_t ___0_nativePtr, intptr_t ___1_flattenedPtr, intptr_t ___2_flattenedNodesPtr, int32_t ___3_flattenedNodesCount, intptr_t ___4_nodesPtr, int32_t ___5_nodesCount, uint32_t ___6_version, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7136,8 +7306,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyViewModel_CreateHierarchyVi
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1121>
 		intptr_t L_0 = ___0_nativePtr;
 		intptr_t L_1 = ___1_flattenedPtr;
 		HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* L_2;
@@ -7156,14 +7326,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t HierarchyViewModel_CreateHierarchyVi
 		return L_10;
 	}
 }
-// Method Definition Index: 59452
+// Method Definition Index: 59636
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_UpdateHierarchyViewModel_mF8505CCD2E157B0FF16501D4522B866381A7F5D8 (intptr_t ___0_handlePtr, intptr_t ___1_flattenedNodesPtr, int32_t ___2_flattenedNodesCount, intptr_t ___3_nodesPtr, int32_t ___4_nodesCount, uint32_t ___5_version, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1126>
 		intptr_t L_0 = ___0_handlePtr;
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_1;
 		L_1 = HierarchyViewModel_FromIntPtr_m10B188DEE8064F7B36E08E3AAEB5F846CAD7C89D_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1127>
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_2 = L_1;
 		intptr_t L_3 = ___1_flattenedNodesPtr;
 		int32_t L_4 = ___2_flattenedNodesCount;
@@ -7172,6 +7343,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_UpdateHierarchyViewMo
 		ReadOnlyNativeVector_1__ctor_mF7DD618935CE0A1EC2A43B7352BA3B629146BA34((&L_5), L_3, L_4, NULL);
 		NullCheck(L_2);
 		L_2->___m_FlattenedNodes = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1128>
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_6 = L_2;
 		intptr_t L_7 = ___3_nodesPtr;
 		int32_t L_8 = ___4_nodesCount;
@@ -7180,22 +7352,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_UpdateHierarchyViewMo
 		ReadOnlyNativeVector_1__ctor_m3E6D67CE32EF6A24BB28C7323BC21559AC743B18((&L_9), L_7, L_8, NULL);
 		NullCheck(L_6);
 		L_6->___m_Nodes = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1129>
 		uint32_t L_10 = ___5_version;
 		NullCheck(L_6);
 		L_6->___m_Version = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1130>
 		return;
 	}
 }
-// Method Definition Index: 59453
+// Method Definition Index: 59637
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_InvokeFlagsChanged_m5082792FB149A23C8335FDC47CA8C3D73FAF61CE (intptr_t ___0_handlePtr, uint32_t ___1_flags, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9* G_B2_0 = NULL;
 	FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1135>
 		intptr_t L_0 = ___0_handlePtr;
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_1;
 		L_1 = HierarchyViewModel_FromIntPtr_m10B188DEE8064F7B36E08E3AAEB5F846CAD7C89D_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1136>
 		NullCheck(L_1);
 		FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9* L_2 = L_1->___FlagsChanged;
 		FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9* L_3 = L_2;
@@ -7215,23 +7390,25 @@ IL_0010:
 		uint32_t L_4 = ___1_flags;
 		NullCheck(G_B2_0);
 		FlagsChangedEventHandler_Invoke_mD1F44D210B32F0541EC40A3F4008D20DB122B293_inline(G_B2_0, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1137>
 		return;
 	}
 }
-// Method Definition Index: 59454
+// Method Definition Index: 59638
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HierarchyViewModel_SearchBegin_mC3201E10D659CD658BE6AFFC1F680FE4F9395813 (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* V_0 = NULL;
 	Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83 V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1142>
 		intptr_t L_0 = ___0_handlePtr;
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_1;
 		L_1 = HierarchyViewModel_FromIntPtr_m10B188DEE8064F7B36E08E3AAEB5F846CAD7C89D_inline(L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1143>
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_2 = V_0;
 		NullCheck(L_2);
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_3 = L_2->___m_Hierarchy;
@@ -7261,8 +7438,10 @@ FINALLY_003b:
 
 IL_001d_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1143>
 				HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_6;
 				L_6 = Enumerator_get_Current_m7D70CAF47D0A1020791233A20ED007CBC386DD64_inline((&V_1), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1144>
 				HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_7 = V_0;
 				NullCheck(L_7);
 				HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* L_8;
@@ -7274,6 +7453,7 @@ IL_001d_1:
 
 IL_0030_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1143>
 				bool L_10;
 				L_10 = Enumerator_MoveNext_mF41149CF855F3F56B56FACE2CE8AB69C6393DC1A_inline((&V_1), NULL);
 				if (L_10)
@@ -7297,10 +7477,11 @@ IL_0030_1:
 
 IL_0049:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1145>
 		return;
 	}
 }
-// Method Definition Index: 59455
+// Method Definition Index: 59639
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* HierarchyViewModel_get_Query_Injected_m9E2068EA6BEFE23A6EBEB3572862597E62D20A40 (intptr_t ___0__unity_self, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7319,11 +7500,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HierarchySearchQueryDescriptor_t36834635EE9FE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 59456
+// Method Definition Index: 59640
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t BindingsMarshaller_ConvertToUnmanaged_m52E096FAAF3CF5234E1AE512EAC1D27A08C42AD0 (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___0_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:22>
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_0 = ___0_viewModel;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_Ptr;
@@ -7361,7 +7542,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_FlagsChangedEventHandler_tFA2E363C3
 	il2cppPInvokeFunc(___0_flags);
 
 }
-// Method Definition Index: 59457
+// Method Definition Index: 59641
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FlagsChangedEventHandler__ctor_m9647BB047C448CD989B6DC6300C4F4259D22475C (FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7396,7 +7577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FlagsChangedEventHandler__ctor_m9647BB04
 	}
 	__this->___extra_arg = (intptr_t)FlagsChangedEventHandler_Invoke_mD1F44D210B32F0541EC40A3F4008D20DB122B293_Multicast;
 }
-// Method Definition Index: 59458
+// Method Definition Index: 59642
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FlagsChangedEventHandler_Invoke_mD1F44D210B32F0541EC40A3F4008D20DB122B293 (FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9* __this, uint32_t ___0_flags, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7422,11 +7603,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FlagsChangedEventHandler_Invoke_mD1F44D2
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 59341
+// Method Definition Index: 59525
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t BindingsMarshaller_ConvertToUnmanaged_m9246A64428256DB379922AEDEBB6CC6DF65BDA06_inline (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* ___0_handler, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:24>
 		HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* L_0 = ___0_handler;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_Ptr;
@@ -7483,7 +7664,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 59361
+// Method Definition Index: 59545
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* Hierarchy_FromIntPtr_m8E935E3D910488B516DD7B087EB778458136D8C7_inline (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7492,10 +7673,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Hierarchy_t6C500307C045A73F46DA5B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:644>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -7519,7 +7700,7 @@ IL_000f:
 		return ((Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E*)CastclassSealed((RuntimeObject*)L_4, Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59376
+// Method Definition Index: 59560
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* HierarchyCommandList_FromIntPtr_m3FA698CC8809DA9CAC1571CE27AA2F5CBB404518_inline (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7528,10 +7709,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyCommandList_tCB0973CD2E5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyCommandList.bindings.cs:344>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -7555,7 +7736,7 @@ IL_000f:
 		return ((HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8*)CastclassSealed((RuntimeObject*)L_4, HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59303
+// Method Definition Index: 59487
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* HierarchyNodeTypeHandlerBase_FromIntPtr_m267C97E11A9C666435EC622B34524D5C51040057_inline (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7564,10 +7745,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:296>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -7591,7 +7772,7 @@ IL_000f:
 		return ((HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9*)CastclassClass((RuntimeObject*)L_4, HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59449
+// Method Definition Index: 59633
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* HierarchyViewModel_FromIntPtr_m10B188DEE8064F7B36E08E3AAEB5F846CAD7C89D_inline (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7600,10 +7781,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyViewModel_t818D495B7E4AF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:1020>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -7627,16 +7808,16 @@ IL_000f:
 		return ((HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317*)CastclassSealed((RuntimeObject*)L_4, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59441
+// Method Definition Index: 59625
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HierarchyUIDInfo_get_Size_m61DAD00A3BC8B9D1FD53A0AE1A95AAE7E7D86B6C_inline (HierarchyUIDInfo_t83162DE9996B403FE9850EB82F43B93669FE0B6D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyUIDInfo.bindings.cs:26>
 		int32_t L_0 = __this->___m_Size;
 		return L_0;
 	}
 }
-// Method Definition Index: 59342
+// Method Definition Index: 59526
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConstructorScope_set_Ptr_m8D6008088DEE97BDE40CE073816B08843054999E_inline (intptr_t ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7645,14 +7826,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConstructorScope_set_Ptr_m8D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:41>
 		intptr_t L_0 = ___0_value;
 		((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_Ptr = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59343
+// Method Definition Index: 59527
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConstructorScope_set_Hierarchy_m288E75AB12EA1E687120E6B4E982BDF0709F5414_inline (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7661,15 +7842,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConstructorScope_set_Hierarc
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:42>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = ___0_value;
 		((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_Hierarchy = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_Hierarchy), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59344
+// Method Definition Index: 59528
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConstructorScope_set_CommandList_mDCAC16E11D8320D299A51DAE39487FB3380E3FF9_inline (HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7678,44 +7859,45 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ConstructorScope_set_Command
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:43>
 		HierarchyCommandList_tCB0973CD2E5ADE0F39F3BA4503F5278BA35883E8* L_0 = ___0_value;
 		((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_CommandList = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(ConstructorScope_t243AC9846E4D3E3E27A0608F35BA425299DDE392_il2cpp_TypeInfo_var))->___m_CommandList), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59347
+// Method Definition Index: 59531
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBaseEnumerable__ctor_m74A6F14CF8E83EF2018C457BDD801C6BCCC0BCBF_inline (HierarchyNodeTypeHandlerBaseEnumerable_t26ADB6758ABA4C29812D07C8087A05BBBC7DEA83* __this, Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___0_hierarchy, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:16>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = ___0_hierarchy;
 		__this->___m_Hierarchy = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Hierarchy), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:17>
 		return;
 	}
 }
-// Method Definition Index: 59369
+// Method Definition Index: 59553
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t BindingsMarshaller_ConvertToUnmanaged_mC3E475AD08E91CADD158522F66375780E9F0E6F0_inline (Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* ___0_hierarchy, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/Hierarchy.bindings.cs:24>
 		Hierarchy_t6C500307C045A73F46DA5BBF9EF6F56DB365B04E* L_0 = ___0_hierarchy;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_Ptr;
 		return L_1;
 	}
 }
-// Method Definition Index: 59371
+// Method Definition Index: 59555
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HandlerCreatedEventHandler_Invoke_mB7854DC8A22AA8AD7667FA627F0CC27C11418A59_inline (HandlerCreatedEventHandler_tA8431665B5DAB9B418CE64AB856392B88F574954* __this, HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* ___0_handler, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_handler, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 59383
+// Method Definition Index: 59567
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD* HierarchyFlattened_FromIntPtr_m056568C851831B34FDEF288EB6283D9412D0C150_inline (intptr_t ___0_handlePtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7724,10 +7906,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyFlattened_t465DE25ECB063
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattened.bindings.cs:297>
 		intptr_t L_0 = ___0_handlePtr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -7751,65 +7933,65 @@ IL_000f:
 		return ((HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD*)CastclassSealed((RuntimeObject*)L_4, HierarchyFlattened_t465DE25ECB06310A69E88D6BE1770EA7DBBF74BD_il2cpp_TypeInfo_var));
 	}
 }
-// Method Definition Index: 59388
+// Method Definition Index: 59572
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 HierarchyFlattenedNode_get_Node_m3300E071E1C9AE0841FF14B78F87529A3F0270A7_inline (HierarchyFlattenedNode_t793C747B4D66D72DE99572428261F0A6E59A4300* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyFlattenedNode.bindings.cs:34>
 		HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704 L_0 = __this->___m_Node;
 		return L_0;
 	}
 }
-// Method Definition Index: 59396
+// Method Definition Index: 59580
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HierarchyNode_get_Id_mF2B5D36F53FAD484A8B5BCF36BB70BD85B0D06C8_inline (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:30>
 		int32_t L_0 = __this->___m_Id;
 		return L_0;
 	}
 }
-// Method Definition Index: 59397
+// Method Definition Index: 59581
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HierarchyNode_get_Version_m0A17AB68CE616656EFF72AB94A5B02824CCD0DEF_inline (HierarchyNode_t6A6A738223CC5D7FB463CAF6F379C48726891704* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNode.bindings.cs:35>
 		int32_t L_0 = __this->___m_Version;
 		return L_0;
 	}
 }
-// Method Definition Index: 59405
+// Method Definition Index: 59589
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HierarchyNodeType_get_Id_mB584AF3C7EE66323EE1C3CFDEFF400B5E30CFB2E_inline (HierarchyNodeType_tF0B0A1E582FD08D79B6BB90BA936D54B13AB47A3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyNodeType.bindings.cs:28>
 		int32_t L_0 = __this->___m_Id;
 		return L_0;
 	}
 }
-// Method Definition Index: 59413
+// Method Definition Index: 59597
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_get_Name_m0669ABA00F5156E06B704544AE30B70FF059CF2D_inline (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:75>
 		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59415
+// Method Definition Index: 59599
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t HierarchySearchFilter_get_Op_m6075B3B7DC8D0E011EC76F929D7CB05E01E16A94_inline (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:94>
 		int32_t L_0 = __this->___U3COpU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59414
+// Method Definition Index: 59598
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* HierarchySearchFilter_get_Value_mD9D097264FAFD84679DFF24EBB7A5DDAF0422CE9_inline (HierarchySearchFilter_tF29BB2EAA1077E1A1F070C6144227AF48123AF65* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:80>
 		String_t* L_0 = __this->___U3CValueU3Ek__BackingField;
 		return L_0;
 	}
@@ -7823,116 +8005,116 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 59420
+// Method Definition Index: 59604
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* HierarchySearchQueryDescriptor_get_SystemFilters_m2EE3E917292F2FFBE7BE3947825D96835ADEDC6E_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:220>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = __this->___U3CSystemFiltersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59424
+// Method Definition Index: 59608
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* HierarchySearchQueryDescriptor_get_TextValues_mC857F86AE79D60D505D14D6789F6C6B3B5FD0DA5_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:230>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = __this->___U3CTextValuesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59422
+// Method Definition Index: 59606
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* HierarchySearchQueryDescriptor_get_Filters_m7D26A9BFC776A25580D0D3E0204D29596CE6D1BE_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:225>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = __this->___U3CFiltersU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 59423
+// Method Definition Index: 59607
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_Filters_m71FBF5269CD15DB9C64D9ACD31F70E476CD00A8D_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:225>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = ___0_value;
 		__this->___U3CFiltersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFiltersU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59421
+// Method Definition Index: 59605
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_SystemFilters_m6968284953A186AEAC1DA6C04526EE41A173F600_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:220>
 		HierarchySearchFilterU5BU5D_tDF99D7B60295BAF05613F6B1B7B861BE2AB089F7* L_0 = ___0_value;
 		__this->___U3CSystemFiltersU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CSystemFiltersU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59425
+// Method Definition Index: 59609
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_TextValues_m017B6DB0FF641AFE378EA2ECAE545975F4964471_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:230>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_0 = ___0_value;
 		__this->___U3CTextValuesU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CTextValuesU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59427
+// Method Definition Index: 59611
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_Invalid_mB39F85C58907EA8D6E5B81A172D3F8296FD1EB94_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:240>
 		bool L_0 = ___0_value;
 		__this->___U3CInvalidU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59426
+// Method Definition Index: 59610
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchySearchQueryDescriptor_set_Strict_m7239912F9481C8EC715361DDB68D220E6762868F_inline (HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchySearch.bindings.cs:235>
 		bool L_0 = ___0_value;
 		__this->___U3CStrictU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 59456
+// Method Definition Index: 59640
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t BindingsMarshaller_ConvertToUnmanaged_m52E096FAAF3CF5234E1AE512EAC1D27A08C42AD0_inline (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___0_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:22>
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_0 = ___0_viewModel;
 		NullCheck(L_0);
 		intptr_t L_1 = L_0->___m_Ptr;
 		return L_1;
 	}
 }
-// Method Definition Index: 59442
+// Method Definition Index: 59626
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchyViewModel_set_QueryParser_mB43B16415C0D0208DD5C4CEDE4BFE5A7F9CFA708_inline (HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/ScriptBindings/HierarchyViewModel.bindings.cs:114>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CQueryParserU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CQueryParserU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 59458
+// Method Definition Index: 59642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void FlagsChangedEventHandler_Invoke_mD1F44D210B32F0541EC40A3F4008D20DB122B293_inline (FlagsChangedEventHandler_tFA2E363C3F5594D52444475D5A36C2B7686548B9* __this, uint32_t ___0_flags, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, uint32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_flags, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 59351
+// Method Definition Index: 59535
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* Enumerator_get_Current_m7D70CAF47D0A1020791233A20ED007CBC386DD64_inline (Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7942,8 +8124,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:56>
 		IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* L_0 = __this->___m_Handlers;
 		int32_t L_1 = __this->___m_Index;
 		NullCheck(L_0);
@@ -7955,23 +8137,23 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR HierarchyNodeTypeHandlerBase_tFBC
 		return L_4;
 	}
 }
-// Method Definition Index: 59304
+// Method Definition Index: 59488
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void HierarchyNodeTypeHandlerBase_Internal_SearchBegin_m5083C61885F02262CFB5DB9260511D6158DADF74_inline (HierarchyNodeTypeHandlerBase_tFBC87BEE2FAA4002BAF4B067DEBEEB69BAF1E7A9* __this, HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* ___0_query, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* ___1_viewModel, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBase.cs:299>
 		HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9* L_0 = ___0_query;
 		HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* L_1 = ___1_viewModel;
 		VirtualActionInvoker2< HierarchySearchQueryDescriptor_t36834635EE9FE1B55D6FF5D229BF87F5C2C60CD9*, HierarchyViewModel_t818D495B7E4AFC2E498598998847F9779E0DA317* >::Invoke(12, __this, L_0, L_1);
 		return;
 	}
 }
-// Method Definition Index: 59352
+// Method Definition Index: 59536
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mF41149CF855F3F56B56FACE2CE8AB69C6393DC1A_inline (Enumerator_t24AA5F11ED3A2E12B531F60032DED228CA0EFD26* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/HierarchyCore/Managed/HierarchyNodeTypeHandlerBaseEnumerable.cs:64>
 		int32_t L_0 = __this->___m_Index;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_0, 1));
 		int32_t L_1 = V_0;

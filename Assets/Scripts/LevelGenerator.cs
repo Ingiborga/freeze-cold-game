@@ -79,7 +79,7 @@ public class LevelGenerator : MonoBehaviour
     void Update()
     {
         if (player == null || bar == null) return;
-        if (player.position.y < bar.position.y - 5f) { 
+        if (player.position.y < bar.position.y - 10f) { 
             if (PlayerPrefs.HasKey("PlayerScore"))
             {
                 int new_score = PlayerPrefs.GetInt("PlayerScore") +curr_score;

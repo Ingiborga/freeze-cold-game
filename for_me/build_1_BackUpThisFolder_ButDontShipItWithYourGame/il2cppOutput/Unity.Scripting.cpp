@@ -3079,7 +3079,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56395
+// Method Definition Index: 56560
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mB5CD0271BC9DF27C65AA7104B9E9932972C83CF5 (EmbeddedAttribute_t8FA4C9A492E68E194EC5473CA956EE0DA7F25816* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3096,7 +3096,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_mB5CD0271BC9DF27
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56396
+// Method Definition Index: 56561
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_mCAEE826162BE2B76BEB259C48EB5DBBE0AF3F7DD (NullableAttribute_t8D3385E1C36146DAD1E18BAE1DAFD2B81C09F4C7* __this, uint8_t ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3118,7 +3118,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_mCAEE826162BE2B7
 		return;
 	}
 }
-// Method Definition Index: 56397
+// Method Definition Index: 56562
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_mB6DF9FFD21C5498B646D4C450D565BAA0E753DC5 (NullableAttribute_t8D3385E1C36146DAD1E18BAE1DAFD2B81C09F4C7* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3138,7 +3138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableAttribute__ctor_mB6DF9FFD21C5498
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56398
+// Method Definition Index: 56563
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableContextAttribute__ctor_m187CB36A0C0F734D3023FE788BFE33268F617B88 (NullableContextAttribute_tBBF2CB6EA3272F73AFB223721797E4105A8316AC* __this, uint8_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3157,7 +3157,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullableContextAttribute__ctor_m187CB36A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56399
+// Method Definition Index: 56564
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m5C8710D6D44309F2060E667053F6CB773F433458 (RefSafetyRulesAttribute_tE921D4C08FD59C4E7E687447FD23C021579EC34E* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3176,7 +3176,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m5C8710D6D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56400
+// Method Definition Index: 56565
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlwaysLinkAssemblyAttribute__ctor_m5B6BF3F584C892852C1363A9835CE56A6D866D81 (AlwaysLinkAssemblyAttribute_t04609BB4DF117A682B5D0301C17A2D19FD7A594F* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3193,7 +3193,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AlwaysLinkAssemblyAttribute__ctor_m5B6BF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56401
+// Method Definition Index: 56566
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequireAttributeUsagesAttribute__ctor_mC30A88386F8413ABF214EB719710B55C472A43EC (RequireAttributeUsagesAttribute_t248630B6CC5BD11BF65E9876453B174463D4BCA1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3210,7 +3210,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequireAttributeUsagesAttribute__ctor_mC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56402
+// Method Definition Index: 56567
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequireDerivedAttribute__ctor_m347CF2272BFAA2CAB95E6F0B40363B3E7C5578C7 (RequireDerivedAttribute_tE68B2D0BF58A9C281EF55BCECCA179A08236F2A3* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3227,7 +3227,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequireDerivedAttribute__ctor_m347CF2272
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56403
+// Method Definition Index: 56568
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequireImplementorsAttribute__ctor_m07FD23A6004B3F772D997A9BDB3576AAFCAC4E25 (RequireImplementorsAttribute_t08AF253AE367DFCDAD52D1CF34E7B394AC230BEB* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3244,12 +3244,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequireImplementorsAttribute__ctor_m07FD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56404
+// Method Definition Index: 56569
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredInterfaceAttribute__ctor_m16E46D91BB4B6C1C61C002181FA835614134A19D (RequiredInterfaceAttribute_t523025EAD206EAB96EDF0AD342BD60B1A6FF8B35* __this, Type_t* ___0_interfaceType, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/CoreAttributes/RequiredInterfaceAttribute.cs:8>
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/CoreAttributes/RequiredInterfaceAttribute.cs:10>
 		return;
 	}
 }
@@ -3261,7 +3262,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredInterfaceAttribute__ctor_m16E46D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56405
+// Method Definition Index: 56570
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredMemberAttribute__ctor_m3A05DA0A259684F29C2A0804656442D90EF59076 (RequiredMemberAttribute_t34DF07D029354F5A18A8A3E5CE690095E245BE23* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3278,7 +3279,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredMemberAttribute__ctor_m3A05DA0A2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56406
+// Method Definition Index: 56571
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PreserveAttribute__ctor_m309A053BAB9AA4958B0ABF1F8215D8546CD46DDF (PreserveAttribute_t9822DD417EF7291163379C9A427C869AA2ABAC62* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3295,7 +3296,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PreserveAttribute__ctor_m309A053BAB9AA49
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56407
+// Method Definition Index: 56572
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredByAssemblyAttribute__ctor_m232D67D03A72F2D4F0E7532A2577127576151679 (RequiredByAssemblyAttribute_t50529AD721487191173213DD6D4D36FEC7B20C5D* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3312,7 +3313,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RequiredByAssemblyAttribute__ctor_m232D6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56415
+// Method Definition Index: 56580
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3322,14 +3323,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_ScriptingCoreDebug_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:13>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0 = ((Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticFields*)il2cpp_codegen_static_fields_for(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var))->____scriptingCoreDebug;
 		return L_0;
 	}
 }
-// Method Definition Index: 56416
+// Method Definition Index: 56581
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_set_ScriptingCoreDebug_m85A1D3BE8EB0DB58312C79849E5DDB8E823E835C (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3340,10 +3341,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_set_ScriptingCoreDebug_m85A1D3BE8E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* G_B2_0 = NULL;
 	RuntimeObject* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:15>
 		RuntimeObject* L_0 = ___0_value;
 		RuntimeObject* L_1 = L_0;
 		if (L_1)
@@ -3367,7 +3368,7 @@ IL_000a:
 		return;
 	}
 }
-// Method Definition Index: 56417
+// Method Definition Index: 56582
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Debug_IsDiagnosticSwitchEnabled_m99D50D23AC48B01C5F23E6AE3CC41BC2F6EC07DB (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3378,8 +3379,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Debug_IsDiagnosticSwitchEnabled_m99D50D2
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:18>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3390,7 +3391,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Debug_IsDiagnosticSwitchEnabled_m99D50D2
 		return L_2;
 	}
 }
-// Method Definition Index: 56418
+// Method Definition Index: 56583
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_mDD6758DE6E298808C32E5572A881878E2270B02A (String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3401,8 +3402,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_mDD6758DE6E298808C32E5572A8818
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:19>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3412,7 +3413,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_mDD6758DE6E298808C32E5572A8818
 		return;
 	}
 }
-// Method Definition Index: 56419
+// Method Definition Index: 56584
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mC1396FF5FBE0D5760C40370630060BDEF2A9745F (String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3423,8 +3424,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mC1396FF5FBE0D5760C403706
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:20>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3434,7 +3435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mC1396FF5FBE0D5760C403706
 		return;
 	}
 }
-// Method Definition Index: 56420
+// Method Definition Index: 56585
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mBF2D9C499BC5A865B80EF5B7C061F910C5899D2E (String_t* ___0_message, Exception_t* ___1_exception, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3446,8 +3447,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mBF2D9C499BC5A865B80EF5B7
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:21>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3460,7 +3461,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mBF2D9C499BC5A865B80EF5B7
 		return;
 	}
 }
-// Method Definition Index: 56421
+// Method Definition Index: 56586
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogException_m01141F6D4B7357AB0210BF0D5D2D5B9EA1DF05B7 (Exception_t* ___0_exception, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3471,8 +3472,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogException_m01141F6D4B7357AB0210
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:22>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3482,7 +3483,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogException_m01141F6D4B7357AB0210
 		return;
 	}
 }
-// Method Definition Index: 56422
+// Method Definition Index: 56587
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Assert_mA634AA3CD60BD3FCF6C51A535E0551531863B626 (bool ___0_condition, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3493,8 +3494,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Assert_mA634AA3CD60BD3FCF6C51A535E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:24>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3504,7 +3505,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Assert_mA634AA3CD60BD3FCF6C51A535E
 		return;
 	}
 }
-// Method Definition Index: 56423
+// Method Definition Index: 56588
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_AssertMsg_m0123B20C63A8F4F7F2E4632AF4AEF1C695FB71FC (bool ___0_condition, String_t* ___1_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3515,8 +3516,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_AssertMsg_m0123B20C63A8F4F7F2E4632
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:26>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3527,7 +3528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_AssertMsg_m0123B20C63A8F4F7F2E4632
 		return;
 	}
 }
-// Method Definition Index: 56424
+// Method Definition Index: 56589
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Debug_RunAssemblyLoadContextLeakDetection_m39C7C154C4B3F5E888F5741D097CDF97B2C82B02 (List_1_t6D4D3AAF46D9E2944E578579CE720FABFD990C26* ___0_assemblyLoadContextWeakHandles, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3538,8 +3539,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Debug_RunAssemblyLoadContextLeakDetectio
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:27>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0;
 		L_0 = Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline(NULL);
@@ -3550,7 +3551,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Debug_RunAssemblyLoadContextLeakDetectio
 		return L_2;
 	}
 }
-// Method Definition Index: 56425
+// Method Definition Index: 56590
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug__cctor_m19BAE4553FC088908EE78E719375AF7FA42F59FD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3560,8 +3561,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug__cctor_m19BAE4553FC088908EE78E7193
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:10>
 		DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* L_0 = (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191*)il2cpp_codegen_object_new(DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191_il2cpp_TypeInfo_var);
 		DefaultScriptingCoreDebug__ctor_m21DEFCA37B244E5F6EA41D0B8B40F8747CB64272(L_0, NULL);
 		((Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticFields*)il2cpp_codegen_static_fields_for(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var))->____scriptingCoreDebug = L_0;
@@ -3577,15 +3578,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug__cctor_m19BAE4553FC088908EE78E7193
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56426
+// Method Definition Index: 56591
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DefaultScriptingCoreDebug_IsDiagnosticSwitchEnabled_mBEEA95D1A7FAA619E164675F678C29351289AB7B (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:31>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56427
+// Method Definition Index: 56592
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_Log_m60FDA33EE5D228A2BBADB79104A26936CBD9A5F6 (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3593,7 +3594,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_Log_m60FDA33EE
 		return;
 	}
 }
-// Method Definition Index: 56428
+// Method Definition Index: 56593
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_LogError_m4F6552F5DF360166E69831E0B59873C4EA0D3ED8 (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, String_t* ___0_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3601,7 +3602,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_LogError_m4F65
 		return;
 	}
 }
-// Method Definition Index: 56429
+// Method Definition Index: 56594
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_LogException_m13569E436B596F5C3EA5C4C9D07E24BB48AB8C85 (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, Exception_t* ___0_exception, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3609,7 +3610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_LogException_m
 		return;
 	}
 }
-// Method Definition Index: 56430
+// Method Definition Index: 56595
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_LogExceptionFatal_mC3E59A2F8EDC5FA495997E5E74FF02EEF8227A06 (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, Exception_t* ___0_exception, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3617,7 +3618,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_LogExceptionFa
 		return;
 	}
 }
-// Method Definition Index: 56431
+// Method Definition Index: 56596
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_Assert_m835532FD020FFD2099EA196209274103FAF9FDDD (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, bool ___0_condition, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3625,7 +3626,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_Assert_m835532
 		return;
 	}
 }
-// Method Definition Index: 56432
+// Method Definition Index: 56597
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_AssertMsg_m2B935096A6707770D18A167775E7AA6A3AEE935C (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, bool ___0_condition, String_t* ___1_message, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3633,15 +3634,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug_AssertMsg_m2B9
 		return;
 	}
 }
-// Method Definition Index: 56433
+// Method Definition Index: 56598
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DefaultScriptingCoreDebug_RunAssemblyLoadContextLeakDetection_mAAC4895A9DD63923F014AB1870C307B2866A29B6 (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, List_1_t6D4D3AAF46D9E2944E578579CE720FABFD990C26* ___0_assemblyLoadContextWeakHandles, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:41>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 56434
+// Method Definition Index: 56599
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug__ctor_m21DEFCA37B244E5F6EA41D0B8B40F8747CB64272 (DefaultScriptingCoreDebug_tF901817FA9AF54F956DD03E08ABF86DBD4B41191* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3658,7 +3659,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DefaultScriptingCoreDebug__ctor_m21DEFCA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56442
+// Method Definition Index: 56607
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Profiling_Initialize_mFAEF8188E58AE9D7950F10C4245B5671FB7F2861 (ProfilerCallbacks_t930F495C18995D02F4183D528FBF80B8F4CEE82F ___0_callbacks, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3667,36 +3668,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Profiling_Initialize_mFAEF8188E58AE9D795
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:41>
 		ProfilerCallbacks_t930F495C18995D02F4183D528FBF80B8F4CEE82F L_0 = ___0_callbacks;
 		((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56443
+// Method Definition Index: 56608
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DomainReloadPhaseScope_t57E238DD249B00CF6B34284A000AF25D5A0B681A Profiling_DomainReloadPhase1_m750974A3B036ED58CA18CA30DBADC481634C3A66 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:70>
 		DomainReloadPhaseScope_t57E238DD249B00CF6B34284A000AF25D5A0B681A L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		DomainReloadPhaseScope__ctor_mD11DA44DBF1AD6FA7995F95BE9D4BEA4918197B7((&L_0), 1, 2, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 56444
+// Method Definition Index: 56609
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DomainReloadPhaseScope_t57E238DD249B00CF6B34284A000AF25D5A0B681A Profiling_DomainReloadPhase2_mDDB63481AB355F4ACC6DBBD1C8C2D93FE51ED788 (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:73>
 		DomainReloadPhaseScope_t57E238DD249B00CF6B34284A000AF25D5A0B681A L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		DomainReloadPhaseScope__ctor_mD11DA44DBF1AD6FA7995F95BE9D4BEA4918197B7((&L_0), 3, 4, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 56445
+// Method Definition Index: 56610
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Profiling_EmitPhase_m39CC53A33CFD827A1F0969E33D87569B5E4BFB08 (int32_t ___0_phase, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3705,9 +3706,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Profiling_EmitPhase_m39CC53A33CFD827A1F0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:77>
 		void* L_0 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_domain_reload_phase;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((intptr_t)L_0) == ((intptr_t)L_1)))
@@ -3716,6 +3717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Profiling_EmitPhase_m39CC53A33CFD827A1F0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:78>
 		void* L_2 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_domain_reload_phase;
 		V_0 = L_2;
 		int32_t L_3 = ___0_phase;
@@ -3726,10 +3728,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Profiling_EmitPhase_m39CC53A33CFD827A1F0
 
 IL_0020:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 56446
+// Method Definition Index: 56611
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D Profiling_GetStaticMarker_mB45DF5E29600931D900BFF6853BEB3594574C327 (String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3738,13 +3741,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Il2CppChar* V_1 = NULL;
 	String_t* V_2 = NULL;
 	void* V_3 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:83>
 		void* L_0 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_get_static;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_1))))
@@ -3753,6 +3756,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:84>
 		il2cpp_codegen_initobj((&V_0), sizeof(ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D));
 		ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D L_2 = V_0;
 		return L_2;
@@ -3762,6 +3766,7 @@ IL_0018:
 	{
 		String_t* L_3 = ___0_name;
 		V_2 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:86>
 		String_t* L_4 = V_2;
 		uintptr_t L_5 = (il2cpp_codegen_conv<uintptr_t,String_t*,intptr_t,false,false>(L_4,NULL));
 		V_1 = (Il2CppChar*)L_5;
@@ -3780,6 +3785,7 @@ IL_0018:
 
 IL_0028:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:88>
 		void* L_9 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_get_static;
 		V_3 = L_9;
 		String_t* L_10 = ___0_name;
@@ -3790,6 +3796,7 @@ IL_0028:
 		void* L_13 = V_3;
 		typedef intptr_t (CDECL *func_L_14)(int32_t,Il2CppChar*);
 		intptr_t L_15 = ((func_L_14)L_13)(L_11, L_12);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:89>
 		ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D L_16;
 		memset((&L_16), 0, sizeof(L_16));
 		ProfilerMarker__ctor_m1AB1DF619A33E7703A9771CBFE1302B6FD233612_inline((&L_16), L_15, NULL);
@@ -3804,23 +3811,29 @@ IL_0028:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56447
+// Method Definition Index: 56612
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCallbacks__ctor_m9026DEE3FA8E26B3CF15B4078141C43D74BADE3F (ProfilerCallbacks_t930F495C18995D02F4183D528FBF80B8F4CEE82F* __this, void* ___0_profiler_marker_create, void* ___1_profiler_marker_get_static, void* ___2_profiler_marker_begin_with_string, void* ___3_profiler_marker_begin, void* ___4_profiler_marker_end, void* ___5_profiler_domain_reload_phase, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:22>
 		void* L_0 = ___0_profiler_marker_create;
 		__this->___profiler_marker_create = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:23>
 		void* L_1 = ___1_profiler_marker_get_static;
 		__this->___profiler_marker_get_static = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:24>
 		void* L_2 = ___2_profiler_marker_begin_with_string;
 		__this->___profiler_marker_begin_with_string = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:25>
 		void* L_3 = ___3_profiler_marker_begin;
 		__this->___profiler_marker_begin = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:26>
 		void* L_4 = ___4_profiler_marker_end;
 		__this->___profiler_marker_end = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:27>
 		void* L_5 = ___5_profiler_domain_reload_phase;
 		__this->___profiler_domain_reload_phase = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:28>
 		return;
 	}
 }
@@ -3840,23 +3853,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerCallbacks__ctor_m9026DEE3FA8E26B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56448
+// Method Definition Index: 56613
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DomainReloadPhaseScope__ctor_mD11DA44DBF1AD6FA7995F95BE9D4BEA4918197B7 (DomainReloadPhaseScope_t57E238DD249B00CF6B34284A000AF25D5A0B681A* __this, int32_t ___0_startPhase, int32_t ___1_endPhase, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:62>
 		int32_t L_0 = ___1_endPhase;
 		__this->____endPhase = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:63>
 		int32_t L_1 = ___0_startPhase;
 		Profiling_EmitPhase_m39CC53A33CFD827A1F0969E33D87569B5E4BFB08(L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:64>
 		return;
 	}
 }
-// Method Definition Index: 56449
+// Method Definition Index: 56614
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DomainReloadPhaseScope_Dispose_m3EDF24EF6F59B2C7C3542544A39C438C9F86D923 (DomainReloadPhaseScope_t57E238DD249B00CF6B34284A000AF25D5A0B681A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:66>
 		int32_t L_0 = __this->____endPhase;
 		Profiling_EmitPhase_m39CC53A33CFD827A1F0969E33D87569B5E4BFB08(L_0, NULL);
 		return;
@@ -3876,17 +3891,18 @@ IL2CPP_EXTERN_C  void DomainReloadPhaseScope_Dispose_m3EDF24EF6F59B2C7C3542544A3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56450
+// Method Definition Index: 56615
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_m1AB1DF619A33E7703A9771CBFE1302B6FD233612 (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, intptr_t ___0_existingPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:111>
 		intptr_t L_0 = ___0_existingPtr;
 		__this->___ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:112>
 		return;
 	}
 }
-// Method Definition Index: 56451
+// Method Definition Index: 56616
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_mA98362A704FE2F8F5C21AD1309E7EA80EAA5F81D (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3895,11 +3911,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_mA98362A704FE2F8F5C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Il2CppChar* V_0 = NULL;
 	String_t* V_1 = NULL;
 	void* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:116>
 		void* L_0 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_create;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((!(((uintptr_t)L_0) == ((uintptr_t)L_1))))
@@ -3908,7 +3924,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_mA98362A704FE2F8F5C
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:118>
 		__this->___ptr = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:119>
 		return;
 	}
 
@@ -3916,6 +3934,7 @@ IL_001a:
 	{
 		String_t* L_2 = ___0_name;
 		V_1 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:122>
 		String_t* L_3 = V_1;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,String_t*,intptr_t,false,false>(L_3,NULL));
 		V_0 = (Il2CppChar*)L_4;
@@ -3934,6 +3953,7 @@ IL_001a:
 
 IL_002a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:123>
 		void* L_8 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_create;
 		V_2 = L_8;
 		String_t* L_9 = ___0_name;
@@ -3946,10 +3966,11 @@ IL_002a:
 		intptr_t L_14 = ((func_L_13)L_12)(L_10, L_11);
 		__this->___ptr = L_14;
 		V_1 = (String_t*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:124>
 		return;
 	}
 }
-// Method Definition Index: 56452
+// Method Definition Index: 56617
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_m98B3908304B347F0D8D201E45505B1DB324A9E6A (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3958,9 +3979,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_m98B3908304B347F0D8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:129>
 		intptr_t L_0 = __this->___ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -3970,21 +3991,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_m98B3908304B347F0D8
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:130>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:131>
 		void* L_2 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_begin;
 		V_0 = L_2;
 		intptr_t L_3 = __this->___ptr;
 		void* L_4 = V_0;
 		typedef void (CDECL *func_L_5)(intptr_t);
 		((func_L_5)L_4)(L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:132>
 		return;
 	}
 }
-// Method Definition Index: 56453
+// Method Definition Index: 56618
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_mDD7C66E6455293B3ADB21159BBA9460891F82CE7 (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3993,11 +4017,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_mDD7C66E6455293B3AD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Il2CppChar* V_0 = NULL;
 	String_t* V_1 = NULL;
 	void* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:137>
 		intptr_t L_0 = __this->___ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -4007,6 +4031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_mDD7C66E6455293B3AD
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:138>
 		return;
 	}
 
@@ -4014,6 +4039,7 @@ IL_0013:
 	{
 		String_t* L_2 = ___0_param;
 		V_1 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:139>
 		String_t* L_3 = V_1;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,String_t*,intptr_t,false,false>(L_3,NULL));
 		V_0 = (Il2CppChar*)L_4;
@@ -4032,6 +4058,7 @@ IL_0013:
 
 IL_0023:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:140>
 		void* L_8 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_begin_with_string;
 		V_2 = L_8;
 		intptr_t L_9 = __this->___ptr;
@@ -4044,10 +4071,11 @@ IL_0023:
 		typedef void (CDECL *func_L_14)(intptr_t,int32_t,Il2CppChar*);
 		((func_L_14)L_13)(L_9, L_11, L_12);
 		V_1 = (String_t*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:141>
 		return;
 	}
 }
-// Method Definition Index: 56454
+// Method Definition Index: 56619
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_End_m042B6952A5D9624B6563EBD880907293F928F610 (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4056,9 +4084,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_End_m042B6952A5D9624B6563
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:146>
 		intptr_t L_0 = __this->___ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -4068,25 +4096,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerMarker_End_m042B6952A5D9624B6563
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:147>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:148>
 		void* L_2 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_end;
 		V_0 = L_2;
 		intptr_t L_3 = __this->___ptr;
 		void* L_4 = V_0;
 		typedef void (CDECL *func_L_5)(intptr_t);
 		((func_L_5)L_4)(L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:149>
 		return;
 	}
 }
-// Method Definition Index: 56455
+// Method Definition Index: 56620
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 ProfilerMarker_Auto_m1E1EAA25EB28CCBFD5A3FDE806AA3AACFE513C7C (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:185>
 		intptr_t L_0 = __this->___ptr;
 		ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -4094,11 +4125,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67F
 		return L_1;
 	}
 }
-// Method Definition Index: 56456
+// Method Definition Index: 56621
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 ProfilerMarker_Auto_m7D22B0F57C2FE49567822E94057300EB29FB3D77 (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:191>
 		intptr_t L_0 = __this->___ptr;
 		String_t* L_1 = ___0_param;
 		ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 L_2;
@@ -4115,7 +4146,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67F
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56457
+// Method Definition Index: 56622
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B551E4B066ED886A21902E789469958B731 (ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32* __this, intptr_t ___0_markerPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4124,11 +4155,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B551E4B066ED886
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:158>
 		intptr_t L_0 = ___0_markerPtr;
 		__this->___ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:159>
 		intptr_t L_1 = __this->___ptr;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -4138,6 +4170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B551E4B066ED886
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:160>
 		void* L_3 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_begin;
 		V_0 = L_3;
 		intptr_t L_4 = __this->___ptr;
@@ -4148,10 +4181,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B551E4B066ED886
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:161>
 		return;
 	}
 }
-// Method Definition Index: 56458
+// Method Definition Index: 56623
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC32177A715530F77D958F8D9C300B861BDB83 (ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32* __this, intptr_t ___0_markerPtr, String_t* ___1_param, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4160,13 +4194,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC32177A715530F77D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Il2CppChar* V_0 = NULL;
 	String_t* V_1 = NULL;
 	void* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:166>
 		intptr_t L_0 = ___0_markerPtr;
 		__this->___ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:167>
 		intptr_t L_1 = __this->___ptr;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -4176,8 +4211,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC32177A715530F77D
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:168>
 		String_t* L_3 = ___1_param;
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:169>
 		String_t* L_4 = V_1;
 		uintptr_t L_5 = (il2cpp_codegen_conv<uintptr_t,String_t*,intptr_t,false,false>(L_4,NULL));
 		V_0 = (Il2CppChar*)L_5;
@@ -4196,6 +4233,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC32177A715530F77D
 
 IL_0029:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:170>
 		void* L_9 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_begin_with_string;
 		V_2 = L_9;
 		intptr_t L_10 = __this->___ptr;
@@ -4212,10 +4250,11 @@ IL_0029:
 
 IL_0049:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:172>
 		return;
 	}
 }
-// Method Definition Index: 56459
+// Method Definition Index: 56624
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m3102796C20DC401E261DD3C958A5FB7E90184386 (ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4224,9 +4263,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m3102796C20DC401E26
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:177>
 		intptr_t L_0 = __this->___ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -4236,6 +4275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m3102796C20DC401E26
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:178>
 		void* L_2 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_end;
 		V_0 = L_2;
 		intptr_t L_3 = __this->___ptr;
@@ -4246,6 +4286,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m3102796C20DC401E26
 
 IL_0029:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:179>
 		return;
 	}
 }
@@ -4263,7 +4304,7 @@ IL2CPP_EXTERN_C  void ProfilerAuto_Dispose_m3102796C20DC401E261DD3C958A5FB7E9018
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56460
+// Method Definition Index: 56625
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StackTrace_get_BasePath_m330BFC5BF4F8295437EBC404EC269B908D324AB0 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4273,14 +4314,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StackTrace_get_BasePath_m330BFC5BF4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:14>
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0 = ((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath;
 		return L_0;
 	}
 }
-// Method Definition Index: 56461
+// Method Definition Index: 56626
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_set_BasePath_mF4CB9FAB3B0EA4F501D386B65E35888F2E15580D (String_t* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4292,12 +4333,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_set_BasePath_mF4CB9FAB3B0EA4F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:17>
 		String_t* L_0 = ___0_value;
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:19>
 		String_t* L_1 = ((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath;
 		bool L_2;
 		L_2 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_1, NULL);
@@ -4307,6 +4349,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_set_BasePath_mF4CB9FAB3B0EA4F
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:20>
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_3 = ((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath;
 		NullCheck(L_3);
@@ -4318,10 +4361,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_set_BasePath_mF4CB9FAB3B0EA4F
 
 IL_002b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:21>
 		return;
 	}
 }
-// Method Definition Index: 56462
+// Method Definition Index: 56627
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_GetMessageAndStackTrace_m091EAB9EA0D588E0043B01A0022FD235A6044355 (Exception_t* ___0_exception, String_t** ___1_message, String_t** ___2_stackTrace, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4336,7 +4380,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_GetMessageAndStackTrace_m091E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit);
-	//<source_info:<no-source>:1>
 	StringBuilder_t* V_0 = NULL;
 	String_t* V_1 = NULL;
 	StackTrace_t7C150C7C14136F985311A83A93524B1019F70853* V_2 = NULL;
@@ -4346,6 +4389,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_GetMessageAndStackTrace_m091E
 	String_t* G_B9_0 = NULL;
 	String_t* G_B8_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:27>
 		Exception_t* L_0 = ___0_exception;
 		if (L_0)
 		{
@@ -4353,6 +4397,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_GetMessageAndStackTrace_m091E
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:28>
 		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
 		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral56C95978BF2D8C0CD54144F5493B5A73EF1EF421)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StackTrace_GetMessageAndStackTrace_m091EAB9EA0D588E0043B01A0022FD235A6044355_RuntimeMethod_var)));
@@ -4360,6 +4405,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace_GetMessageAndStackTrace_m091E
 
 IL_000e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:31>
 		Exception_t* L_2 = ___0_exception;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -4391,15 +4437,18 @@ IL_002a:
 		StringBuilder_t* L_7 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m2619CA8D2C3476DF1A302D9D941498BB1C6164C5(L_7, G_B5_0, NULL);
 		V_0 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:32>
 		String_t** L_8 = ___1_message;
 		*(((RuntimeObject**)L_8)) = ((RuntimeObject*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_8), (void*)((RuntimeObject*)_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:33>
 		V_1 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
 		goto IL_00d9;
 	}
 
 IL_0042:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:36>
 		String_t* L_9 = V_1;
 		NullCheck(L_9);
 		int32_t L_10;
@@ -4410,6 +4459,7 @@ IL_0042:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:37>
 		Exception_t* L_11 = ___0_exception;
 		NullCheck(L_11);
 		String_t* L_12;
@@ -4434,6 +4484,7 @@ IL_0059:
 
 IL_005c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:39>
 		Exception_t* L_14 = ___0_exception;
 		NullCheck(L_14);
 		String_t* L_15;
@@ -4446,6 +4497,7 @@ IL_005c:
 
 IL_006e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:41>
 		Exception_t* L_18 = ___0_exception;
 		NullCheck(L_18);
 		Type_t* L_19;
@@ -4454,7 +4506,9 @@ IL_006e:
 		String_t* L_20;
 		L_20 = VirtualFuncInvoker0< String_t* >::Invoke(7, L_19);
 		V_3 = L_20;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:42>
 		V_4 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:43>
 		Exception_t* L_21 = ___0_exception;
 		NullCheck(L_21);
 		String_t* L_22;
@@ -4465,6 +4519,7 @@ IL_006e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:43>
 		Exception_t* L_23 = ___0_exception;
 		NullCheck(L_23);
 		String_t* L_24;
@@ -4474,6 +4529,7 @@ IL_006e:
 
 IL_0091:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:44>
 		String_t* L_25 = V_4;
 		NullCheck(L_25);
 		String_t* L_26;
@@ -4487,10 +4543,12 @@ IL_0091:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:46>
 		String_t* L_28 = V_3;
 		String_t* L_29;
 		L_29 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_28, _stringLiteral1168E92C164109D6220480DEDA987085B2A21155, NULL);
 		V_3 = L_29;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:47>
 		String_t* L_30 = V_3;
 		String_t* L_31 = V_4;
 		String_t* L_32;
@@ -4500,10 +4558,12 @@ IL_0091:
 
 IL_00b4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:49>
 		String_t** L_33 = ___1_message;
 		String_t* L_34 = V_3;
 		*(((RuntimeObject**)L_33)) = ((RuntimeObject*)L_34);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_33), (void*)((RuntimeObject*)L_34));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:50>
 		Exception_t* L_35 = ___0_exception;
 		NullCheck(L_35);
 		Exception_t* L_36;
@@ -4514,6 +4574,7 @@ IL_00b4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:52>
 		String_t* L_37 = V_3;
 		String_t* L_38 = V_1;
 		String_t* L_39;
@@ -4523,6 +4584,7 @@ IL_00b4:
 
 IL_00d1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:54>
 		Exception_t* L_40 = ___0_exception;
 		NullCheck(L_40);
 		Exception_t* L_41;
@@ -4532,6 +4594,7 @@ IL_00d1:
 
 IL_00d9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:34>
 		Exception_t* L_42 = ___0_exception;
 		if (L_42)
 		{
@@ -4539,6 +4602,7 @@ IL_00d9:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:57>
 		StringBuilder_t* L_43 = V_0;
 		String_t* L_44 = V_1;
 		String_t* L_45;
@@ -4546,9 +4610,11 @@ IL_00d9:
 		NullCheck(L_43);
 		StringBuilder_t* L_46;
 		L_46 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_43, L_45, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:59>
 		StackTrace_t7C150C7C14136F985311A83A93524B1019F70853* L_47 = (StackTrace_t7C150C7C14136F985311A83A93524B1019F70853*)il2cpp_codegen_object_new(StackTrace_t7C150C7C14136F985311A83A93524B1019F70853_il2cpp_TypeInfo_var);
 		StackTrace__ctor_m7C03595A7D2ADA64E7CB5311C9563AF588DC8480(L_47, 1, (bool)1, NULL);
 		V_2 = L_47;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:60>
 		StringBuilder_t* L_48 = V_0;
 		StackTrace_t7C150C7C14136F985311A83A93524B1019F70853* L_49 = V_2;
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -4557,6 +4623,7 @@ IL_00d9:
 		NullCheck(L_48);
 		StringBuilder_t* L_51;
 		L_51 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_48, L_50, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:62>
 		String_t** L_52 = ___2_stackTrace;
 		StringBuilder_t* L_53 = V_0;
 		NullCheck(L_53);
@@ -4564,10 +4631,11 @@ IL_00d9:
 		L_54 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_53);
 		*(((RuntimeObject**)L_52)) = ((RuntimeObject*)L_54);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_52), (void*)((RuntimeObject*)L_54));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:63>
 		return;
 	}
 }
-// Method Definition Index: 56463
+// Method Definition Index: 56628
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StackTrace_Format_m5AA863F631CD5A1B294213350C3E8CAA7DE4C72B (StackTrace_t7C150C7C14136F985311A83A93524B1019F70853* ___0_stackTrace, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4580,7 +4648,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StackTrace_Format_m5AA863F631CD5A1B
 	}
 	CHECKED_LOCAL(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit);
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	StringBuilder_t* V_1 = NULL;
 	int32_t V_2 = 0;
@@ -4596,30 +4663,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* StackTrace_Format_m5AA863F631CD5A1B
 	int32_t V_12 = 0;
 	String_t* G_B17_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:69>
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0;
 		L_0 = StackTrace_get_BasePath_m330BFC5BF4F8295437EBC404EC269B908D324AB0_inline(NULL);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:70>
 		StringBuilder_t* L_1 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
 		StringBuilder__ctor_m2619CA8D2C3476DF1A302D9D941498BB1C6164C5(L_1, ((int32_t)255), NULL);
 		V_1 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:75>
 		V_2 = 0;
 		goto IL_0194;
 	}
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:77>
 		StackTrace_t7C150C7C14136F985311A83A93524B1019F70853* L_2 = ___0_stackTrace;
 		int32_t L_3 = V_2;
 		NullCheck(L_2);
 		StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443* L_4;
 		L_4 = VirtualFuncInvoker1< StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443*, int32_t >::Invoke(5, L_2, L_3);
 		V_3 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:79>
 		StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443* L_5 = V_3;
 		NullCheck(L_5);
 		MethodBase_t* L_6;
 		L_6 = VirtualFuncInvoker0< MethodBase_t* >::Invoke(7, L_5);
 		V_4 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:80>
 		MethodBase_t* L_7 = V_4;
 		bool L_8;
 		L_8 = MethodBase_op_Equality_mB075E658C5D8860D1707CFF2D430D05284FD2EAD(L_7, (MethodBase_t*)NULL, NULL);
@@ -4629,11 +4702,13 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:83>
 		MethodBase_t* L_9 = V_4;
 		NullCheck(L_9);
 		Type_t* L_10;
 		L_10 = VirtualFuncInvoker0< Type_t* >::Invoke(8, L_9);
 		V_5 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:84>
 		Type_t* L_11 = V_5;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_12;
@@ -4644,11 +4719,13 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:88>
 		Type_t* L_13 = V_5;
 		NullCheck(L_13);
 		String_t* L_14;
 		L_14 = VirtualFuncInvoker0< String_t* >::Invoke(24, L_13);
 		V_6 = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:89>
 		String_t* L_15 = V_6;
 		bool L_16;
 		L_16 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_15, NULL);
@@ -4658,11 +4735,13 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:91>
 		StringBuilder_t* L_17 = V_1;
 		String_t* L_18 = V_6;
 		NullCheck(L_17);
 		StringBuilder_t* L_19;
 		L_19 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_17, L_18, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:92>
 		StringBuilder_t* L_20 = V_1;
 		NullCheck(L_20);
 		StringBuilder_t* L_21;
@@ -4671,6 +4750,7 @@ IL_0018:
 
 IL_006f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:95>
 		StringBuilder_t* L_22 = V_1;
 		Type_t* L_23 = V_5;
 		NullCheck(L_23);
@@ -4679,10 +4759,12 @@ IL_006f:
 		NullCheck(L_22);
 		StringBuilder_t* L_25;
 		L_25 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_22, L_24, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:96>
 		StringBuilder_t* L_26 = V_1;
 		NullCheck(L_26);
 		StringBuilder_t* L_27;
 		L_27 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_26, ((int32_t)58), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:97>
 		StringBuilder_t* L_28 = V_1;
 		MethodBase_t* L_29 = V_4;
 		NullCheck(L_29);
@@ -4691,22 +4773,27 @@ IL_006f:
 		NullCheck(L_28);
 		StringBuilder_t* L_31;
 		L_31 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_28, L_30, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:98>
 		StringBuilder_t* L_32 = V_1;
 		NullCheck(L_32);
 		StringBuilder_t* L_33;
 		L_33 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_32, ((int32_t)40), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:101>
 		V_7 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:102>
 		MethodBase_t* L_34 = V_4;
 		NullCheck(L_34);
 		ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_35;
 		L_35 = VirtualFuncInvoker0< ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* >::Invoke(16, L_34);
 		V_8 = L_35;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:103>
 		V_9 = (bool)1;
 		goto IL_00df;
 	}
 
 IL_00ae:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:106>
 		bool L_36 = V_9;
 		if (L_36)
 		{
@@ -4714,6 +4801,7 @@ IL_00ae:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:107>
 		StringBuilder_t* L_37 = V_1;
 		NullCheck(L_37);
 		StringBuilder_t* L_38;
@@ -4723,11 +4811,13 @@ IL_00ae:
 
 IL_00c0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:109>
 		V_9 = (bool)0;
 	}
 
 IL_00c3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:111>
 		StringBuilder_t* L_39 = V_1;
 		ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_40 = V_8;
 		int32_t L_41 = V_7;
@@ -4743,12 +4833,14 @@ IL_00c3:
 		NullCheck(L_39);
 		StringBuilder_t* L_46;
 		L_46 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_39, L_45, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:112>
 		int32_t L_47 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_47, 1));
 	}
 
 IL_00df:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:104>
 		int32_t L_48 = V_7;
 		ParameterInfoU5BU5D_t86995AB4A1693393FE29B058CC3FD727DF0B984C* L_49 = V_8;
 		NullCheck(L_49);
@@ -4759,15 +4851,18 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:114>
 		StringBuilder_t* L_51 = V_1;
 		NullCheck(L_51);
 		StringBuilder_t* L_52;
 		L_52 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_51, ((int32_t)41), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:118>
 		StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443* L_53 = V_3;
 		NullCheck(L_53);
 		String_t* L_54;
 		L_54 = VirtualFuncInvoker0< String_t* >::Invoke(5, L_53);
 		V_10 = L_54;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:119>
 		String_t* L_55 = V_10;
 		if (!L_55)
 		{
@@ -4775,6 +4870,7 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:123>
 		MethodBase_t* L_56 = V_4;
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_57;
@@ -4785,10 +4881,12 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:125>
 		StringBuilder_t* L_58 = V_1;
 		NullCheck(L_58);
 		StringBuilder_t* L_59;
 		L_59 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_58, _stringLiteralA94DDCADF45504251370B9DA9E2524C39A1191C0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:127>
 		String_t* L_60 = V_0;
 		bool L_61;
 		L_61 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_60, NULL);
@@ -4798,6 +4896,7 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:129>
 		String_t* L_62 = V_10;
 		NullCheck(L_62);
 		bool L_63;
@@ -4834,6 +4933,7 @@ IL_0136:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:131>
 		String_t* L_69 = V_10;
 		V_11 = L_69;
 		String_t* L_70 = V_0;
@@ -4856,15 +4956,18 @@ IL_0136:
 
 IL_015f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:135>
 		StringBuilder_t* L_78 = V_1;
 		String_t* L_79 = V_10;
 		NullCheck(L_78);
 		StringBuilder_t* L_80;
 		L_80 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_78, L_79, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:136>
 		StringBuilder_t* L_81 = V_1;
 		NullCheck(L_81);
 		StringBuilder_t* L_82;
 		L_82 = StringBuilder_Append_m71228B30F05724CD2CD96D9611DCD61BFB96A6E1(L_81, ((int32_t)58), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:137>
 		StringBuilder_t* L_83 = V_1;
 		StackFrame_tB901270D6679ED5D24D872C25D4AD053F22F3443* L_84 = V_3;
 		NullCheck(L_84);
@@ -4873,6 +4976,7 @@ IL_015f:
 		NullCheck(L_83);
 		StringBuilder_t* L_86;
 		L_86 = StringBuilder_Append_m283B617AC29FB0DD6F3A7D8C01D385C25A5F0FAA(L_83, L_85, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:138>
 		StringBuilder_t* L_87 = V_1;
 		NullCheck(L_87);
 		StringBuilder_t* L_88;
@@ -4881,6 +4985,7 @@ IL_015f:
 
 IL_0187:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:142>
 		StringBuilder_t* L_89 = V_1;
 		NullCheck(L_89);
 		StringBuilder_t* L_90;
@@ -4889,12 +4994,14 @@ IL_0187:
 
 IL_0190:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:75>
 		int32_t L_91 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_91, 1));
 	}
 
 IL_0194:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:75>
 		int32_t L_92 = V_2;
 		StackTrace_t7C150C7C14136F985311A83A93524B1019F70853* L_93 = ___0_stackTrace;
 		NullCheck(L_93);
@@ -4906,6 +5013,7 @@ IL_0194:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:145>
 		StringBuilder_t* L_95 = V_1;
 		NullCheck(L_95);
 		String_t* L_96;
@@ -4913,7 +5021,7 @@ IL_0194:
 		return L_96;
 	}
 }
-// Method Definition Index: 56464
+// Method Definition Index: 56629
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackTrace_ShouldStripLineNumbers_mACCADB4B375E61D3D5D7C026BD0CAC5DDE615D9F (MethodBase_t* ___0_method, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4931,8 +5039,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackTrace_ShouldStripLineNumbers_mACCAD
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:150>
 		MethodBase_t* L_0 = ___0_method;
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_1;
@@ -5120,7 +5228,7 @@ IL_010a:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56465
+// Method Definition Index: 56630
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackTrace_HasHideInCallstackAttribute_m06FEC9E45DFD8E62D535F0F83B76F46E1B26D5AE (MethodBase_t* ___0_method, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5133,7 +5241,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackTrace_HasHideInCallstackAttribute_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral64AABFEBD8017F34591654DC2157F2A088577922);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	MethodInfo_t* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	bool V_2 = false;
@@ -5141,6 +5248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackTrace_HasHideInCallstackAttribute_m
 	MethodInfo_t* V_4 = NULL;
 	MethodInfo_t* G_B24_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:163>
 		MethodBase_t* L_0 = ___0_method;
 		V_0 = ((MethodInfo_t*)IsInstClass((RuntimeObject*)L_0, MethodInfo_t_il2cpp_TypeInfo_var));
 		MethodInfo_t* L_1 = V_0;
@@ -5150,6 +5258,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackTrace_HasHideInCallstackAttribute_m
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:166>
 		MethodBase_t* L_2 = ___0_method;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -5192,10 +5301,12 @@ IL_004b:
 
 IL_0018_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:166>
 				RuntimeObject* L_7 = V_1;
 				NullCheck(L_7);
 				CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95* L_8;
 				L_8 = InterfaceFuncInvoker0< CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95* >::Invoke(0, IEnumerator_1_t09E3D0CACABD5491BBC7FDB650392C7C8981EDF0_il2cpp_TypeInfo_var, L_7);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:168>
 				NullCheck(L_8);
 				Type_t* L_9;
 				L_9 = CustomAttributeData_get_AttributeType_mF60B478695109F172991BFF76CF8462FA571AF64(L_8, NULL);
@@ -5210,12 +5321,14 @@ IL_0018_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:169>
 				V_2 = (bool)1;
 				goto IL_00b7;
 			}
 
 IL_0038_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:166>
 				RuntimeObject* L_12 = V_1;
 				NullCheck(L_12);
 				bool L_13;
@@ -5241,11 +5354,13 @@ IL_0038_1:
 
 IL_004c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:172>
 		return (bool)0;
 	}
 
 IL_004e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:177>
 		MethodInfo_t* L_14 = V_0;
 		V_3 = L_14;
 		goto IL_00ac;
@@ -5253,6 +5368,7 @@ IL_004e:
 
 IL_0052:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:179>
 		MethodInfo_t* L_15 = V_3;
 		NullCheck(L_15);
 		RuntimeObject* L_16;
@@ -5295,10 +5411,12 @@ IL_0093:
 
 IL_0060_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:179>
 				RuntimeObject* L_20 = V_1;
 				NullCheck(L_20);
 				CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95* L_21;
 				L_21 = InterfaceFuncInvoker0< CustomAttributeData_tC851BE158358D5CFB283E630148B10B7685DDC95* >::Invoke(0, IEnumerator_1_t09E3D0CACABD5491BBC7FDB650392C7C8981EDF0_il2cpp_TypeInfo_var, L_20);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:181>
 				NullCheck(L_21);
 				Type_t* L_22;
 				L_22 = CustomAttributeData_get_AttributeType_mF60B478695109F172991BFF76CF8462FA571AF64(L_21, NULL);
@@ -5313,12 +5431,14 @@ IL_0060_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:182>
 				V_2 = (bool)1;
 				goto IL_00b7;
 			}
 
 IL_0080_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:179>
 				RuntimeObject* L_25 = V_1;
 				NullCheck(L_25);
 				bool L_26;
@@ -5344,11 +5464,13 @@ IL_0080_1:
 
 IL_0094:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:185>
 		MethodInfo_t* L_27 = V_3;
 		NullCheck(L_27);
 		MethodInfo_t* L_28;
 		L_28 = VirtualFuncInvoker0< MethodInfo_t* >::Invoke(42, L_27);
 		V_4 = L_28;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:186>
 		MethodInfo_t* L_29 = V_4;
 		MethodInfo_t* L_30 = V_3;
 		NullCheck(L_29);
@@ -5377,6 +5499,7 @@ IL_00ab:
 
 IL_00ac:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:177>
 		MethodInfo_t* L_33 = V_3;
 		bool L_34;
 		L_34 = MethodInfo_op_Inequality_mB73597A1FCC2F906DBCADDEC68A1B7D5B7E89FA8(L_33, (MethodInfo_t*)NULL, NULL);
@@ -5386,16 +5509,18 @@ IL_00ac:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:188>
 		return (bool)0;
 	}
 
 IL_00b7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:189>
 		bool L_35 = V_2;
 		return L_35;
 	}
 }
-// Method Definition Index: 56466
+// Method Definition Index: 56631
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace__cctor_m7DC3BBBB2F7193E9963655D805DD393C6BCADEFD (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5404,8 +5529,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace__cctor_m7DC3BBBB2F7193E996365
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:10>
 		String_t* L_0 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty;
 		((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath), (void*)L_0);
@@ -5420,7 +5545,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackTrace__cctor_m7DC3BBBB2F7193E996365
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56467
+// Method Definition Index: 56632
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ReflectionFormatting_FormatMethod_mB299A0B2B32F183DAB2A7377E2EBC5A4D5125EBC (MethodBase_t* ___0_method, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5429,20 +5554,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ReflectionFormatting_FormatMethod_m
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1517117F1C97F9858A0CAB40CD0F7B384BE59539);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	String_t* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/ReflectionFormatting.cs:23>
 		MethodBase_t* L_0 = ___0_method;
 		NullCheck(L_0);
 		String_t* L_1;
 		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_0);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/ReflectionFormatting.cs:24>
 		String_t* L_2 = V_0;
 		NullCheck(L_2);
 		int32_t L_3;
 		L_3 = String_IndexOf_mE21E78F35EF4A7768E385A72814C88D22B689966(L_2, ((int32_t)32), NULL);
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/ReflectionFormatting.cs:25>
 		int32_t L_4 = V_1;
 		if ((((int32_t)L_4) < ((int32_t)0)))
 		{
@@ -5450,6 +5577,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ReflectionFormatting_FormatMethod_m
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/ReflectionFormatting.cs:27>
 		String_t* L_5 = V_0;
 		int32_t L_6 = V_1;
 		NullCheck(L_5);
@@ -5460,6 +5588,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ReflectionFormatting_FormatMethod_m
 
 IL_001e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/ReflectionFormatting.cs:29>
 		MethodBase_t* L_8 = ___0_method;
 		NullCheck(L_8);
 		Type_t* L_9;
@@ -5470,7 +5599,7 @@ IL_001e:
 		return L_11;
 	}
 }
-// Method Definition Index: 56468
+// Method Definition Index: 56633
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReflectionFormatting__ctor_mAF959A50E859CFBD2248C884AE231D2867EC3F78 (ReflectionFormatting_t0804CB35B2B4400AEADA40A9C1371D4D35BEDA0C* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5487,31 +5616,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReflectionFormatting__ctor_mAF959A50E859
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56488
+// Method Definition Index: 56653
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopeBase__ctor_m5F3D0029A9458557B1A256CAECAFE4D14620DB8A (ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* __this, LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ___0_scope, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:14>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:16>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = ___0_scope;
 		ActiveLifecycleScopeBase_set_Scope_m0D1285B09F20FF43A3DD2E953F1036A9B505EE52_inline(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:17>
 		return;
 	}
 }
-// Method Definition Index: 56489
+// Method Definition Index: 56654
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ActiveLifecycleScopeBase_get_Scope_m711F6C219BF9AED00688EB5C251A74C6780E0780 (ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:19>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = __this->___U3CScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56490
+// Method Definition Index: 56655
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopeBase_set_Scope_m0D1285B09F20FF43A3DD2E953F1036A9B505EE52 (ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* __this, LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:19>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = ___0_value;
 		__this->___U3CScopeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CScopeU3Ek__BackingField), (void*)L_0);
@@ -5526,13 +5657,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopeBase_set_Scope_m0D12
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56494
+// Method Definition Index: 56659
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScope__ctor_mAF5AC221613B04ACF6835BBD25FB604BBFE24815 (ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:30>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_scope;
 		ActiveLifecycleScopeBase__ctor_m5F3D0029A9458557B1A256CAECAFE4D14620DB8A(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:32>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_1 = ___0_scope;
 		LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D L_2;
 		L_2 = LifecycleScopeKey_CreateFromScope_mAE26EDC9CBCFC9F2D46843917EDF3C4ECCC9FACA(L_1, NULL);
@@ -5541,19 +5673,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScope__ctor_mAF5AC221613B
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___U3CScopeKeyU3Ek__BackingField))->____context), (void*)NULL);
 		#endif
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 56495
+// Method Definition Index: 56660
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D ActiveLifecycleScope_get_ScopeKey_m1571512D8D88ABD533738D37CA382ADFE67D3B2F (ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:35>
 		LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D L_0 = __this->___U3CScopeKeyU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56496
+// Method Definition Index: 56661
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScope_OnEnter_m0E594459C08208993A42A102C53BEB1E8918CF7C (ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_helper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5562,17 +5695,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScope_OnEnter_m0E594459C0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:39>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0;
 		L_0 = ActiveLifecycleScopeBase_get_Scope_m711F6C219BF9AED00688EB5C251A74C6780E0780_inline(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:40>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_1 = ___0_helper;
 		NullCheck(((LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB*)CastclassClass((RuntimeObject*)L_0, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var)));
 		LifecycleScopeBase_OnEnter_m91A72E048871038BD941B3664DB925B9F7B1A871(((LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB*)CastclassClass((RuntimeObject*)L_0, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var)), L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 56497
+// Method Definition Index: 56662
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScope_OnExit_m2E50DC3DB559F215A7625152B0F546DC74329F96 (ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_helper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5581,13 +5716,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScope_OnExit_m2E50DC3DB55
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:45>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0;
 		L_0 = ActiveLifecycleScopeBase_get_Scope_m711F6C219BF9AED00688EB5C251A74C6780E0780_inline(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:46>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_1 = ___0_helper;
 		NullCheck(((LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB*)CastclassClass((RuntimeObject*)L_0, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var)));
 		LifecycleScopeBase_OnExit_mF64DC6D9F5115AA6C7C178209BB86F2007193B44(((LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB*)CastclassClass((RuntimeObject*)L_0, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var)), L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:47>
 		return;
 	}
 }
@@ -5599,16 +5736,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScope_OnExit_m2E50DC3DB55
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56503
+// Method Definition Index: 56668
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ActiveLifecycleScopesTracker_get_ActiveScopes_mE6CE1BCAD82B6CADF092CAD56CCCF89905AB0890 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:149>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_0 = __this->____activeScopes;
 		return L_0;
 	}
 }
-// Method Definition Index: 56504
+// Method Definition Index: 56669
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker__ctor_m45D6D933053571B851779E4D1768EE06B4BE5D7D (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5622,32 +5759,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker__ctor_m45D6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:143>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_0 = (Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83*)il2cpp_codegen_object_new(Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mE731B15C6C2A335EF43D70AF0A322F04664014C0(L_0, Dictionary_2__ctor_mE731B15C6C2A335EF43D70AF0A322F04664014C0_RuntimeMethod_var);
 		__this->____activeScopes = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____activeScopes), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:145>
 		Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_1 = (Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A*)il2cpp_codegen_object_new(Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A_il2cpp_TypeInfo_var);
 		Queue_1__ctor_m69FD817B3CAD624546E7F45D133C4E55DAEF8360(L_1, Queue_1__ctor_m69FD817B3CAD624546E7F45D133C4E55DAEF8360_RuntimeMethod_var);
 		__this->____transitionRequestQueue = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____transitionRequestQueue), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:146>
 		Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A* L_2 = (Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A*)il2cpp_codegen_object_new(Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m7485C6D5A669CCF42A28FFBEA5B03D166E7A8AD2(L_2, Dictionary_2__ctor_m7485C6D5A669CCF42A28FFBEA5B03D166E7A8AD2_RuntimeMethod_var);
 		__this->____autoCleanups = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____autoCleanups), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:147>
 		RuntimeObject* L_3 = (RuntimeObject*)il2cpp_codegen_object_new(RuntimeObject_il2cpp_TypeInfo_var);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(L_3, NULL);
 		__this->____autoCleanupsLock = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____autoCleanupsLock), (void*)L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:151>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:153>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_4 = ___0_scopeTransitionHelper;
 		__this->____scopeTransitionHelper = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____scopeTransitionHelper), (void*)L_4);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:154>
 		return;
 	}
 }
-// Method Definition Index: 56505
+// Method Definition Index: 56670
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestEnterScope_mA5CB20185E25559843EADA22651843BFFF0198C5 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_lifecycleScope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5656,11 +5799,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestEnte
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* V_0 = NULL;
 	int32_t V_1 = 0;
 	ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:158>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_lifecycleScope;
 		if (!((ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38*)IsInstClass((RuntimeObject*)L_0, ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38_il2cpp_TypeInfo_var)))
 		{
@@ -5668,6 +5811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestEnte
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:160>
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_1 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral851451F0F68169AEF61AC473C22DB062976637A9)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ActiveLifecycleScopesTracker_RequestEnterScope_mA5CB20185E25559843EADA22651843BFFF0198C5_RuntimeMethod_var)));
@@ -5675,6 +5819,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestEnte
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:162>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_2 = ___0_lifecycleScope;
 		NullCheck(L_2);
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_3;
@@ -5686,12 +5831,14 @@ IL_0013:
 
 IL_001e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:162>
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_4 = V_0;
 		int32_t L_5 = V_1;
 		NullCheck(L_4);
 		int32_t L_6 = L_5;
 		ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
 		V_2 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:164>
 		ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38* L_8 = V_2;
 		ActiveLifecycleScopesTracker_CreateScopeTransitionRequest_m9994ACEAA4926C9C17BB51EEA3411DA150DB15D9(__this, L_8, 0, (bool)0, NULL);
 		int32_t L_9 = V_1;
@@ -5700,6 +5847,7 @@ IL_001e:
 
 IL_002f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:162>
 		int32_t L_10 = V_1;
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_11 = V_0;
 		NullCheck(L_11);
@@ -5710,12 +5858,14 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:166>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_13 = ___0_lifecycleScope;
 		ActiveLifecycleScopesTracker_CreateScopeTransitionRequest_m9994ACEAA4926C9C17BB51EEA3411DA150DB15D9(__this, L_13, 0, (bool)0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:167>
 		return;
 	}
 }
-// Method Definition Index: 56507
+// Method Definition Index: 56672
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestExitScope_mE5620C8DF7185CEBDC8332EB378656069CB39007 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_lifecycleScope, bool ___1_alsoExitNestedScopes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5724,10 +5874,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestExit
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:180>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_lifecycleScope;
 		if (!((ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38*)IsInstClass((RuntimeObject*)L_0, ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38_il2cpp_TypeInfo_var)))
 		{
@@ -5735,6 +5885,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestExit
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:182>
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_1 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral851451F0F68169AEF61AC473C22DB062976637A9)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ActiveLifecycleScopesTracker_RequestExitScope_mE5620C8DF7185CEBDC8332EB378656069CB39007_RuntimeMethod_var)));
@@ -5742,14 +5893,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RequestExit
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:184>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_2 = ___0_lifecycleScope;
 		bool L_3 = ___1_alsoExitNestedScopes;
 		ActiveLifecycleScopesTracker_CreateScopeTransitionRequest_m9994ACEAA4926C9C17BB51EEA3411DA150DB15D9(__this, L_2, 1, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:185>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_4 = ___0_lifecycleScope;
 		NullCheck(L_4);
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_5;
 		L_5 = VirtualFuncInvoker0< ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* >::Invoke(4, L_4);
 		V_0 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:186>
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_6 = V_0;
 		NullCheck(L_6);
 		int32_t L_7 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_6)->max_length),NULL));
@@ -5759,18 +5913,21 @@ IL_0013:
 
 IL_002b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:188>
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_8 = V_0;
 		int32_t L_9 = V_1;
 		NullCheck(L_8);
 		int32_t L_10 = L_9;
 		ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38* L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
 		ActiveLifecycleScopesTracker_CreateScopeTransitionRequest_m9994ACEAA4926C9C17BB51EEA3411DA150DB15D9(__this, L_11, 1, (bool)0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:186>
 		int32_t L_12 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_12, 1));
 	}
 
 IL_003a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:186>
 		int32_t L_13 = V_1;
 		if ((((int32_t)L_13) >= ((int32_t)0)))
 		{
@@ -5778,14 +5935,15 @@ IL_003a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:190>
 		return;
 	}
 }
-// Method Definition Index: 56509
+// Method Definition Index: 56674
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_HasAnyPresentScopes_m90CBD3A63C7E224D88DF6C256BDE32B00F4072A0 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:203>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_0 = __this->____activeScopes;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -5793,7 +5951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_HasAnyPrese
 		return (bool)((((int32_t)L_1) > ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 56510
+// Method Definition Index: 56675
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsInsideScope_m326DF0210C805B6FEFF0848D0A1C1891D1AD8ABE (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, String_t* ___0_scopeName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5802,11 +5960,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsInsideSco
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Values_m79563C16853F891CCBBC22B07DC63DA063874A49_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Enumerator_t624742B8D885649511A5739F11184E2221942252 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:208>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_0 = __this->____activeScopes;
 		NullCheck(L_0);
 		ValueCollection_tB7C740A97431C55C62CC43DA7712B5896DBED97F* L_1;
@@ -5834,8 +5992,10 @@ FINALLY_003b:
 
 IL_0013_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:208>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_3;
 				L_3 = Enumerator_get_Current_m2E4C1612FFBB402B6CF496C40499B9B84734E878_inline((&V_0), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:210>
 				NullCheck(L_3);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_4;
 				L_4 = ActiveLifecycleScopeBase_get_Scope_m711F6C219BF9AED00688EB5C251A74C6780E0780_inline(L_3, NULL);
@@ -5851,12 +6011,14 @@ IL_0013_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:212>
 				V_1 = (bool)1;
 				goto IL_004b;
 			}
 
 IL_0030_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:208>
 				bool L_8;
 				L_8 = Enumerator_MoveNext_mC8DD05ED5A94E9D71568B93F1FBC1A03B3A4E385((&V_0), NULL);
 				if (L_8)
@@ -5880,16 +6042,18 @@ IL_0030_1:
 
 IL_0049:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:215>
 		return (bool)0;
 	}
 
 IL_004b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:216>
 		bool L_9 = V_1;
 		return L_9;
 	}
 }
-// Method Definition Index: 56512
+// Method Definition Index: 56677
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsInsideScope_m6A9229A85BC7290BB7CABC0F5726CF29CE197886 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5898,15 +6062,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsInsideSco
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m43D6ABEDBE5F0A936823EEB675589E5EAFD43281_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:240>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_scope;
 		NullCheck(L_0);
 		Type_t* L_1;
 		L_1 = il2cpp_codegen_object_get_type(L_0);
 		LifecycleScopeKey__ctor_m7DCCBE2ED25A7746808F3555AB845EE71FEB6A71((&V_0), L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:241>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_2 = __this->____activeScopes;
 		LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D L_3 = V_0;
 		NullCheck(L_2);
@@ -5915,7 +6080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsInsideSco
 		return L_4;
 	}
 }
-// Method Definition Index: 56515
+// Method Definition Index: 56680
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsOrWillBeInsideScope_mD4605FDEA71FE07C884134E6BB2388F9067ADF1D (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5926,7 +6091,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsOrWillBeI
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	Enumerator_t6E1C3DAF9D5E130F31F921E6BBBA1D4E27891201 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -5934,10 +6098,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsOrWillBeI
 	bool V_3 = false;
 	int32_t V_4 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:261>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_scope;
 		bool L_1;
 		L_1 = ActiveLifecycleScopesTracker_IsInsideScope_m6A9229A85BC7290BB7CABC0F5726CF29CE197886(__this, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:262>
 		Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_2 = __this->____transitionRequestQueue;
 		NullCheck(L_2);
 		Enumerator_t6E1C3DAF9D5E130F31F921E6BBBA1D4E27891201 L_3;
@@ -5962,9 +6128,11 @@ FINALLY_0069:
 
 IL_0016_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:262>
 				ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* L_4;
 				L_4 = Enumerator_get_Current_m132E4E286C55B63A011879B1F62299A7E6CF8DE2((&V_1), Enumerator_get_Current_m132E4E286C55B63A011879B1F62299A7E6CF8DE2_RuntimeMethod_var);
 				V_2 = L_4;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:264>
 				ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* L_5 = V_2;
 				NullCheck(L_5);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_6;
@@ -5998,6 +6166,7 @@ IL_0016_1:
 
 IL_003f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:267>
 				ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* L_14 = V_2;
 				NullCheck(L_14);
 				int32_t L_15;
@@ -6022,18 +6191,21 @@ IL_003f_1:
 
 IL_0052_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:269>
 				V_3 = (bool)1;
 				goto IL_005c_1;
 			}
 
 IL_0056_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:270>
 				V_3 = (bool)0;
 				goto IL_005c_1;
 			}
 
 IL_005a_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:271>
 				bool L_18 = V_0;
 				V_3 = L_18;
 			}
@@ -6046,6 +6218,7 @@ IL_005c_1:
 
 IL_005e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:262>
 				bool L_20;
 				L_20 = Enumerator_MoveNext_m4CA597288EC15016493B62A210A4A63E27177117((&V_1), Enumerator_MoveNext_m4CA597288EC15016493B62A210A4A63E27177117_RuntimeMethod_var);
 				if (L_20)
@@ -6069,11 +6242,12 @@ IL_005e_1:
 
 IL_0077:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:275>
 		bool L_21 = V_0;
 		return L_21;
 	}
 }
-// Method Definition Index: 56521
+// Method Definition Index: 56686
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RaiseAutoCleanups_m5620B257E893397698E4CA9CBD38E695BADBA8ED (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, Type_t* ___0_lifecycleScopeType, int32_t ___1_scopeTransitionType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6083,7 +6257,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RaiseAutoCl
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3* V_2 = NULL;
@@ -6093,6 +6266,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RaiseAutoCl
 	Exception_t* V_5 = NULL;
 	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:396>
 		RuntimeObject* L_0 = __this->____autoCleanupsLock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -6126,6 +6300,7 @@ IL_00a1:
 			{
 				RuntimeObject* L_3 = V_0;
 				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:398>
 				Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A* L_4 = __this->____autoCleanups;
 				Type_t* L_5 = ___0_lifecycleScopeType;
 				int32_t L_6 = ___1_scopeTransitionType;
@@ -6141,6 +6316,7 @@ IL_00a1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:400>
 				List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3* L_9 = V_2;
 				NullCheck(L_9);
 				Enumerator_t4E3CB52620E87511052D7ADF3D7CC281E6F97510 L_10;
@@ -6165,15 +6341,18 @@ FINALLY_0088_1:
 
 IL_0030_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:400>
 						ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* L_11;
 						L_11 = Enumerator_get_Current_mEA79F5931B28A9D1BBAC9CEE508F7EA5F50532DA_inline((&V_3), NULL);
 						V_4 = L_11;
 					}
 					try
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:404>
 						ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* L_12 = V_4;
 						NullCheck(L_12);
 						VirtualActionInvoker0::Invoke(4, L_12);
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:405>
 						goto IL_007d_2;
 					}
 					catch(Il2CppExceptionWrapper& e)
@@ -6189,7 +6368,9 @@ IL_0030_2:
 CATCH_0042_2:
 					{
 						Exception_t* L_13 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:406>
 						V_5 = L_13;
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:408>
 						ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_14 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var)), (uint32_t)5);
 						ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_15 = L_14;
 						int32_t L_16 = ___1_scopeTransitionType;
@@ -6225,12 +6406,14 @@ CATCH_0042_2:
 						L_28 = String_Format_m918500C1EFB475181349A79989BB79BB36102894(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral00CC927D96C514B5143377AA4814659D43804AAA)), L_26, NULL);
 						CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 						DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_28, (bool)1, NULL);
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:409>
 						IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 						goto IL_007d_2;
 					}
 
 IL_007d_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:400>
 						bool L_29;
 						L_29 = Enumerator_MoveNext_mD13D96914C39CC89E61F6C199F731EDB28DFDAD5((&V_3), NULL);
 						if (L_29)
@@ -6254,6 +6437,7 @@ IL_007d_2:
 
 IL_0096_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:412>
 				goto IL_00a2;
 			}
 		}
@@ -6269,10 +6453,11 @@ IL_0096_1:
 
 IL_00a2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:413>
 		return;
 	}
 }
-// Method Definition Index: 56522
+// Method Definition Index: 56687
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_TryEnterScope_m36605CAE88C8FE0B044F49E902138E57722A72CF (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_lifecycleScope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6282,9 +6467,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_TryEnterSco
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_mA42C372CA350E01B08326C78A32C2D4331199A3D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:417>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_lifecycleScope;
 		bool L_1;
 		L_1 = ActiveLifecycleScopesTracker_PrepareTryEnterScope_TisLifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_m3B3421DB48EB4CCE00D50EE5D9A8D82DB7CB528C(__this, L_0, NULL);
@@ -6294,15 +6479,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_TryEnterSco
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:418>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:420>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_2 = ___0_lifecycleScope;
 		ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* L_3 = (ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26*)il2cpp_codegen_object_new(ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26_il2cpp_TypeInfo_var);
 		ActiveLifecycleScope__ctor_mAF5AC221613B04ACF6835BBD25FB604BBFE24815(L_3, L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:421>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_4 = __this->____activeScopes;
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_5 = ___0_lifecycleScope;
 		LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D L_6;
@@ -6310,19 +6498,22 @@ IL_000a:
 		ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* L_7 = V_0;
 		NullCheck(L_4);
 		Dictionary_2_Add_mA42C372CA350E01B08326C78A32C2D4331199A3D(L_4, L_6, L_7, Dictionary_2_Add_mA42C372CA350E01B08326C78A32C2D4331199A3D_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:422>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_8 = ___0_lifecycleScope;
 		NullCheck(L_8);
 		Type_t* L_9;
 		L_9 = il2cpp_codegen_object_get_type(L_8);
 		ActiveLifecycleScopesTracker_RaiseAutoCleanups_m5620B257E893397698E4CA9CBD38E695BADBA8ED(__this, L_9, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:423>
 		ActiveLifecycleScope_t97C351430EE13E32567FF1AE002F120E88C40B26* L_10 = V_0;
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_11 = __this->____scopeTransitionHelper;
 		NullCheck(L_10);
 		VirtualActionInvoker1< ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* >::Invoke(5, L_10, L_11);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:424>
 		return;
 	}
 }
-// Method Definition Index: 56524
+// Method Definition Index: 56689
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_CollectNestedScopesToExit_m7489DDE99FDA05A011E202D63B4146E96B7761AD (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, String_t* ___0_scopeName, List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14** ___1_nestedActiveScopesInOrder, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6334,12 +6525,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_CollectNest
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Enumerator_t624742B8D885649511A5739F11184E2221942252 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* V_1 = NULL;
 	String_t* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:440>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_0 = __this->____activeScopes;
 		NullCheck(L_0);
 		ValueCollection_tB7C740A97431C55C62CC43DA7712B5896DBED97F* L_1;
@@ -6367,9 +6558,11 @@ FINALLY_005b:
 
 IL_0013_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:440>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_3;
 				L_3 = Enumerator_get_Current_m2E4C1612FFBB402B6CF496C40499B9B84734E878_inline((&V_0), NULL);
 				V_1 = L_3;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:442>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_4 = V_1;
 				NullCheck(L_4);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_5;
@@ -6384,6 +6577,7 @@ IL_0013_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:444>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_8 = V_1;
 				NullCheck(L_8);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_9;
@@ -6392,9 +6586,11 @@ IL_0013_1:
 				String_t* L_10;
 				L_10 = LifecycleScopeBase_get_Name_m9A358255FEBBEA5F94FCB82DC2B1AF1F8AB288BB_inline(L_9, NULL);
 				V_2 = L_10;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:445>
 				String_t* L_11 = V_2;
 				List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14** L_12 = ___1_nestedActiveScopesInOrder;
 				ActiveLifecycleScopesTracker_CollectNestedScopesToExit_m7489DDE99FDA05A011E202D63B4146E96B7761AD(__this, L_11, L_12, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:446>
 				List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14** L_13 = ___1_nestedActiveScopesInOrder;
 				List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14* L_14 = *(L_13);
 				if (L_14)
@@ -6412,6 +6608,7 @@ IL_0013_1:
 
 IL_0048_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:447>
 				List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14** L_17 = ___1_nestedActiveScopesInOrder;
 				List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14* L_18 = *(L_17);
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_19 = V_1;
@@ -6421,6 +6618,7 @@ IL_0048_1:
 
 IL_0050_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:440>
 				bool L_20;
 				L_20 = Enumerator_MoveNext_mC8DD05ED5A94E9D71568B93F1FBC1A03B3A4E385((&V_0), NULL);
 				if (L_20)
@@ -6444,10 +6642,11 @@ IL_0050_1:
 
 IL_0069:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:450>
 		return;
 	}
 }
-// Method Definition Index: 56525
+// Method Definition Index: 56690
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_PrepareTryExitScope_m13D81DF09363641587E94D672F1E835F69A11308 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_lifecycleScope, bool ___1_alsoExitNestedScopes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6469,7 +6668,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_PrepareTryE
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14* V_0 = NULL;
 	int32_t V_1 = 0;
 	Enumerator_t624742B8D885649511A5739F11184E2221942252 V_2;
@@ -6479,6 +6677,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_PrepareTryE
 	ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* V_4 = NULL;
 	ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* V_5 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:454>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_lifecycleScope;
 		bool L_1;
 		L_1 = ActiveLifecycleScopesTracker_IsInsideScope_m6A9229A85BC7290BB7CABC0F5726CF29CE197886(__this, L_0, NULL);
@@ -6488,6 +6687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_PrepareTryE
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:456>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_2 = ___0_lifecycleScope;
 		NullCheck(L_2);
 		String_t* L_3;
@@ -6496,13 +6696,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_PrepareTryE
 		L_4 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteralD366696EA5EEAAB15A9EA73824AEE06907DE5A63, L_3, _stringLiteralBBCFF190888D2C949297B423BB445477F123D24D, NULL);
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_4, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:457>
 		return (bool)0;
 	}
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:460>
 		V_0 = (List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:462>
 		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:463>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_5 = __this->____activeScopes;
 		NullCheck(L_5);
 		ValueCollection_tB7C740A97431C55C62CC43DA7712B5896DBED97F* L_6;
@@ -6530,8 +6734,10 @@ FINALLY_006a:
 
 IL_003d_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:463>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_8;
 				L_8 = Enumerator_get_Current_m2E4C1612FFBB402B6CF496C40499B9B84734E878_inline((&V_2), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:465>
 				NullCheck(L_8);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_9;
 				L_9 = ActiveLifecycleScopeBase_get_Scope_m711F6C219BF9AED00688EB5C251A74C6780E0780_inline(L_8, NULL);
@@ -6550,12 +6756,14 @@ IL_003d_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:467>
 				int32_t L_14 = V_1;
 				V_1 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 			}
 
 IL_005f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:463>
 				bool L_15;
 				L_15 = Enumerator_MoveNext_mC8DD05ED5A94E9D71568B93F1FBC1A03B3A4E385((&V_2), NULL);
 				if (L_15)
@@ -6579,6 +6787,7 @@ IL_005f_1:
 
 IL_0078:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:471>
 		int32_t L_16 = V_1;
 		if ((!(((uint32_t)L_16) == ((uint32_t)1))))
 		{
@@ -6586,6 +6795,7 @@ IL_0078:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:473>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_17 = ___0_lifecycleScope;
 		NullCheck(L_17);
 		String_t* L_18;
@@ -6595,6 +6805,7 @@ IL_0078:
 
 IL_008a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:476>
 		List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14* L_19 = V_0;
 		if (!L_19)
 		{
@@ -6602,6 +6813,7 @@ IL_008a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:478>
 		bool L_20 = ___1_alsoExitNestedScopes;
 		if (L_20)
 		{
@@ -6609,6 +6821,7 @@ IL_008a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:480>
 		List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14* L_21 = V_0;
 		NullCheck(L_21);
 		Enumerator_t01FAC2D987248212FF45463152AFF3B57F39A352 L_22;
@@ -6633,9 +6846,11 @@ FINALLY_00f4:
 
 IL_009f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:480>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_23;
 				L_23 = Enumerator_get_Current_m422894DCBE54CC53F8C3729BEE72B601B02C8686_inline((&V_3), NULL);
 				V_4 = L_23;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:482>
 				StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_24 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
 				StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_25 = L_24;
 				NullCheck(L_25);
@@ -6671,6 +6886,7 @@ IL_009f_1:
 
 IL_00e9_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:480>
 				bool L_36;
 				L_36 = Enumerator_MoveNext_mD85ED63385062F8013FBC6C57320F2B23C975EFE((&V_3), NULL);
 				if (L_36)
@@ -6694,6 +6910,7 @@ IL_00e9_1:
 
 IL_0102:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:484>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_37 = ___0_lifecycleScope;
 		NullCheck(L_37);
 		String_t* L_38;
@@ -6702,11 +6919,13 @@ IL_0102:
 		L_39 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral00B9D6CD2F31410E688E8B500A17CB53A5159DC7, L_38, _stringLiteral9C503A4CDCF098739894D1E4B88AEFF08E94B305, NULL);
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_39, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:485>
 		return (bool)0;
 	}
 
 IL_011f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:488>
 		List_1_t9CDC351A1FD4D84CA6FE8FF3EAD218C909593E14* L_40 = V_0;
 		NullCheck(L_40);
 		Enumerator_t01FAC2D987248212FF45463152AFF3B57F39A352 L_41;
@@ -6731,9 +6950,11 @@ FINALLY_01bc:
 
 IL_012b_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:488>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_42;
 				L_42 = Enumerator_get_Current_m422894DCBE54CC53F8C3729BEE72B601B02C8686_inline((&V_3), NULL);
 				V_5 = L_42;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:490>
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_43;
 				L_43 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -6743,6 +6964,7 @@ IL_012b_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:491>
 				StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_44 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)5);
 				StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_45 = L_44;
 				NullCheck(L_45);
@@ -6778,10 +7000,12 @@ IL_012b_1:
 
 IL_017b_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:492>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_56 = V_5;
 				ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_57 = __this->____scopeTransitionHelper;
 				NullCheck(L_56);
 				VirtualActionInvoker1< ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* >::Invoke(6, L_56, L_57);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:493>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_58 = V_5;
 				NullCheck(L_58);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_59;
@@ -6790,6 +7014,7 @@ IL_017b_1:
 				Type_t* L_60;
 				L_60 = il2cpp_codegen_object_get_type(L_59);
 				ActiveLifecycleScopesTracker_RaiseAutoCleanups_m5620B257E893397698E4CA9CBD38E695BADBA8ED(__this, L_60, 1, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:494>
 				Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_61 = __this->____activeScopes;
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_62 = V_5;
 				NullCheck(L_62);
@@ -6802,6 +7027,7 @@ IL_017b_1:
 
 IL_01ae_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:488>
 				bool L_65;
 				L_65 = Enumerator_MoveNext_mD85ED63385062F8013FBC6C57320F2B23C975EFE((&V_3), NULL);
 				if (L_65)
@@ -6825,10 +7051,11 @@ IL_01ae_1:
 
 IL_01ca:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:498>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56527
+// Method Definition Index: 56692
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_TryExitScope_m1560D8837E452236F8589818E9A625DBAF8E2EFB (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_lifecycleScope, bool ___1_alsoExitNestedScopes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6838,11 +7065,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_TryExitScop
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Values_m79563C16853F891CCBBC22B07DC63DA063874A49_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Enumerator_t624742B8D885649511A5739F11184E2221942252 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:551>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_lifecycleScope;
 		bool L_1 = ___1_alsoExitNestedScopes;
 		bool L_2;
@@ -6853,11 +7080,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_TryExitScop
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:552>
 		return;
 	}
 
 IL_000b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:554>
 		Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_3 = __this->____activeScopes;
 		NullCheck(L_3);
 		ValueCollection_tB7C740A97431C55C62CC43DA7712B5896DBED97F* L_4;
@@ -6885,9 +7114,11 @@ FINALLY_007b:
 
 IL_001e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:554>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_6;
 				L_6 = Enumerator_get_Current_m2E4C1612FFBB402B6CF496C40499B9B84734E878_inline((&V_0), NULL);
 				V_1 = L_6;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:556>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_7 = V_1;
 				NullCheck(L_7);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_8;
@@ -6907,10 +7138,12 @@ IL_001e_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:558>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_13 = V_1;
 				ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_14 = __this->____scopeTransitionHelper;
 				NullCheck(L_13);
 				VirtualActionInvoker1< ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* >::Invoke(6, L_13, L_14);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:559>
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_15 = V_1;
 				NullCheck(L_15);
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_16;
@@ -6919,6 +7152,7 @@ IL_001e_1:
 				Type_t* L_17;
 				L_17 = il2cpp_codegen_object_get_type(L_16);
 				ActiveLifecycleScopesTracker_RaiseAutoCleanups_m5620B257E893397698E4CA9CBD38E695BADBA8ED(__this, L_17, 1, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:560>
 				Dictionary_2_tD1D7C3C9439A06F868D4705EB293B45335991F83* L_18 = __this->____activeScopes;
 				ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* L_19 = V_1;
 				NullCheck(L_19);
@@ -6927,11 +7161,13 @@ IL_001e_1:
 				NullCheck(L_18);
 				bool L_21;
 				L_21 = Dictionary_2_Remove_mAE2ECC0F5BDAA58524500656449EA1A387079726(L_18, L_20, Dictionary_2_Remove_mAE2ECC0F5BDAA58524500656449EA1A387079726_RuntimeMethod_var);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:561>
 				goto IL_0089;
 			}
 
 IL_0070_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:554>
 				bool L_22;
 				L_22 = Enumerator_MoveNext_mC8DD05ED5A94E9D71568B93F1FBC1A03B3A4E385((&V_0), NULL);
 				if (L_22)
@@ -6955,10 +7191,11 @@ IL_0070_1:
 
 IL_0089:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:564>
 		return;
 	}
 }
-// Method Definition Index: 56529
+// Method Definition Index: 56694
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_CreateScopeTransitionRequest_m9994ACEAA4926C9C17BB51EEA3411DA150DB15D9 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_lifecycleScope, int32_t ___1_scopeTransitionType, bool ___2_alsoExitNestedScopes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6974,7 +7211,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_CreateScope
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7* V_0 = NULL;
 	bool V_1 = false;
 	ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* G_B9_0 = NULL;
@@ -6982,17 +7218,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_CreateScope
 	int32_t G_B10_0 = 0;
 	ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* G_B10_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:591>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_lifecycleScope;
 		int32_t L_1 = ___1_scopeTransitionType;
 		bool L_2 = ___2_alsoExitNestedScopes;
 		ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7* L_3 = (ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7*)il2cpp_codegen_object_new(ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7_il2cpp_TypeInfo_var);
 		ScopeTransitionRequest__ctor_m067233FC47674822F92AF480AD609D5F72491E2F(L_3, L_0, L_1, L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:593>
 		Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_4 = __this->____transitionRequestQueue;
 		NullCheck(L_4);
 		int32_t L_5;
 		L_5 = Queue_1_get_Count_mBDB81B637CD62D30A1C0B03D246CE38660A6FB1C_inline(L_4, NULL);
 		V_1 = (bool)((((int32_t)L_5) == ((int32_t)0))? 1 : 0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:594>
 		bool L_6 = V_1;
 		if (L_6)
 		{
@@ -7010,6 +7249,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_CreateScope
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:596>
 		ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7* L_9 = V_0;
 		NullCheck(L_9);
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_10;
@@ -7021,15 +7261,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_CreateScope
 		L_12 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral7EF190C6E31431AFEF0BDF34C85C827F5B86EC19, L_11, _stringLiteral4043EC5FB7DB86BA1ECAB88C79C691028A76C747, NULL);
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_12, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:597>
 		return;
 	}
 
 IL_0044:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:600>
 		Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_13 = __this->____transitionRequestQueue;
 		ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7* L_14 = V_0;
 		NullCheck(L_13);
 		Queue_1_Enqueue_mEC947B45B7F992351EFE2AD95F9D29AB3165DA96(L_13, L_14, Queue_1_Enqueue_mEC947B45B7F992351EFE2AD95F9D29AB3165DA96_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:601>
 		bool L_15 = V_1;
 		if (L_15)
 		{
@@ -7037,6 +7280,7 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:603>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_16;
 		L_16 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -7046,6 +7290,7 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:604>
 		ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7* L_17 = V_0;
 		NullCheck(L_17);
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_18;
@@ -7061,11 +7306,13 @@ IL_0044:
 
 IL_0079:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:606>
 		return;
 	}
 
 IL_007a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:612>
 		bool L_21 = V_1;
 		if (!L_21)
 		{
@@ -7094,10 +7341,11 @@ IL_0087:
 	{
 		NullCheck(G_B10_1);
 		ActiveLifecycleScopesTracker_ExecuteTransitions_m5EFD022DEA5213ACB1E9DF082B376BB6C43FE2D0(G_B10_1, (bool)G_B10_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:613>
 		return;
 	}
 }
-// Method Definition Index: 56531
+// Method Definition Index: 56696
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_ExecuteTransitions_m5EFD022DEA5213ACB1E9DF082B376BB6C43FE2D0 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, bool ___0_executeAndPop, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7107,7 +7355,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_ExecuteTran
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Peek_m3E73BB3B3B9FBEAEADE4559CFD3697B2424A3792_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* V_0 = NULL;
 	{
 		goto IL_0037;
@@ -7115,11 +7362,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_ExecuteTran
 
 IL_0002:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:644>
 		Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_0 = __this->____transitionRequestQueue;
 		NullCheck(L_0);
 		ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* L_1;
 		L_1 = Queue_1_Peek_m3E73BB3B3B9FBEAEADE4559CFD3697B2424A3792(L_0, Queue_1_Peek_m3E73BB3B3B9FBEAEADE4559CFD3697B2424A3792_RuntimeMethod_var);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:645>
 		bool L_2 = ___0_executeAndPop;
 		if (!L_2)
 		{
@@ -7127,6 +7376,7 @@ IL_0002:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:647>
 		Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_3 = __this->____transitionRequestQueue;
 		NullCheck(L_3);
 		ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* L_4;
@@ -7143,6 +7393,7 @@ IL_001d:
 FINALLY_0027:
 			{
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:656>
 					bool L_5 = ___0_executeAndPop;
 					if (L_5)
 					{
@@ -7150,6 +7401,7 @@ FINALLY_0027:
 					}
 				}
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:658>
 					Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_6 = __this->____transitionRequestQueue;
 					NullCheck(L_6);
 					ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* L_7;
@@ -7158,15 +7410,18 @@ FINALLY_0027:
 
 IL_0036:
 				{
+					//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:660>
 					return;
 				}
 			}
 		});
 		try
 		{
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:652>
 			ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* L_8 = V_0;
 			NullCheck(L_8);
 			VirtualActionInvoker1< ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* >::Invoke(4, L_8, __this);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:653>
 			goto IL_0037;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -7181,6 +7436,7 @@ IL_0036:
 
 IL_0037:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:642>
 		Queue_1_t0213AA1BB5D12D3BCD5727E71F92BE13870D391A* L_9 = __this->____transitionRequestQueue;
 		NullCheck(L_9);
 		int32_t L_10;
@@ -7191,10 +7447,11 @@ IL_0037:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:662>
 		return;
 	}
 }
-// Method Definition Index: 56532
+// Method Definition Index: 56697
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RegisterAutoCleanup_m9E5A33E106BD8C0ADD61345391E1486A790E1AE7 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* ___0_classAutoCleanup, Type_t* ___1_scopeType, int32_t ___2_cleanOn, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7207,7 +7464,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RegisterAut
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	RuntimeObject* V_1 = NULL;
@@ -7221,6 +7477,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RegisterAut
 	Type_t* G_B7_1 = NULL;
 	ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A* G_B7_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:666>
 		int32_t L_0 = ___2_cleanOn;
 		if (L_0)
 		{
@@ -7228,6 +7485,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RegisterAut
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:668>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_1 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mE5B2755F0BEA043CACF915D5CE140859EE58FA66(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralB0B40AA5C6E752A6DB88914B3F70AE54293BD2E4)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral258F15C9F74EE479C3A84E0EC57CC4DBDD01CA26)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ActiveLifecycleScopesTracker_RegisterAutoCleanup_m9E5A33E106BD8C0ADD61345391E1486A790E1AE7_RuntimeMethod_var)));
@@ -7235,6 +7493,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_RegisterAut
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:671>
 		int32_t L_2 = ___2_cleanOn;
 		if ((!(((uint32_t)L_2) == ((uint32_t)3))))
 		{
@@ -7242,17 +7501,21 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:673>
 		ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* L_3 = ___0_classAutoCleanup;
 		Type_t* L_4 = ___1_scopeType;
 		ActiveLifecycleScopesTracker_RegisterAutoCleanup_m9E5A33E106BD8C0ADD61345391E1486A790E1AE7(__this, L_3, L_4, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:674>
 		ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* L_5 = ___0_classAutoCleanup;
 		Type_t* L_6 = ___1_scopeType;
 		ActiveLifecycleScopesTracker_RegisterAutoCleanup_m9E5A33E106BD8C0ADD61345391E1486A790E1AE7(__this, L_5, L_6, 2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:675>
 		return;
 	}
 
 IL_002a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:678>
 		Type_t* L_7 = ___1_scopeType;
 		int32_t L_8 = ___2_cleanOn;
 		if ((((int32_t)L_8) == ((int32_t)1)))
@@ -7281,6 +7544,7 @@ IL_0034:
 IL_0035:
 	{
 		ValueTuple_2__ctor_mF3AB76CC16BBE3249EA81812D65C62E6E96312CF(G_B7_2, G_B7_1, G_B7_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:679>
 		RuntimeObject* L_9 = __this->____autoCleanupsLock;
 		V_1 = L_9;
 		V_2 = (bool)0;
@@ -7314,6 +7578,7 @@ IL_0080:
 			{
 				RuntimeObject* L_12 = V_1;
 				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_12, (&V_2), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:681>
 				Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A* L_13 = __this->____autoCleanups;
 				ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_14 = V_0;
 				NullCheck(L_13);
@@ -7325,9 +7590,11 @@ IL_0080:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:683>
 				List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3* L_16 = (List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3*)il2cpp_codegen_object_new(List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3_il2cpp_TypeInfo_var);
 				List_1__ctor_mC15CAAED183CA208FB49FA898F7C011694660670(L_16, List_1__ctor_mC15CAAED183CA208FB49FA898F7C011694660670_RuntimeMethod_var);
 				V_3 = L_16;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:684>
 				Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A* L_17 = __this->____autoCleanups;
 				ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_18 = V_0;
 				List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3* L_19 = V_3;
@@ -7337,10 +7604,12 @@ IL_0080:
 
 IL_006e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:686>
 				List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3* L_20 = V_3;
 				ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* L_21 = ___0_classAutoCleanup;
 				NullCheck(L_20);
 				List_1_Add_m985795623DBD0A990AE978EC39B7A2647D49808E_inline(L_20, L_21, List_1_Add_m985795623DBD0A990AE978EC39B7A2647D49808E_RuntimeMethod_var);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:687>
 				goto IL_0081;
 			}
 		}
@@ -7356,10 +7625,11 @@ IL_006e_1:
 
 IL_0081:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:688>
 		return;
 	}
 }
-// Method Definition Index: 56533
+// Method Definition Index: 56698
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_ClearUnloadingAutoStaticsCleanupCallbacks_mE5C01C4E0565C23F47D2CDE357901158998FAC22 (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* __this, ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* ___0_unloadingAssemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7376,7 +7646,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_ClearUnload
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass40_0_tCE207886852878C0C3F8C87FB82259B390D20D96_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	U3CU3Ec__DisplayClass40_0_tCE207886852878C0C3F8C87FB82259B390D20D96* V_0 = NULL;
 	RuntimeObject* V_1 = NULL;
 	bool V_2 = false;
@@ -7403,6 +7672,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ActiveLifecycleScopesTracker_ClearUnload
 		NullCheck(L_1);
 		L_1->___unloadingAssemblies = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&L_1->___unloadingAssemblies), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:696>
 		RuntimeObject* L_3 = __this->____autoCleanupsLock;
 		V_1 = L_3;
 		V_2 = (bool)0;
@@ -7436,9 +7706,11 @@ IL_00ef:
 			{
 				RuntimeObject* L_6 = V_1;
 				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_6, (&V_2), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:698>
 				List_1_t4F24E7FFD616B826FC3C26835A8E02ADD9CF6398* L_7 = (List_1_t4F24E7FFD616B826FC3C26835A8E02ADD9CF6398*)il2cpp_codegen_object_new(List_1_t4F24E7FFD616B826FC3C26835A8E02ADD9CF6398_il2cpp_TypeInfo_var);
 				List_1__ctor_m001C4A1F8BBCC15A9FF89C4D4A2759EB8489C500(L_7, List_1__ctor_m001C4A1F8BBCC15A9FF89C4D4A2759EB8489C500_RuntimeMethod_var);
 				V_3 = L_7;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:699>
 				Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A* L_8 = __this->____autoCleanups;
 				NullCheck(L_8);
 				KeyCollection_t0DE33B46F9C9378F95E9576EA68384EA741C88DA* L_9;
@@ -7466,9 +7738,11 @@ FINALLY_009e_1:
 
 IL_0038_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:699>
 						ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_11;
 						L_11 = Enumerator_get_Current_m61E97573C7D3C0AC7BCE4F4AE4C5D6BD6D13CFB8_inline((&V_4), NULL);
 						V_5 = L_11;
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:701>
 						ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_12 = V_5;
 						Type_t* L_13 = L_12.___Item1;
 						U3CU3Ec__DisplayClass40_0_tCE207886852878C0C3F8C87FB82259B390D20D96* L_14 = V_0;
@@ -7482,20 +7756,24 @@ IL_0038_2:
 						}
 					}
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:703>
 						List_1_t4F24E7FFD616B826FC3C26835A8E02ADD9CF6398* L_17 = V_3;
 						ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_18 = V_5;
 						NullCheck(L_17);
 						List_1_Add_mE5880FD2800438C514A6BAAE79B43919ACF0C5D9_inline(L_17, L_18, List_1_Add_mE5880FD2800438C514A6BAAE79B43919ACF0C5D9_RuntimeMethod_var);
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:704>
 						goto IL_0093_2;
 					}
 
 IL_005f_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:707>
 						Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A* L_19 = __this->____autoCleanups;
 						ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_20 = V_5;
 						NullCheck(L_19);
 						List_1_tE1690BA584C42BE10BACC4080BDA0F82D411BBD3* L_21;
 						L_21 = Dictionary_2_get_Item_m1A507A5614335CF04094CFEBED91ADB98108DC40(L_19, L_20, Dictionary_2_get_Item_m1A507A5614335CF04094CFEBED91ADB98108DC40_RuntimeMethod_var);
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:708>
 						U3CU3Ec__DisplayClass40_0_tCE207886852878C0C3F8C87FB82259B390D20D96* L_22 = V_0;
 						NullCheck(L_22);
 						Predicate_1_t89018626D7C75497CBFB848477B273FD0F4C17F2* L_23 = L_22->___U3CU3E9__0;
@@ -7533,6 +7811,7 @@ IL_008d_2:
 
 IL_0093_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:699>
 						bool L_31;
 						L_31 = Enumerator_MoveNext_m86F29528D5A0FF6A197849FC38E0E80C4C5567E1((&V_4), NULL);
 						if (L_31)
@@ -7556,6 +7835,7 @@ IL_0093_2:
 
 IL_00ac_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:711>
 				List_1_t4F24E7FFD616B826FC3C26835A8E02ADD9CF6398* L_32 = V_3;
 				NullCheck(L_32);
 				Enumerator_tA00A2C68F16E9FD4995F09BAED8C9A048DE5EC59 L_33;
@@ -7580,9 +7860,11 @@ FINALLY_00d8_1:
 
 IL_00b6_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:711>
 						ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_34;
 						L_34 = Enumerator_get_Current_mA05F10CD0FB733727922CEC461C4003C31D4BCA4_inline((&V_7), NULL);
 						V_8 = L_34;
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:713>
 						Dictionary_2_t54C1839F4EE32A546D24F6AD598F3A048EE2AB9A* L_35 = __this->____autoCleanups;
 						ValueTuple_2_t225725AC1D0F8A5AECD63C25426AEE2326B8342A L_36 = V_8;
 						NullCheck(L_35);
@@ -7592,6 +7874,7 @@ IL_00b6_2:
 
 IL_00cd_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:711>
 						bool L_38;
 						L_38 = Enumerator_MoveNext_mFDAC79B56DB14BB0C42A2E749E6F81743ED6362B((&V_7), NULL);
 						if (L_38)
@@ -7625,16 +7908,17 @@ IL_00cd_2:
 
 IL_00f0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:716>
 		return;
 	}
 }
-// Method Definition Index: 56534
+// Method Definition Index: 56699
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsTypeInUnloadingAssembly_m57200A9BB189F2EFFCD8CF1652CD3C752B065504 (Type_t* ___0_type, ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* ___1_unloadingAssemblies, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:720>
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_0 = ___1_unloadingAssemblies;
 		Type_t* L_1 = ___0_type;
 		NullCheck(L_1);
@@ -7652,11 +7936,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ActiveLifecycleScopesTracker_IsTypeInUnl
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:722>
 		return (bool)1;
 	}
 
 IL_0015:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:725>
 		Type_t* L_5 = ___0_type;
 		NullCheck(L_5);
 		bool L_6;
@@ -7667,6 +7953,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:727>
 		Type_t* L_7 = ___0_type;
 		NullCheck(L_7);
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_8;
@@ -7678,11 +7965,13 @@ IL_0015:
 
 IL_0028:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:727>
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_9 = V_0;
 		int32_t L_10 = V_1;
 		NullCheck(L_9);
 		int32_t L_11 = L_10;
 		Type_t* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:729>
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_13 = ___1_unloadingAssemblies;
 		bool L_14;
 		L_14 = ActiveLifecycleScopesTracker_IsTypeInUnloadingAssembly_m57200A9BB189F2EFFCD8CF1652CD3C752B065504(L_12, L_13, NULL);
@@ -7692,6 +7981,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:731>
 		return (bool)1;
 	}
 
@@ -7703,6 +7993,7 @@ IL_0035:
 
 IL_0039:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:727>
 		int32_t L_16 = V_1;
 		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_17 = V_0;
 		NullCheck(L_17);
@@ -7715,6 +8006,7 @@ IL_0039:
 
 IL_003f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:736>
 		Type_t* L_19 = ___0_type;
 		NullCheck(L_19);
 		bool L_20;
@@ -7737,6 +8029,7 @@ IL_003f:
 
 IL_004f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:738>
 		Type_t* L_23 = ___0_type;
 		NullCheck(L_23);
 		Type_t* L_24;
@@ -7749,6 +8042,7 @@ IL_004f:
 
 IL_005c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:741>
 		return (bool)0;
 	}
 }
@@ -7768,74 +8062,78 @@ IL_005c:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56535
+// Method Definition Index: 56700
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase__ctor_m096DC1BC1CFD2937F973D9A6CF913F304F4E1432 (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ___0_scope, int32_t ___1_scopeTransitionType, bool ___2_alsoExitNestedScopes, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:85>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:87>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = ___0_scope;
 		ScopeTransitionRequestBase_set_Scope_m4B228AEA9F17F1682DA480D84B96773996B58C10_inline(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:88>
 		int32_t L_1 = ___1_scopeTransitionType;
 		ScopeTransitionRequestBase_set_TransitionType_m797B18B2EFA631A6C54965E2A99ADAFF65009B17_inline(__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:89>
 		bool L_2 = ___2_alsoExitNestedScopes;
 		ScopeTransitionRequestBase_set_AlsoExitNestedScopes_m3F4512C35554AE07FDFD9AF08D5AD9B88D237E77_inline(__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 56536
+// Method Definition Index: 56701
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ScopeTransitionRequestBase_get_Scope_mEB7F256D6FF4393EB627213D2E7343BD35BDCB50 (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:92>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = __this->___U3CScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56537
+// Method Definition Index: 56702
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase_set_Scope_m4B228AEA9F17F1682DA480D84B96773996B58C10 (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:92>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = ___0_value;
 		__this->___U3CScopeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CScopeU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56538
+// Method Definition Index: 56703
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ScopeTransitionRequestBase_get_TransitionType_m64E9CBFD2036C2727F62B4276B07594B1AD0244B (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:93>
 		int32_t L_0 = __this->___U3CTransitionTypeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56539
+// Method Definition Index: 56704
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase_set_TransitionType_m797B18B2EFA631A6C54965E2A99ADAFF65009B17 (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:93>
 		int32_t L_0 = ___0_value;
 		__this->___U3CTransitionTypeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56540
+// Method Definition Index: 56705
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScopeTransitionRequestBase_get_AlsoExitNestedScopes_m804F7F8ACB26536F8C134C49CAF855079A11395E (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:94>
 		bool L_0 = __this->___U3CAlsoExitNestedScopesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56541
+// Method Definition Index: 56706
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase_set_AlsoExitNestedScopes_m3F4512C35554AE07FDFD9AF08D5AD9B88D237E77 (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:94>
 		bool L_0 = ___0_value;
 		__this->___U3CAlsoExitNestedScopesU3Ek__BackingField = L_0;
 		return;
@@ -7849,19 +8147,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase_set_AlsoExitN
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56543
+// Method Definition Index: 56708
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequest__ctor_m067233FC47674822F92AF480AD609D5F72491E2F (ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, int32_t ___1_scopeTransitionType, bool ___2_alsoExitNestedScopes, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:102>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_scope;
 		int32_t L_1 = ___1_scopeTransitionType;
 		bool L_2 = ___2_alsoExitNestedScopes;
 		ScopeTransitionRequestBase__ctor_m096DC1BC1CFD2937F973D9A6CF913F304F4E1432(__this, L_0, L_1, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:102>
 		return;
 	}
 }
-// Method Definition Index: 56544
+// Method Definition Index: 56709
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequest_Transition_m3AD1E80792D505ED05EA21026218A8972F1153EA (ScopeTransitionRequest_tB750398664F92CA6DB8F3CF643414EACF1E216D7* __this, ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* ___0_tracker, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7870,12 +8169,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequest_Transition_m3AD1E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:106>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0;
 		L_0 = ScopeTransitionRequestBase_get_Scope_mEB7F256D6FF4393EB627213D2E7343BD35BDCB50_inline(__this, NULL);
 		V_0 = ((LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB*)CastclassClass((RuntimeObject*)L_0, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB_il2cpp_TypeInfo_var));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:108>
 		int32_t L_1;
 		L_1 = ScopeTransitionRequestBase_get_TransitionType_m64E9CBFD2036C2727F62B4276B07594B1AD0244B_inline(__this, NULL);
 		if (L_1)
@@ -7884,6 +8184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequest_Transition_m3AD1E
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:110>
 		ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_2 = ___0_tracker;
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_3 = V_0;
 		NullCheck(L_2);
@@ -7893,6 +8194,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionRequest_Transition_m3AD1E
 
 IL_001c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:112>
 		int32_t L_4;
 		L_4 = ScopeTransitionRequestBase_get_TransitionType_m64E9CBFD2036C2727F62B4276B07594B1AD0244B_inline(__this, NULL);
 		if ((!(((uint32_t)L_4) == ((uint32_t)1))))
@@ -7901,6 +8203,7 @@ IL_001c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:114>
 		ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_5 = ___0_tracker;
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_6 = V_0;
 		bool L_7;
@@ -7911,6 +8214,7 @@ IL_001c:
 
 IL_0032:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:116>
 		return;
 	}
 }
@@ -7922,7 +8226,7 @@ IL_0032:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56548
+// Method Definition Index: 56713
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass40_0__ctor_mA6CD2D6931DCC61230778834CE46336655A90EAC (U3CU3Ec__DisplayClass40_0_tCE207886852878C0C3F8C87FB82259B390D20D96* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -7931,11 +8235,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass40_0__ctor_mA6CD2D6
 		return;
 	}
 }
-// Method Definition Index: 56549
+// Method Definition Index: 56714
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass40_0_U3CClearUnloadingAutoStaticsCleanupCallbacksU3Eb__0_m89A81D170A303BC8911DAC9450A90556104255B9 (U3CU3Ec__DisplayClass40_0_tCE207886852878C0C3F8C87FB82259B390D20D96* __this, ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* ___0_cleanup, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:708>
 		ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* L_0 = ___0_cleanup;
 		NullCheck(L_0);
 		Type_t* L_1;
@@ -7954,12 +8258,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CU3Ec__DisplayClass40_0_U3CClearUnload
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56550
+// Method Definition Index: 56715
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAssemblyLoadedAttribute__ctor_mB423FE3C13E23DEDF43444416DCA87B52C06BEAA (OnAssemblyLoadedAttribute_tBFC0D5A821C4C33DCE6A833E93F14DBDC535C378* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedAttributes.cs:10>
 		LifecycleAttributeBase__ctor_mFFC554BC9E318E91A8F4613CDBFBED312DB9746A(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedAttributes.cs:10>
 		return;
 	}
 }
@@ -7971,12 +8276,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAssemblyLoadedAttribute__ctor_mB423FE3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56551
+// Method Definition Index: 56716
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAssemblyUnloadingAttribute__ctor_m8C62966ADEBAA1FF17743D3AE98337C3701DE437 (OnAssemblyUnloadingAttribute_t24154F23217DD7E4E96A4BA1D3DCE1E8D6885F96* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedAttributes.cs:16>
 		LifecycleAttributeBase__ctor_mFFC554BC9E318E91A8F4613CDBFBED312DB9746A(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedAttributes.cs:16>
 		return;
 	}
 }
@@ -7988,16 +8294,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnAssemblyUnloadingAttribute__ctor_m8C62
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56552
+// Method Definition Index: 56717
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* AssemblyLoadedScopeBase_get_OrderedAssemblies_mB652D16D532436A9F40F7A92E8BAB45A26012D76 (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:9>
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_0 = __this->___U3COrderedAssembliesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56553
+// Method Definition Index: 56718
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase__ctor_mFDFD74E8834472A19DD966B008D2BB9D561EB7EB (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, RuntimeObject* ___0_assemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8007,20 +8313,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase__ctor_mFDFD74E88
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral92BCE8EF09C0B31B7A10774EA09FB383F08AA9D7);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:12>
 		RuntimeObject* L_0 = ___0_assemblies;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1 = (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)il2cpp_codegen_object_new(ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B_il2cpp_TypeInfo_var);
 		ReadOnlyAssemblyList__ctor_mC5B315AB9208C13FD35BD603FAFD332DB30D3213(L_1, L_0, NULL);
 		LifecycleScopeWithContext_1__ctor_m64E2D50CD22996A926A3DFE349AEF8C61A636E99(__this, _stringLiteral92BCE8EF09C0B31B7A10774EA09FB383F08AA9D7, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:14>
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_2;
 		L_2 = LifecycleScopeWithContext_1_get_Context_mC7C43047AF40C2BBDEAA8388EB4DBBBD0C23FDCF_inline(__this, NULL);
 		__this->___U3COrderedAssembliesU3Ek__BackingField = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3COrderedAssembliesU3Ek__BackingField), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:15>
 		return;
 	}
 }
-// Method Definition Index: 56554
+// Method Definition Index: 56719
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AssemblyLoadedScopeBase_ToString_m53FBA9EA2DFCE117F08E3C0F5C91B3C07227116B (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8029,8 +8337,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AssemblyLoadedScopeBase_ToString_m5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE9EEA1C41092BB0ABAA440F71EB8DABABA2D6516);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:17>
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_0;
 		L_0 = LifecycleScopeWithContext_1_get_Context_mC7C43047AF40C2BBDEAA8388EB4DBBBD0C23FDCF_inline(__this, NULL);
 		String_t* L_1;
@@ -8038,23 +8346,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AssemblyLoadedScopeBase_ToString_m5
 		return L_1;
 	}
 }
-// Method Definition Index: 56555
+// Method Definition Index: 56720
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase_Enter_m3366CBE9B4FE87F2A384A465612B4B8BD07ECE1F (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:24>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_0;
 		L_0 = LifecycleController_get_Instance_m7B079F3882B7E927DF41E9DA06FCF6465381D349(NULL);
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1;
 		L_1 = AssemblyLoadedScopeBase_get_OrderedAssemblies_mB652D16D532436A9F40F7A92E8BAB45A26012D76_inline(__this, NULL);
 		NullCheck(L_0);
 		LifecycleController_OnAssembliesLoaded_mCCCE94BFEC9E5893634973D8EB7EC953E19FD848(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:26>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_2 = ___0_scopeTransitionHelper;
 		AssemblyLoadedScopeBase_EnterManaged_mF676E36FBC4857A883D1BF91E5B7D1F08AA3903F(__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 56556
+// Method Definition Index: 56721
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase_EnterManaged_mF676E36FBC4857A883D1BF91E5B7D1F08AA3903F (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8063,39 +8373,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase_EnterManaged_mF6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnAssemblyLoadedAttribute_tBFC0D5A821C4C33DCE6A833E93F14DBDC535C378_mB017C186B8995B514E2018DEA5C57B30FCB7A004_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:31>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1;
 		L_1 = AssemblyLoadedScopeBase_get_OrderedAssemblies_mB652D16D532436A9F40F7A92E8BAB45A26012D76_inline(__this, NULL);
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnAssemblyLoadedAttribute_tBFC0D5A821C4C33DCE6A833E93F14DBDC535C378_mB017C186B8995B514E2018DEA5C57B30FCB7A004(L_0, L_1, ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnAssemblyLoadedAttribute_tBFC0D5A821C4C33DCE6A833E93F14DBDC535C378_mB017C186B8995B514E2018DEA5C57B30FCB7A004_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 56557
+// Method Definition Index: 56722
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase_Exit_mE724D10BB410E5EA5C37827DCBC22DBA1EE2BF17 (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:39>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_0;
 		L_0 = LifecycleController_get_Instance_m7B079F3882B7E927DF41E9DA06FCF6465381D349(NULL);
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1;
 		L_1 = AssemblyLoadedScopeBase_get_OrderedAssemblies_mB652D16D532436A9F40F7A92E8BAB45A26012D76_inline(__this, NULL);
 		NullCheck(L_0);
 		LifecycleController_OnAssemblyLoadedScopeExiting_m3D3870285C29209334F6C82D599F0CF2A374D61D(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:41>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_2 = ___0_scopeTransitionHelper;
 		AssemblyLoadedScopeBase_ExitManaged_m964FD5D847A83C274CEF8EDB4482AD766B339759(__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:43>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_3;
 		L_3 = LifecycleController_get_Instance_m7B079F3882B7E927DF41E9DA06FCF6465381D349(NULL);
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_4;
 		L_4 = AssemblyLoadedScopeBase_get_OrderedAssemblies_mB652D16D532436A9F40F7A92E8BAB45A26012D76_inline(__this, NULL);
 		NullCheck(L_3);
 		LifecycleController_OnAssemblyLoadedScopeExited_mF6E73630F87DD199E1784C09AC21D9FBB65C2EC2(L_3, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 56558
+// Method Definition Index: 56723
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase_ExitManaged_m964FD5D847A83C274CEF8EDB4482AD766B339759 (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8104,13 +8418,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase_ExitManaged_m964
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnAssemblyUnloadingAttribute_t24154F23217DD7E4E96A4BA1D3DCE1E8D6885F96_m87D5D3F6AF094AAC5930E5E71236BB47892B8294_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:48>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1;
 		L_1 = AssemblyLoadedScopeBase_get_OrderedAssemblies_mB652D16D532436A9F40F7A92E8BAB45A26012D76_inline(__this, NULL);
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnAssemblyUnloadingAttribute_t24154F23217DD7E4E96A4BA1D3DCE1E8D6885F96_m87D5D3F6AF094AAC5930E5E71236BB47892B8294(L_0, L_1, ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnAssemblyUnloadingAttribute_t24154F23217DD7E4E96A4BA1D3DCE1E8D6885F96_m87D5D3F6AF094AAC5930E5E71236BB47892B8294_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:49>
 		return;
 	}
 }
@@ -8122,13 +8437,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeBase_ExitManaged_m964
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56559
+// Method Definition Index: 56724
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeIl2Cpp__ctor_mFBFC241F515C97893EB327C091B9E2643C3E549F (AssemblyLoadedScopeIl2Cpp_tA43955D77A2208031AEB2F5D2C7E3AC7F51281D5* __this, RuntimeObject* ___0_assemblies, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeIl2Cpp.cs:8>
 		RuntimeObject* L_0 = ___0_assemblies;
 		AssemblyLoadedScopeBase__ctor_mFDFD74E8834472A19DD966B008D2BB9D561EB7EB(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeIl2Cpp.cs:10>
 		return;
 	}
 }
@@ -8140,7 +8456,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AssemblyLoadedScopeIl2Cpp__ctor_mFBFC241
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56560
+// Method Definition Index: 56725
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstInitializeAttribute__ctor_mA4DDB823303615EC8D681B676F695731023B658D (BurstInitializeAttribute_t55DBECB1482F43CE0C6A40AAA8031996EC6EF01A* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8157,7 +8473,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstInitializeAttribute__ctor_mA4DDB823
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56561
+// Method Definition Index: 56726
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCleanupAttribute__ctor_m9D8AB21305AC45A3F324E4B9C3A3F9EB0FCBF989 (BurstCleanupAttribute_tD45EF9839A34EA86630C1C39B8360C6395AE05C6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8174,7 +8490,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstCleanupAttribute__ctor_m9D8AB21305A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56562
+// Method Definition Index: 56727
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* BurstScope_get_Instance_m7B46AAF45017397972019EE4F86F578611A1B657 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8184,14 +8500,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR BurstScope_t437BE6A58FBC7D26AEF035703B855D393
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:20>
 		CHECKED_LOCAL_INIT(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticInit,(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* L_0 = ((BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticFields*)il2cpp_codegen_static_fields_for(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56563
+// Method Definition Index: 56728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope__ctor_mFD67913C3B7682F8B01FF23C35A6D48462C1A114 (BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8200,13 +8516,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope__ctor_mFD67913C3B7682F8B01FF2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCB97C855D68F56027E771C070CEC546581C1BEBC);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:22>
 		ImplicitLifecycleScope__ctor_m1C50ABE1DC1C9D4309662C06D5CD3760F666D70E(__this, _stringLiteralCB97C855D68F56027E771C070CEC546581C1BEBC, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:24>
 		return;
 	}
 }
-// Method Definition Index: 56564
+// Method Definition Index: 56729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope_Enter_m2B12D030F54A512533C646632692808440AC19F7 (BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8215,15 +8532,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope_Enter_m2B12D030F54A512533C646
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInOrder_TisBurstInitializeAttribute_t55DBECB1482F43CE0C6A40AAA8031996EC6EF01A_m89E834B21DB0CBCF56F44935A05314BCA163AC79_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:27>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInOrder_TisBurstInitializeAttribute_t55DBECB1482F43CE0C6A40AAA8031996EC6EF01A_m89E834B21DB0CBCF56F44935A05314BCA163AC79(L_0, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInOrder_TisBurstInitializeAttribute_t55DBECB1482F43CE0C6A40AAA8031996EC6EF01A_m89E834B21DB0CBCF56F44935A05314BCA163AC79_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:28>
 		return;
 	}
 }
-// Method Definition Index: 56565
+// Method Definition Index: 56730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope_Exit_mB40E3797BE6835226BD7CD9D2978EACEC818D2E6 (BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8232,15 +8550,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope_Exit_mB40E3797BE6835226BD7CD9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisBurstCleanupAttribute_tD45EF9839A34EA86630C1C39B8360C6395AE05C6_m7BE5977432106BB9FD2E2EA9E2662A6900DF5BB5_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:32>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisBurstCleanupAttribute_tD45EF9839A34EA86630C1C39B8360C6395AE05C6_m7BE5977432106BB9FD2E2EA9E2662A6900DF5BB5(L_0, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisBurstCleanupAttribute_tD45EF9839A34EA86630C1C39B8360C6395AE05C6_m7BE5977432106BB9FD2E2EA9E2662A6900DF5BB5_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 56566
+// Method Definition Index: 56731
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope__cctor_m53576C8A8AD943F352BFE8E228A5D34AA27541BE (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8249,8 +8568,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope__cctor_m53576C8A8AD943F352BFE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:20>
 		BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* L_0 = (BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC*)il2cpp_codegen_object_new(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var);
 		BurstScope__ctor_mFD67913C3B7682F8B01FF23C35A6D48462C1A114(L_0, NULL);
 		((BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticFields*)il2cpp_codegen_static_fields_for(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
@@ -8266,7 +8585,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BurstScope__cctor_m53576C8A8AD943F352BFE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56567
+// Method Definition Index: 56732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeInitializingAttribute__ctor_mB19406B74E7F2725E4EF9B2124E728D630BFD654 (OnCodeInitializingAttribute_tCB09D54FBD68694C0D2C7087BCD3636FA0CE1138* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8283,7 +8602,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeInitializingAttribute__ctor_mB1940
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56568
+// Method Definition Index: 56733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeDeinitializingAttribute__ctor_mABFA9108F13EFB9714E5A87D3E994FDCC64D8704 (OnCodeDeinitializingAttribute_tFDBB511191EF2E21F5059D791AA8E6D853C4EB43* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8300,7 +8619,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeDeinitializingAttribute__ctor_mABF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56569
+// Method Definition Index: 56734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope__ctor_mA3FA0CDD21647CABA014208E4CDB795A77FBBD41 (CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8313,21 +8632,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope__ctor_mA3FA0CDD2164
 	}
 	CHECKED_LOCAL(CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_StaticInit);
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:28>
 		CHECKED_LOCAL_INIT(CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_StaticInit,(CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0 = ((CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_StaticFields*)il2cpp_codegen_static_fields_for(CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_il2cpp_TypeInfo_var))->___ScopeName;
 		LifecycleScope__ctor_m8968FA9182887A3DBDBDC7F81799E544DB18B802(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:30>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_1;
 		L_1 = LifecycleScopeBase_get_ExplicitRequiredOuterScopes_m9CA80AF34920DD4AEE11F9380F7CBEE9103CCF66_inline(__this, NULL);
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_2 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->___ScopeName;
 		NullCheck(L_1);
 		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_1, L_2, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 56570
+// Method Definition Index: 56735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope_Enter_mA6E876F53E7C9A7157FA3AAE3152B2520C6CAEE9 (CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8336,15 +8657,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope_Enter_mA6E876F53E7C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnCodeInitializingAttribute_tCB09D54FBD68694C0D2C7087BCD3636FA0CE1138_m59D2AD8C5C8D6F3CEA61568E6188D1EA3DDDA19E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:35>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnCodeInitializingAttribute_tCB09D54FBD68694C0D2C7087BCD3636FA0CE1138_m59D2AD8C5C8D6F3CEA61568E6188D1EA3DDDA19E(L_0, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnCodeInitializingAttribute_tCB09D54FBD68694C0D2C7087BCD3636FA0CE1138_m59D2AD8C5C8D6F3CEA61568E6188D1EA3DDDA19E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:36>
 		return;
 	}
 }
-// Method Definition Index: 56571
+// Method Definition Index: 56736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope_Exit_mF99865F57D6607578E6BE75E134F606C1D7365A1 (CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8353,15 +8675,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope_Exit_mF99865F57D660
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnCodeDeinitializingAttribute_tFDBB511191EF2E21F5059D791AA8E6D853C4EB43_m1EC6F5FEE18566653ED4F48E8CC4A369414BBF5F_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:40>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnCodeDeinitializingAttribute_tFDBB511191EF2E21F5059D791AA8E6D853C4EB43_m1EC6F5FEE18566653ED4F48E8CC4A369414BBF5F(L_0, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnCodeDeinitializingAttribute_tFDBB511191EF2E21F5059D791AA8E6D853C4EB43_m1EC6F5FEE18566653ED4F48E8CC4A369414BBF5F_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 56572
+// Method Definition Index: 56737
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope__cctor_mFED422D9FD41210B5402AA7E32FDF2C0F5C26AD1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8371,8 +8694,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope__cctor_mFED422D9FD4
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD2CDAA979DAA4212E12FFAC68192984A6FDA118D);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeInitializedScope.cs:26>
 		((CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_StaticFields*)il2cpp_codegen_static_fields_for(CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_il2cpp_TypeInfo_var))->___ScopeName = _stringLiteralD2CDAA979DAA4212E12FFAC68192984A6FDA118D;
 		Il2CppCodeGenWriteBarrier((void**)(&((CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_StaticFields*)il2cpp_codegen_static_fields_for(CodeInitializedScope_t749C90B77DE9AB213DEA4910C663267FD2A1A614_il2cpp_TypeInfo_var))->___ScopeName), (void*)_stringLiteralD2CDAA979DAA4212E12FFAC68192984A6FDA118D);
 		return;
@@ -8386,12 +8709,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeInitializedScope__cctor_mFED422D9FD4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56573
+// Method Definition Index: 56738
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeLoadedAttribute__ctor_mA3E63FC24AE8EA9F5567148DBC9975F9E0C116C7 (OnCodeLoadedAttribute_tE71C9911169A77AE35F3BBA35931B05BB6F50008* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:11>
 		LifecycleAttributeBase__ctor_mFFC554BC9E318E91A8F4613CDBFBED312DB9746A(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:11>
 		return;
 	}
 }
@@ -8403,12 +8727,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeLoadedAttribute__ctor_mA3E63FC24AE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56574
+// Method Definition Index: 56739
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeUnloadingAttribute__ctor_m170D5CD8DFE0E166ED38B0992A71984EE64214C2 (OnCodeUnloadingAttribute_t2C384D3AA10066CEE7A17EF31442A51462B28768* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:17>
 		LifecycleAttributeBase__ctor_mFFC554BC9E318E91A8F4613CDBFBED312DB9746A(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:17>
 		return;
 	}
 }
@@ -8420,7 +8745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnCodeUnloadingAttribute__ctor_m170D5CD8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56575
+// Method Definition Index: 56740
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearCacheBetweenCodeLoadsAttribute__ctor_m947026B93B6439F6556BD4384675748F607F2990 (ClearCacheBetweenCodeLoadsAttribute_t219BC0720849DBA38E2EE521E635E4B4190C7D56* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -8437,7 +8762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClearCacheBetweenCodeLoadsAttribute__cto
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56576
+// Method Definition Index: 56741
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CodeLoadedScope_get_CurrentCodeLoadedGeneration_mFD4EB34F9C66BA21881923BEEEB798EF2D02AB87 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8447,14 +8772,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CodeLoadedScope_get_CurrentCodeLoaded
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:31>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_0 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____codeLoadedGeneration;
 		return L_0;
 	}
 }
-// Method Definition Index: 56577
+// Method Definition Index: 56742
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7988C528992FFED CodeLoadedScope_get_CancellationToken_m20AC4C56A08F663D52423BB64EA487D3AD2778BA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8465,10 +8790,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CancellationToken_t51142D9C6D7C02D314DA34A6A7
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* G_B2_0 = NULL;
 	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* G_B1_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:40>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* L_0 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____cancellationTokenSource;
 		CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* L_1 = L_0;
@@ -8497,7 +8822,7 @@ IL_0014:
 		return L_4;
 	}
 }
-// Method Definition Index: 56578
+// Method Definition Index: 56743
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CodeLoadedScope_IncrementCodeLoadedGeneration_m9E6EA2FBDEF829002997850E9098A0ADFDB241A1 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8507,17 +8832,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CodeLoadedScope_IncrementCodeLoadedGe
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:45>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CodeLoadedScope_RecycleCancellationTokenSource_mC5AEB18D84CE844BE2BEBC508F0E6F8D1E51B9D7(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:46>
 		int32_t L_0 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____codeLoadedGeneration;
 		int32_t L_1 = ((int32_t)il2cpp_codegen_add(L_0, 1));
 		((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____codeLoadedGeneration = L_1;
 		return L_1;
 	}
 }
-// Method Definition Index: 56579
+// Method Definition Index: 56744
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_CancelIfNotInGeneration_m0F33847D2D89A931C207854FAF555CD27D380116 (int32_t ___0_generation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8527,8 +8853,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_CancelIfNotInGeneration_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:52>
 		int32_t L_0 = ___0_generation;
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____codeLoadedGeneration;
@@ -8538,6 +8864,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_CancelIfNotInGeneration_
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:54>
 		OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662* L_2 = (OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OperationCanceledException_tC97D0B4532C15E6F0E9F9375091C9ECCA438D662_il2cpp_TypeInfo_var)));
 		OperationCanceledException__ctor_m980BF7ABCE5C603648AA46FB4C75437D110D0B5D(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral80DF1AC6971FE51D648D5BFC35DAA9C2E9A88955)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CodeLoadedScope_CancelIfNotInGeneration_m0F33847D2D89A931C207854FAF555CD27D380116_RuntimeMethod_var)));
@@ -8545,19 +8872,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_CancelIfNotInGeneration_
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:58>
 		return;
 	}
 }
-// Method Definition Index: 56580
+// Method Definition Index: 56745
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* CodeLoadedScope_get_ImplicitOuterScopes_m69CAC880B8076AEE982E19F703F984F73E88617F (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:60>
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_0 = __this->___U3CImplicitOuterScopesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56581
+// Method Definition Index: 56746
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope__ctor_mB4C96DE8E929ECC5EABA980E8DEF721A05048309 (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8574,8 +8902,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope__ctor_mB4C96DE8E929ECC5E
 	CHECKED_LOCAL(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticInit);
 	CHECKED_LOCAL(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticInit);
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:60>
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_0 = (ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D*)(ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D*)SZArrayNew(ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D_il2cpp_TypeInfo_var, (uint32_t)2);
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_1 = L_0;
 		CHECKED_LOCAL_INIT(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticInit,(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -8593,17 +8921,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope__ctor_mB4C96DE8E929ECC5E
 		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(1), (ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38*)L_4);
 		__this->___U3CImplicitOuterScopesU3Ek__BackingField = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CImplicitOuterScopesU3Ek__BackingField), (void*)L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:62>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_5 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->___ScopeName;
 		LifecycleScope__ctor_m8968FA9182887A3DBDBDC7F81799E544DB18B802(__this, L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:64>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_6;
 		L_6 = LifecycleScopeBase_get_ExplicitRequiredOuterScopes_m9CA80AF34920DD4AEE11F9380F7CBEE9103CCF66_inline(__this, NULL);
 		NullCheck(L_6);
 		List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_inline(L_6, _stringLiteral92BCE8EF09C0B31B7A10774EA09FB383F08AA9D7, List_1_Add_mF10DB1D3CBB0B14215F0E4F8AB4934A1955E5351_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 56582
+// Method Definition Index: 56747
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_Enter_m4A553AF1B5BCBE4B1561810AE2D4E235CB081BE1 (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8614,18 +8945,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_Enter_m4A553AF1B5BCBE4B1
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:70>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_0;
 		L_0 = CodeLoadedScope_IncrementCodeLoadedGeneration_m9E6EA2FBDEF829002997850E9098A0ADFDB241A1(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:71>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_1 = ___0_scopeTransitionHelper;
 		NullCheck(L_1);
 		ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnCodeLoadedAttribute_tE71C9911169A77AE35F3BBA35931B05BB6F50008_mE7FB6D5098AC7E196179BFBFB6E99B806CCA1451(L_1, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInOrder_TisOnCodeLoadedAttribute_tE71C9911169A77AE35F3BBA35931B05BB6F50008_mE7FB6D5098AC7E196179BFBFB6E99B806CCA1451_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:72>
 		return;
 	}
 }
-// Method Definition Index: 56583
+// Method Definition Index: 56748
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_Exit_mD77FB71082ADCEAC7639E3EE084E20C8FACD3944 (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8636,18 +8969,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_Exit_mD77FB71082ADCEAC76
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:77>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_0;
 		L_0 = CodeLoadedScope_IncrementCodeLoadedGeneration_m9E6EA2FBDEF829002997850E9098A0ADFDB241A1(NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:78>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_1 = ___0_scopeTransitionHelper;
 		NullCheck(L_1);
 		ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnCodeUnloadingAttribute_t2C384D3AA10066CEE7A17EF31442A51462B28768_mF353571424F8FF43F213CCF6B27D8C7CD2673A24(L_1, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisOnCodeUnloadingAttribute_t2C384D3AA10066CEE7A17EF31442A51462B28768_mF353571424F8FF43F213CCF6B27D8C7CD2673A24_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 56584
+// Method Definition Index: 56749
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_RecycleCancellationTokenSource_mC5AEB18D84CE844BE2BEBC508F0E6F8D1E51B9D7 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8657,8 +8992,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_RecycleCancellationToken
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:83>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* L_0 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____cancellationTokenSource;
 		if (!L_0)
@@ -8667,20 +9002,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope_RecycleCancellationToken
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:85>
 		CHECKED_LOCAL_INIT(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticInit,(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* L_1 = ((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____cancellationTokenSource;
 		NullCheck(L_1);
 		CancellationTokenSource_Cancel_m64C48B9DCD25A9EBEC8DC170C79441564BC3755B(L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:86>
 		((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____cancellationTokenSource = (CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->____cancellationTokenSource), (void*)(CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B*)NULL);
 	}
 
 IL_0017:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:88>
 		return;
 	}
 }
-// Method Definition Index: 56585
+// Method Definition Index: 56750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope__cctor_m7B2F3A34A913CAF7A93412FDB40553C4BCDCF08C (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8690,8 +9028,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope__cctor_m7B2F3A34A913CAF7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA5A83C413D59629A391A685FA93392FCF7C341B0);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeLoadedScope.cs:27>
 		((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->___ScopeName = _stringLiteralA5A83C413D59629A391A685FA93392FCF7C341B0;
 		Il2CppCodeGenWriteBarrier((void**)(&((CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_StaticFields*)il2cpp_codegen_static_fields_for(CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_il2cpp_TypeInfo_var))->___ScopeName), (void*)_stringLiteralA5A83C413D59629A391A685FA93392FCF7C341B0);
 		return;
@@ -8705,7 +9043,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeLoadedScope__cctor_m7B2F3A34A913CAF7
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56586
+// Method Definition Index: 56751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle__cctor_mA6ECFE3CA9C76D6EB6FB2B706A14B7D4641CA2D8 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8714,18 +9052,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle__cctor_mA6ECFE3CA9C76D6EB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:10>
 		bool L_0;
 		L_0 = DebugLifecycle_IsLoggingEnabled_mC940FF8BB68F07BE720DFA15101E3CDA0512061E(NULL);
 		((DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticFields*)il2cpp_codegen_static_fields_for(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))->___loggingEnabled = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:11>
 		bool L_1;
 		L_1 = DebugLifecycle_IsVerificationEnabled_m8B86535B25B5DD0F7F20ECEEEF99F0869C3F69BA(NULL);
 		((DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticFields*)il2cpp_codegen_static_fields_for(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))->___verificationEnabled = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:12>
 		return;
 	}
 }
-// Method Definition Index: 56587
+// Method Definition Index: 56752
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8735,14 +9075,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DebugLifecycle_get_LoggingEnabled_mADB46
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:17>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0 = ((DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticFields*)il2cpp_codegen_static_fields_for(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))->___loggingEnabled;
 		return L_0;
 	}
 }
-// Method Definition Index: 56588
+// Method Definition Index: 56753
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle_Log_mF5AF374C4A49186C856B489B40F56163BE723BBB (String_t* ___0_message, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8754,8 +9094,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle_Log_mF5AF374C4A49186C856B
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:21>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0 = ((DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticFields*)il2cpp_codegen_static_fields_for(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))->___loggingEnabled;
 		if (!L_0)
@@ -8764,6 +9104,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle_Log_mF5AF374C4A49186C856B
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:22>
 		String_t* L_1 = ___0_message;
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_Log_mDD6758DE6E298808C32E5572A881878E2270B02A(L_1, NULL);
@@ -8771,10 +9112,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle_Log_mF5AF374C4A49186C856B
 
 IL_000d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:23>
 		return;
 	}
 }
-// Method Definition Index: 56589
+// Method Definition Index: 56754
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3 (String_t* ___0_message, bool ___1_criticalError, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8786,8 +9128,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle_ReportError_mDAF7BB6F8AD0
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:27>
 		bool L_0 = ___1_criticalError;
 		if (L_0)
 		{
@@ -8805,6 +9147,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DebugLifecycle_ReportError_mDAF7BB6F8AD0
 
 IL_000a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:29>
 		String_t* L_2 = ___0_message;
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_LogError_mC1396FF5FBE0D5760C40370630060BDEF2A9745F(L_2, NULL);
@@ -8812,10 +9155,11 @@ IL_000a:
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 56590
+// Method Definition Index: 56755
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DebugLifecycle_IsLoggingEnabled_mC940FF8BB68F07BE720DFA15101E3CDA0512061E (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8826,15 +9170,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DebugLifecycle_IsLoggingEnabled_mC940FF8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:35>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0;
 		L_0 = Debug_IsDiagnosticSwitchEnabled_m99D50D23AC48B01C5F23E6AE3CC41BC2F6EC07DB(_stringLiteralDA6D47E8E07EE6A37C5BD1B012D15514FFFF09D2, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 56591
+// Method Definition Index: 56756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DebugLifecycle_IsVerificationEnabled_m8B86535B25B5DD0F7F20ECEEEF99F0869C3F69BA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8845,8 +9189,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DebugLifecycle_IsVerificationEnabled_m8B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:40>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0;
 		L_0 = Debug_IsDiagnosticSwitchEnabled_m99D50D23AC48B01C5F23E6AE3CC41BC2F6EC07DB(_stringLiteral676EDA9A6BD3F3BD635DD9F0BB2F06562F79FF4D, NULL);
@@ -8861,7 +9205,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool DebugLifecycle_IsVerificationEnabled_m8B
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56592
+// Method Definition Index: 56757
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DependencyOrderedNativeCallbackProvider_RegisterNativeLifecycleEventHandlers_m28E2D7A40A90D6C1A7AD10B829B1510EDD6CE7F2 (DependencyOrderedNativeCallbackProvider_tB52F85C27822B8799C62B308F97324CD0F0EF4AE* __this, String_t* ___0_identifierName, String_t* ___1_lifecycleScopeName, intptr_t ___2_invocationContext, DelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6* ___3_initScopeHandler, DelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6* ___4_cleanupScopeHandler, StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___5_dependencyIdentifierNames, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8874,9 +9218,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DependencyOrderedNativeCallbackProvider_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:14>
 		DelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6* L_0 = ___3_initScopeHandler;
 		if (L_0)
 		{
@@ -8891,6 +9235,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DependencyOrderedNativeCallbackProvider_
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:16>
 		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
 		ArgumentNullException__ctor_m6D9C7B47EA708382838B264BA02EBB7576DFA155(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral22995CC05334221F61E821645C408AED605A2600)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF7B59DA627FEDF3EC19C5886401DECAA2FB256BD)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DependencyOrderedNativeCallbackProvider_RegisterNativeLifecycleEventHandlers_m28E2D7A40A90D6C1A7AD10B829B1510EDD6CE7F2_RuntimeMethod_var)));
@@ -8898,6 +9243,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DependencyOrderedNativeCallbackProvider_
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:19>
 		Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67* L_3 = __this->____nativeLifecycleEventHandlers;
 		String_t* L_4 = ___1_lifecycleScopeName;
 		NullCheck(L_3);
@@ -8909,9 +9255,11 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:21>
 		SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* L_6 = (SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7*)il2cpp_codegen_object_new(SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7_il2cpp_TypeInfo_var);
 		SortedSubsystemGroup_2__ctor_mC6E352DA3FD9C04FEED7E78C92F14359C1247AC4(L_6, SortedSubsystemGroup_2__ctor_mC6E352DA3FD9C04FEED7E78C92F14359C1247AC4_RuntimeMethod_var);
 		V_0 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:22>
 		Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67* L_7 = __this->____nativeLifecycleEventHandlers;
 		String_t* L_8 = ___1_lifecycleScopeName;
 		SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* L_9 = V_0;
@@ -8921,6 +9269,7 @@ IL_0018:
 
 IL_003b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:25>
 		SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* L_10 = V_0;
 		String_t* L_11 = ___0_identifierName;
 		DelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6* L_12 = ___3_initScopeHandler;
@@ -8928,10 +9277,11 @@ IL_003b:
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_14 = ___5_dependencyIdentifierNames;
 		NullCheck(L_10);
 		SortedSubsystemGroup_2_RegisterSubsystem_m0A44B086D4E6547DDAAEF9AEE3C72C4A3BD74460(L_10, L_11, L_12, L_13, L_14, SortedSubsystemGroup_2_RegisterSubsystem_m0A44B086D4E6547DDAAEF9AEE3C72C4A3BD74460_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:26>
 		return;
 	}
 }
-// Method Definition Index: 56593
+// Method Definition Index: 56758
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbackProvider_GetInitLifecycleNativeEventHandlers_m82861844B62A090E2F2F5D3ADE0B449C226046B5 (DependencyOrderedNativeCallbackProvider_tB52F85C27822B8799C62B308F97324CD0F0EF4AE* __this, String_t* ___0_lifecycleScopeName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8942,9 +9292,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbac
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SortedSubsystemGroup_2_get_SortedInitCallbacks_mDF9AB01C1953B84C714E3C1F08962AA2CFA47BD9_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:30>
 		Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67* L_0 = __this->____nativeLifecycleEventHandlers;
 		String_t* L_1 = ___0_lifecycleScopeName;
 		NullCheck(L_0);
@@ -8956,6 +9306,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbac
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:32>
 		SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* L_3 = V_0;
 		NullCheck(L_3);
 		DelegateWithContext_1U5BU5D_t104BADA43205F84BC2E14C8F839269D70B6B19DF* L_4;
@@ -8965,12 +9316,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbac
 
 IL_0017:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:35>
 		DelegateWithContext_1U5BU5D_t104BADA43205F84BC2E14C8F839269D70B6B19DF* L_5;
 		L_5 = Array_Empty_TisDelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6_m09295861F383D7E4EBCBB68CCFD967A9E11AD713_inline(Array_Empty_TisDelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6_m09295861F383D7E4EBCBB68CCFD967A9E11AD713_RuntimeMethod_var);
 		return (RuntimeObject*)L_5;
 	}
 }
-// Method Definition Index: 56594
+// Method Definition Index: 56759
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbackProvider_GetCleanupLifecycleNativeEventHandlers_mEEA597AE38AB4827A44361A894B4434FA07EEE76 (DependencyOrderedNativeCallbackProvider_tB52F85C27822B8799C62B308F97324CD0F0EF4AE* __this, String_t* ___0_lifecycleScopeName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8981,9 +9333,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbac
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SortedSubsystemGroup_2_get_SortedCleanupCallbacks_mF26FCCE05DFF443755B42ABEBD8DF7645BEE5CA6_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:40>
 		Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67* L_0 = __this->____nativeLifecycleEventHandlers;
 		String_t* L_1 = ___0_lifecycleScopeName;
 		NullCheck(L_0);
@@ -8995,6 +9347,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbac
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:42>
 		SortedSubsystemGroup_2_tCC26DDEF84C7EDFC6A6398D49F20CC8EABC844D7* L_3 = V_0;
 		NullCheck(L_3);
 		DelegateWithContext_1U5BU5D_t104BADA43205F84BC2E14C8F839269D70B6B19DF* L_4;
@@ -9004,12 +9357,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* DependencyOrderedNativeCallbac
 
 IL_0017:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:45>
 		DelegateWithContext_1U5BU5D_t104BADA43205F84BC2E14C8F839269D70B6B19DF* L_5;
 		L_5 = Array_Empty_TisDelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6_m09295861F383D7E4EBCBB68CCFD967A9E11AD713_inline(Array_Empty_TisDelegateWithContext_1_t4922E3E1AB4CF586D284A6DD3C68D157137520F6_m09295861F383D7E4EBCBB68CCFD967A9E11AD713_RuntimeMethod_var);
 		return (RuntimeObject*)L_5;
 	}
 }
-// Method Definition Index: 56595
+// Method Definition Index: 56760
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DependencyOrderedNativeCallbackProvider__ctor_mEDEFF63F3DE7D423DF686F1C741D88EEB78BC17E (DependencyOrderedNativeCallbackProvider_tB52F85C27822B8799C62B308F97324CD0F0EF4AE* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9019,8 +9373,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DependencyOrderedNativeCallbackProvider_
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DependencyOrderedNativeCallbackProvider.cs:7>
 		Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67* L_0 = (Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67*)il2cpp_codegen_object_new(Dictionary_2_tFFB7FEEB4529A9D64C0169F17269439C789A8E67_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mD43491921BA2A6828B957E7F3414DFE555D209A8(L_0, Dictionary_2__ctor_mD43491921BA2A6828B957E7F3414DFE555D209A8_RuntimeMethod_var);
 		__this->____nativeLifecycleEventHandlers = L_0;
@@ -9060,7 +9414,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_LifecycleNativeDelegate_t09EE2A1925
 	il2cppPInvokeFunc(___0_invocationContext, ___1_context);
 
 }
-// Method Definition Index: 56598
+// Method Definition Index: 56763
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleNativeDelegate__ctor_m9F80CF024F4DDE5830C9566E08D5FC40A3AE9FDF (LifecycleNativeDelegate_t09EE2A1925496C5DDF99A3CF13D66D2B2E490C82* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9095,14 +9449,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleNativeDelegate__ctor_m9F80CF024
 	}
 	__this->___extra_arg = (intptr_t)LifecycleNativeDelegate_Invoke_m98D18BE4988868039AC68DC180D897BD457EEA23_Multicast;
 }
-// Method Definition Index: 56599
+// Method Definition Index: 56764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleNativeDelegate_Invoke_m98D18BE4988868039AC68DC180D897BD457EEA23 (LifecycleNativeDelegate_t09EE2A1925496C5DDF99A3CF13D66D2B2E490C82* __this, intptr_t ___0_invocationContext, intptr_t ___1_context, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, intptr_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_invocationContext, ___1_context, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 56600
+// Method Definition Index: 56765
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LifecycleNativeDelegate_BeginInvoke_m2791244DC445CBA6B21E2DC6E8F64FD943D86EC2 (LifecycleNativeDelegate_t09EE2A1925496C5DDF99A3CF13D66D2B2E490C82* __this, intptr_t ___0_invocationContext, intptr_t ___1_context, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___2_callback, RuntimeObject* ___3_object, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9111,7 +9465,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LifecycleNativeDelegate_BeginI
 	__d_args[1] = Box(IntPtr_t_il2cpp_TypeInfo_var, &___1_context);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___2_callback, (RuntimeObject*)___3_object);
 }
-// Method Definition Index: 56601
+// Method Definition Index: 56766
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleNativeDelegate_EndInvoke_m5EEF89F4FBC0502B3A9B802B2045489120076644 (LifecycleNativeDelegate_t09EE2A1925496C5DDF99A3CF13D66D2B2E490C82* __this, RuntimeObject* ___0_result, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9125,13 +9479,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleNativeDelegate_EndInvoke_m5EEF8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56602
+// Method Definition Index: 56767
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImplicitLifecycleScope__ctor_m1C50ABE1DC1C9D4309662C06D5CD3760F666D70E (ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ImplicitLifecycleScope.cs:9>
 		String_t* L_0 = ___0_name;
 		LifecycleScope__ctor_m8968FA9182887A3DBDBDC7F81799E544DB18B802(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ImplicitLifecycleScope.cs:9>
 		return;
 	}
 }
@@ -9143,7 +9498,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ImplicitLifecycleScope__ctor_m1C50ABE1DC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56603
+// Method Definition Index: 56768
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleAttributeBase__ctor_mFFC554BC9E318E91A8F4613CDBFBED312DB9746A (LifecycleAttributeBase_t6996027DE16828D415F571D02A717F273295C373* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9168,7 +9523,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleAttributeBase__ctor_mFFC554BC9E
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56604
+// Method Definition Index: 56769
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* LifecycleController_get_Instance_m7B079F3882B7E927DF41E9DA06FCF6465381D349 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9177,8 +9532,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleController_tDC86368823C76D691FFE87AB
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:20>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_0 = ((LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var))->____instance;
 		if (L_0)
 		{
@@ -9194,11 +9549,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleController_tDC86368823C76D691FFE87AB
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:21>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_2 = ((LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var))->____instance;
 		return L_2;
 	}
 }
-// Method Definition Index: 56605
+// Method Definition Index: 56770
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_set_Instance_mEFC37A973CBA11760AADA2042657E13B580798DA (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9207,19 +9563,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_set_Instance_mEFC37A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:25>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_0 = ___0_value;
 		((LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var))->____instance = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var))->____instance), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56606
+// Method Definition Index: 56771
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_get_IsOnMainThread_m3E3C5B7CCCAAF4ECF3B4A2B2E66C10F5A4B9997E (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:28>
 		int32_t L_0;
 		L_0 = LifecycleController_get_MainThreadId_m1141687C04BBA2CA217CDAE6F1B9F92E0BD89F99_inline(__this, NULL);
 		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_1;
@@ -9230,44 +9586,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_get_IsOnMainThread_m
 		return (bool)((((int32_t)L_0) == ((int32_t)L_2))? 1 : 0);
 	}
 }
-// Method Definition Index: 56607
+// Method Definition Index: 56772
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* LifecycleController_get_ScopeTransitionHelper_mD9970F0C538DCEE409547D1EC43D58486E83FA24 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:31>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = __this->____scopeTransitionHelper;
 		return L_0;
 	}
 }
-// Method Definition Index: 56608
+// Method Definition Index: 56773
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LifecycleController_get_MainThreadId_m1141687C04BBA2CA217CDAE6F1B9F92E0BD89F99 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:37>
 		int32_t L_0 = __this->___U3CMainThreadIdU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56609
+// Method Definition Index: 56774
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_set_MainThreadId_mD1A299C047BDC6EE7EED1F2B52C8B3B8BC68D1C1 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:37>
 		int32_t L_0 = ___0_value;
 		__this->___U3CMainThreadIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56610
+// Method Definition Index: 56775
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* LifecycleController_get_LifecycleScopesTracker_m5545A421F6CAB25F586A2C2CB885356103D37E9D (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:38>
 		ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_0 = __this->____lifecycleTracker;
 		return L_0;
 	}
 }
-// Method Definition Index: 56611
+// Method Definition Index: 56776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController__ctor_m22035EAF5496280200F812BE68B24EB603AEE30E (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9278,51 +9634,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController__ctor_m22035EAF54962
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:35>
 		RuntimeObject* L_0 = (RuntimeObject*)il2cpp_codegen_object_new(RuntimeObject_il2cpp_TypeInfo_var);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(L_0, NULL);
 		__this->____lock = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____lock), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:40>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:42>
 		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_1;
 		L_1 = Thread_get_CurrentThread_m6D4719F4993DB9200490531FF02D4076FF9CA9BD(NULL);
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = Thread_get_ManagedThreadId_m74ACB74A574EE535C2B00B7D64F203A62E796B05(L_1, NULL);
 		LifecycleController_set_MainThreadId_mD1A299C047BDC6EE7EED1F2B52C8B3B8BC68D1C1_inline(__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:43>
 		LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* L_3 = (LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8*)il2cpp_codegen_object_new(LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_il2cpp_TypeInfo_var);
 		LifecycleMethodRegistry__ctor_m472FDBCEF87F59E91C658EE700D1AFCA6A03B3F4(L_3, NULL);
 		__this->____lifecycleMethodRegistry = L_3;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____lifecycleMethodRegistry), (void*)L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:44>
 		LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* L_4 = __this->____lifecycleMethodRegistry;
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_5 = (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347*)il2cpp_codegen_object_new(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var);
 		ScopeTransitionHelper__ctor_m8136053DD3D8A83D3A41C59D9CD2DFBD50D9358B(L_5, L_4, NULL);
 		__this->____scopeTransitionHelper = L_5;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____scopeTransitionHelper), (void*)L_5);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:45>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_6 = __this->____scopeTransitionHelper;
 		ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_7 = (ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7*)il2cpp_codegen_object_new(ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7_il2cpp_TypeInfo_var);
 		ActiveLifecycleScopesTracker__ctor_m45D6D933053571B851779E4D1768EE06B4BE5D7D(L_7, L_6, NULL);
 		__this->____lifecycleTracker = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____lifecycleTracker), (void*)L_7);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:46>
 		return;
 	}
 }
-// Method Definition Index: 56612
+// Method Definition Index: 56777
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_OnAssembliesLoaded_mCCCE94BFEC9E5893634973D8EB7EC953E19FD848 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* ___0_loadedAssemblies, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:50>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = __this->____scopeTransitionHelper;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1 = ___0_loadedAssemblies;
 		NullCheck(L_0);
 		ScopeTransitionHelper_PushStack_m61CFBC3B941186E168FA62533426B73C348D97BB(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:52>
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_2 = ___0_loadedAssemblies;
 		LifecycleController_ExecuteInitializationMethods_m1B5E9CE1A656F877091FE7BD809A932A7B19DB4D(__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 56613
+// Method Definition Index: 56778
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_ExecuteInitializationMethods_m1B5E9CE1A656F877091FE7BD809A932A7B19DB4D (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, RuntimeObject* ___0_loadedAssemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9334,11 +9698,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_ExecuteInitializatio
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	Assembly_t* V_1 = NULL;
 	MethodInfo_t* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:57>
 		RuntimeObject* L_0 = ___0_loadedAssemblies;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -9378,11 +9742,13 @@ IL_0037:
 
 IL_0009_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:57>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				Assembly_t* L_5;
 				L_5 = InterfaceFuncInvoker0< Assembly_t* >::Invoke(0, IEnumerator_1_tF0CA2A62533B2B34FE6ED0A865FFEAB3166AC173_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:59>
 				Assembly_t* L_6 = V_1;
 				bool L_7;
 				L_7 = LifecycleController_TryGetInitializationMethod_m83A6F1607F10E171BB9D98CEE8A6BF7A157A67C5(__this, L_6, (&V_2), NULL);
@@ -9392,6 +9758,7 @@ IL_0009_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:61>
 				MethodInfo_t* L_8 = V_2;
 				NullCheck(L_8);
 				RuntimeObject* L_9;
@@ -9400,6 +9767,7 @@ IL_0009_1:
 
 IL_0024_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:57>
 				RuntimeObject* L_10 = V_0;
 				NullCheck(L_10);
 				bool L_11;
@@ -9425,10 +9793,11 @@ IL_0024_1:
 
 IL_0038:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:64>
 		return;
 	}
 }
-// Method Definition Index: 56614
+// Method Definition Index: 56779
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_TryGetInitializationMethod_m83A6F1607F10E171BB9D98CEE8A6BF7A157A67C5 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, Assembly_t* ___0_assembly, MethodInfo_t** ___1_initializationMethod, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9439,14 +9808,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_TryGetInitialization
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	Type_t* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:68>
 		Assembly_t* L_0 = ___0_assembly;
 		NullCheck(L_0);
 		Type_t* L_1;
 		L_1 = VirtualFuncInvoker1< Type_t*, String_t* >::Invoke(15, L_0, _stringLiteralB1D50B15188D3C4FE15A08D02A50E78D9ECC226B);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:69>
 		Type_t* L_2 = V_0;
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_3;
@@ -9457,14 +9827,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_TryGetInitialization
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:71>
 		MethodInfo_t** L_4 = ___1_initializationMethod;
 		*(((RuntimeObject**)L_4)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_4), (void*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:72>
 		return (bool)0;
 	}
 
 IL_001a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:75>
 		MethodInfo_t** L_5 = ___1_initializationMethod;
 		Type_t* L_6 = V_0;
 		NullCheck(L_6);
@@ -9472,6 +9845,7 @@ IL_001a:
 		L_7 = Type_GetMethod_m9E66B5053F150537A74C490C1DA5174A7875189D(L_6, _stringLiteral69FBC7A041E2A8D2BB53C20F3EBB5DA1C681DF54, ((int32_t)40), NULL);
 		*(((RuntimeObject**)L_5)) = ((RuntimeObject*)L_7);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)((RuntimeObject*)L_7));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:76>
 		MethodInfo_t** L_8 = ___1_initializationMethod;
 		MethodInfo_t* L_9 = *(L_8);
 		bool L_10;
@@ -9479,53 +9853,56 @@ IL_001a:
 		return L_10;
 	}
 }
-// Method Definition Index: 56615
+// Method Definition Index: 56780
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_HasInitializationMethod_mA8D8C065CA0F3D28249A3DEA2D68AEE7A105F8F1 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, Assembly_t* ___0_assembly, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	MethodInfo_t* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:81>
 		Assembly_t* L_0 = ___0_assembly;
 		bool L_1;
 		L_1 = LifecycleController_TryGetInitializationMethod_m83A6F1607F10E171BB9D98CEE8A6BF7A157A67C5(__this, L_0, (&V_0), NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 56616
+// Method Definition Index: 56781
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_OnAssemblyLoadedScopeExiting_m3D3870285C29209334F6C82D599F0CF2A374D61D (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* ___0_unloadingAssemblies, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:86>
 		ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_0 = __this->____lifecycleTracker;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1 = ___0_unloadingAssemblies;
 		NullCheck(L_0);
 		ActiveLifecycleScopesTracker_ClearUnloadingAutoStaticsCleanupCallbacks_mE5C01C4E0565C23F47D2CDE357901158998FAC22(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:88>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_2 = __this->____scopeTransitionHelper;
 		NullCheck(L_2);
 		ScopeTransitionHelper_PopStack_m32C51332AFC67B0E3C3B495BD6D829795EDF8802(L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:89>
 		return;
 	}
 }
-// Method Definition Index: 56617
+// Method Definition Index: 56782
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_OnAssemblyLoadedScopeExited_mF6E73630F87DD199E1784C09AC21D9FBB65C2EC2 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* ___0_unloadingAssemblies, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:93>
 		LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* L_0 = __this->____lifecycleMethodRegistry;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1 = ___0_unloadingAssemblies;
 		NullCheck(L_0);
 		LifecycleMethodRegistry_Clear_m3E15D5F6C520C0B357F6EE48C2D0BABAC32B249B(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:94>
 		return;
 	}
 }
-// Method Definition Index: 56618
+// Method Definition Index: 56783
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LifecycleController_SetDependency_NativeCallbackProvider_m883A9DD3A91EF38FC20E624D2ADC4880ABAEA8D8 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, RuntimeObject* ___0_nativeCallbackProvider, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	RuntimeObject* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:98>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -9558,14 +9935,17 @@ IL_0034:
 		{
 			RuntimeObject* L_3 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:100>
 			ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_4 = __this->____scopeTransitionHelper;
 			NullCheck(L_4);
 			RuntimeObject* L_5;
 			L_5 = ScopeTransitionHelper_get_NativeCallbackProvider_m2B7C1304365FAFE36AFD82C6B66D9FC8A728D9EA_inline(L_4, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:101>
 			ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_6 = __this->____scopeTransitionHelper;
 			RuntimeObject* L_7 = ___0_nativeCallbackProvider;
 			NullCheck(L_6);
 			ScopeTransitionHelper_set_NativeCallbackProvider_m590329EE57A99171D7EB1C767E69970C67DEFECB_inline(L_6, L_7, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:102>
 			V_2 = L_5;
 			goto IL_0035;
 		}
@@ -9581,18 +9961,19 @@ IL_0034:
 
 IL_0035:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:104>
 		RuntimeObject* L_8 = V_2;
 		return L_8;
 	}
 }
-// Method Definition Index: 56619
+// Method Definition Index: 56784
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LifecycleController_GetAllAssembliesOrdered_mCE0B2260CCC532F9C93FBB561B426C3E55DB11B9 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	RuntimeObject* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:108>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -9625,6 +10006,7 @@ IL_0028:
 		{
 			RuntimeObject* L_3 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:110>
 			ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_4 = __this->____scopeTransitionHelper;
 			NullCheck(L_4);
 			RuntimeObject* L_5;
@@ -9644,11 +10026,12 @@ IL_0028:
 
 IL_0029:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:112>
 		RuntimeObject* L_6 = V_2;
 		return L_6;
 	}
 }
-// Method Definition Index: 56620
+// Method Definition Index: 56785
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_InitializeForIl2Cpp_m74CEC0B71000B40FC2D80D8EC59B89F70CB5FA3D (RuntimeObject* ___0_depDebug, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9659,26 +10042,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_InitializeForIl2Cpp_
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:116>
 		RuntimeObject* L_0 = ___0_depDebug;
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Debug_set_ScriptingCoreDebug_m85A1D3BE8EB0DB58312C79849E5DDB8E823E835C(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:117>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_1 = (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473*)il2cpp_codegen_object_new(LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var);
 		LifecycleController__ctor_m22035EAF5496280200F812BE68B24EB603AEE30E(L_1, NULL);
 		((LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var))->____instance = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&((LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473_il2cpp_TypeInfo_var))->____instance), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:118>
 		return;
 	}
 }
-// Method Definition Index: 56621
+// Method Definition Index: 56786
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_IsScopePresent_m30A787AF258FD5613514FF10972BC761B8FF7AAC (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, String_t* ___0_scopeName, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:123>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -9711,6 +10096,7 @@ IL_0029:
 		{
 			RuntimeObject* L_3 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:125>
 			ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_4 = __this->____lifecycleTracker;
 			String_t* L_5 = ___0_scopeName;
 			NullCheck(L_4);
@@ -9731,18 +10117,19 @@ IL_0029:
 
 IL_002a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:127>
 		bool L_7 = V_2;
 		return L_7;
 	}
 }
-// Method Definition Index: 56622
+// Method Definition Index: 56787
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_IsScopePresent_m5F57BF8FD258D86B124EEB2343E002CDD3D582F5 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:131>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -9775,6 +10162,7 @@ IL_0029:
 		{
 			RuntimeObject* L_3 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:133>
 			ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_4 = __this->____lifecycleTracker;
 			LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_5 = ___0_scope;
 			NullCheck(L_4);
@@ -9795,18 +10183,19 @@ IL_0029:
 
 IL_002a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:135>
 		bool L_7 = V_2;
 		return L_7;
 	}
 }
-// Method Definition Index: 56626
+// Method Definition Index: 56791
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_HasAnyPresentScopes_m30D063E380C98F62042110011913DECCD37E26B3 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	bool V_2 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:168>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -9839,6 +10228,7 @@ IL_0028:
 		{
 			RuntimeObject* L_3 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:170>
 			ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_4 = __this->____lifecycleTracker;
 			NullCheck(L_4);
 			bool L_5;
@@ -9858,11 +10248,12 @@ IL_0028:
 
 IL_0029:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:172>
 		bool L_6 = V_2;
 		return L_6;
 	}
 }
-// Method Definition Index: 56627
+// Method Definition Index: 56792
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_ExpectPresentScope_m7BC23A0894E4C93E197A52C19511EDA85E475C44 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, String_t* ___0_scopeName, int32_t ___1_expectation, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9878,12 +10269,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_ExpectPresentScope_m
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	bool V_2 = false;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:176>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -9917,12 +10308,14 @@ IL_0082:
 			{
 				RuntimeObject* L_3 = V_0;
 				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:179>
 				ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_4 = __this->____lifecycleTracker;
 				String_t* L_5 = ___0_scopeName;
 				NullCheck(L_4);
 				bool L_6;
 				L_6 = ActiveLifecycleScopesTracker_IsInsideScope_m326DF0210C805B6FEFF0848D0A1C1891D1AD8ABE(L_4, L_5, NULL);
 				V_2 = L_6;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:181>
 				int32_t L_7 = ___1_expectation;
 				V_3 = L_7;
 				int32_t L_8 = V_3;
@@ -9939,6 +10332,7 @@ IL_0082:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:183>
 				bool L_10 = V_2;
 				if (!L_10)
 				{
@@ -9951,16 +10345,19 @@ IL_0082:
 
 IL_002c_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:185>
 				String_t* L_11 = ___0_scopeName;
 				String_t* L_12;
 				L_12 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral6DA78176748669EC6E5DC24F993CD7EA2E804CC7, L_11, _stringLiteral9F9825CD5DF49725D2036CEC6E6454860009C115, NULL);
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_12, (bool)1, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:186>
 				goto IL_0083;
 			}
 
 IL_0044_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:192>
 				bool L_13 = V_2;
 				if (L_13)
 				{
@@ -9973,16 +10370,19 @@ IL_0044_1:
 
 IL_0049_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:194>
 				String_t* L_14 = ___0_scopeName;
 				String_t* L_15;
 				L_15 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral27B6F3068478B75AD84956E23F60E134DE82B15F, L_14, _stringLiteral427FE23934451FD04647CFF0F033EA8863849217, NULL);
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_15, (bool)1, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:195>
 				goto IL_0083;
 			}
 
 IL_0061_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:203>
 				int32_t L_16 = ___1_expectation;
 				int32_t L_17 = L_16;
 				RuntimeObject* L_18 = Box(LifecycleScopePresence_t8D8BD6C4DFFB9E1D7C45BD4CBE93E27680C88484_il2cpp_TypeInfo_var, &L_17);
@@ -9990,6 +10390,7 @@ IL_0061_1:
 				L_19 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(_stringLiteralDFEB22C433F4225FE7141B1D0EEA87069EFCCD30, L_18, NULL);
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_19, (bool)1, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:204>
 				goto IL_0083;
 			}
 		}
@@ -10005,10 +10406,11 @@ IL_0061_1:
 
 IL_0083:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:208>
 		return;
 	}
 }
-// Method Definition Index: 56628
+// Method Definition Index: 56793
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_CheckMainThread_mDB00831F7C1B56C658D0B75A59AA59215AF9AE23 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, String_t* ___0_transitionType, String_t* ___1_scopeName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10023,8 +10425,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_CheckMainThread_mDB0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:212>
 		bool L_0;
 		L_0 = LifecycleController_get_IsOnMainThread_m3E3C5B7CCCAAF4ECF3B4A2B2E66C10F5A4B9997E(__this, NULL);
 		if (L_0)
@@ -10033,6 +10435,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_CheckMainThread_mDB0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:214>
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_1 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var, (uint32_t)6);
 		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_2 = L_1;
 		NullCheck(L_2);
@@ -10071,15 +10474,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleController_CheckMainThread_mDB0
 		L_18 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(L_9, NULL);
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_18, (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:216>
 		return (bool)0;
 	}
 
 IL_0062:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:219>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56630
+// Method Definition Index: 56795
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_EnterScope_m1CE9F9F910E24BB796F7CB9D0954A5B9BCD2F5EF (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10088,10 +10493,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_EnterScope_m1CE9F9F9
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF2F086189B26212ADEE86AD14210C2BFDFB8780F);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:242>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_scope;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -10104,11 +10509,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_EnterScope_m1CE9F9F9
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:243>
 		return;
 	}
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:245>
 		RuntimeObject* L_3 = __this->____lock;
 		V_0 = L_3;
 		V_1 = (bool)0;
@@ -10141,10 +10548,12 @@ IL_003c:
 		{
 			RuntimeObject* L_6 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_6, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:247>
 			ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_7 = __this->____lifecycleTracker;
 			LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_8 = ___0_scope;
 			NullCheck(L_7);
 			ActiveLifecycleScopesTracker_RequestEnterScope_mA5CB20185E25559843EADA22651843BFFF0198C5(L_7, L_8, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:248>
 			goto IL_003d;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10159,10 +10568,11 @@ IL_003c:
 
 IL_003d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:249>
 		return;
 	}
 }
-// Method Definition Index: 56634
+// Method Definition Index: 56799
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_ExitScope_m9F264E821A285B91179E26D5F0D5D778FB5BC349 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10171,10 +10581,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_ExitScope_m9F264E821
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral687D9BA523E32A2B8A4FEAD5E5EAE89D357E1420);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:306>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_scope;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -10187,11 +10597,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_ExitScope_m9F264E821
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:307>
 		return;
 	}
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:309>
 		RuntimeObject* L_3 = __this->____lock;
 		V_0 = L_3;
 		V_1 = (bool)0;
@@ -10224,10 +10636,12 @@ IL_003d:
 		{
 			RuntimeObject* L_6 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_6, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:311>
 			ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_7 = __this->____lifecycleTracker;
 			LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_8 = ___0_scope;
 			NullCheck(L_7);
 			ActiveLifecycleScopesTracker_RequestExitScope_mE5620C8DF7185CEBDC8332EB378656069CB39007(L_7, L_8, (bool)1, NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:312>
 			goto IL_003e;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -10242,28 +10656,30 @@ IL_003d:
 
 IL_003e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:313>
 		return;
 	}
 }
-// Method Definition Index: 56636
+// Method Definition Index: 56801
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_RegisterAutoCleanup_m591850DD3CAFDCEF250EA91EAAEDE995D554F87B (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* ___0_classAutoCleanup, Type_t* ___1_scopeType, int32_t ___2_cleanOn, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:329>
 		ActiveLifecycleScopesTracker_t21B0C18F9AC8D5A5832FC8DAD92E8759C6E6A8E7* L_0 = __this->____lifecycleTracker;
 		ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* L_1 = ___0_classAutoCleanup;
 		Type_t* L_2 = ___1_scopeType;
 		int32_t L_3 = ___2_cleanOn;
 		NullCheck(L_0);
 		ActiveLifecycleScopesTracker_RegisterAutoCleanup_m9E5A33E106BD8C0ADD61345391E1486A790E1AE7(L_0, L_1, L_2, L_3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:330>
 		return;
 	}
 }
-// Method Definition Index: 56637
+// Method Definition Index: 56802
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_RegisterLifecycleMethod_m00E903CB0C5E5B8750B7D4262E9EE5FE28573564 (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, Type_t* ___0_lifecycleAttributeType, Assembly_t* ___1_assembly, String_t* ___2_methodFullName, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___3_callback, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:334>
 		LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* L_0 = __this->____lifecycleMethodRegistry;
 		Type_t* L_1 = ___0_lifecycleAttributeType;
 		Assembly_t* L_2 = ___1_assembly;
@@ -10271,6 +10687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_RegisterLifecycleMet
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_4 = ___3_callback;
 		NullCheck(L_0);
 		LifecycleMethodRegistry_Register_m742EAD8011B839E660C9068B75336D2F8CAC0895(L_0, L_1, L_2, L_3, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:335>
 		return;
 	}
 }
@@ -10282,7 +10699,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleController_RegisterLifecycleMet
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56638
+// Method Definition Index: 56803
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry_Register_m742EAD8011B839E660C9068B75336D2F8CAC0895 (LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* __this, Type_t* ___0_lifecycleAttributeType, Assembly_t* ___1_assembly, String_t* ___2_methodFullName, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___3_callback, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10305,11 +10722,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry_Register_m742EAD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* V_0 = NULL;
 	List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* V_1 = NULL;
 	HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:12>
 		Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2* L_0 = __this->____lifecycleCallbacks;
 		Type_t* L_1 = ___0_lifecycleAttributeType;
 		NullCheck(L_0);
@@ -10321,9 +10738,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry_Register_m742EAD
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:14>
 		Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* L_3 = (Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D*)il2cpp_codegen_object_new(Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m150A32A01F15A112529F3C63E015B5DDF51E9A4F(L_3, Dictionary_2__ctor_m150A32A01F15A112529F3C63E015B5DDF51E9A4F_RuntimeMethod_var);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:15>
 		Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2* L_4 = __this->____lifecycleCallbacks;
 		Type_t* L_5 = ___0_lifecycleAttributeType;
 		Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* L_6 = V_0;
@@ -10333,6 +10752,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry_Register_m742EAD
 
 IL_0023:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:18>
 		Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* L_7 = V_0;
 		Assembly_t* L_8 = ___1_assembly;
 		NullCheck(L_7);
@@ -10344,9 +10764,11 @@ IL_0023:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:20>
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_10 = (List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3*)il2cpp_codegen_object_new(List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3_il2cpp_TypeInfo_var);
 		List_1__ctor_m74D3DF3B73027DFA70F71C80E3D0A66DEC37C58C(L_10, List_1__ctor_m74D3DF3B73027DFA70F71C80E3D0A66DEC37C58C_RuntimeMethod_var);
 		V_1 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:21>
 		Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* L_11 = V_0;
 		Assembly_t* L_12 = ___1_assembly;
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_13 = V_1;
@@ -10356,6 +10778,7 @@ IL_0023:
 
 IL_003c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:24>
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_14 = V_1;
 		String_t* L_15 = ___2_methodFullName;
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_16 = ___3_callback;
@@ -10363,6 +10786,7 @@ IL_003c:
 		LifecycleMethodData__ctor_m28B77EEAE37A1716FE30D5C19EC5274644870A68(L_17, L_15, L_16, NULL);
 		NullCheck(L_14);
 		List_1_Add_m2B2336C43DF1E3FA7335D3D7B2850F53E6315F88_inline(L_14, L_17, List_1_Add_m2B2336C43DF1E3FA7335D3D7B2850F53E6315F88_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:26>
 		Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C* L_18 = __this->____assemblyToAttributeTypes;
 		Type_t* L_19 = ___0_lifecycleAttributeType;
 		NullCheck(L_19);
@@ -10377,9 +10801,11 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:28>
 		HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7* L_22 = (HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7*)il2cpp_codegen_object_new(HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7_il2cpp_TypeInfo_var);
 		HashSet_1__ctor_m2CF57902B2200A0A6EC0336F9F47E8479CB8FEEC(L_22, HashSet_1__ctor_m2CF57902B2200A0A6EC0336F9F47E8479CB8FEEC_RuntimeMethod_var);
 		V_2 = L_22;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:29>
 		Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C* L_23 = __this->____assemblyToAttributeTypes;
 		Type_t* L_24 = ___0_lifecycleAttributeType;
 		NullCheck(L_24);
@@ -10392,15 +10818,17 @@ IL_003c:
 
 IL_0077:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:32>
 		HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7* L_27 = V_2;
 		Type_t* L_28 = ___0_lifecycleAttributeType;
 		NullCheck(L_27);
 		bool L_29;
 		L_29 = HashSet_1_Add_mE981A3DF3CF945751F5D80D6B2DC2E699FB9D7F1(L_27, L_28, HashSet_1_Add_mE981A3DF3CF945751F5D80D6B2DC2E699FB9D7F1_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 56639
+// Method Definition Index: 56804
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* LifecycleMethodRegistry_Get_m3785BA1E3887ACA5B2FCB05EBF1A1260D83B655D (LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* __this, Type_t* ___0_lifecycleAttributeType, RuntimeObject* ___1_assemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10419,7 +10847,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tD05F60610074FE8C1DA6ABB95F681406446D6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_StaticInit);
-	//<source_info:<no-source>:1>
 	Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* V_0 = NULL;
 	List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* V_1 = NULL;
 	RuntimeObject* V_2 = NULL;
@@ -10428,6 +10855,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tD05F60610074FE8C1DA6ABB95F681406446D6
 	List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* G_B16_0 = NULL;
 	List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* G_B15_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:41>
 		Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2* L_0 = __this->____lifecycleCallbacks;
 		Type_t* L_1 = ___0_lifecycleAttributeType;
 		NullCheck(L_0);
@@ -10451,6 +10879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tD05F60610074FE8C1DA6ABB95F681406446D6
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:43>
 		CHECKED_LOCAL_INIT(LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_StaticInit,(LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_5 = ((LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_il2cpp_TypeInfo_var))->___s_NoMethods;
 		return L_5;
@@ -10458,7 +10887,9 @@ IL_0018:
 
 IL_001e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:46>
 		V_1 = (List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:47>
 		RuntimeObject* L_6 = ___1_assemblies;
 		NullCheck(L_6);
 		RuntimeObject* L_7;
@@ -10498,11 +10929,13 @@ IL_005f:
 
 IL_0029_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:47>
 				RuntimeObject* L_10 = V_2;
 				NullCheck(L_10);
 				Assembly_t* L_11;
 				L_11 = InterfaceFuncInvoker0< Assembly_t* >::Invoke(0, IEnumerator_1_tF0CA2A62533B2B34FE6ED0A865FFEAB3166AC173_il2cpp_TypeInfo_var, L_10);
 				V_3 = L_11;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:49>
 				Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* L_12 = V_0;
 				Assembly_t* L_13 = V_3;
 				NullCheck(L_12);
@@ -10514,6 +10947,7 @@ IL_0029_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:51>
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_15 = V_1;
 				if (L_15)
 				{
@@ -10528,6 +10962,7 @@ IL_0029_1:
 
 IL_0044_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:52>
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_17 = V_1;
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_18 = V_4;
 				NullCheck(L_17);
@@ -10536,6 +10971,7 @@ IL_0044_1:
 
 IL_004c_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:47>
 				RuntimeObject* L_19 = V_2;
 				NullCheck(L_19);
 				bool L_20;
@@ -10561,6 +10997,7 @@ IL_004c_1:
 
 IL_0060:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:56>
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_21 = V_1;
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_22 = L_21;
 		if (L_22)
@@ -10581,7 +11018,7 @@ IL_006a:
 		return G_B16_0;
 	}
 }
-// Method Definition Index: 56640
+// Method Definition Index: 56805
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry_Clear_m3E15D5F6C520C0B357F6EE48C2D0BABAC32B249B (LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* __this, RuntimeObject* ___0_assemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10598,7 +11035,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry_Clear_m3E15D5F6C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	Assembly_t* V_1 = NULL;
 	HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7* V_2 = NULL;
@@ -10608,6 +11044,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry_Clear_m3E15D5F6C
 	Enumerator_t3440CF33677FD117DB164AD121551CA3ABDBCF91 V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:61>
 		RuntimeObject* L_0 = ___0_assemblies;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -10647,11 +11084,13 @@ IL_00ad:
 
 IL_000c_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:61>
 				RuntimeObject* L_4 = V_0;
 				NullCheck(L_4);
 				Assembly_t* L_5;
 				L_5 = InterfaceFuncInvoker0< Assembly_t* >::Invoke(0, IEnumerator_1_tF0CA2A62533B2B34FE6ED0A865FFEAB3166AC173_il2cpp_TypeInfo_var, L_4);
 				V_1 = L_5;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:63>
 				Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C* L_6 = __this->____assemblyToAttributeTypes;
 				Assembly_t* L_7 = V_1;
 				NullCheck(L_6);
@@ -10663,6 +11102,7 @@ IL_000c_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:65>
 				HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7* L_9 = V_2;
 				NullCheck(L_9);
 				Enumerator_t54420C3FCCF3EC855F7D8CCB24137F990C32D510 L_10;
@@ -10687,9 +11127,11 @@ FINALLY_004e_1:
 
 IL_002c_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:65>
 						Type_t* L_11;
 						L_11 = Enumerator_get_Current_mE6F34FF6022CD9DDB4D8FBD351123B8DE4E39F5E_inline((&V_3), NULL);
 						V_4 = L_11;
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:67>
 						Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2* L_12 = __this->____lifecycleCallbacks;
 						Type_t* L_13 = V_4;
 						NullCheck(L_12);
@@ -10699,6 +11141,7 @@ IL_002c_2:
 
 IL_0043_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:65>
 						bool L_15;
 						L_15 = Enumerator_MoveNext_mE765E5EFCB04CF77ED370D04FBE264559E4452BE((&V_3), Enumerator_MoveNext_mE765E5EFCB04CF77ED370D04FBE264559E4452BE_RuntimeMethod_var);
 						if (L_15)
@@ -10722,6 +11165,7 @@ IL_0043_2:
 
 IL_005c_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:71>
 				Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2* L_16 = __this->____lifecycleCallbacks;
 				NullCheck(L_16);
 				ValueCollection_tE7B755AF2E8552D641D610094D6E242FC12358E3* L_17;
@@ -10749,8 +11193,10 @@ FINALLY_0089_1:
 
 IL_0070_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:71>
 						Dictionary_2_t593A529404B05A6F2D63D02006B7F398F85FEE0D* L_19;
 						L_19 = Enumerator_get_Current_m96FF1E12351CA32563A15FE74136B9CF4A779FC3_inline((&V_5), NULL);
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:73>
 						Assembly_t* L_20 = V_1;
 						NullCheck(L_19);
 						bool L_21;
@@ -10759,6 +11205,7 @@ IL_0070_2:
 
 IL_007e_2:
 					{
+						//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:71>
 						bool L_22;
 						L_22 = Enumerator_MoveNext_m31C74406D524D72CD242251F956CF796F3300167((&V_5), NULL);
 						if (L_22)
@@ -10782,6 +11229,7 @@ IL_007e_2:
 
 IL_0097_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:61>
 				RuntimeObject* L_23 = V_0;
 				NullCheck(L_23);
 				bool L_24;
@@ -10807,10 +11255,11 @@ IL_0097_1:
 
 IL_00ae:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:76>
 		return;
 	}
 }
-// Method Definition Index: 56641
+// Method Definition Index: 56806
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleMethodRegistry_ContainsAttributeType_mCFF15B19CF08C3E0AC51E90554B305720D11E9DB (LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* __this, Type_t* ___0_attributeType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10821,11 +11270,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleMethodRegistry_ContainsAttribut
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HashSet_1_Contains_mDA8DE9AE6B9EB1DD6FD9F741272BF6747AAF1B5D_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Enumerator_tE0DC6119832A979E59B49B6ABBC5DE49AE37E6CD V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:81>
 		Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2* L_0 = __this->____lifecycleCallbacks;
 		Type_t* L_1 = ___0_attributeType;
 		NullCheck(L_0);
@@ -10837,11 +11286,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleMethodRegistry_ContainsAttribut
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:83>
 		return (bool)1;
 	}
 
 IL_0010:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:86>
 		Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C* L_3 = __this->____assemblyToAttributeTypes;
 		NullCheck(L_3);
 		ValueCollection_tCF16B4B63C24EF5AE3B950B199B5B839A64E34E5* L_4;
@@ -10869,8 +11320,10 @@ FINALLY_0041:
 
 IL_0023_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:86>
 				HashSet_1_tAE2F12E55878645F5BE7C4D5603228A6FAB429C7* L_6;
 				L_6 = Enumerator_get_Current_m38985783DDA96A571FE0C796EB7EE550F9C9415C_inline((&V_0), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:88>
 				Type_t* L_7 = ___0_attributeType;
 				NullCheck(L_6);
 				bool L_8;
@@ -10881,12 +11334,14 @@ IL_0023_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:90>
 				V_1 = (bool)1;
 				goto IL_0051;
 			}
 
 IL_0036_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:86>
 				bool L_9;
 				L_9 = Enumerator_MoveNext_m0F24CEBAA587FEEA13CE74A9C634D7FCB8F10016((&V_0), NULL);
 				if (L_9)
@@ -10910,16 +11365,18 @@ IL_0036_1:
 
 IL_004f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:94>
 		return (bool)0;
 	}
 
 IL_0051:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:95>
 		bool L_10 = V_1;
 		return L_10;
 	}
 }
-// Method Definition Index: 56642
+// Method Definition Index: 56807
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry__ctor_m472FDBCEF87F59E91C658EE700D1AFCA6A03B3F4 (LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10931,12 +11388,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry__ctor_m472FDBCEF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:7>
 		Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2* L_0 = (Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2*)il2cpp_codegen_object_new(Dictionary_2_t25E95368FFE638EC0A0A34C8283B636C78B181B2_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m05A553FFD57AED02FE32C1519498677562D14AA3(L_0, Dictionary_2__ctor_m05A553FFD57AED02FE32C1519498677562D14AA3_RuntimeMethod_var);
 		__this->____lifecycleCallbacks = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____lifecycleCallbacks), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:8>
 		Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C* L_1 = (Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C*)il2cpp_codegen_object_new(Dictionary_2_t69A96D22174263E087211944F067A2C5E97C795C_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mF72051C0EA95217CF2BC3DD8CD9A862DD5141D8F(L_1, Dictionary_2__ctor_mF72051C0EA95217CF2BC3DD8CD9A862DD5141D8F_RuntimeMethod_var);
 		__this->____assemblyToAttributeTypes = L_1;
@@ -10945,7 +11403,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry__ctor_m472FDBCEF
 		return;
 	}
 }
-// Method Definition Index: 56643
+// Method Definition Index: 56808
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry__cctor_mDE0ECACF390E3621C35502F836B901C43470AD15 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10956,8 +11414,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry__cctor_mDE0ECACF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:35>
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_0 = (List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3*)il2cpp_codegen_object_new(List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3_il2cpp_TypeInfo_var);
 		List_1__ctor_m74D3DF3B73027DFA70F71C80E3D0A66DEC37C58C(L_0, List_1__ctor_m74D3DF3B73027DFA70F71C80E3D0A66DEC37C58C_RuntimeMethod_var);
 		((LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_StaticFields*)il2cpp_codegen_static_fields_for(LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8_il2cpp_TypeInfo_var))->___s_NoMethods = L_0;
@@ -10973,18 +11431,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistry__cctor_mDE0ECACF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56644
+// Method Definition Index: 56809
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodData__ctor_m28B77EEAE37A1716FE30D5C19EC5274644870A68 (LifecycleMethodData_t08523BBD70481535B9F88B40F88EEDAC07D37F2C* __this, String_t* ___0_fullName, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___1_callback, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:103>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:105>
 		String_t* L_0 = ___0_fullName;
 		__this->___FullName = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___FullName), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:106>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_1 = ___1_callback;
 		__this->___Callback = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___Callback), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleMethodRegistry.cs:107>
 		return;
 	}
 }
@@ -10996,13 +11457,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodData__ctor_m28B77EEAE37A1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56645
+// Method Definition Index: 56810
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScope__ctor_m8968FA9182887A3DBDBDC7F81799E544DB18B802 (LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScope.cs:7>
 		String_t* L_0 = ___0_name;
 		LifecycleScopeBase__ctor_m8016091C569C7A4890ED1E4FF26DEFA34F5BF8D4(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScope.cs:7>
 		return;
 	}
 }
@@ -11014,47 +11476,47 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScope__ctor_m8968FA9182887A3DBD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56646
+// Method Definition Index: 56811
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* LifecycleScopeBase_get_Name_m9A358255FEBBEA5F94FCB82DC2B1AF1F8AB288BB (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:6>
 		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56647
+// Method Definition Index: 56812
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_set_Name_mB345C37FB24501B44256917749765B6513AD7795 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:6>
 		String_t* L_0 = ___0_value;
 		__this->___U3CNameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56648
+// Method Definition Index: 56813
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* LifecycleScopeBase_get_ExplicitRequiredOuterScopes_m9CA80AF34920DD4AEE11F9380F7CBEE9103CCF66 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:7>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___U3CExplicitRequiredOuterScopesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56649
+// Method Definition Index: 56814
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_set_ExplicitRequiredOuterScopes_mFD18D63120BBD9E9BB099502190AABD5571E4E93 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:7>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___0_value;
 		__this->___U3CExplicitRequiredOuterScopesU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CExplicitRequiredOuterScopesU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56650
+// Method Definition Index: 56815
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LifecycleScopeBase_get_RequiredOuterScopes_mE1B35D619BCE1A19CF63F53E917F8D86731225B7 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11074,35 +11536,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LifecycleScopeBase_get_Require
 		return L_1;
 	}
 }
-// Method Definition Index: 56651
+// Method Definition Index: 56816
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeBase_get_AllowNestedTransitions_mEF03BE23B67C81955948C2C709D01AB9B71F0345 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:22>
 		bool L_0 = __this->___U3CAllowNestedTransitionsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56652
+// Method Definition Index: 56817
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_set_AllowNestedTransitions_mE52207D40479AC9095123A5840BA3E959F25B862 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:22>
 		bool L_0 = ___0_value;
 		__this->___U3CAllowNestedTransitionsU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56653
+// Method Definition Index: 56818
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* LifecycleScopeBase_get_ImplicitOuterScopes_m02F63CD5DB929DC05730E0B6219D2528FFEF3EE1 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:27>
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_0 = __this->___U3CImplicitOuterScopesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56654
+// Method Definition Index: 56819
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase__ctor_m8016091C569C7A4890ED1E4FF26DEFA34F5BF8D4 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11113,22 +11575,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase__ctor_m8016091C569C7A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:27>
 		ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_0;
 		L_0 = Array_Empty_TisImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38_m502B10BB460B14ABE1F25BB3DA511CA6683C35E4_inline(Array_Empty_TisImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38_m502B10BB460B14ABE1F25BB3DA511CA6683C35E4_RuntimeMethod_var);
 		__this->___U3CImplicitOuterScopesU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CImplicitOuterScopesU3Ek__BackingField), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:31>
 		String_t* L_1 = ___0_name;
 		LifecycleScopeBase_set_Name_mB345C37FB24501B44256917749765B6513AD7795_inline(__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:32>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_2 = (List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD*)il2cpp_codegen_object_new(List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD_il2cpp_TypeInfo_var);
 		List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E(L_2, List_1__ctor_mCA8DD57EAC70C2B5923DBB9D5A77CEAC22E7068E_RuntimeMethod_var);
 		LifecycleScopeBase_set_ExplicitRequiredOuterScopes_mFD18D63120BBD9E9BB099502190AABD5571E4E93_inline(__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:33>
 		return;
 	}
 }
-// Method Definition Index: 56655
+// Method Definition Index: 56820
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeBase_MustBeNestedInsideScope_m9AC26CE5D64775AF416271F2883BE2BE9C27CB5F (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, String_t* ___0_scopeName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11137,8 +11603,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeBase_MustBeNestedInsideSco
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Contains_m359254483BE42CAD4DCA8FBAFB87473FB4CF00E1_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:37>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0;
 		L_0 = LifecycleScopeBase_get_ExplicitRequiredOuterScopes_m9CA80AF34920DD4AEE11F9380F7CBEE9103CCF66_inline(__this, NULL);
 		String_t* L_1 = ___0_scopeName;
@@ -11164,7 +11630,7 @@ IL_0021:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 56658
+// Method Definition Index: 56823
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnEnter_m91A72E048871038BD941B3664DB925B9F7B1A871 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11177,8 +11643,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnEnter_m91A72E048871
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:46>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0;
 		L_0 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -11188,6 +11654,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnEnter_m91A72E048871
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:47>
 		String_t* L_1;
 		L_1 = LifecycleScopeBase_get_Name_m9A358255FEBBEA5F94FCB82DC2B1AF1F8AB288BB_inline(__this, NULL);
 		String_t* L_2;
@@ -11198,8 +11665,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnEnter_m91A72E048871
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:48>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_3 = ___0_scopeTransitionHelper;
 		VirtualActionInvoker1< ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* >::Invoke(5, __this, L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:49>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
 		L_4 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -11209,6 +11678,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:50>
 		String_t* L_5;
 		L_5 = LifecycleScopeBase_get_Name_m9A358255FEBBEA5F94FCB82DC2B1AF1F8AB288BB_inline(__this, NULL);
 		String_t* L_6;
@@ -11219,10 +11689,11 @@ IL_0021:
 
 IL_0049:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 56659
+// Method Definition Index: 56824
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnExit_mF64DC6D9F5115AA6C7C178209BB86F2007193B44 (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11235,8 +11706,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnExit_mF64DC6D9F5115
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:55>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0;
 		L_0 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -11246,6 +11717,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnExit_mF64DC6D9F5115
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:56>
 		String_t* L_1;
 		L_1 = LifecycleScopeBase_get_Name_m9A358255FEBBEA5F94FCB82DC2B1AF1F8AB288BB_inline(__this, NULL);
 		String_t* L_2;
@@ -11256,8 +11728,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeBase_OnExit_mF64DC6D9F5115
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:57>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_3 = ___0_scopeTransitionHelper;
 		VirtualActionInvoker1< ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* >::Invoke(6, __this, L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:58>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_4;
 		L_4 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -11267,6 +11741,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:59>
 		String_t* L_5;
 		L_5 = LifecycleScopeBase_get_Name_m9A358255FEBBEA5F94FCB82DC2B1AF1F8AB288BB_inline(__this, NULL);
 		String_t* L_6;
@@ -11277,6 +11752,7 @@ IL_0021:
 
 IL_0049:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:60>
 		return;
 	}
 }
@@ -11288,7 +11764,7 @@ IL_0049:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56660
+// Method Definition Index: 56825
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_RequiredOuterScopesU3Ed__9__ctor_m9C4033160AF22A10348F37405C3DAF427DE4A3AB (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11302,7 +11778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_RequiredOuterScopesU3Ed__9__ctor_
 		return;
 	}
 }
-// Method Definition Index: 56661
+// Method Definition Index: 56826
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_RequiredOuterScopesU3Ed__9_System_IDisposable_Dispose_mE32D004A26993A24A6D633CBD500C32D7D335685 (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11356,10 +11832,9 @@ IL_001a:
 		return;
 	}
 }
-// Method Definition Index: 56662
+// Method Definition Index: 56827
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3Cget_RequiredOuterScopesU3Ed__9_MoveNext_mFF8571F21478929649D262E423DD851BDCA1096C (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	int32_t V_1 = 0;
 	LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* V_2 = NULL;
@@ -11407,6 +11882,7 @@ FAULT_00fd:
 IL_0027_1:
 			{
 				__this->___U3CU3E1__state = (-1);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:12>
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_3 = V_2;
 				NullCheck(L_3);
 				List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_4;
@@ -11425,10 +11901,12 @@ IL_0027_1:
 
 IL_0049_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:12>
 				Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1* L_6 = (Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1*)(&__this->___U3CU3E7__wrap1);
 				String_t* L_7;
 				L_7 = Enumerator_get_Current_m143541DD8FBCD313E7554EA738FA813B8F4DB11A_inline(L_6, NULL);
 				V_3 = L_7;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:14>
 				String_t* L_8 = V_3;
 				__this->___U3CU3E2__current = L_8;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_8);
@@ -11444,6 +11922,7 @@ IL_006a_1:
 
 IL_0072_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:12>
 				Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1* L_9 = (Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1*)(&__this->___U3CU3E7__wrap1);
 				bool L_10;
 				L_10 = Enumerator_MoveNext_mDB47EEC4531D33B9C33FD2E70BA15E1535A0F3ED(L_9, NULL);
@@ -11456,6 +11935,7 @@ IL_0072_1:
 				U3Cget_RequiredOuterScopesU3Ed__9_U3CU3Em__Finally1_mAF9A90C875B53EC46B6529AB34AB783380FB63F4(__this, NULL);
 				Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1* L_11 = (Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1*)(&__this->___U3CU3E7__wrap1);
 				il2cpp_codegen_initobj(L_11, sizeof(Enumerator_tA7A4B718FE1ED1D87565680D8C8195EC8AEAB3D1));
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:16>
 				LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_12 = V_2;
 				NullCheck(L_12);
 				ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_13;
@@ -11468,12 +11948,14 @@ IL_0072_1:
 
 IL_00a6_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:16>
 				ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_14 = __this->___U3CU3E7__wrap2;
 				int32_t L_15 = __this->___U3CU3E7__wrap3;
 				NullCheck(L_14);
 				int32_t L_16 = L_15;
 				ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38* L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
 				V_4 = L_17;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:18>
 				ImplicitLifecycleScope_tB1D07078E6300A31DA61E2FFAB8D8A56AD296E38* L_18 = V_4;
 				NullCheck(L_18);
 				String_t* L_19;
@@ -11494,6 +11976,7 @@ IL_00cd_1:
 
 IL_00e2_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:16>
 				int32_t L_21 = __this->___U3CU3E7__wrap3;
 				ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D* L_22 = __this->___U3CU3E7__wrap2;
 				NullCheck(L_22);
@@ -11506,6 +11989,7 @@ IL_00e2_1:
 			{
 				__this->___U3CU3E7__wrap2 = (ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D*)NULL;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E7__wrap2), (void*)(ImplicitLifecycleScopeU5BU5D_t1C10C825AEAC8ACF7250C9F8748855C85884D38D*)NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:20>
 				V_0 = (bool)0;
 				goto IL_0104;
 			}
@@ -11522,7 +12006,7 @@ IL_0104:
 		return L_24;
 	}
 }
-// Method Definition Index: 56663
+// Method Definition Index: 56828
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_RequiredOuterScopesU3Ed__9_U3CU3Em__Finally1_mAF9A90C875B53EC46B6529AB34AB783380FB63F4 (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11533,7 +12017,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_RequiredOuterScopesU3Ed__9_U3CU3E
 		return;
 	}
 }
-// Method Definition Index: 56664
+// Method Definition Index: 56829
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3Cget_RequiredOuterScopesU3Ed__9_System_Collections_Generic_IEnumeratorU3CSystem_StringU3E_get_Current_mEA03593357B093C4710A92DC38D493AFF0F5CB2B (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11542,7 +12026,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* U3Cget_RequiredOuterScopesU3Ed__9_S
 		return L_0;
 	}
 }
-// Method Definition Index: 56665
+// Method Definition Index: 56830
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_RequiredOuterScopesU3Ed__9_System_Collections_IEnumerator_Reset_m63D56031200025FC311AB946E2DDF0296EA512B3 (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11552,7 +12036,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3Cget_RequiredOuterScopesU3Ed__9_System
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3Cget_RequiredOuterScopesU3Ed__9_System_Collections_IEnumerator_Reset_m63D56031200025FC311AB946E2DDF0296EA512B3_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 56666
+// Method Definition Index: 56831
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_RequiredOuterScopesU3Ed__9_System_Collections_IEnumerator_get_Current_m91F97501B8FC1BB15D0FE51466D7A1743332920D (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11561,7 +12045,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_RequiredOuterScopesU3Ed
 		return L_0;
 	}
 }
-// Method Definition Index: 56667
+// Method Definition Index: 56832
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_RequiredOuterScopesU3Ed__9_System_Collections_Generic_IEnumerableU3CSystem_StringU3E_GetEnumerator_mB4A03A11701178CDF2C9795A3605CFFEC899BC1D (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11612,7 +12096,7 @@ IL_0035:
 		return L_6;
 	}
 }
-// Method Definition Index: 56668
+// Method Definition Index: 56833
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3Cget_RequiredOuterScopesU3Ed__9_System_Collections_IEnumerable_GetEnumerator_m478454536BEF67E108ACEDFA1583D165917B2AEF (U3Cget_RequiredOuterScopesU3Ed__9_t004E3A4CD680A63730365C1751E654F8DFA72586* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11680,39 +12164,40 @@ IL2CPP_EXTERN_C void LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D
 IL2CPP_EXTERN_C void LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D_marshal_com_cleanup(LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D_marshaled_com& marshaled)
 {
 }
-// Method Definition Index: 56669
+// Method Definition Index: 56834
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* LifecycleScopeKey_get_Type_mEC585239B2BC794EDFDE68B89A6533971E12C752 (LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:8>
 		Type_t* L_0 = __this->____scopeType;
 		return L_0;
 	}
 }
-// Method Definition Index: 56670
+// Method Definition Index: 56835
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* LifecycleScopeKey_get_Context_mAA6B03DAB995FFC18A48E6651226232205AC46BB (LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:9>
 		RuntimeObject* L_0 = __this->____context;
 		return L_0;
 	}
 }
-// Method Definition Index: 56671
+// Method Definition Index: 56836
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeKey__ctor_m7DCCBE2ED25A7746808F3555AB845EE71FEB6A71 (LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D* __this, Type_t* ___0_scopeType, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:12>
 		Type_t* L_0 = ___0_scopeType;
 		LifecycleScopeKey__ctor_m3BFDFB377FD3F489668C9B18AF174EF462838E6C(__this, L_0, NULL, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:14>
 		return;
 	}
 }
-// Method Definition Index: 56672
+// Method Definition Index: 56837
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeKey__ctor_m3BFDFB377FD3F489668C9B18AF174EF462838E6C (LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D* __this, Type_t* ___0_scopeType, RuntimeObject* ___1_context, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:18>
 		Type_t* L_0 = ___0_scopeType;
 		NullCheck(L_0);
 		bool L_1;
@@ -11745,6 +12230,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleScopeKey__ctor_m3BFDFB377FD3F48
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:20>
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_6 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_6, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralDF15F869F0431F762EC9D633B56C976112AC7BEC)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&LifecycleScopeKey__ctor_m3BFDFB377FD3F489668C9B18AF174EF462838E6C_RuntimeMethod_var)));
@@ -11752,20 +12238,23 @@ IL_0018:
 
 IL_0023:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:23>
 		Type_t* L_7 = ___0_scopeType;
 		__this->____scopeType = L_7;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____scopeType), (void*)L_7);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:24>
 		RuntimeObject* L_8 = ___1_context;
 		__this->____context = L_8;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____context), (void*)L_8);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:25>
 		return;
 	}
 }
-// Method Definition Index: 56673
+// Method Definition Index: 56838
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D LifecycleScopeKey_CreateFromScope_mAE26EDC9CBCFC9F2D46843917EDF3C4ECCC9FACA (LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* ___0_scope, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:29>
 		LifecycleScope_tEA98D004E7CFF981DC51524B020E4CBD58D964CB* L_0 = ___0_scope;
 		NullCheck(L_0);
 		Type_t* L_1;
@@ -11776,7 +12265,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LifecycleScopeKey_t786C4635697BF09DC1C3BA0331
 		return L_2;
 	}
 }
-// Method Definition Index: 56675
+// Method Definition Index: 56840
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeKey_Equals_m02D396AA14909EBE1B457C01CD427DFF58E5EAD2 (LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11785,11 +12274,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeKey_Equals_m02D396AA14909E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:40>
 		RuntimeObject* L_0 = ___0_obj;
 		if (!((RuntimeObject*)IsInstSealed((RuntimeObject*)L_0, LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D_il2cpp_TypeInfo_var)))
 		{
@@ -11799,6 +12288,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeKey_Equals_m02D396AA14909E
 	{
 		RuntimeObject* L_1 = ___0_obj;
 		V_0 = ((*(LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D*)UnBox(L_1, LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D_il2cpp_TypeInfo_var)));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:42>
 		LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D L_2 = V_0;
 		bool L_3;
 		L_3 = LifecycleScopeKey_Equals_m34D5104FAAF44A7D83D971B24BA7F26B2F2EBBB3(__this, L_2, NULL);
@@ -11808,6 +12298,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeKey_Equals_m02D396AA14909E
 
 IL_0019:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:43>
 		V_1 = (bool)0;
 	}
 
@@ -11825,12 +12316,12 @@ IL2CPP_EXTERN_C  bool LifecycleScopeKey_Equals_m02D396AA14909EBE1B457C01CD427DFF
 	_returnValue = LifecycleScopeKey_Equals_m02D396AA14909EBE1B457C01CD427DFF58E5EAD2(_thisAdjusted, ___0_obj, method);
 	return _returnValue;
 }
-// Method Definition Index: 56676
+// Method Definition Index: 56841
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LifecycleScopeKey_Equals_m34D5104FAAF44A7D83D971B24BA7F26B2F2EBBB3 (LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D* __this, LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D ___0_other, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:49>
 		Type_t* L_0 = __this->____scopeType;
 		LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D L_1 = ___0_other;
 		Type_t* L_2 = L_1.____scopeType;
@@ -11862,7 +12353,7 @@ IL2CPP_EXTERN_C  bool LifecycleScopeKey_Equals_m34D5104FAAF44A7D83D971B24BA7F26B
 	_returnValue = LifecycleScopeKey_Equals_m34D5104FAAF44A7D83D971B24BA7F26B2F2EBBB3(_thisAdjusted, ___0_other, method);
 	return _returnValue;
 }
-// Method Definition Index: 56677
+// Method Definition Index: 56842
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LifecycleScopeKey_GetHashCode_mFF0E00A6E201E85BAE8E7D68D9F28FF33314BF73 (LifecycleScopeKey_t786C4635697BF09DC1C3BA0331E34017B8BA961D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11873,8 +12364,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t LifecycleScopeKey_GetHashCode_mFF0E00
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeKey.cs:55>
 		Type_t* L_0 = __this->____scopeType;
 		RuntimeObject* L_1 = __this->____context;
 		CHECKED_LOCAL_INIT(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_StaticInit,(HashCode_t9CF0E862CF73DB9FE67D8DBBD1F4C46330F88AE3_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -11899,7 +12390,7 @@ IL2CPP_EXTERN_C  int32_t LifecycleScopeKey_GetHashCode_mFF0E00A6E201E85BAE8E7D68
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56680
+// Method Definition Index: 56845
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* OnceInScope_OnceIn_m4F8C9FC123BFDFEE9BEAFA9EDB8F4AB95E83C813 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_todo, Type_t* ___1_scopeType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11910,8 +12401,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2A
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OnceInScopeCleanup_tCE6E7B8F9D9B690828F8949342866FBF0B794FB2_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:14>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ___0_todo;
 		Type_t* L_1 = ___1_scopeType;
 		OnceInScopeCleanup_tCE6E7B8F9D9B690828F8949342866FBF0B794FB2* L_2 = (OnceInScopeCleanup_tCE6E7B8F9D9B690828F8949342866FBF0B794FB2*)il2cpp_codegen_object_new(OnceInScopeCleanup_tCE6E7B8F9D9B690828F8949342866FBF0B794FB2_il2cpp_TypeInfo_var);
@@ -11921,12 +12412,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2A
 		return L_3;
 	}
 }
-// Method Definition Index: 56682
+// Method Definition Index: 56847
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* OnceInScope_OnceInCodeLoaded_mB6AC6D5CF2059CA0F07AB42A45C2FB2AA20AD978 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_todo, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:27>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_0 = ___0_todo;
 		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_1 = { reinterpret_cast<intptr_t> (CodeLoadedScope_t991AD106C7BA1C38DC99282B021A0E0986A8B811_0_0_0_var) };
 		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -11945,13 +12436,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56683
+// Method Definition Index: 56848
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnceInScopeCleanup_Cleanup_mA73AA6EC4D5A44E93913BF10062533ACC066BC88 (OnceInScopeCleanup_tCE6E7B8F9D9B690828F8949342866FBF0B794FB2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:36>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -11984,7 +12475,9 @@ IL_0023:
 		{
 			RuntimeObject* L_3 = V_0;
 			Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:38>
 			__this->____hasRun = (bool)0;
+			//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:39>
 			goto IL_0024;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -11999,16 +12492,17 @@ IL_0023:
 
 IL_0024:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 56684
+// Method Definition Index: 56849
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnceInScopeCleanup_Run_m33385BFE063B51CFE33058CD74CAB7A99B413DA4 (OnceInScopeCleanup_tCE6E7B8F9D9B690828F8949342866FBF0B794FB2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:43>
 		RuntimeObject* L_0 = __this->____lock;
 		V_0 = L_0;
 		V_1 = (bool)0;
@@ -12042,6 +12536,7 @@ IL_002d:
 			{
 				RuntimeObject* L_3 = V_0;
 				Monitor_Enter_m3CDB589DA1300B513D55FDCFB52B63E879794149(L_3, (&V_1), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:45>
 				bool L_4 = __this->____hasRun;
 				if (!L_4)
 				{
@@ -12049,12 +12544,15 @@ IL_002d:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:47>
 				goto IL_0039;
 			}
 
 IL_001b_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:49>
 				__this->____hasRun = (bool)1;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:50>
 				goto IL_002e;
 			}
 		}
@@ -12070,6 +12568,7 @@ IL_001b_1:
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:51>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_5 = __this->____toRun;
 		NullCheck(L_5);
 		Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_5, NULL);
@@ -12077,23 +12576,27 @@ IL_002e:
 
 IL_0039:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:52>
 		return;
 	}
 }
-// Method Definition Index: 56685
+// Method Definition Index: 56850
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnceInScopeCleanup__ctor_m57642ADC594AE465F6D9BA10AC7AD8D700E86D03 (OnceInScopeCleanup_tCE6E7B8F9D9B690828F8949342866FBF0B794FB2* __this, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___0_toRun, Type_t* ___1_scopeType, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:32>
 		RuntimeObject* L_0 = (RuntimeObject*)il2cpp_codegen_object_new(RuntimeObject_il2cpp_TypeInfo_var);
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(L_0, NULL);
 		__this->____lock = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____lock), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:55>
 		Type_t* L_1 = ___1_scopeType;
 		ClassAutoCleanup__ctor_m771752F7D12ADE7D5C4ED0DE8B8D095E2BC3107C(__this, L_1, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:57>
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_2 = ___0_toRun;
 		__this->____toRun = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____toRun), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/OnceInScope.cs:58>
 		return;
 	}
 }
@@ -12105,7 +12608,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OnceInScopeCleanup__ctor_m57642ADC594AE4
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56686
+// Method Definition Index: 56851
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnlyAssemblyList__ctor_mC5B315AB9208C13FD35BD603FAFD332DB30D3213 (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, RuntimeObject* ___0_assemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12120,18 +12623,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ReadOnlyAssemblyList__ctor_mC5B315AB9208
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	RuntimeObject* V_0 = NULL;
 	Assembly_t* V_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:11>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:13>
 		RuntimeObject* L_0 = ___0_assemblies;
 		__this->____assemblies = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____assemblies), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:15>
 		Dictionary_2_tC06AA1A44D7EE786C3ABB974909E606C49036C4D* L_1 = (Dictionary_2_tC06AA1A44D7EE786C3ABB974909E606C49036C4D*)il2cpp_codegen_object_new(Dictionary_2_tC06AA1A44D7EE786C3ABB974909E606C49036C4D_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_mA9AF3B43246577986E77F214250803948FE70875(L_1, Dictionary_2__ctor_mA9AF3B43246577986E77F214250803948FE70875_RuntimeMethod_var);
 		__this->____assemblyLookup = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____assemblyLookup), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:16>
 		RuntimeObject* L_2 = ___0_assemblies;
 		NullCheck(L_2);
 		RuntimeObject* L_3;
@@ -12171,11 +12677,13 @@ IL_0052:
 
 IL_0021_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:16>
 				RuntimeObject* L_6 = V_0;
 				NullCheck(L_6);
 				Assembly_t* L_7;
 				L_7 = InterfaceFuncInvoker0< Assembly_t* >::Invoke(0, IEnumerator_1_tF0CA2A62533B2B34FE6ED0A865FFEAB3166AC173_il2cpp_TypeInfo_var, L_6);
 				V_1 = L_7;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:18>
 				Dictionary_2_tC06AA1A44D7EE786C3ABB974909E606C49036C4D* L_8 = __this->____assemblyLookup;
 				Assembly_t* L_9 = V_1;
 				NullCheck(L_9);
@@ -12191,6 +12699,7 @@ IL_0021_1:
 
 IL_003f_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:16>
 				RuntimeObject* L_13 = V_0;
 				NullCheck(L_13);
 				bool L_14;
@@ -12216,10 +12725,11 @@ IL_003f_1:
 
 IL_0053:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:20>
 		return;
 	}
 }
-// Method Definition Index: 56687
+// Method Definition Index: 56852
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Assembly_t* ReadOnlyAssemblyList_get_Item_mEEB7C26063B3C523E531C1228B158F1FF1379492 (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12228,8 +12738,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Assembly_t* ReadOnlyAssemblyList_get_Item_mEE
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyList_1_t91F743E2C65811414FE13CEC276ABA6F012F9173_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:22>
 		RuntimeObject* L_0 = __this->____assemblies;
 		int32_t L_1 = ___0_index;
 		NullCheck(L_0);
@@ -12238,7 +12748,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Assembly_t* ReadOnlyAssemblyList_get_Item_mEE
 		return L_2;
 	}
 }
-// Method Definition Index: 56688
+// Method Definition Index: 56853
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ReadOnlyAssemblyList_get_Count_mA2CD127632BE32DAC1F2ACBD85402784E44CC23B (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12247,8 +12757,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ReadOnlyAssemblyList_get_Count_mA2CD1
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IReadOnlyCollection_1_t21F3ECA4D63D341FD9B549B274EBA8A9B9B97E7D_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:24>
 		RuntimeObject* L_0 = __this->____assemblies;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -12256,7 +12766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ReadOnlyAssemblyList_get_Count_mA2CD1
 		return L_1;
 	}
 }
-// Method Definition Index: 56689
+// Method Definition Index: 56854
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ReadOnlyAssemblyList_GetEnumerator_mAD5FB0F2BDE205C22EBA961EE52E3EF25D1E92D2 (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12265,8 +12775,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ReadOnlyAssemblyList_GetEnumer
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_t11F08D46A18E820E6CD80DE57F40444AD29E6689_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:26>
 		RuntimeObject* L_0 = __this->____assemblies;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -12274,7 +12784,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ReadOnlyAssemblyList_GetEnumer
 		return L_1;
 	}
 }
-// Method Definition Index: 56690
+// Method Definition Index: 56855
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ReadOnlyAssemblyList_System_Collections_IEnumerable_GetEnumerator_m59B4504C4EDC44B1620F0050DD8BC1BFBB65C5F5 (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12283,8 +12793,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ReadOnlyAssemblyList_System_Co
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerable_1_t11F08D46A18E820E6CD80DE57F40444AD29E6689_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:28>
 		RuntimeObject* L_0 = __this->____assemblies;
 		NullCheck(L_0);
 		RuntimeObject* L_1;
@@ -12292,7 +12802,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ReadOnlyAssemblyList_System_Co
 		return L_1;
 	}
 }
-// Method Definition Index: 56691
+// Method Definition Index: 56856
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_Contains_mB92C4D6AD821FE86A3080D69149835F01D05A65D (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, String_t* ___0_assemblyName, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12301,8 +12811,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_Contains_mB92C4D6AD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m3484819BCC18DD604FF5D8E339E651C4075C8E11_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:30>
 		Dictionary_2_tC06AA1A44D7EE786C3ABB974909E606C49036C4D* L_0 = __this->____assemblyLookup;
 		String_t* L_1 = ___0_assemblyName;
 		NullCheck(L_0);
@@ -12311,11 +12821,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_Contains_mB92C4D6AD
 		return L_2;
 	}
 }
-// Method Definition Index: 56692
+// Method Definition Index: 56857
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_Contains_m3F3CE5CE11BDCE05D2AA91949506B22290F049E4 (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2* ___0_assemblyName, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:32>
 		AssemblyName_t555F1570F523D87D970C6E7F27B1B44C83EADDD2* L_0 = ___0_assemblyName;
 		NullCheck(L_0);
 		String_t* L_1;
@@ -12325,7 +12835,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_Contains_m3F3CE5CE1
 		return L_2;
 	}
 }
-// Method Definition Index: 56693
+// Method Definition Index: 56858
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_TryGetAssembly_mCCDE09BCE3BBA53670EBC2432102C5B121875B2E (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, String_t* ___0_assemblyName, Assembly_t** ___1_assembly, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12334,8 +12844,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_TryGetAssembly_mCCD
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m2F313131592772EB6CE3165AC2DA7143BD844139_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:36>
 		Dictionary_2_tC06AA1A44D7EE786C3ABB974909E606C49036C4D* L_0 = __this->____assemblyLookup;
 		String_t* L_1 = ___0_assemblyName;
 		Assembly_t** L_2 = ___1_assembly;
@@ -12345,7 +12855,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReadOnlyAssemblyList_TryGetAssembly_mCCD
 		return L_3;
 	}
 }
-// Method Definition Index: 56694
+// Method Definition Index: 56859
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ReadOnlyAssemblyList_ToString_m1578E7B2BFB8679A1D2A70BCFD6183F4ADA5F1C6 (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12357,8 +12867,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ReadOnlyAssemblyList_ToString_m1578
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE166C9564FBDE461738077E3B1B506525EB6ACCC);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ReadOnlyAssemblyList.cs:39>
 		Dictionary_2_tC06AA1A44D7EE786C3ABB974909E606C49036C4D* L_0 = __this->____assemblyLookup;
 		NullCheck(L_0);
 		KeyCollection_tDEEF1832F239875D89F5BF9120250A153A8D06F0* L_1;
@@ -12378,7 +12888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ReadOnlyAssemblyList_ToString_m1578
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56695
+// Method Definition Index: 56860
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScopeTransitionHelper_get_EnableDetailedProfiling_m5D965F2CED20BD9CC5AEFA2E0845377742C09732 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12389,44 +12899,44 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ScopeTransitionHelper_get_EnableDetailed
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:16>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0;
 		L_0 = Debug_IsDiagnosticSwitchEnabled_m99D50D23AC48B01C5F23E6AE3CC41BC2F6EC07DB(_stringLiteral5C155690EF810780BCD1FEDCA161EB589E0281E0, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 56696
+// Method Definition Index: 56861
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ScopeTransitionHelper_get_NativeCallbackProvider_m2B7C1304365FAFE36AFD82C6B66D9FC8A728D9EA (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:22>
 		RuntimeObject* L_0 = __this->___U3CNativeCallbackProviderU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56697
+// Method Definition Index: 56862
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_set_NativeCallbackProvider_m590329EE57A99171D7EB1C767E69970C67DEFECB (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:22>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CNativeCallbackProviderU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNativeCallbackProviderU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56698
+// Method Definition Index: 56863
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ScopeTransitionHelper_get_AllAssemblies_mBD1DC2D507C344159A521F20F3DBF2A440BF403D (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:27>
 		StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* L_0 = __this->____assemblyList;
 		return L_0;
 	}
 }
-// Method Definition Index: 56699
+// Method Definition Index: 56864
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper__ctor_m8136053DD3D8A83D3A41C59D9CD2DFBD50D9358B (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* ___0_lifecycleMethodRegistry, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12437,28 +12947,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper__ctor_m8136053DD3D
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:18>
 		StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* L_0 = (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97*)il2cpp_codegen_object_new(StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97_il2cpp_TypeInfo_var);
 		StackOrderedAssemblyList__ctor_m960974D5F53F9B9EE9EE6D7F739F34FF7F10BFED(L_0, NULL);
 		__this->____assemblyList = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____assemblyList), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:20>
 		Dictionary_2_t0E78110F7AC151EB839DC1E384451EB29D89A92A* L_1 = (Dictionary_2_t0E78110F7AC151EB839DC1E384451EB29D89A92A*)il2cpp_codegen_object_new(Dictionary_2_t0E78110F7AC151EB839DC1E384451EB29D89A92A_il2cpp_TypeInfo_var);
 		Dictionary_2__ctor_m7B9A7F35E76C8CC5AC70610CA56845B0B6C80887(L_1, Dictionary_2__ctor_m7B9A7F35E76C8CC5AC70610CA56845B0B6C80887_RuntimeMethod_var);
 		__this->____processMarkers = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____processMarkers), (void*)L_1);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:29>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:31>
 		LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* L_2 = ___0_lifecycleMethodRegistry;
 		__this->____lifecycleMethodRegistry = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->____lifecycleMethodRegistry), (void*)L_2);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 56700
+// Method Definition Index: 56865
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* ScopeTransitionHelper_FindStaticMethodsWithAttribute_m5A72B9137F9800B052EC8F376074509A72470C3F (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, Type_t* ___0_attributeType, RuntimeObject* ___1_assemblies, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:36>
 		LifecycleMethodRegistry_t683994E033865F86C96A14E5F2674E6AD8B97EA8* L_0 = __this->____lifecycleMethodRegistry;
 		Type_t* L_1 = ___0_attributeType;
 		RuntimeObject* L_2 = ___1_assemblies;
@@ -12468,7 +12982,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_tD05F60610074FE8C1DA6ABB95F681406446D6
 		return L_3;
 	}
 }
-// Method Definition Index: 56701
+// Method Definition Index: 56866
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D ScopeTransitionHelper_GetProcessMarker_mD02ECCC4948CE4AD45F9373231C99A82D353848E (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, Type_t* ___0_attributeType, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12480,10 +12994,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticInit);
-	//<source_info:<no-source>:1>
 	ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:43>
 		Dictionary_2_t0E78110F7AC151EB839DC1E384451EB29D89A92A* L_0 = __this->____processMarkers;
 		Type_t* L_1 = ___0_attributeType;
 		NullCheck(L_0);
@@ -12495,6 +13009,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:45>
 		CHECKED_LOCAL_INIT(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticInit,(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_3 = ((ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticFields*)il2cpp_codegen_static_fields_for(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var))->___k_ProfilerMarkerPrefix;
 		Type_t* L_4 = ___0_attributeType;
@@ -12504,6 +13019,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255
 		String_t* L_6;
 		L_6 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_3, L_5, NULL);
 		ProfilerMarker__ctor_mA98362A704FE2F8F5C21AD1309E7EA80EAA5F81D((&V_0), L_6, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:46>
 		ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D L_7 = V_0;
 		intptr_t L_8 = L_7.___ptr;
 		bool L_9;
@@ -12514,6 +13030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:48>
 		Dictionary_2_t0E78110F7AC151EB839DC1E384451EB29D89A92A* L_10 = __this->____processMarkers;
 		Type_t* L_11 = ___0_attributeType;
 		ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D L_12 = V_0;
@@ -12523,11 +13040,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ProfilerMarker_t8B7F9848320B93F87A7944B157255
 
 IL_0046:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:52>
 		ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D L_13 = V_0;
 		return L_13;
 	}
 }
-// Method Definition Index: 56703
+// Method Definition Index: 56868
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInOrder_m5176334C7A18A675F55594FDBFACACF17480137A (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, Type_t* ___0_attributeType, RuntimeObject* ___1_assemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12540,7 +13058,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInOr
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
 	CHECKED_LOCAL(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticInit);
-	//<source_info:<no-source>:1>
 	List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* V_0 = NULL;
 	ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -12557,11 +13074,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInOr
 	Nullable_1_tD60FF5FC13817F4C074C7B0E2532A7B7B294987F G_B8_0;
 	memset((&G_B8_0), 0, sizeof(G_B8_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:72>
 		Type_t* L_0 = ___0_attributeType;
 		RuntimeObject* L_1 = ___1_assemblies;
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_2;
 		L_2 = ScopeTransitionHelper_FindStaticMethodsWithAttribute_m5A72B9137F9800B052EC8F376074509A72470C3F(__this, L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:73>
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_3 = V_0;
 		NullCheck(L_3);
 		int32_t L_4;
@@ -12572,11 +13091,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInOr
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:75>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:78>
 		Type_t* L_5 = ___0_attributeType;
 		ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D L_6;
 		L_6 = ScopeTransitionHelper_GetProcessMarker_mD02ECCC4948CE4AD45F9373231C99A82D353848E(__this, L_5, NULL);
@@ -12598,6 +13119,7 @@ FINALLY_00f6:
 		try
 		{
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:80>
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_8;
 				L_8 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -12607,6 +13129,7 @@ FINALLY_00f6:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:81>
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_9 = V_0;
 				NullCheck(L_9);
 				int32_t L_10;
@@ -12622,6 +13145,7 @@ FINALLY_00f6:
 
 IL_0044_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:84>
 				CHECKED_LOCAL_INIT(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticInit,(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_15;
 				L_15 = ScopeTransitionHelper_get_EnableDetailedProfiling_m5D965F2CED20BD9CC5AEFA2E0845377742C09732(NULL);
@@ -12659,18 +13183,21 @@ IL_0057_1:
 IL_0071_1:
 			{
 				V_2 = G_B8_0;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:86>
 				V_5 = 0;
 				goto IL_00ea_1;
 			}
 
 IL_0077_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:88>
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_23 = V_0;
 				int32_t L_24 = V_5;
 				NullCheck(L_23);
 				LifecycleMethodData_t08523BBD70481535B9F88B40F88EEDAC07D37F2C* L_25;
 				L_25 = List_1_get_Item_m15785874BC3537E3AAFC5CCEE93E587B9DAE40F2(L_23, L_24, NULL);
 				V_6 = L_25;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:90>
 				bool L_26;
 				L_26 = Nullable_1_get_HasValue_m6805EE63CB39F41B498667CC99EA0CF02BA7A095_inline((&V_2), NULL);
 				if (!L_26)
@@ -12693,11 +13220,13 @@ IL_00a0_1:
 			}
 			try
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:94>
 				LifecycleMethodData_t08523BBD70481535B9F88B40F88EEDAC07D37F2C* L_30 = V_6;
 				NullCheck(L_30);
 				Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_31 = L_30->___Callback;
 				NullCheck(L_31);
 				Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_31, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:95>
 				goto IL_00cc_1;
 			}
 			catch(Il2CppExceptionWrapper& e)
@@ -12713,7 +13242,9 @@ IL_00a0_1:
 CATCH_00af_1:
 			{
 				Exception_t* L_32 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:96>
 				V_7 = L_32;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:98>
 				LifecycleMethodData_t08523BBD70481535B9F88B40F88EEDAC07D37F2C* L_33 = V_6;
 				NullCheck(L_33);
 				String_t* L_34 = L_33->___FullName;
@@ -12722,12 +13253,14 @@ CATCH_00af_1:
 				L_36 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral71BC123D941C1949CC6A52107ABE48E690FC51E9)), L_34, L_35, NULL);
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 				DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_36, (bool)1, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:99>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00cc_1;
 			}
 
 IL_00cc_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:101>
 				bool L_37;
 				L_37 = Nullable_1_get_HasValue_m6805EE63CB39F41B498667CC99EA0CF02BA7A095_inline((&V_2), NULL);
 				if (!L_37)
@@ -12744,12 +13277,14 @@ IL_00cc_1:
 
 IL_00e4_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:86>
 				int32_t L_39 = V_5;
 				V_5 = ((int32_t)il2cpp_codegen_add(L_39, 1));
 			}
 
 IL_00ea_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:86>
 				int32_t L_40 = V_5;
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_41 = V_0;
 				NullCheck(L_41);
@@ -12761,6 +13296,7 @@ IL_00ea_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:103>
 				goto IL_0104;
 			}
 		}
@@ -12776,10 +13312,11 @@ IL_00ea_1:
 
 IL_0104:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:103>
 		return;
 	}
 }
-// Method Definition Index: 56705
+// Method Definition Index: 56870
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInReverseOrder_m0E0A6AF03EFB351B81C42391F279D31C8C2BD7A9 (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, Type_t* ___0_attributeType, RuntimeObject* ___1_assemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12792,7 +13329,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInRe
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
 	CHECKED_LOCAL(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticInit);
-	//<source_info:<no-source>:1>
 	List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* V_0 = NULL;
 	ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -12809,11 +13345,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInRe
 	Nullable_1_tD60FF5FC13817F4C074C7B0E2532A7B7B294987F G_B8_0;
 	memset((&G_B8_0), 0, sizeof(G_B8_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:122>
 		Type_t* L_0 = ___0_attributeType;
 		RuntimeObject* L_1 = ___1_assemblies;
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_2;
 		L_2 = ScopeTransitionHelper_FindStaticMethodsWithAttribute_m5A72B9137F9800B052EC8F376074509A72470C3F(__this, L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:123>
 		List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_3 = V_0;
 		NullCheck(L_3);
 		int32_t L_4;
@@ -12824,11 +13362,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_ExecuteMethodsInRe
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:125>
 		return;
 	}
 
 IL_0012:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:128>
 		Type_t* L_5 = ___0_attributeType;
 		ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D L_6;
 		L_6 = ScopeTransitionHelper_GetProcessMarker_mD02ECCC4948CE4AD45F9373231C99A82D353848E(__this, L_5, NULL);
@@ -12850,6 +13390,7 @@ FINALLY_00f8:
 		try
 		{
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:130>
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_8;
 				L_8 = DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline(NULL);
@@ -12859,6 +13400,7 @@ FINALLY_00f8:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:131>
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_9 = V_0;
 				NullCheck(L_9);
 				int32_t L_10;
@@ -12874,6 +13416,7 @@ FINALLY_00f8:
 
 IL_0044_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:134>
 				CHECKED_LOCAL_INIT(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticInit,(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_15;
 				L_15 = ScopeTransitionHelper_get_EnableDetailedProfiling_m5D965F2CED20BD9CC5AEFA2E0845377742C09732(NULL);
@@ -12911,6 +13454,7 @@ IL_0057_1:
 IL_0071_1:
 			{
 				V_2 = G_B8_0;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:136>
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_23 = V_0;
 				NullCheck(L_23);
 				int32_t L_24;
@@ -12921,12 +13465,14 @@ IL_0071_1:
 
 IL_007e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:138>
 				List_1_tD05F60610074FE8C1DA6ABB95F681406446D6BC3* L_25 = V_0;
 				int32_t L_26 = V_5;
 				NullCheck(L_25);
 				LifecycleMethodData_t08523BBD70481535B9F88B40F88EEDAC07D37F2C* L_27;
 				L_27 = List_1_get_Item_m15785874BC3537E3AAFC5CCEE93E587B9DAE40F2(L_25, L_26, NULL);
 				V_6 = L_27;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:140>
 				bool L_28;
 				L_28 = Nullable_1_get_HasValue_m6805EE63CB39F41B498667CC99EA0CF02BA7A095_inline((&V_2), NULL);
 				if (!L_28)
@@ -12949,11 +13495,13 @@ IL_00a7_1:
 			}
 			try
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:144>
 				LifecycleMethodData_t08523BBD70481535B9F88B40F88EEDAC07D37F2C* L_32 = V_6;
 				NullCheck(L_32);
 				Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_33 = L_32->___Callback;
 				NullCheck(L_33);
 				Action_Invoke_m7126A54DACA72B845424072887B5F3A51FC3808E_inline(L_33, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:145>
 				goto IL_00d3_1;
 			}
 			catch(Il2CppExceptionWrapper& e)
@@ -12969,7 +13517,9 @@ IL_00a7_1:
 CATCH_00b6_1:
 			{
 				Exception_t* L_34 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:146>
 				V_7 = L_34;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:148>
 				LifecycleMethodData_t08523BBD70481535B9F88B40F88EEDAC07D37F2C* L_35 = V_6;
 				NullCheck(L_35);
 				String_t* L_36 = L_35->___FullName;
@@ -12978,12 +13528,14 @@ CATCH_00b6_1:
 				L_38 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral71BC123D941C1949CC6A52107ABE48E690FC51E9)), L_36, L_37, NULL);
 				CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))),il2cpp_codegen_runtime_class_init_inline);
 				DebugLifecycle_ReportError_mDAF7BB6F8AD0C44C843238B5340CBB0F0A76F1B3(L_38, (bool)1, NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:149>
 				IL2CPP_POP_ACTIVE_EXCEPTION(Exception_t*);
 				goto IL_00d3_1;
 			}
 
 IL_00d3_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:151>
 				bool L_39;
 				L_39 = Nullable_1_get_HasValue_m6805EE63CB39F41B498667CC99EA0CF02BA7A095_inline((&V_2), NULL);
 				if (!L_39)
@@ -13000,12 +13552,14 @@ IL_00d3_1:
 
 IL_00eb_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:136>
 				int32_t L_41 = V_5;
 				V_5 = ((int32_t)il2cpp_codegen_subtract(L_41, 1));
 			}
 
 IL_00f1_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:136>
 				int32_t L_42 = V_5;
 				if ((((int32_t)L_42) >= ((int32_t)0)))
 				{
@@ -13013,6 +13567,7 @@ IL_00f1_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:153>
 				goto IL_0106;
 			}
 		}
@@ -13028,33 +13583,36 @@ IL_00f1_1:
 
 IL_0106:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:153>
 		return;
 	}
 }
-// Method Definition Index: 56706
+// Method Definition Index: 56871
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_PushStack_m61CFBC3B941186E168FA62533426B73C348D97BB (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* ___0_assemblies, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:157>
 		StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* L_0 = __this->____assemblyList;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1 = ___0_assemblies;
 		NullCheck(L_0);
 		StackOrderedAssemblyList_PushStack_m0D0E654C50449BF2DCFE44745688FE876EE17F6D(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:158>
 		return;
 	}
 }
-// Method Definition Index: 56707
+// Method Definition Index: 56872
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper_PopStack_m32C51332AFC67B0E3C3B495BD6D829795EDF8802 (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:162>
 		StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* L_0 = __this->____assemblyList;
 		NullCheck(L_0);
 		StackOrderedAssemblyList_PopStack_mA743C96CA22E4E4BD75623E9ECF8E3878C26384A(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:163>
 		return;
 	}
 }
-// Method Definition Index: 56708
+// Method Definition Index: 56873
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper__cctor_m3266C41BE571BE09E5472FDE6184E8C4E9A1863B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13065,10 +13623,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper__cctor_m3266C41BE5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDB5CC09AD2E13E3328FB20589DF91146EF4EF6C9);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:10>
 		((ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticFields*)il2cpp_codegen_static_fields_for(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var))->___k_ProfilerMarkerPrefix = _stringLiteralDB5CC09AD2E13E3328FB20589DF91146EF4EF6C9;
 		Il2CppCodeGenWriteBarrier((void**)(&((ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticFields*)il2cpp_codegen_static_fields_for(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var))->___k_ProfilerMarkerPrefix), (void*)_stringLiteralDB5CC09AD2E13E3328FB20589DF91146EF4EF6C9);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:11>
 		((ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticFields*)il2cpp_codegen_static_fields_for(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var))->___k_DetailedInvokeMarkerPrefix = _stringLiteral27B32F380A1F3639C93BD6661379ACED9931259F;
 		Il2CppCodeGenWriteBarrier((void**)(&((ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_StaticFields*)il2cpp_codegen_static_fields_for(ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347_il2cpp_TypeInfo_var))->___k_DetailedInvokeMarkerPrefix), (void*)_stringLiteral27B32F380A1F3639C93BD6661379ACED9931259F);
 		return;
@@ -13082,20 +13641,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ScopeTransitionHelper__cctor_m3266C41BE5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56716
+// Method Definition Index: 56881
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StackOrderedAssemblyList_get_Count_m4741FD5F9FF2AD338D88D6EE184F4A68050BBD0D (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:11>
 		int32_t L_0 = __this->____count;
 		return L_0;
 	}
 }
-// Method Definition Index: 56717
+// Method Definition Index: 56882
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StackOrderedAssemblyList_get_StackCount_mE4082699CD9CCA76FEA9361FABC581F9774789A5 (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:12>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_0 = __this->____assemblyStacks;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -13103,15 +13662,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t StackOrderedAssemblyList_get_StackCou
 		return L_1;
 	}
 }
-// Method Definition Index: 56718
+// Method Definition Index: 56883
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Assembly_t* StackOrderedAssemblyList_get_Item_mC9459D862E66837BE969CBA238A4AD0B699B388D (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* V_1 = NULL;
 	Assembly_t* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:18>
 		int32_t L_0 = ___0_index;
 		if ((((int32_t)L_0) < ((int32_t)0)))
 		{
@@ -13129,6 +13688,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Assembly_t* StackOrderedAssemblyList_get_Item
 
 IL_000d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:20>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_3 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2B6D6F48C27C60C3B55391AB377D9DC8F5639AA1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StackOrderedAssemblyList_get_Item_mC9459D862E66837BE969CBA238A4AD0B699B388D_RuntimeMethod_var)));
@@ -13136,6 +13696,7 @@ IL_000d:
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:23>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_4 = __this->____assemblyStacks;
 		NullCheck(L_4);
 		Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C L_5;
@@ -13160,9 +13721,11 @@ FINALLY_0056:
 
 IL_0026_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:23>
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_6;
 				L_6 = Enumerator_get_Current_m29D94A02051F7F6E5009E90C9BA8CB9AC4CDFD83_inline((&V_0), NULL);
 				V_1 = L_6;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:25>
 				int32_t L_7 = ___0_index;
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_8 = V_1;
 				NullCheck(L_8);
@@ -13174,6 +13737,7 @@ IL_0026_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:27>
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_10 = V_1;
 				int32_t L_11 = ___0_index;
 				NullCheck(L_10);
@@ -13185,6 +13749,7 @@ IL_0026_1:
 
 IL_0041_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:29>
 				int32_t L_13 = ___0_index;
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_14 = V_1;
 				NullCheck(L_14);
@@ -13195,6 +13760,7 @@ IL_0041_1:
 
 IL_004b_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:23>
 				bool L_16;
 				L_16 = Enumerator_MoveNext_mD6D67DCE2E4DE84821BF2E84C3DDD7B803190E0A((&V_0), NULL);
 				if (L_16)
@@ -13218,6 +13784,7 @@ IL_004b_1:
 
 IL_0064:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:33>
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_17 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_17, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral85C2BEDBB510C7892E557013060A80C285FF203A)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StackOrderedAssemblyList_get_Item_mC9459D862E66837BE969CBA238A4AD0B699B388D_RuntimeMethod_var)));
@@ -13225,11 +13792,12 @@ IL_0064:
 
 IL_006f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:34>
 		Assembly_t* L_18 = V_2;
 		return L_18;
 	}
 }
-// Method Definition Index: 56719
+// Method Definition Index: 56884
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList_PushStack_m0D0E654C50449BF2DCFE44745688FE876EE17F6D (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* ___0_assemblies, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13238,27 +13806,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList_PushStack_m0D0E
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m0CA72161176237BA49E4EFCA452AB2026F4C8D5B_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:39>
 		int32_t L_0 = __this->____count;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_1 = ___0_assemblies;
 		NullCheck(L_1);
 		int32_t L_2;
 		L_2 = ReadOnlyAssemblyList_get_Count_mA2CD127632BE32DAC1F2ACBD85402784E44CC23B(L_1, NULL);
 		__this->____count = ((int32_t)il2cpp_codegen_add(L_0, L_2));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:40>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_3 = __this->____assemblyStacks;
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_4 = ___0_assemblies;
 		NullCheck(L_3);
 		List_1_Add_m0CA72161176237BA49E4EFCA452AB2026F4C8D5B_inline(L_3, L_4, List_1_Add_m0CA72161176237BA49E4EFCA452AB2026F4C8D5B_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 56720
+// Method Definition Index: 56885
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList_PopStack_mA743C96CA22E4E4BD75623E9ECF8E3878C26384A (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:45>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_0 = __this->____assemblyStacks;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -13269,6 +13839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList_PopStack_mA743C
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:47>
 		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_2 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
 		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5F42FDA060891603AEAEF3BE230AAC10C9E07C53)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StackOrderedAssemblyList_PopStack_mA743C96CA22E4E4BD75623E9ECF8E3878C26384A_RuntimeMethod_var)));
@@ -13276,11 +13847,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList_PopStack_mA743C
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:50>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_3 = __this->____assemblyStacks;
 		NullCheck(L_3);
 		int32_t L_4;
 		L_4 = List_1_get_Count_mBC6A51A677A4838DD4E25F1ADBB26D1A1DC39C9C_inline(L_3, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_4, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:51>
 		int32_t L_5 = __this->____count;
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_6 = __this->____assemblyStacks;
 		int32_t L_7 = V_0;
@@ -13291,26 +13864,30 @@ IL_0018:
 		int32_t L_9;
 		L_9 = ReadOnlyAssemblyList_get_Count_mA2CD127632BE32DAC1F2ACBD85402784E44CC23B(L_8, NULL);
 		__this->____count = ((int32_t)il2cpp_codegen_subtract(L_5, L_9));
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:52>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_10 = __this->____assemblyStacks;
 		int32_t L_11 = V_0;
 		NullCheck(L_10);
 		List_1_RemoveAt_m46FB45C41E6F92604629356A9084CA0C19D0B76D(L_10, L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:53>
 		return;
 	}
 }
-// Method Definition Index: 56721
+// Method Definition Index: 56886
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList_Clear_m3815E4145D3140E2397A5BB26BE4163927DFB65D (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:57>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_0 = __this->____assemblyStacks;
 		NullCheck(L_0);
 		List_1_Clear_m888BF553D6CD2F2BC6FACABC41809B4C7EC467D8_inline(L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:58>
 		__this->____count = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:59>
 		return;
 	}
 }
-// Method Definition Index: 56722
+// Method Definition Index: 56887
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StackOrderedAssemblyList_GetEnumerator_m125A8174A5E5936B475D512DA77382EC6C7E86CD (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13330,24 +13907,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StackOrderedAssemblyList_GetEn
 		return L_1;
 	}
 }
-// Method Definition Index: 56723
+// Method Definition Index: 56888
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* StackOrderedAssemblyList_System_Collections_IEnumerable_GetEnumerator_m04009F587973C390172C03360973E7083715097A (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:74>
 		RuntimeObject* L_0;
 		L_0 = StackOrderedAssemblyList_GetEnumerator_m125A8174A5E5936B475D512DA77382EC6C7E86CD(__this, NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 56724
+// Method Definition Index: 56889
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackOrderedAssemblyList_TryGetAssembly_mE80A550BAB0828D86D9CF3856E4D16B4138689C7 (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, String_t* ___0_assemblyName, Assembly_t** ___1_assembly, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:79>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_0 = __this->____assemblyStacks;
 		NullCheck(L_0);
 		Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C L_1;
@@ -13372,8 +13949,10 @@ FINALLY_002d:
 
 IL_000e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:79>
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_2;
 				L_2 = Enumerator_get_Current_m29D94A02051F7F6E5009E90C9BA8CB9AC4CDFD83_inline((&V_0), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:81>
 				String_t* L_3 = ___0_assemblyName;
 				Assembly_t** L_4 = ___1_assembly;
 				NullCheck(L_2);
@@ -13385,12 +13964,14 @@ IL_000e_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:83>
 				V_1 = (bool)1;
 				goto IL_0040;
 			}
 
 IL_0022_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:79>
 				bool L_6;
 				L_6 = Enumerator_MoveNext_mD6D67DCE2E4DE84821BF2E84C3DDD7B803190E0A((&V_0), NULL);
 				if (L_6)
@@ -13414,26 +13995,29 @@ IL_0022_1:
 
 IL_003b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:87>
 		Assembly_t** L_7 = ___1_assembly;
 		*(((RuntimeObject**)L_7)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_7), (void*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:88>
 		return (bool)0;
 	}
 
 IL_0040:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:89>
 		bool L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 56725
+// Method Definition Index: 56890
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool StackOrderedAssemblyList_Contains_m68D7980BF315D6514DC56BE7A5D1A8DDEB8A7C0B (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, String_t* ___0_assemblyName, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:93>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_0 = __this->____assemblyStacks;
 		NullCheck(L_0);
 		Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C L_1;
@@ -13458,8 +14042,10 @@ FINALLY_002c:
 
 IL_000e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:93>
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_2;
 				L_2 = Enumerator_get_Current_m29D94A02051F7F6E5009E90C9BA8CB9AC4CDFD83_inline((&V_0), NULL);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:95>
 				String_t* L_3 = ___0_assemblyName;
 				NullCheck(L_2);
 				bool L_4;
@@ -13470,12 +14056,14 @@ IL_000e_1:
 				}
 			}
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:97>
 				V_1 = (bool)1;
 				goto IL_003c;
 			}
 
 IL_0021_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:93>
 				bool L_5;
 				L_5 = Enumerator_MoveNext_mD6D67DCE2E4DE84821BF2E84C3DDD7B803190E0A((&V_0), NULL);
 				if (L_5)
@@ -13499,16 +14087,18 @@ IL_0021_1:
 
 IL_003a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:100>
 		return (bool)0;
 	}
 
 IL_003c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:101>
 		bool L_6 = V_1;
 		return L_6;
 	}
 }
-// Method Definition Index: 56726
+// Method Definition Index: 56891
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList__ctor_m960974D5F53F9B9EE9EE6D7F739F34FF7F10BFED (StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13518,8 +14108,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList__ctor_m960974D5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:9>
 		List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_0 = (List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63*)il2cpp_codegen_object_new(List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63_il2cpp_TypeInfo_var);
 		List_1__ctor_mEBF4F75B6BEB2CD3E825E4885CBA494B0E8F74C5(L_0, List_1__ctor_mEBF4F75B6BEB2CD3E825E4885CBA494B0E8F74C5_RuntimeMethod_var);
 		__this->____assemblyStacks = L_0;
@@ -13536,7 +14126,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StackOrderedAssemblyList__ctor_m960974D5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56727
+// Method Definition Index: 56892
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11__ctor_mA37F3CB114AF76D124583E306D9C1083F8BD6983 (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, int32_t ___0_U3CU3E1__state, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13547,7 +14137,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11__ctor_mA37F3CB1
 		return;
 	}
 }
-// Method Definition Index: 56728
+// Method Definition Index: 56893
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11_System_IDisposable_Dispose_m938A3CB841F51EBA321AA17FB11FDD14E4ED40E0 (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13644,7 +14234,7 @@ IL_002f:
 		return;
 	}
 }
-// Method Definition Index: 56729
+// Method Definition Index: 56894
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CGetEnumeratorU3Ed__11_MoveNext_mCE56FE08BAA0DB11060A8D383BB11E0E4A07B138 (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13654,7 +14244,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool U3CGetEnumeratorU3Ed__11_MoveNext_mCE56F
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IEnumerator_t7B609C2FFA6EB5167D9C62A0C32A21DE2F666DAA_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	int32_t V_1 = 0;
 	StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* V_2 = NULL;
@@ -13698,6 +14287,7 @@ FAULT_00c5:
 IL_001c_1:
 			{
 				__this->___U3CU3E1__state = (-1);
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:63>
 				StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* L_4 = V_2;
 				NullCheck(L_4);
 				List_1_t6437F96AEC44DC6E01C2F271F87516B8C7274D63* L_5 = L_4->____assemblyStacks;
@@ -13715,10 +14305,12 @@ IL_001c_1:
 
 IL_003e_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:63>
 				Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C* L_7 = (Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C*)(&__this->___U3CU3E7__wrap1);
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_8;
 				L_8 = Enumerator_get_Current_m29D94A02051F7F6E5009E90C9BA8CB9AC4CDFD83_inline(L_7, NULL);
 				V_3 = L_8;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:65>
 				ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_9 = V_3;
 				NullCheck(L_9);
 				RuntimeObject* L_10;
@@ -13731,11 +14323,13 @@ IL_003e_1:
 
 IL_0060_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:65>
 				RuntimeObject* L_11 = __this->___U3CU3E7__wrap2;
 				NullCheck(L_11);
 				Assembly_t* L_12;
 				L_12 = InterfaceFuncInvoker0< Assembly_t* >::Invoke(0, IEnumerator_1_tF0CA2A62533B2B34FE6ED0A865FFEAB3166AC173_il2cpp_TypeInfo_var, L_11);
 				V_4 = L_12;
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:67>
 				Assembly_t* L_13 = V_4;
 				__this->___U3CU3E2__current = L_13;
 				Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CU3E2__current), (void*)L_13);
@@ -13751,6 +14345,7 @@ IL_0080_1:
 
 IL_0088_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:65>
 				RuntimeObject* L_14 = __this->___U3CU3E7__wrap2;
 				NullCheck(L_14);
 				bool L_15;
@@ -13768,6 +14363,7 @@ IL_0088_1:
 
 IL_00a2_1:
 			{
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:63>
 				Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C* L_16 = (Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C*)(&__this->___U3CU3E7__wrap1);
 				bool L_17;
 				L_17 = Enumerator_MoveNext_mD6D67DCE2E4DE84821BF2E84C3DDD7B803190E0A(L_16, NULL);
@@ -13780,6 +14376,7 @@ IL_00a2_1:
 				U3CGetEnumeratorU3Ed__11_U3CU3Em__Finally1_m95E3E78C9AD96DAA83E6519412C34D77D9471FC9(__this, NULL);
 				Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C* L_18 = (Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C*)(&__this->___U3CU3E7__wrap1);
 				il2cpp_codegen_initobj(L_18, sizeof(Enumerator_t2499C531C88816FA8E14D217830D87D87988F10C));
+				//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StackOrderedAssemblyList.cs:70>
 				V_0 = (bool)0;
 				goto IL_00cc;
 			}
@@ -13796,7 +14393,7 @@ IL_00cc:
 		return L_19;
 	}
 }
-// Method Definition Index: 56730
+// Method Definition Index: 56895
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11_U3CU3Em__Finally1_m95E3E78C9AD96DAA83E6519412C34D77D9471FC9 (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13807,7 +14404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11_U3CU3Em__Finall
 		return;
 	}
 }
-// Method Definition Index: 56731
+// Method Definition Index: 56896
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11_U3CU3Em__Finally2_m4D82A2F56994E83E78AFF836BDB5BD45C69E72FC (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13836,7 +14433,7 @@ IL_001b:
 		return;
 	}
 }
-// Method Definition Index: 56732
+// Method Definition Index: 56897
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Assembly_t* U3CGetEnumeratorU3Ed__11_System_Collections_Generic_IEnumeratorU3CSystem_Reflection_AssemblyU3E_get_Current_m22F85E1A4E519E0DEB05ED9A8E87BCAFDF00EFA5 (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13845,7 +14442,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Assembly_t* U3CGetEnumeratorU3Ed__11_System_C
 		return L_0;
 	}
 }
-// Method Definition Index: 56733
+// Method Definition Index: 56898
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11_System_Collections_IEnumerator_Reset_m899CC15DAD7E40262A322056304E6BAB5F70694C (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13855,7 +14452,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetEnumeratorU3Ed__11_System_Collecti
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CGetEnumeratorU3Ed__11_System_Collections_IEnumerator_Reset_m899CC15DAD7E40262A322056304E6BAB5F70694C_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 56734
+// Method Definition Index: 56899
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetEnumeratorU3Ed__11_System_Collections_IEnumerator_get_Current_m6E7323794429FE452DB7706D0929CA0E73F313DE (U3CGetEnumeratorU3Ed__11_t787765FD99B4B1F0F2D7C56C87D0308C51A55E04* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -13888,85 +14485,90 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* U3CGetEnumeratorU3Ed__11_Syste
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56735
+// Method Definition Index: 56900
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* AutoStaticsCleanupAttribute_get_ScopeType_m2B7B216917DB4F17368875475745EEC682E5FD46 (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:42>
 		Type_t* L_0 = __this->___U3CScopeTypeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56736
+// Method Definition Index: 56901
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute_set_ScopeType_m43A9E4C20E57192D0EA1E039A730EA0EC6AE8A6C (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:42>
 		Type_t* L_0 = ___0_value;
 		__this->___U3CScopeTypeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CScopeTypeU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56737
+// Method Definition Index: 56902
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AutoStaticsCleanupAttribute_get_TransitionType_m479E93A1FD8F91E95F5B0354A3B45E5787522B59 (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:48>
 		int32_t L_0 = __this->___U3CTransitionTypeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56738
+// Method Definition Index: 56903
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute_set_TransitionType_m28F4A75460F33459EFE7D9006BA303DA79A4084A (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:48>
 		int32_t L_0 = ___0_value;
 		__this->___U3CTransitionTypeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56739
+// Method Definition Index: 56904
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AutoStaticsCleanupAttribute_get_CleanupStrategy_m2FC4A07E7FF3C42080F05AAB851B352894B22F68 (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:54>
 		int32_t L_0 = __this->___U3CCleanupStrategyU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56740
+// Method Definition Index: 56905
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute_set_CleanupStrategy_m22CF35C728CA8F54B091215737B555222AF627B1 (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:54>
 		int32_t L_0 = ___0_value;
 		__this->___U3CCleanupStrategyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56741
+// Method Definition Index: 56906
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute__ctor_mFF3F28A039A3B1FBD3A1EE56ABE15CB457507649 (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:56>
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:59>
 		return;
 	}
 }
-// Method Definition Index: 56742
+// Method Definition Index: 56907
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute__ctor_m2048714CAF86FF8112FA6F0F41DBBAFC87DC6D57 (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, Type_t* ___0_scopeType, int32_t ___1_transitionType, int32_t ___2_cleanupStrategy, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:61>
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:63>
 		Type_t* L_0 = ___0_scopeType;
 		AutoStaticsCleanupAttribute_set_ScopeType_m43A9E4C20E57192D0EA1E039A730EA0EC6AE8A6C_inline(__this, L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:64>
 		int32_t L_1 = ___1_transitionType;
 		AutoStaticsCleanupAttribute_set_TransitionType_m28F4A75460F33459EFE7D9006BA303DA79A4084A_inline(__this, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:65>
 		int32_t L_2 = ___2_cleanupStrategy;
 		AutoStaticsCleanupAttribute_set_CleanupStrategy_m22CF35C728CA8F54B091215737B555222AF627B1_inline(__this, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:66>
 		return;
 	}
 }
@@ -13978,26 +14580,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute__ctor_m20487
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56743
+// Method Definition Index: 56908
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t AutoStaticsCleanupOnCodeReloadAttribute_get_CleanupStrategy_mD0D3BA1F313BA260E0D7D74B939F37FD6CE4F9E1 (AutoStaticsCleanupOnCodeReloadAttribute_tD2277C24ABED3539790B64272C710C73D34D2D04* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:79>
 		int32_t L_0 = __this->___U3CCleanupStrategyU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56744
+// Method Definition Index: 56909
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupOnCodeReloadAttribute_set_CleanupStrategy_mDC4EFA13EE153D2A4DCB9138BC65EBDF8AA9BEF4 (AutoStaticsCleanupOnCodeReloadAttribute_tD2277C24ABED3539790B64272C710C73D34D2D04* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:79>
 		int32_t L_0 = ___0_value;
 		__this->___U3CCleanupStrategyU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56745
+// Method Definition Index: 56910
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupOnCodeReloadAttribute__ctor_m523B38CC6E3D9158AD34A05531439F54A479C392 (AutoStaticsCleanupOnCodeReloadAttribute_tD2277C24ABED3539790B64272C710C73D34D2D04* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14014,7 +14616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AutoStaticsCleanupOnCodeReloadAttribute_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56746
+// Method Definition Index: 56911
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoAutoStaticsCleanupAttribute__ctor_mB585674AB9053A2FD7B6D6B58B1B1464452E0054 (NoAutoStaticsCleanupAttribute_t83E468FCF855EAD7661B51F74CC9D6DA70BE1FB5* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14031,21 +14633,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NoAutoStaticsCleanupAttribute__ctor_mB58
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56747
+// Method Definition Index: 56912
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoreForUAL0015Attribute_get_Reason_mF1BF20A9C16B55A09CB158F1F0FD8F9AC4EBD112 (IgnoreForUAL0015Attribute_t5A1E3F27EB9348F4D530A6724421DA3322E7CD1E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:97>
 		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56748
+// Method Definition Index: 56913
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoreForUAL0015Attribute__ctor_m8BD85BE84C8AF879F6FED2631A147F66E0D07892 (IgnoreForUAL0015Attribute_t5A1E3F27EB9348F4D530A6724421DA3322E7CD1E* __this, String_t* ___0_reason, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:98>
 		Attribute__ctor_m79ED1BF1EE36D1E417BA89A0D9F91F8AAD8D19E2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:98>
 		String_t* L_0 = ___0_reason;
 		__this->___U3CReasonU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField), (void*)L_0);
@@ -14060,7 +14663,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoreForUAL0015Attribute__ctor_m8BD85BE
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56749
+// Method Definition Index: 56914
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMInitializeAttribute__ctor_m35B581406D91E1E88D3D8BC6F7DB6E60C6DC9D6D (UDMInitializeAttribute_tBFCF827E160AA28A4826525DDCB720A4467DBFB1* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14077,7 +14680,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMInitializeAttribute__ctor_m35B581406D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56750
+// Method Definition Index: 56915
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMCleanupAttribute__ctor_mBCA67B9E619B88FE240CAEED5B6DFA28817B6A7B (UDMCleanupAttribute_tB6F75BCA3F36BAA5115F5A8C05EFB07C06BB3808* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -14094,7 +14697,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMCleanupAttribute__ctor_mBCA67B9E619B8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56751
+// Method Definition Index: 56916
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* UDMScope_get_Instance_mEE30900A0ADC69B338A677F2FA9CFEB864F780D6 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14104,14 +14707,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UDMScope_t99C49F95B9A1039A9D3FC171230725B151E
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:18>
 		CHECKED_LOCAL_INIT(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticInit,(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* L_0 = ((UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticFields*)il2cpp_codegen_static_fields_for(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56752
+// Method Definition Index: 56917
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope__ctor_mBBEFFF840FECDC6B8D86039C07FA8D6EE26B2773 (UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14120,13 +14723,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope__ctor_mBBEFFF840FECDC6B8D86039C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral63C3DF4160F0E74DC49F799DC7E4BCED9FBE1EEA);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:20>
 		ImplicitLifecycleScope__ctor_m1C50ABE1DC1C9D4309662C06D5CD3760F666D70E(__this, _stringLiteral63C3DF4160F0E74DC49F799DC7E4BCED9FBE1EEA, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:22>
 		return;
 	}
 }
-// Method Definition Index: 56753
+// Method Definition Index: 56918
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope_Enter_mC86D100A961ECC6BB3DD2ADAAA3822D550E8C13F (UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14135,15 +14739,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope_Enter_mC86D100A961ECC6BB3DD2ADA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInOrder_TisUDMInitializeAttribute_tBFCF827E160AA28A4826525DDCB720A4467DBFB1_mFDF5197ADC9CDC0F295D9F90D880F07BBF49D3A3_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:26>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInOrder_TisUDMInitializeAttribute_tBFCF827E160AA28A4826525DDCB720A4467DBFB1_mFDF5197ADC9CDC0F295D9F90D880F07BBF49D3A3(L_0, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInOrder_TisUDMInitializeAttribute_tBFCF827E160AA28A4826525DDCB720A4467DBFB1_mFDF5197ADC9CDC0F295D9F90D880F07BBF49D3A3_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:27>
 		return;
 	}
 }
-// Method Definition Index: 56754
+// Method Definition Index: 56919
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope_Exit_mC113ABD736EDFE1B0D0944F9676AFE67CDC7EE47 (UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* __this, ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* ___0_scopeTransitionHelper, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14152,15 +14757,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope_Exit_mC113ABD736EDFE1B0D0944F96
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisUDMCleanupAttribute_tB6F75BCA3F36BAA5115F5A8C05EFB07C06BB3808_mB1360E35DF517549A6C03BA62DB1BFEA9BD13102_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:31>
 		ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* L_0 = ___0_scopeTransitionHelper;
 		NullCheck(L_0);
 		ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisUDMCleanupAttribute_tB6F75BCA3F36BAA5115F5A8C05EFB07C06BB3808_mB1360E35DF517549A6C03BA62DB1BFEA9BD13102(L_0, (ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B*)NULL, ScopeTransitionHelper_ExecuteMethodsInReverseOrder_TisUDMCleanupAttribute_tB6F75BCA3F36BAA5115F5A8C05EFB07C06BB3808_mB1360E35DF517549A6C03BA62DB1BFEA9BD13102_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:32>
 		return;
 	}
 }
-// Method Definition Index: 56755
+// Method Definition Index: 56920
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope__cctor_m714E3FC8314B5730D1364DC6A189C7F5FD581F4B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14169,8 +14775,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope__cctor_m714E3FC8314B5730D1364DC
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:18>
 		UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* L_0 = (UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1*)il2cpp_codegen_object_new(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_il2cpp_TypeInfo_var);
 		UDMScope__ctor_mBBEFFF840FECDC6B8D86039C07FA8D6EE26B2773(L_0, NULL);
 		((UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticFields*)il2cpp_codegen_static_fields_for(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
@@ -14186,32 +14792,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UDMScope__cctor_m714E3FC8314B5730D1364DC
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56757
+// Method Definition Index: 56922
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassAutoCleanup__ctor_mDAC274304986161DAF8DA228819C071C4B91CA04 (ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* __this, Type_t* ___0_scopeType, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/ClassAutoCleanup.cs:13>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/ClassAutoCleanup.cs:15>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_0;
 		L_0 = LifecycleController_get_Instance_m7B079F3882B7E927DF41E9DA06FCF6465381D349(NULL);
 		Type_t* L_1 = ___0_scopeType;
 		NullCheck(L_0);
 		LifecycleController_RegisterAutoCleanup_m591850DD3CAFDCEF250EA91EAAEDE995D554F87B(L_0, __this, L_1, 3, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/ClassAutoCleanup.cs:16>
 		return;
 	}
 }
-// Method Definition Index: 56758
+// Method Definition Index: 56923
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassAutoCleanup__ctor_m771752F7D12ADE7D5C4ED0DE8B8D095E2BC3107C (ClassAutoCleanup_t363F826FB3BAC8F257F45346F861A1D9BC70B419* __this, Type_t* ___0_scopeType, int32_t ___1_cleanOn, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/ClassAutoCleanup.cs:18>
 		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/ClassAutoCleanup.cs:20>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_0;
 		L_0 = LifecycleController_get_Instance_m7B079F3882B7E927DF41E9DA06FCF6465381D349(NULL);
 		Type_t* L_1 = ___0_scopeType;
 		int32_t L_2 = ___1_cleanOn;
 		NullCheck(L_0);
 		LifecycleController_RegisterAutoCleanup_m591850DD3CAFDCEF250EA91EAAEDE995D554F87B(L_0, __this, L_1, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/ClassAutoCleanup.cs:21>
 		return;
 	}
 }
@@ -14223,11 +14833,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassAutoCleanup__ctor_m771752F7D12ADE7D
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56759
+// Method Definition Index: 56924
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistration_Register_mBB010D57CE5CE9C837B35F645C980574B54BA72D (Type_t* ___0_lifecycleAttributeType, Assembly_t* ___1_assembly, String_t* ___2_methodFullName, Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___3_callback, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/LifecycleMethodRegistration.cs:15>
 		LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* L_0;
 		L_0 = LifecycleController_get_Instance_m7B079F3882B7E927DF41E9DA06FCF6465381D349(NULL);
 		Type_t* L_1 = ___0_lifecycleAttributeType;
@@ -14236,6 +14846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistration_Register_mBB
 		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_4 = ___3_callback;
 		NullCheck(L_0);
 		LifecycleController_RegisterLifecycleMethod_m00E903CB0C5E5B8750B7D4262E9EE5FE28573564(L_0, L_1, L_2, L_3, L_4, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/CodeGen/LifecycleMethodRegistration.cs:20>
 		return;
 	}
 }
@@ -14247,7 +14858,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LifecycleMethodRegistration_Register_mBB
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 56760
+// Method Definition Index: 56925
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ICurrentAssemblyLoadContext_get_Instance_m90524FEF52223032A8166D4ED2A95E90E1CB9F63 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14256,13 +14867,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ICurrentAssemblyLoadContext_ge
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/AssemblyManagement/ICurrentAssemblyLoadContext.cs:9>
 		RuntimeObject* L_0 = ((ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_StaticFields*)il2cpp_codegen_static_fields_for(ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56761
+// Method Definition Index: 56926
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ICurrentAssemblyLoadContext_set_Instance_m6DAEFBAAB6DE7A6C7829FBD5F52CEAA7F94A327C (RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14271,8 +14882,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ICurrentAssemblyLoadContext_set_Instance
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/AssemblyManagement/ICurrentAssemblyLoadContext.cs:9>
 		RuntimeObject* L_0 = ___0_value;
 		((ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_StaticFields*)il2cpp_codegen_static_fields_for(ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&((ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_StaticFields*)il2cpp_codegen_static_fields_for(ICurrentAssemblyLoadContext_tF382B3644CF7D70EAEF2C4812400C0AA851DF158_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField), (void*)L_0);
@@ -14282,7 +14893,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ICurrentAssemblyLoadContext_set_Instance
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 56415
+// Method Definition Index: 56580
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_ScriptingCoreDebug_m6B0CF22E196E632AF7A31669EB889E89957C2212_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14292,8 +14903,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Debug_get_Scriptin
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Debug.cs:13>
 		CHECKED_LOCAL_INIT(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticInit,(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		RuntimeObject* L_0 = ((Debug_tA759877E425323E539CFF89015DADE2AB08A0037_StaticFields*)il2cpp_codegen_static_fields_for(Debug_tA759877E425323E539CFF89015DADE2AB08A0037_il2cpp_TypeInfo_var))->____scriptingCoreDebug;
 		return L_0;
@@ -14308,13 +14919,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D
 		return L_0;
 	}
 }
-// Method Definition Index: 56450
+// Method Definition Index: 56615
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_m1AB1DF619A33E7703A9771CBFE1302B6FD233612_inline (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, intptr_t ___0_existingPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:111>
 		intptr_t L_0 = ___0_existingPtr;
 		__this->___ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:112>
 		return;
 	}
 }
@@ -14328,7 +14940,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE
 		return (bool)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0);
 	}
 }
-// Method Definition Index: 56457
+// Method Definition Index: 56622
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B551E4B066ED886A21902E789469958B731_inline (ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32* __this, intptr_t ___0_markerPtr, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14337,11 +14949,12 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B55
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:158>
 		intptr_t L_0 = ___0_markerPtr;
 		__this->___ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:159>
 		intptr_t L_1 = __this->___ptr;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -14351,6 +14964,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B55
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:160>
 		void* L_3 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_begin;
 		V_0 = L_3;
 		intptr_t L_4 = __this->___ptr;
@@ -14361,10 +14975,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_mA3005B55
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:161>
 		return;
 	}
 }
-// Method Definition Index: 56458
+// Method Definition Index: 56623
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC32177A715530F77D958F8D9C300B861BDB83_inline (ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32* __this, intptr_t ___0_markerPtr, String_t* ___1_param, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14373,13 +14988,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC3217
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Il2CppChar* V_0 = NULL;
 	String_t* V_1 = NULL;
 	void* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:166>
 		intptr_t L_0 = ___0_markerPtr;
 		__this->___ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:167>
 		intptr_t L_1 = __this->___ptr;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -14389,8 +15005,10 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC3217
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:168>
 		String_t* L_3 = ___1_param;
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:169>
 		String_t* L_4 = V_1;
 		uintptr_t L_5 = (il2cpp_codegen_conv<uintptr_t,String_t*,intptr_t,false,false>(L_4,NULL));
 		V_0 = (Il2CppChar*)L_5;
@@ -14409,6 +15027,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto__ctor_m43FC3217
 
 IL_0029:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:170>
 		void* L_9 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_begin_with_string;
 		V_2 = L_9;
 		intptr_t L_10 = __this->___ptr;
@@ -14425,6 +15044,7 @@ IL_0029:
 
 IL_0049:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:172>
 		return;
 	}
 }
@@ -14438,7 +15058,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 56459
+// Method Definition Index: 56624
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m3102796C20DC401E261DD3C958A5FB7E90184386_inline (ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14447,9 +15067,9 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m310279
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:177>
 		intptr_t L_0 = __this->___ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -14459,6 +15079,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m310279
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:178>
 		void* L_2 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_end;
 		V_0 = L_2;
 		intptr_t L_3 = __this->___ptr;
@@ -14469,6 +15090,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerAuto_Dispose_m310279
 
 IL_0029:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:179>
 		return;
 	}
 }
@@ -14481,7 +15103,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Exception_t* Exception_get_InnerE
 		return L_0;
 	}
 }
-// Method Definition Index: 56460
+// Method Definition Index: 56625
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* StackTrace_get_BasePath_m330BFC5BF4F8295437EBC404EC269B908D324AB0_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14491,61 +15113,61 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* StackTrace_get_BasePath
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/StackTrace.cs:14>
 		CHECKED_LOCAL_INIT(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticInit,(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		String_t* L_0 = ((StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_StaticFields*)il2cpp_codegen_static_fields_for(StackTrace_t3DA51581C8B6846F595CE8F65BD4390190089938_il2cpp_TypeInfo_var))->___s_BasePath;
 		return L_0;
 	}
 }
-// Method Definition Index: 56490
+// Method Definition Index: 56655
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ActiveLifecycleScopeBase_set_Scope_m0D1285B09F20FF43A3DD2E953F1036A9B505EE52_inline (ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* __this, LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:19>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = ___0_value;
 		__this->___U3CScopeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CScopeU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56489
+// Method Definition Index: 56654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ActiveLifecycleScopeBase_get_Scope_m711F6C219BF9AED00688EB5C251A74C6780E0780_inline (ActiveLifecycleScopeBase_t0F0C7F8D06A577773F8D661F8CCE4F9FA9999A8C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:19>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = __this->___U3CScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56646
+// Method Definition Index: 56811
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* LifecycleScopeBase_get_Name_m9A358255FEBBEA5F94FCB82DC2B1AF1F8AB288BB_inline (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:6>
 		String_t* L_0 = __this->___U3CNameU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56536
+// Method Definition Index: 56701
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ScopeTransitionRequestBase_get_Scope_mEB7F256D6FF4393EB627213D2E7343BD35BDCB50_inline (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:92>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = __this->___U3CScopeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56538
+// Method Definition Index: 56703
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ScopeTransitionRequestBase_get_TransitionType_m64E9CBFD2036C2727F62B4276B07594B1AD0244B_inline (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:93>
 		int32_t L_0 = __this->___U3CTransitionTypeU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56587
+// Method Definition Index: 56752
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DebugLifecycle_get_LoggingEnabled_mADB463016DF27BC61A483A646E5B999ABB3A8D94_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14555,81 +15177,81 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool DebugLifecycle_get_LoggingEn
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/DebugLifecycle.cs:17>
 		CHECKED_LOCAL_INIT(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticInit,(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_0 = ((DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_StaticFields*)il2cpp_codegen_static_fields_for(DebugLifecycle_tDEBE1FE9649A80BE545B4DD634205A3880487E11_il2cpp_TypeInfo_var))->___loggingEnabled;
 		return L_0;
 	}
 }
-// Method Definition Index: 56651
+// Method Definition Index: 56816
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool LifecycleScopeBase_get_AllowNestedTransitions_mEF03BE23B67C81955948C2C709D01AB9B71F0345_inline (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:22>
 		bool L_0 = __this->___U3CAllowNestedTransitionsU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56537
+// Method Definition Index: 56702
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase_set_Scope_m4B228AEA9F17F1682DA480D84B96773996B58C10_inline (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:92>
 		LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* L_0 = ___0_value;
 		__this->___U3CScopeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CScopeU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56539
+// Method Definition Index: 56704
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase_set_TransitionType_m797B18B2EFA631A6C54965E2A99ADAFF65009B17_inline (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:93>
 		int32_t L_0 = ___0_value;
 		__this->___U3CTransitionTypeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56541
+// Method Definition Index: 56706
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScopeTransitionRequestBase_set_AlsoExitNestedScopes_m3F4512C35554AE07FDFD9AF08D5AD9B88D237E77_inline (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, bool ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:94>
 		bool L_0 = ___0_value;
 		__this->___U3CAlsoExitNestedScopesU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56540
+// Method Definition Index: 56705
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ScopeTransitionRequestBase_get_AlsoExitNestedScopes_m804F7F8ACB26536F8C134C49CAF855079A11395E_inline (ScopeTransitionRequestBase_t9E5F91D84A64F389496153A6DA14A6686E4E3C16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ActiveLifecycleScopesTracker.cs:94>
 		bool L_0 = __this->___U3CAlsoExitNestedScopesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56552
+// Method Definition Index: 56717
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* AssemblyLoadedScopeBase_get_OrderedAssemblies_mB652D16D532436A9F40F7A92E8BAB45A26012D76_inline (AssemblyLoadedScopeBase_tED17F4E5EAA5BE4A4A9963E6DB6A6C303172DC0E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/AssemblyLoadedScopeBase.cs:9>
 		ReadOnlyAssemblyList_t1BC728228128055A6CB84846AEC1D2F3916FE36B* L_0 = __this->___U3COrderedAssembliesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56648
+// Method Definition Index: 56813
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* LifecycleScopeBase_get_ExplicitRequiredOuterScopes_m9CA80AF34920DD4AEE11F9380F7CBEE9103CCF66_inline (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:7>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = __this->___U3CExplicitRequiredOuterScopesU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56562
+// Method Definition Index: 56727
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* BurstScope_get_Instance_m7B46AAF45017397972019EE4F86F578611A1B657_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14639,14 +15261,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR BurstScope_t437BE6A58FBC7D26AEF03
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/BurstScope.cs:20>
 		CHECKED_LOCAL_INIT(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticInit,(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC* L_0 = ((BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_StaticFields*)il2cpp_codegen_static_fields_for(BurstScope_t437BE6A58FBC7D26AEF035703B855D3933F07FAC_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56751
+// Method Definition Index: 56916
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* UDMScope_get_Instance_mEE30900A0ADC69B338A677F2FA9CFEB864F780D6_inline (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14656,77 +15278,77 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UDMScope_t99C49F95B9A1039A9D3FC17
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/UDMScope.cs:18>
 		CHECKED_LOCAL_INIT(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticInit,(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1* L_0 = ((UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_StaticFields*)il2cpp_codegen_static_fields_for(UDMScope_t99C49F95B9A1039A9D3FC171230725B151EEC0C1_il2cpp_TypeInfo_var))->___U3CInstanceU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56608
+// Method Definition Index: 56773
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LifecycleController_get_MainThreadId_m1141687C04BBA2CA217CDAE6F1B9F92E0BD89F99_inline (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:37>
 		int32_t L_0 = __this->___U3CMainThreadIdU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56609
+// Method Definition Index: 56774
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LifecycleController_set_MainThreadId_mD1A299C047BDC6EE7EED1F2B52C8B3B8BC68D1C1_inline (LifecycleController_tDC86368823C76D691FFE87AB6449E415D30E6473* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleController.cs:37>
 		int32_t L_0 = ___0_value;
 		__this->___U3CMainThreadIdU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56696
+// Method Definition Index: 56861
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ScopeTransitionHelper_get_NativeCallbackProvider_m2B7C1304365FAFE36AFD82C6B66D9FC8A728D9EA_inline (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:22>
 		RuntimeObject* L_0 = __this->___U3CNativeCallbackProviderU3Ek__BackingField;
 		return L_0;
 	}
 }
-// Method Definition Index: 56697
+// Method Definition Index: 56862
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ScopeTransitionHelper_set_NativeCallbackProvider_m590329EE57A99171D7EB1C767E69970C67DEFECB_inline (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, RuntimeObject* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:22>
 		RuntimeObject* L_0 = ___0_value;
 		__this->___U3CNativeCallbackProviderU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNativeCallbackProviderU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56698
+// Method Definition Index: 56863
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ScopeTransitionHelper_get_AllAssemblies_mBD1DC2D507C344159A521F20F3DBF2A440BF403D_inline (ScopeTransitionHelper_t069C5DE337C0C8F615857F4D731C5CBE3B0F4347* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/ScopeTransitionHelper.cs:27>
 		StackOrderedAssemblyList_t57E870538D7E4DC7B2168FFB75368CE0C906AF97* L_0 = __this->____assemblyList;
 		return L_0;
 	}
 }
-// Method Definition Index: 56647
+// Method Definition Index: 56812
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LifecycleScopeBase_set_Name_mB345C37FB24501B44256917749765B6513AD7795_inline (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, String_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:6>
 		String_t* L_0 = ___0_value;
 		__this->___U3CNameU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56649
+// Method Definition Index: 56814
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void LifecycleScopeBase_set_ExplicitRequiredOuterScopes_mFD18D63120BBD9E9BB099502190AABD5571E4E93_inline (LifecycleScopeBase_t7CC30D9721A69BA0A9E955EAED505A32007C0755* __this, List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeBase.cs:7>
 		List_1_tF470A3BE5C1B5B68E1325EF3F109D172E60BD7CD* L_0 = ___0_value;
 		__this->___U3CExplicitRequiredOuterScopesU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CExplicitRequiredOuterScopesU3Ek__BackingField), (void*)L_0);
@@ -14749,11 +15371,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* AssemblyName_get_Name_m
 		return L_0;
 	}
 }
-// Method Definition Index: 56455
+// Method Definition Index: 56620
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 ProfilerMarker_Auto_m1E1EAA25EB28CCBFD5A3FDE806AA3AACFE513C7C_inline (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:185>
 		intptr_t L_0 = __this->___ptr;
 		ProfilerAuto_t78BFFDE0BEBD05A3CA29D0EAC48F67FD5FD84D32 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -14761,7 +15383,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ProfilerAuto_t78BFFDE0BEBD05A3CA2
 		return L_1;
 	}
 }
-// Method Definition Index: 56453
+// Method Definition Index: 56618
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_mDD7C66E6455293B3ADB21159BBA9460891F82CE7_inline (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, String_t* ___0_param, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14770,11 +15392,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_mDD7C66
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Il2CppChar* V_0 = NULL;
 	String_t* V_1 = NULL;
 	void* V_2 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:137>
 		intptr_t L_0 = __this->___ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -14784,6 +15406,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_Begin_mDD7C66
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:138>
 		return;
 	}
 
@@ -14791,6 +15414,7 @@ IL_0013:
 	{
 		String_t* L_2 = ___0_param;
 		V_1 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:139>
 		String_t* L_3 = V_1;
 		uintptr_t L_4 = (il2cpp_codegen_conv<uintptr_t,String_t*,intptr_t,false,false>(L_3,NULL));
 		V_0 = (Il2CppChar*)L_4;
@@ -14809,6 +15433,7 @@ IL_0013:
 
 IL_0023:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:140>
 		void* L_8 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_begin_with_string;
 		V_2 = L_8;
 		intptr_t L_9 = __this->___ptr;
@@ -14821,10 +15446,11 @@ IL_0023:
 		typedef void (CDECL *func_L_14)(intptr_t,int32_t,Il2CppChar*);
 		((func_L_14)L_13)(L_9, L_11, L_12);
 		V_1 = (String_t*)NULL;
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:141>
 		return;
 	}
 }
-// Method Definition Index: 56454
+// Method Definition Index: 56619
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_End_m042B6952A5D9624B6563EBD880907293F928F610_inline (ProfilerMarker_t8B7F9848320B93F87A7944B157255D5F9B576F2D* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14833,9 +15459,9 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_End_m042B6952
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	void* V_0 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:146>
 		intptr_t L_0 = __this->___ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271_inline(L_0, 0, NULL);
@@ -14845,46 +15471,49 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker_End_m042B6952
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:147>
 		return;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:148>
 		void* L_2 = (&((Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_StaticFields*)il2cpp_codegen_static_fields_for(Profiling_t46198EDAC4F242C791213818F20C40A6A308D93B_il2cpp_TypeInfo_var))->___profilerCallbacks)->___profiler_marker_end;
 		V_0 = L_2;
 		intptr_t L_3 = __this->___ptr;
 		void* L_4 = V_0;
 		typedef void (CDECL *func_L_5)(intptr_t);
 		((func_L_5)L_4)(L_3);
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/Diagnostics/Profiling.cs:149>
 		return;
 	}
 }
-// Method Definition Index: 56736
+// Method Definition Index: 56901
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute_set_ScopeType_m43A9E4C20E57192D0EA1E039A730EA0EC6AE8A6C_inline (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, Type_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:42>
 		Type_t* L_0 = ___0_value;
 		__this->___U3CScopeTypeU3Ek__BackingField = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CScopeTypeU3Ek__BackingField), (void*)L_0);
 		return;
 	}
 }
-// Method Definition Index: 56738
+// Method Definition Index: 56903
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute_set_TransitionType_m28F4A75460F33459EFE7D9006BA303DA79A4084A_inline (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:48>
 		int32_t L_0 = ___0_value;
 		__this->___U3CTransitionTypeU3Ek__BackingField = L_0;
 		return;
 	}
 }
-// Method Definition Index: 56740
+// Method Definition Index: 56905
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoStaticsCleanupAttribute_set_CleanupStrategy_m22CF35C728CA8F54B091215737B555222AF627B1_inline (AutoStaticsCleanupAttribute_t78DD3582726D10BF0ED0A7A96CFCE0042A42391A* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/StaticsCleanupAttributes.cs:54>
 		int32_t L_0 = ___0_value;
 		__this->___U3CCleanupStrategyU3Ek__BackingField = L_0;
 		return;
@@ -15015,11 +15644,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ValueTuple_2_t24B04C868EB44FD9AE1
 		return L_0;
 	}
 }
-// Method Definition Index: 56679
+// Method Definition Index: 56844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* LifecycleScopeWithContext_1_get_Context_m71715E88B71B9A07D4F70E53A5142B8F5383AC27_gshared_inline (LifecycleScopeWithContext_1_t35373E7691E4D4045644241660D92D3E94032599* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/External/ScriptingCore/Unity.Scripting/LifecycleManagement/LifecycleScopeWithContext.cs:13>
 		Il2CppSharedGenericObject* L_0 = __this->___U3CContextU3Ek__BackingField;
 		return L_0;
 	}
@@ -15036,7 +15665,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6C
 		return L_0;
 	}
 }
-// Method Definition Index: 57867
+// Method Definition Index: 58040
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* Enumerator_get_Current_m06AE6B158E72B471CF5FC6BCF63AA55CE70CC9A4_gshared_inline (Enumerator_t21DE302BED6606A0927F65B97AD5C1633699E17B* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

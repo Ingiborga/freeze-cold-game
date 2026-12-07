@@ -978,7 +978,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int64_t BitConverter_DoubleToInt6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57104
+// Method Definition Index: 57269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m16674719DAC914199CA64C936787DA2746885A44 (EmbeddedAttribute_t03A1E72575B7E7B4A2B67CC430257501EFBB0F88* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -995,7 +995,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EmbeddedAttribute__ctor_m16674719DAC9141
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57105
+// Method Definition Index: 57270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m663F8F6C1862DB2DAC3091E10B2857F957F8914B (RefSafetyRulesAttribute_t7C01414EE59C61DDF8F3E358A09CAF2A80E7D0FE* __this, int32_t ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -1014,7 +1014,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RefSafetyRulesAttribute__ctor_m663F8F6C1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57122
+// Method Definition Index: 57287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph_RemoveDuplicateEdges_m1ACD03FA29B9E4AAC17155F15D84C6EA5ACF7F69 (Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* ___0_edges, int32_t* ___1_edgeCount, Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2 ___2_duplicates, int32_t ___3_duplicateCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1025,7 +1025,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph_RemoveDuplicateEdges_m1ACD03
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_2;
@@ -1043,6 +1042,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph_RemoveDuplicateEdges_m1ACD03
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_10;
 	memset((&V_10), 0, sizeof(V_10));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:18>
 		int32_t L_0 = ___3_duplicateCount;
 		if (L_0)
 		{
@@ -1050,17 +1050,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph_RemoveDuplicateEdges_m1ACD03
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:20>
 		V_1 = 0;
 		goto IL_0063;
 	}
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:22>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_1 = ___0_edges;
 		int32_t L_2 = V_1;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_3;
 		L_3 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_1, L_2, NULL);
 		V_2 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:23>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_4 = ___0_edges;
 		int32_t L_5 = V_1;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_6;
@@ -1074,6 +1077,7 @@ IL_0007:
 		int32_t L_12;
 		L_12 = math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline(L_7, L_11, NULL);
 		(&V_2)->___x = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:24>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_13 = ___0_edges;
 		int32_t L_14 = V_1;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_15;
@@ -1087,16 +1091,19 @@ IL_0007:
 		int32_t L_21;
 		L_21 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(L_16, L_20, NULL);
 		(&V_2)->___y = L_21;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:25>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_22 = ___0_edges;
 		int32_t L_23 = V_1;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_24 = V_2;
 		Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315(L_22, L_23, L_24, Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:20>
 		int32_t L_25 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_0063:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:20>
 		int32_t L_26 = V_1;
 		int32_t* L_27 = ___1_edgeCount;
 		int32_t L_28 = *(L_27);
@@ -1111,47 +1118,56 @@ IL_0063:
 
 IL_006a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:30>
 		V_3 = 0;
 		goto IL_00c4;
 	}
 
 IL_006e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:32>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_29 = ___0_edges;
 		int32_t L_30 = V_3;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_31;
 		L_31 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_29, L_30, NULL);
 		V_4 = L_31;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:33>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_32 = V_4;
 		int32_t L_33 = L_32.___x;
 		int32_t L_34;
 		L_34 = Array_1_get_Item_mFC1398F91C622A351FDA5A5106D23AFF3380EAC8((&___2_duplicates), L_33, NULL);
 		V_5 = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:34>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_35 = V_4;
 		int32_t L_36 = L_35.___y;
 		int32_t L_37;
 		L_37 = Array_1_get_Item_mFC1398F91C622A351FDA5A5106D23AFF3380EAC8((&___2_duplicates), L_36, NULL);
 		V_6 = L_37;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:35>
 		int32_t L_38 = V_5;
 		int32_t L_39 = V_6;
 		int32_t L_40;
 		L_40 = math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline(L_38, L_39, NULL);
 		(&V_4)->___x = L_40;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:36>
 		int32_t L_41 = V_5;
 		int32_t L_42 = V_6;
 		int32_t L_43;
 		L_43 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(L_41, L_42, NULL);
 		(&V_4)->___y = L_43;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:37>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_44 = ___0_edges;
 		int32_t L_45 = V_3;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_46 = V_4;
 		Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315(L_44, L_45, L_46, Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:30>
 		int32_t L_47 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_47, 1));
 	}
 
 IL_00c4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:30>
 		int32_t L_48 = V_3;
 		int32_t* L_49 = ___1_edgeCount;
 		int32_t L_50 = *(L_49);
@@ -1163,6 +1179,7 @@ IL_00c4:
 
 IL_00c9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:43>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_51 = ___0_edges;
 		void* L_52;
 		L_52 = Array_1_get_UnsafePtr_m56B679328B095A1C67D1CB631B634DE2091430A0(L_51, NULL);
@@ -1172,18 +1189,22 @@ IL_00c9:
 		TessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D L_55 = V_7;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_InsertionSort_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_TisTessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D_m33B34A4DB693449E3C28EF5777FE9C021FC44E66(L_52, 0, ((int32_t)il2cpp_codegen_subtract(L_54, 1)), L_55, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:46>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:47>
 		V_8 = 0;
 		goto IL_0147;
 	}
 
 IL_00ea:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:49>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_56 = ___0_edges;
 		int32_t L_57 = V_8;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_58;
 		L_58 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_56, L_57, NULL);
 		V_9 = L_58;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:50>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_59 = V_9;
 		int32_t L_60 = L_59.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_61 = V_9;
@@ -1194,6 +1215,7 @@ IL_00ea:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:52>
 		int32_t L_63 = V_8;
 		if (!L_63)
 		{
@@ -1201,11 +1223,13 @@ IL_00ea:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:54>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_64 = ___0_edges;
 		int32_t L_65 = V_8;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_66;
 		L_66 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_64, ((int32_t)il2cpp_codegen_subtract(L_65, 1)), NULL);
 		V_10 = L_66;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:55>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_67 = V_9;
 		int32_t L_68 = L_67.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_69 = V_10;
@@ -1228,6 +1252,7 @@ IL_00ea:
 
 IL_0134:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:58>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_75 = ___0_edges;
 		int32_t L_76 = V_0;
 		int32_t L_77 = L_76;
@@ -1238,12 +1263,14 @@ IL_0134:
 
 IL_0141:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:47>
 		int32_t L_79 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_79, 1));
 	}
 
 IL_0147:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:47>
 		int32_t L_80 = V_8;
 		int32_t* L_81 = ___1_edgeCount;
 		int32_t L_82 = *(L_81);
@@ -1253,13 +1280,15 @@ IL_0147:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:60>
 		int32_t* L_83 = ___1_edgeCount;
 		int32_t L_84 = V_0;
 		*(L_83) = L_84;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:61>
 		return;
 	}
 }
-// Method Definition Index: 57123
+// Method Definition Index: 57288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CheckCollinear_m88A415CADC5AEFB749F60FB8DCDF80CA0C7BC959 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_a0, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_a1, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___2_b0, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___3_b1, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1269,7 +1298,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CheckCollinear_m88A415CADC5A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 V_1;
@@ -1283,19 +1311,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CheckCollinear_m88A415CADC5A
 	double V_6 = 0.0;
 	double V_7 = 0.0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:65>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_a0;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:66>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___1_a1;
 		V_1 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:67>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___2_b0;
 		V_2 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:68>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_3 = ___3_b1;
 		V_3 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:70>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_4 = V_1;
 		double L_5 = L_4.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_6 = V_0;
 		double L_7 = L_6.___x;
 		V_4 = ((double)il2cpp_codegen_subtract(L_5, L_7));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:71>
 		double L_8 = V_4;
 		double L_9;
 		L_9 = math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline(L_8, NULL);
@@ -1307,6 +1341,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CheckCollinear_m88A415CADC5A
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:74>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_11 = V_2;
 		double L_12 = L_11.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_13 = V_0;
@@ -1339,12 +1374,14 @@ IL_0058:
 
 IL_005a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:77>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_23 = V_1;
 		double L_24 = L_23.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_25 = V_0;
 		double L_26 = L_25.___y;
 		double L_27 = V_4;
 		V_5 = ((double)(((double)il2cpp_codegen_subtract(L_24, L_26))/L_27));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:78>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_28 = V_2;
 		double L_29 = L_28.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_30 = V_0;
@@ -1354,6 +1391,7 @@ IL_005a:
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_34 = V_0;
 		double L_35 = L_34.___x;
 		V_6 = ((double)(((double)il2cpp_codegen_subtract(L_29, L_31))/((double)il2cpp_codegen_subtract(L_33, L_35))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:79>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_36 = V_3;
 		double L_37 = L_36.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_38 = V_0;
@@ -1363,6 +1401,7 @@ IL_005a:
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_42 = V_0;
 		double L_43 = L_42.___x;
 		V_7 = ((double)(((double)il2cpp_codegen_subtract(L_37, L_39))/((double)il2cpp_codegen_subtract(L_41, L_43))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:83>
 		double L_44 = V_6;
 		bool L_45;
 		L_45 = math_isinf_mA647848BE0B9F3CBFEADC9D8D4C4442E3DE9C81D_inline(L_44, NULL);
@@ -1407,7 +1446,7 @@ IL_00db:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57124
+// Method Definition Index: 57289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_LineLineIntersection_m16F039882633447E9D351F38FD997534A6C9C0D4 (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_a0, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_a1, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___2_b0, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___3_b1, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1419,12 +1458,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_LineLineIntersection_m16F039
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	double V_1 = 0.0;
 	double V_2 = 0.0;
 	double V_3 = 0.0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:89>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_a0;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___2_b0;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___3_b1;
@@ -1432,12 +1471,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_LineLineIntersection_m16F039
 		double L_3;
 		L_3 = ModuleHandle_OrientFastDouble_m63788CBA02B15E1891D178CF9D18F8E95795591D(L_0, L_1, L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:90>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_4 = ___1_a1;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_5 = ___2_b0;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_6 = ___3_b1;
 		double L_7;
 		L_7 = ModuleHandle_OrientFastDouble_m63788CBA02B15E1891D178CF9D18F8E95795591D(L_4, L_5, L_6, NULL);
 		V_1 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:91>
 		double L_8 = V_0;
 		CHECKED_LOCAL_INIT(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit,(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_9 = ((PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticFields*)il2cpp_codegen_static_fields_for(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var))->___kEpsilon;
@@ -1478,11 +1519,13 @@ IL_0022:
 
 IL_0034:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:93>
 		return (bool)0;
 	}
 
 IL_0036:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:96>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_16 = ___2_b0;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_17 = ___0_a0;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_18 = ___1_a1;
@@ -1490,12 +1533,14 @@ IL_0036:
 		double L_19;
 		L_19 = ModuleHandle_OrientFastDouble_m63788CBA02B15E1891D178CF9D18F8E95795591D(L_16, L_17, L_18, NULL);
 		V_2 = L_19;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:97>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_20 = ___3_b1;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_21 = ___0_a0;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_22 = ___1_a1;
 		double L_23;
 		L_23 = ModuleHandle_OrientFastDouble_m63788CBA02B15E1891D178CF9D18F8E95795591D(L_20, L_21, L_22, NULL);
 		V_3 = L_23;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:98>
 		double L_24 = V_2;
 		CHECKED_LOCAL_INIT(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit,(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_25 = ((PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticFields*)il2cpp_codegen_static_fields_for(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var))->___kEpsilon;
@@ -1536,11 +1581,13 @@ IL_0058:
 
 IL_006a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:100>
 		return (bool)0;
 	}
 
 IL_006c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:104>
 		double L_32 = V_0;
 		double L_33;
 		L_33 = math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline(L_32, NULL);
@@ -1585,6 +1632,7 @@ IL_006c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:106>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_44 = ___0_a0;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_45 = ___1_a1;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_46 = ___2_b0;
@@ -1597,10 +1645,11 @@ IL_006c:
 
 IL_00aa:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:109>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57125
+// Method Definition Index: 57290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_LineLineIntersection_m2A1FC0606370ACAD634753802D0889099A17897B (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_p1, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_p2, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___2_p3, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___3_p4, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* ___4_result, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1610,7 +1659,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_LineLineIntersection_m2A1FC0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	double V_1 = 0.0;
 	double V_2 = 0.0;
@@ -1619,31 +1667,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_LineLineIntersection_m2A1FC0
 	double V_5 = 0.0;
 	double V_6 = 0.0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:114>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___1_p2;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___0_p1;
 		double L_3 = L_2.___x;
 		V_0 = ((double)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:115>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_4 = ___1_p2;
 		double L_5 = L_4.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_6 = ___0_p1;
 		double L_7 = L_6.___y;
 		V_1 = ((double)il2cpp_codegen_subtract(L_5, L_7));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:116>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_8 = ___3_p4;
 		double L_9 = L_8.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_10 = ___2_p3;
 		double L_11 = L_10.___x;
 		V_2 = ((double)il2cpp_codegen_subtract(L_9, L_11));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:117>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_12 = ___3_p4;
 		double L_13 = L_12.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_14 = ___2_p3;
 		double L_15 = L_14.___y;
 		V_3 = ((double)il2cpp_codegen_subtract(L_13, L_15));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:118>
 		double L_16 = V_0;
 		double L_17 = V_3;
 		double L_18 = V_1;
 		double L_19 = V_2;
 		V_4 = ((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_multiply(L_16, L_17)), ((double)il2cpp_codegen_multiply(L_18, L_19))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:119>
 		double L_20 = V_4;
 		double L_21;
 		L_21 = math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline(L_20, NULL);
@@ -1655,25 +1709,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_LineLineIntersection_m2A1FC0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:121>
 		return (bool)0;
 	}
 
 IL_0051:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:124>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_23 = ___2_p3;
 		double L_24 = L_23.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_25 = ___0_p1;
 		double L_26 = L_25.___x;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:125>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_27 = ___2_p3;
 		double L_28 = L_27.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_29 = ___0_p1;
 		double L_30 = L_29.___y;
 		V_5 = ((double)il2cpp_codegen_subtract(L_28, L_30));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:126>
 		double L_31 = V_3;
 		double L_32 = V_5;
 		double L_33 = V_2;
 		double L_34 = V_4;
 		V_6 = ((double)(((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_multiply(((double)il2cpp_codegen_subtract(L_24, L_26)), L_31)), ((double)il2cpp_codegen_multiply(L_32, L_33))))/L_34));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:128>
 		double L_35 = V_6;
 		CHECKED_LOCAL_INIT(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit,(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_36 = ((PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticFields*)il2cpp_codegen_static_fields_for(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var))->___kEpsilon;
@@ -1692,27 +1751,31 @@ IL_0051:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:130>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* L_39 = ___4_result;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_40 = ___0_p1;
 		double L_41 = L_40.___x;
 		double L_42 = V_6;
 		double L_43 = V_0;
 		L_39->___x = ((double)il2cpp_codegen_add(L_41, ((double)il2cpp_codegen_multiply(L_42, L_43))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:131>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* L_44 = ___4_result;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_45 = ___0_p1;
 		double L_46 = L_45.___y;
 		double L_47 = V_6;
 		double L_48 = V_1;
 		L_44->___y = ((double)il2cpp_codegen_add(L_46, ((double)il2cpp_codegen_multiply(L_47, L_48))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:132>
 		return (bool)1;
 	}
 
 IL_00bc:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:134>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 57126
+// Method Definition Index: 57291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CalculateEdgeIntersections_mFF5EA256FD86B79E8DFBE05E6E6A5679A58BA8E8 (Array_1_t250B968A91CBE95FEEC415D43259633F051316FE ___0_edges, int32_t ___1_edgeCount, Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0 ___2_points, int32_t ___3_pointCount, Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* ___4_results, Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* ___5_intersects, int32_t* ___6_resultCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1726,7 +1789,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CalculateEdgeIntersections_m
 	}
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	IntersectionCompare_t55AEC0C1EA3E72D47855DAA918380C538C5BFE20 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -1747,14 +1809,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CalculateEdgeIntersections_m
 	memset((&V_9), 0, sizeof(V_9));
 	int32_t V_10 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:139>
 		int32_t* L_0 = ___6_resultCount;
 		*(L_0) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:141>
 		V_1 = 0;
 		goto IL_0119;
 	}
 
 IL_000b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:143>
 		int32_t L_1 = V_1;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 		goto IL_010e;
@@ -1762,14 +1827,17 @@ IL_000b:
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:145>
 		int32_t L_2 = V_1;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_3;
 		L_3 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102((&___0_edges), L_2, NULL);
 		V_3 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:146>
 		int32_t L_4 = V_2;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_5;
 		L_5 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102((&___0_edges), L_4, NULL);
 		V_4 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:147>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_6 = V_3;
 		int32_t L_7 = L_6.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_8 = V_4;
@@ -1810,28 +1878,34 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:150>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_22 = V_3;
 		int32_t L_23 = L_22.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_24;
 		L_24 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_23, NULL);
 		V_5 = L_24;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:151>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_25 = V_3;
 		int32_t L_26 = L_25.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_27;
 		L_27 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_26, NULL);
 		V_6 = L_27;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:152>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_28 = V_4;
 		int32_t L_29 = L_28.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_30;
 		L_30 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_29, NULL);
 		V_7 = L_30;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:153>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_31 = V_4;
 		int32_t L_32 = L_31.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_33;
 		L_33 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_32, NULL);
 		V_8 = L_33;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:154>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_34 = ((double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83_StaticFields*)il2cpp_codegen_static_fields_for(double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83_il2cpp_TypeInfo_var))->___zero;
 		V_9 = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:155>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_35 = V_5;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_36 = V_6;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_37 = V_7;
@@ -1845,6 +1919,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:157>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_40 = V_5;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_41 = V_6;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_42 = V_7;
@@ -1858,6 +1933,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:160>
 		int32_t* L_45 = ___6_resultCount;
 		int32_t L_46 = *(L_45);
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_47 = ___5_intersects;
@@ -1869,16 +1945,19 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:161>
 		return (bool)0;
 	}
 
 IL_00e2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:163>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_49 = ___5_intersects;
 		int32_t* L_50 = ___6_resultCount;
 		int32_t L_51 = *(L_50);
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_52 = V_9;
 		Array_1_set_Item_m6A38E38A46BDCF617209852EBDCC78862FB42B2A(L_49, L_51, L_52, Array_1_set_Item_m6A38E38A46BDCF617209852EBDCC78862FB42B2A_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:164>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_53 = ___4_results;
 		int32_t* L_54 = ___6_resultCount;
 		int32_t* L_55 = ___6_resultCount;
@@ -1897,12 +1976,14 @@ IL_00e2:
 
 IL_010a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:143>
 		int32_t L_62 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_62, 1));
 	}
 
 IL_010e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:143>
 		int32_t L_63 = V_2;
 		int32_t L_64 = ___1_edgeCount;
 		if ((((int32_t)L_63) < ((int32_t)L_64)))
@@ -1911,12 +1992,14 @@ IL_010e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:141>
 		int32_t L_65 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_65, 1));
 	}
 
 IL_0119:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:141>
 		int32_t L_66 = V_1;
 		int32_t L_67 = ___1_edgeCount;
 		if ((((int32_t)L_66) < ((int32_t)L_67)))
@@ -1925,6 +2008,7 @@ IL_0119:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:171>
 		int32_t* L_68 = ___6_resultCount;
 		int32_t L_69 = *(L_68);
 		int32_t L_70 = ___1_edgeCount;
@@ -1936,16 +2020,21 @@ IL_0119:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:173>
 		return (bool)0;
 	}
 
 IL_012e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:176>
 		il2cpp_codegen_initobj((&V_0), sizeof(IntersectionCompare_t55AEC0C1EA3E72D47855DAA918380C538C5BFE20));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:177>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE L_72 = ___0_edges;
 		(&V_0)->___edges = L_72;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:178>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0 L_73 = ___2_points;
 		(&V_0)->___points = L_73;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:181>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_74 = ___4_results;
 		void* L_75;
 		L_75 = Array_1_get_UnsafePtr_m56B679328B095A1C67D1CB631B634DE2091430A0(L_74, NULL);
@@ -1954,10 +2043,11 @@ IL_012e:
 		IntersectionCompare_t55AEC0C1EA3E72D47855DAA918380C538C5BFE20 L_78 = V_0;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_InsertionSort_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_TisIntersectionCompare_t55AEC0C1EA3E72D47855DAA918380C538C5BFE20_m66AB75D358D9E4517B33C6C6386FE1974C5D51A1(L_75, 0, ((int32_t)il2cpp_codegen_subtract(L_77, 1)), L_78, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:184>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57127
+// Method Definition Index: 57292
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CalculateTJunctions_m1383012ED9A645B6D3062B9DABC68B9BD9FF036E (Array_1_t250B968A91CBE95FEEC415D43259633F051316FE ___0_edges, int32_t ___1_edgeCount, Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0 ___2_points, int32_t ___3_pointCount, Array_1_t250B968A91CBE95FEEC415D43259633F051316FE ___4_results, int32_t* ___5_resultCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -1968,7 +2058,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CalculateTJunctions_m1383012
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_2;
@@ -1981,24 +2070,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CalculateTJunctions_m1383012
 	memset((&V_5), 0, sizeof(V_5));
 	int32_t V_6 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:189>
 		int32_t* L_0 = ___5_resultCount;
 		*(L_0) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:191>
 		V_0 = 0;
 		goto IL_00a1;
 	}
 
 IL_000b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:193>
 		V_1 = 0;
 		goto IL_0096;
 	}
 
 IL_0012:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:195>
 		int32_t L_1 = V_0;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2;
 		L_2 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102((&___0_edges), L_1, NULL);
 		V_2 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:196>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_3 = V_2;
 		int32_t L_4 = L_3.___x;
 		int32_t L_5 = V_1;
@@ -2017,23 +2111,28 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:199>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_9 = V_2;
 		int32_t L_10 = L_9.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_11;
 		L_11 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_10, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:200>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_12 = V_2;
 		int32_t L_13 = L_12.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_14;
 		L_14 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_13, NULL);
 		V_3 = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:201>
 		int32_t L_15 = V_1;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_16;
 		L_16 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_15, NULL);
 		V_4 = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:202>
 		int32_t L_17 = V_1;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_18;
 		L_18 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___2_points), L_17, NULL);
 		V_5 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:203>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_19 = V_3;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_20 = V_4;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_21 = V_5;
@@ -2046,6 +2145,7 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:206>
 		int32_t* L_23 = ___5_resultCount;
 		int32_t L_24 = *(L_23);
 		int32_t L_25;
@@ -2056,11 +2156,13 @@ IL_0012:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:207>
 		return (bool)0;
 	}
 
 IL_0076:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:208>
 		int32_t* L_26 = ___5_resultCount;
 		int32_t* L_27 = ___5_resultCount;
 		int32_t L_28 = *(L_27);
@@ -2078,12 +2180,14 @@ IL_0076:
 
 IL_0092:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:193>
 		int32_t L_34 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_34, 1));
 	}
 
 IL_0096:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:193>
 		int32_t L_35 = V_1;
 		int32_t L_36 = ___3_pointCount;
 		if ((((int32_t)L_35) < ((int32_t)L_36)))
@@ -2092,12 +2196,14 @@ IL_0096:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:191>
 		int32_t L_37 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_37, 1));
 	}
 
 IL_00a1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:191>
 		int32_t L_38 = V_0;
 		int32_t L_39 = ___1_edgeCount;
 		if ((((int32_t)L_38) < ((int32_t)L_39)))
@@ -2106,10 +2212,11 @@ IL_00a1:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:213>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57128
+// Method Definition Index: 57293
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CutEdges_m7D6D87B692AB8E6F57B5BCE9B74778EF2B65D7B1 (Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* ___0_points, int32_t* ___1_pointCount, Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* ___2_edges, int32_t* ___3_edgeCount, Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* ___4_tJunctions, int32_t* ___5_tJunctionCount, Array_1_t250B968A91CBE95FEEC415D43259633F051316FE ___6_intersections, Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0 ___7_intersects, int32_t ___8_intersectionCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2123,7 +2230,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CutEdges_m7D6D87B692AB8E6F57
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -2153,27 +2259,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_CutEdges_m7D6D87B692AB8E6F57
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_18;
 	memset((&V_18), 0, sizeof(V_18));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:218>
 		V_0 = 0;
 		goto IL_00a2;
 	}
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:220>
 		int32_t L_0 = V_0;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1;
 		L_1 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102((&___6_intersections), L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:221>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = L_1;
 		int32_t L_3 = L_2.___x;
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:222>
 		int32_t L_4 = L_2.___y;
 		V_2 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:224>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_5 = ((int2_tB123E869131C6102341F8F9AA01726E0E7C2768D_StaticFields*)il2cpp_codegen_static_fields_for(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D_il2cpp_TypeInfo_var))->___zero;
 		V_3 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:225>
 		int32_t L_6 = V_1;
 		(&V_3)->___x = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:226>
 		int32_t* L_7 = ___1_pointCount;
 		int32_t L_8 = *(L_7);
 		(&V_3)->___y = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:227>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_9 = ___4_tJunctions;
 		int32_t* L_10 = ___5_tJunctionCount;
 		int32_t* L_11 = ___5_tJunctionCount;
@@ -2184,13 +2298,17 @@ IL_0007:
 		int32_t L_14 = V_5;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_15 = V_3;
 		Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315(L_9, L_14, L_15, Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:228>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_16 = ((int2_tB123E869131C6102341F8F9AA01726E0E7C2768D_StaticFields*)il2cpp_codegen_static_fields_for(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D_il2cpp_TypeInfo_var))->___zero;
 		V_4 = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:229>
 		int32_t L_17 = V_2;
 		(&V_4)->___x = L_17;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:230>
 		int32_t* L_18 = ___1_pointCount;
 		int32_t L_19 = *(L_18);
 		(&V_4)->___y = L_19;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:231>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_20 = ___4_tJunctions;
 		int32_t* L_21 = ___5_tJunctionCount;
 		int32_t* L_22 = ___5_tJunctionCount;
@@ -2201,6 +2319,7 @@ IL_0007:
 		int32_t L_25 = V_5;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_26 = V_4;
 		Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315(L_20, L_25, L_26, Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:234>
 		int32_t* L_27 = ___1_pointCount;
 		int32_t L_28 = *(L_27);
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_29 = ___0_points;
@@ -2212,11 +2331,13 @@ IL_0007:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:235>
 		return (bool)0;
 	}
 
 IL_0084:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:237>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_31 = ___0_points;
 		int32_t* L_32 = ___1_pointCount;
 		int32_t* L_33 = ___1_pointCount;
@@ -2229,12 +2350,14 @@ IL_0084:
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_38;
 		L_38 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8((&___7_intersects), L_37, NULL);
 		Array_1_set_Item_m6A38E38A46BDCF617209852EBDCC78862FB42B2A(L_31, L_36, L_38, Array_1_set_Item_m6A38E38A46BDCF617209852EBDCC78862FB42B2A_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:218>
 		int32_t L_39 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_39, 1));
 	}
 
 IL_00a2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:218>
 		int32_t L_40 = V_0;
 		int32_t L_41 = ___8_intersectionCount;
 		if ((((int32_t)L_40) < ((int32_t)L_41)))
@@ -2243,6 +2366,7 @@ IL_00a2:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:242>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_42 = ___4_tJunctions;
 		void* L_43;
 		L_43 = Array_1_get_UnsafePtr_m56B679328B095A1C67D1CB631B634DE2091430A0(L_42, NULL);
@@ -2252,6 +2376,7 @@ IL_00a2:
 		TessJunctionCompare_tEEF1F02E694C8FDA41A05C025620FE3E7671384B L_46 = V_6;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_InsertionSort_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_TisTessJunctionCompare_tEEF1F02E694C8FDA41A05C025620FE3E7671384B_m64B1202BF5ADEC4FB119DB541A121FDD3E8E3ABA(L_43, 0, ((int32_t)il2cpp_codegen_subtract(L_45, 1)), L_46, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:246>
 		int32_t* L_47 = ___5_tJunctionCount;
 		int32_t L_48 = *(L_47);
 		V_7 = ((int32_t)il2cpp_codegen_subtract(L_48, 1));
@@ -2260,35 +2385,43 @@ IL_00a2:
 
 IL_00d2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:248>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_49 = ___4_tJunctions;
 		int32_t L_50 = V_7;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_51;
 		L_51 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_49, L_50, NULL);
 		V_8 = L_51;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:249>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_52 = V_8;
 		int32_t L_53 = L_52.___x;
 		V_9 = L_53;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:250>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_54 = ___2_edges;
 		int32_t L_55 = V_9;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_56;
 		L_56 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_54, L_55, NULL);
 		V_10 = L_56;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:251>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_57 = V_10;
 		int32_t L_58 = L_57.___x;
 		V_11 = L_58;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:252>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_59 = V_10;
 		int32_t L_60 = L_59.___y;
 		V_12 = L_60;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:255>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_61 = ___0_points;
 		int32_t L_62 = V_11;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_63;
 		L_63 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_61, L_62, NULL);
 		V_13 = L_63;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:256>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_64 = ___0_points;
 		int32_t L_65 = V_12;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_66;
 		L_66 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_64, L_65, NULL);
 		V_14 = L_66;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:257>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_67 = V_13;
 		double L_68 = L_67.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_69 = V_14;
@@ -2325,16 +2458,21 @@ IL_00d2:
 
 IL_0165:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:259>
 		int32_t L_81 = V_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:260>
 		int32_t L_82 = V_12;
 		V_11 = L_82;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:261>
 		V_12 = L_81;
 	}
 
 IL_016d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:265>
 		int32_t L_83 = V_11;
 		(&V_10)->___x = L_83;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:266>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_84 = V_8;
 		int32_t L_85 = L_84.___y;
 		int32_t L_86 = L_85;
@@ -2342,6 +2480,7 @@ IL_016d:
 		(&V_10)->___y = L_86;
 		int32_t L_87 = V_5;
 		V_15 = L_87;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:267>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_88 = ___2_edges;
 		int32_t L_89 = V_9;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_90 = V_10;
@@ -2351,6 +2490,7 @@ IL_016d:
 
 IL_0197:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:273>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_91 = ___4_tJunctions;
 		int32_t L_92 = V_7;
 		int32_t L_93 = ((int32_t)il2cpp_codegen_subtract(L_92, 1));
@@ -2359,11 +2499,15 @@ IL_0197:
 		L_94 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_91, L_93, NULL);
 		int32_t L_95 = L_94.___y;
 		V_17 = L_95;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:274>
 		il2cpp_codegen_initobj((&V_18), sizeof(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:275>
 		int32_t L_96 = V_15;
 		(&V_18)->___x = L_96;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:276>
 		int32_t L_97 = V_17;
 		(&V_18)->___y = L_97;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:277>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_98 = ___2_edges;
 		int32_t* L_99 = ___3_edgeCount;
 		int32_t* L_100 = ___3_edgeCount;
@@ -2374,12 +2518,14 @@ IL_0197:
 		int32_t L_103 = V_5;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_104 = V_18;
 		Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315(L_98, L_103, L_104, Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:278>
 		int32_t L_105 = V_17;
 		V_15 = L_105;
 	}
 
 IL_01de:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:271>
 		int32_t L_106 = V_7;
 		if ((((int32_t)L_106) <= ((int32_t)0)))
 		{
@@ -2401,11 +2547,15 @@ IL_01de:
 
 IL_01f7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:281>
 		il2cpp_codegen_initobj((&V_16), sizeof(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:282>
 		int32_t L_112 = V_15;
 		(&V_16)->___x = L_112;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:283>
 		int32_t L_113 = V_12;
 		(&V_16)->___y = L_113;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:284>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_114 = ___2_edges;
 		int32_t* L_115 = ___3_edgeCount;
 		int32_t* L_116 = ___3_edgeCount;
@@ -2416,12 +2566,14 @@ IL_01f7:
 		int32_t L_119 = V_5;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_120 = V_16;
 		Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315(L_114, L_119, L_120, Array_1_set_Item_m9776643E7191C117E6EB67D4DF40BE150349F315_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:246>
 		int32_t L_121 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_subtract(L_121, 1));
 	}
 
 IL_022b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:246>
 		int32_t L_122 = V_7;
 		if ((((int32_t)L_122) >= ((int32_t)0)))
 		{
@@ -2429,10 +2581,11 @@ IL_022b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:287>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57129
+// Method Definition Index: 57294
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph_RemoveDuplicatePoints_m860265A76D9AEC1B5AB470E97F6970AF2F80D3C4 (Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* ___0_points, int32_t* ___1_pointCount, Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* ___2_duplicates, int32_t* ___3_duplicateCount, int32_t ___4_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2444,7 +2597,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph_RemoveDuplicatePoints_m86026
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -2456,18 +2608,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph_RemoveDuplicatePoints_m86026
 	int32_t V_7 = 0;
 	int32_t V_8 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:292>
 		int32_t* L_0 = ___1_pointCount;
 		int32_t L_1 = *(L_0);
 		int32_t L_2 = ___4_allocator;
 		TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA L_3;
 		L_3 = TessLink_CreateLink_m3BCDA5E704BA80C3EFD6F38B3DFF193F9598A9B3(L_1, L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:294>
 		V_1 = 0;
 		goto IL_0044;
 	}
 
 IL_000e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:296>
 		int32_t L_4 = V_1;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 		goto IL_003b;
@@ -2475,6 +2630,7 @@ IL_000e:
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:298>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_5 = ___0_points;
 		int32_t L_6 = V_1;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_7;
@@ -2493,6 +2649,7 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:300>
 		int32_t L_13 = V_1;
 		int32_t L_14 = V_2;
 		TessLink_Link_m9AF60807921C3ECD97F4DBFFD49A3C0BEBC89281((&V_0), L_13, L_14, NULL);
@@ -2500,12 +2657,14 @@ IL_0014:
 
 IL_0037:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:296>
 		int32_t L_15 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_003b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:296>
 		int32_t L_16 = V_2;
 		int32_t* L_17 = ___1_pointCount;
 		int32_t L_18 = *(L_17);
@@ -2515,12 +2674,14 @@ IL_003b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:294>
 		int32_t L_19 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_0044:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:294>
 		int32_t L_20 = V_1;
 		int32_t* L_21 = ___1_pointCount;
 		int32_t L_22 = *(L_21);
@@ -2530,18 +2691,22 @@ IL_0044:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:305>
 		int32_t* L_23 = ___3_duplicateCount;
 		*(L_23) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:306>
 		V_3 = 0;
 		goto IL_0085;
 	}
 
 IL_0050:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:308>
 		int32_t L_24 = V_3;
 		int32_t L_25;
 		L_25 = TessLink_Find_m7103801F4569EC10C2A79136996EC8420E19BE32((&V_0), L_24, NULL);
 		V_4 = L_25;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:309>
 		int32_t L_26 = V_4;
 		int32_t L_27 = V_3;
 		if ((((int32_t)L_26) == ((int32_t)L_27)))
@@ -2550,10 +2715,12 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:311>
 		int32_t* L_28 = ___3_duplicateCount;
 		int32_t* L_29 = ___3_duplicateCount;
 		int32_t L_30 = *(L_29);
 		*(L_28) = ((int32_t)il2cpp_codegen_add(L_30, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:312>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_31 = ___0_points;
 		int32_t L_32 = V_4;
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_33 = ___0_points;
@@ -2571,12 +2738,14 @@ IL_0050:
 
 IL_0081:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:306>
 		int32_t L_40 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_0085:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:306>
 		int32_t L_41 = V_3;
 		int32_t* L_42 = ___1_pointCount;
 		int32_t L_43 = *(L_42);
@@ -2586,6 +2755,7 @@ IL_0085:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:317>
 		int32_t* L_44 = ___3_duplicateCount;
 		int32_t L_45 = *(L_44);
 		if (!L_45)
@@ -2594,20 +2764,25 @@ IL_0085:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:320>
 		int32_t* L_46 = ___1_pointCount;
 		int32_t L_47 = *(L_46);
 		V_5 = L_47;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:321>
 		int32_t* L_48 = ___1_pointCount;
 		*(L_48) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:322>
 		V_6 = 0;
 		goto IL_00df;
 	}
 
 IL_009d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:324>
 		int32_t L_49 = V_6;
 		int32_t L_50;
 		L_50 = TessLink_Find_m7103801F4569EC10C2A79136996EC8420E19BE32((&V_0), L_49, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:325>
 		int32_t L_51 = V_6;
 		if ((!(((uint32_t)L_50) == ((uint32_t)L_51))))
 		{
@@ -2615,11 +2790,13 @@ IL_009d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:327>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_52 = ___2_duplicates;
 		int32_t L_53 = V_6;
 		int32_t* L_54 = ___1_pointCount;
 		int32_t L_55 = *(L_54);
 		Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E(L_52, L_53, L_55, Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:328>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_56 = ___0_points;
 		int32_t* L_57 = ___1_pointCount;
 		int32_t* L_58 = ___1_pointCount;
@@ -2638,6 +2815,7 @@ IL_009d:
 
 IL_00d0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:332>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_65 = ___2_duplicates;
 		int32_t L_66 = V_6;
 		Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E(L_65, L_66, (-1), Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E_RuntimeMethod_var);
@@ -2645,12 +2823,14 @@ IL_00d0:
 
 IL_00d9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:322>
 		int32_t L_67 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_67, 1));
 	}
 
 IL_00df:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:322>
 		int32_t L_68 = V_6;
 		int32_t L_69 = V_5;
 		if ((((int32_t)L_68) < ((int32_t)L_69)))
@@ -2659,12 +2839,14 @@ IL_00df:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:337>
 		V_8 = 0;
 		goto IL_0112;
 	}
 
 IL_00ea:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:339>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_70 = ___2_duplicates;
 		int32_t L_71 = V_8;
 		int32_t L_72;
@@ -2675,6 +2857,7 @@ IL_00ea:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:341>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_73 = ___2_duplicates;
 		int32_t L_74 = V_8;
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_75 = ___2_duplicates;
@@ -2688,12 +2871,14 @@ IL_00ea:
 
 IL_010c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:337>
 		int32_t L_79 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_79, 1));
 	}
 
 IL_0112:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:337>
 		int32_t L_80 = V_8;
 		int32_t L_81 = V_5;
 		if ((((int32_t)L_80) < ((int32_t)L_81)))
@@ -2704,12 +2889,14 @@ IL_0112:
 
 IL_0118:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:347>
 		TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA L_82 = V_0;
 		TessLink_DestroyLink_m48C86B3994FF9B9529862C31A25D431F687CFB14(L_82, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:348>
 		return;
 	}
 }
-// Method Definition Index: 57130
+// Method Definition Index: 57295
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_Validate_m62C67A5231092D3C17AAF79777D2E751C9013BDA (int32_t ___0_allocator, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___1_inputPoints, int32_t ___2_pointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___3_inputEdges, int32_t ___4_edgeCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___5_outputPoints, int32_t* ___6_outputPointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___7_outputEdges, int32_t* ___8_outputEdgeCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -2725,7 +2912,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_Validate_m62C67A5231092D3C17
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	bool V_2 = false;
@@ -2752,48 +2938,63 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool PlanarGraph_Validate_m62C67A5231092D3C17
 	int32_t V_16 = 0;
 	int32_t G_B10_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:353>
 		int32_t* L_0 = ___6_outputPointCount;
 		*(L_0) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:354>
 		int32_t* L_1 = ___8_outputEdgeCount;
 		*(L_1) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:358>
 		V_0 = (10000.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:359>
 		int32_t L_2 = ___4_edgeCount;
 		V_1 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:360>
 		V_2 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:361>
 		V_3 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:364>
 		int32_t L_3 = ___4_edgeCount;
 		V_4 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:365>
 		int32_t L_4 = V_4;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_5 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxEdgeCount;
 		int32_t L_6 = ___0_allocator;
 		Array_1__ctor_m990AA5DC56D4A5E8A3073D13DF26DB67202F218D((&V_5), L_4, L_5, L_6, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:366>
 		int32_t L_7 = V_4;
 		int32_t L_8 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxEdgeCount;
 		int32_t L_9 = ___0_allocator;
 		Array_1__ctor_m068744F89C3051D033AFFD602D7F767BB9857669((&V_6), L_7, L_8, L_9, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:367>
 		int32_t L_10 = V_4;
 		int32_t L_11 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxEdgeCount;
 		int32_t L_12 = ___0_allocator;
 		Array_1__ctor_m068744F89C3051D033AFFD602D7F767BB9857669((&V_7), L_10, L_11, L_12, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:368>
 		int32_t L_13 = V_4;
 		int32_t L_14 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxEdgeCount;
 		int32_t L_15 = ___0_allocator;
 		Array_1__ctor_m068744F89C3051D033AFFD602D7F767BB9857669((&V_8), L_13, L_14, L_15, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:369>
 		int32_t L_16 = ___2_pointCount;
 		int32_t L_17 = ___2_pointCount;
 		int32_t L_18 = ___0_allocator;
 		Array_1__ctor_m8E580089A86D01BD6E394C7006EECC0B7A500196((&V_9), ((int32_t)il2cpp_codegen_multiply(L_16, 2)), ((int32_t)il2cpp_codegen_multiply(L_17, 8)), L_18, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:370>
 		int32_t L_19 = ___2_pointCount;
 		int32_t L_20 = ___2_pointCount;
 		int32_t L_21 = ___0_allocator;
 		Array_1__ctor_m8E580089A86D01BD6E394C7006EECC0B7A500196((&V_10), ((int32_t)il2cpp_codegen_multiply(L_19, 2)), ((int32_t)il2cpp_codegen_multiply(L_20, 8)), L_21, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:373>
 		V_11 = 0;
 		goto IL_00a7;
 	}
 
 IL_007c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:374>
 		int32_t L_22 = V_11;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_23 = ___1_inputPoints;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_24 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_23);
@@ -2807,12 +3008,14 @@ IL_007c:
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_29;
 		L_29 = double2_op_Implicit_m74C9A4D7F53C16A3EA78193E678BB59876072EC4_inline(L_28, NULL);
 		Array_1_set_Item_m6A38E38A46BDCF617209852EBDCC78862FB42B2A((&V_9), L_22, L_29, Array_1_set_Item_m6A38E38A46BDCF617209852EBDCC78862FB42B2A_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:373>
 		int32_t L_30 = V_11;
 		V_11 = ((int32_t)il2cpp_codegen_add(L_30, 1));
 	}
 
 IL_00a7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:373>
 		int32_t L_31 = V_11;
 		int32_t L_32 = ___2_pointCount;
 		if ((((int32_t)L_31) < ((int32_t)L_32)))
@@ -2821,6 +3024,7 @@ IL_00a7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:377>
 		void* L_33;
 		L_33 = Array_1_get_UnsafeReadOnlyPtr_m318C6D91227CA594BEE8170F4CFDA371E40BA2A2((&V_6), NULL);
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_34 = ___3_inputEdges;
@@ -2831,6 +3035,7 @@ IL_00a7:
 		uint32_t L_38 = sizeof(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D);
 		int64_t L_39 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_37, (int32_t)L_38)),NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_33, L_36, L_39, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:381>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2 L_40 = V_5;
 		CHECKED_LOCAL_INIT(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit,(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		PlanarGraph_RemoveDuplicateEdges_m1ACD03FA29B9E4AAC17155F15D84C6EA5ACF7F69((&V_6), (&___4_edgeCount), L_40, 0, NULL);
@@ -2839,7 +3044,9 @@ IL_00a7:
 
 IL_00db:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:387>
 		V_13 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:388>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE L_41 = V_6;
 		int32_t L_42 = ___4_edgeCount;
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0 L_43 = V_9;
@@ -2848,6 +3055,7 @@ IL_00db:
 		bool L_45;
 		L_45 = PlanarGraph_CalculateEdgeIntersections_mFF5EA256FD86B79E8DFBE05E6E6A5679A58BA8E8(L_41, L_42, L_43, L_44, (&V_8), (&V_10), (&V_13), NULL);
 		V_3 = L_45;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:389>
 		bool L_46 = V_3;
 		if (!L_46)
 		{
@@ -2855,7 +3063,9 @@ IL_00db:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:393>
 		V_14 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:394>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE L_47 = V_6;
 		int32_t L_48 = ___4_edgeCount;
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0 L_49 = V_9;
@@ -2865,6 +3075,7 @@ IL_00db:
 		bool L_52;
 		L_52 = PlanarGraph_CalculateTJunctions_m1383012ED9A645B6D3062B9DABC68B9BD9FF036E(L_47, L_48, L_49, L_50, L_51, (&V_14), NULL);
 		V_3 = L_52;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:395>
 		bool L_53 = V_3;
 		if (!L_53)
 		{
@@ -2872,6 +3083,7 @@ IL_00db:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:399>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE L_54 = V_8;
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0 L_55 = V_10;
 		int32_t L_56 = V_13;
@@ -2879,6 +3091,7 @@ IL_00db:
 		bool L_57;
 		L_57 = PlanarGraph_CutEdges_m7D6D87B692AB8E6F57B5BCE9B74778EF2B65D7B1((&V_9), (&___2_pointCount), (&V_6), (&___4_edgeCount), (&V_7), (&V_14), L_54, L_55, L_56, NULL);
 		V_3 = L_57;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:400>
 		bool L_58 = V_3;
 		if (!L_58)
 		{
@@ -2886,13 +3099,17 @@ IL_00db:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:404>
 		V_15 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:405>
 		int32_t L_59 = ___0_allocator;
 		CHECKED_LOCAL_INIT(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit,(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		PlanarGraph_RemoveDuplicatePoints_m860265A76D9AEC1B5AB470E97F6970AF2F80D3C4((&V_9), (&___2_pointCount), (&V_5), (&V_15), L_59, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:406>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2 L_60 = V_5;
 		int32_t L_61 = V_15;
 		PlanarGraph_RemoveDuplicateEdges_m1ACD03FA29B9E4AAC17155F15D84C6EA5ACF7F69((&V_6), (&___4_edgeCount), L_60, L_61, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:408>
 		int32_t L_62 = V_13;
 		if (L_62)
 		{
@@ -2917,6 +3134,7 @@ IL_0150:
 
 IL_0151:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:384>
 		bool L_64 = V_2;
 		if (!L_64)
 		{
@@ -2935,6 +3153,7 @@ IL_0151:
 
 IL_015f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:411>
 		bool L_67 = V_3;
 		if (!L_67)
 		{
@@ -2942,12 +3161,15 @@ IL_015f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:414>
 		int32_t* L_68 = ___8_outputEdgeCount;
 		int32_t L_69 = ___4_edgeCount;
 		*(L_68) = L_69;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:415>
 		int32_t* L_70 = ___6_outputPointCount;
 		int32_t L_71 = ___2_pointCount;
 		*(L_70) = L_71;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:418>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_72 = ___7_outputEdges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_73 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_72);
 		void* L_74;
@@ -2958,12 +3180,14 @@ IL_015f:
 		uint32_t L_77 = sizeof(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D);
 		int64_t L_78 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_76, (int32_t)L_77)),NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_74, L_75, L_78, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:420>
 		V_16 = 0;
 		goto IL_01ca;
 	}
 
 IL_0192:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:421>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_79 = ___5_outputPoints;
 		int32_t L_80 = V_16;
 		int32_t L_81 = V_16;
@@ -2984,12 +3208,14 @@ IL_0192:
 		memset((&L_93), 0, sizeof(L_93));
 		float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline((&L_93), L_86, L_92, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_79)->___m_Buffer, L_80, (L_93));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:420>
 		int32_t L_94 = V_16;
 		V_16 = ((int32_t)il2cpp_codegen_add(L_94, 1));
 	}
 
 IL_01ca:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:420>
 		int32_t L_95 = V_16;
 		int32_t L_96 = ___2_pointCount;
 		if ((((int32_t)L_95) < ((int32_t)L_96)))
@@ -3000,12 +3226,19 @@ IL_01ca:
 
 IL_01cf:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:424>
 		Array_1_Dispose_mFD45D308918A378057EAD42C6FC245963E172ADF((&V_6), Array_1_Dispose_mFD45D308918A378057EAD42C6FC245963E172ADF_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:425>
 		Array_1_Dispose_m6DFBB5FDD0674D5EC0FD84AAEC72F6CA675B4BB5((&V_9), Array_1_Dispose_m6DFBB5FDD0674D5EC0FD84AAEC72F6CA675B4BB5_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:426>
 		Array_1_Dispose_m6DFBB5FDD0674D5EC0FD84AAEC72F6CA675B4BB5((&V_10), Array_1_Dispose_m6DFBB5FDD0674D5EC0FD84AAEC72F6CA675B4BB5_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:427>
 		Array_1_Dispose_m2385987230C627563ADAFF30E1021A05759D432D((&V_5), Array_1_Dispose_m2385987230C627563ADAFF30E1021A05759D432D_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:428>
 		Array_1_Dispose_mFD45D308918A378057EAD42C6FC245963E172ADF((&V_7), Array_1_Dispose_mFD45D308918A378057EAD42C6FC245963E172ADF_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:429>
 		Array_1_Dispose_mFD45D308918A378057EAD42C6FC245963E172ADF((&V_8), Array_1_Dispose_mFD45D308918A378057EAD42C6FC245963E172ADF_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:431>
 		bool L_97 = V_3;
 		if (!L_97)
 		{
@@ -3022,7 +3255,7 @@ IL_0201:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 57131
+// Method Definition Index: 57296
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph__cctor_m34F23FF8BF7C04E9FAAF8710BCD6AAB7A2986330 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3031,9 +3264,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph__cctor_m34F23FF8BF7C04E9FAAF
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:12>
 		((PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticFields*)il2cpp_codegen_static_fields_for(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var))->___kEpsilon = (1.0000000000000001E-05);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/PlanarGraph.cs:13>
 		((PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticFields*)il2cpp_codegen_static_fields_for(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_il2cpp_TypeInfo_var))->___kMaxIntersectionTolerance = 4;
 		return;
 	}
@@ -3046,18 +3280,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanarGraph__cctor_m34F23FF8BF7C04E9FAAF
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57132
+// Method Definition Index: 57297
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Refinery_RequiresRefining_mCD6CAECA6F36F49677804AB32C9E3C351F9650AE (UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F ___0_tri, float ___1_maxArea, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:20>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_0 = ___0_tri;
 		float L_1 = L_0.___area;
 		float L_2 = ___1_maxArea;
 		return (bool)((((float)L_1) > ((float)L_2))? 1 : 0);
 	}
 }
-// Method Definition Index: 57133
+// Method Definition Index: 57298
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_FetchEncroachedSegments_m25E99266235C166613D10A7A8880953EB61FC328 (NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_pgPoints, int32_t ___1_pgPointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___2_pgEdges, int32_t ___3_pgEdgeCount, Array_1_t035970850FA62C1B745EA8D88E2616B59F9218CB* ___4_encroach, int32_t* ___5_encroachCount, UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 ___6_c, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3066,7 +3300,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_FetchEncroachedSegments_m25E992
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_1_set_Item_m8ADF1A975D7D505B4777C56CAC6794163549D659_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -3081,26 +3314,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_FetchEncroachedSegments_m25E992
 	memset((&V_6), 0, sizeof(V_6));
 	int32_t V_7 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:25>
 		V_0 = 0;
 		goto IL_00d0;
 	}
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:27>
 		int32_t L_0 = V_0;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&___2_pgEdges))->___m_Buffer, L_0);
 		V_1 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:28>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = V_1;
 		int32_t L_3 = L_2.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_pgPoints))->___m_Buffer, L_3);
 		V_2 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:29>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_5 = V_1;
 		int32_t L_6 = L_5.___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_pgPoints))->___m_Buffer, L_6);
 		V_3 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:32>
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_8 = ___6_c;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9 = L_8.___center;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_10 = V_2;
@@ -3127,21 +3365,25 @@ IL_0007:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:36>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_18 = V_2;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_19 = V_3;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_20;
 		L_20 = float2_op_Subtraction_mCCB4A350BBE1DE0F03B1797A959F453F4E978DD2_inline(L_18, L_19, NULL);
 		V_4 = L_20;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:37>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_21 = V_2;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_22 = V_3;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_23;
 		L_23 = float2_op_Addition_m4AE67653598255216C2A7EF14B31D0643185D01E_inline(L_21, L_22, NULL);
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_24;
 		L_24 = float2_op_Multiply_m585BADCC6BB733C1B6E7112A61B6A033CA034073_inline(L_23, (0.5f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:38>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_25 = V_4;
 		float L_26;
 		L_26 = math_length_m72F92CD182EA796A7AE60037E20FD5884A47DE9A_inline(L_25, NULL);
 		V_5 = ((float)il2cpp_codegen_multiply(L_26, (0.5f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:39>
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_27 = ___6_c;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_28 = L_27.___center;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_29;
@@ -3155,13 +3397,18 @@ IL_0007:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:42>
 		il2cpp_codegen_initobj((&V_6), sizeof(UEncroachingSegment_t3AE1B0B8E50020697D3FA3FFF0C86E406ABFA3C1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:43>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_32 = V_2;
 		(&V_6)->___a = L_32;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:44>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_33 = V_3;
 		(&V_6)->___b = L_33;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:45>
 		int32_t L_34 = V_0;
 		(&V_6)->___index = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:46>
 		Array_1_t035970850FA62C1B745EA8D88E2616B59F9218CB* L_35 = ___4_encroach;
 		int32_t* L_36 = ___5_encroachCount;
 		int32_t* L_37 = ___5_encroachCount;
@@ -3176,12 +3423,14 @@ IL_0007:
 
 IL_00cc:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:25>
 		int32_t L_42 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_42, 1));
 	}
 
 IL_00d0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:25>
 		int32_t L_43 = V_0;
 		int32_t L_44 = ___3_pgEdgeCount;
 		if ((((int32_t)L_43) < ((int32_t)L_44)))
@@ -3190,31 +3439,35 @@ IL_00d0:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 57134
+// Method Definition Index: 57299
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_InsertVertex_mDEA6F3CFC13A48583A6B3AD57BD4D77807EFBAC5 (NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___0_pgPoints, int32_t* ___1_pgPointCount, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___2_newVertex, int32_t* ___3_nid, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:52>
 		int32_t* L_0 = ___3_nid;
 		int32_t* L_1 = ___1_pgPointCount;
 		int32_t L_2 = *(L_1);
 		*(L_0) = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:53>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_3 = ___0_pgPoints;
 		int32_t* L_4 = ___3_nid;
 		int32_t L_5 = *(L_4);
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6 = ___2_newVertex;
 		IL2CPP_NATIVEARRAY_SET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_3)->___m_Buffer, L_5, (L_6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:54>
 		int32_t* L_7 = ___1_pgPointCount;
 		int32_t* L_8 = ___1_pgPointCount;
 		int32_t L_9 = *(L_8);
 		*(L_7) = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:55>
 		return;
 	}
 }
-// Method Definition Index: 57135
+// Method Definition Index: 57300
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_SplitSegments_m1B3AA5297FD62E52E33E1A62EC744CA8FB66D703 (NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___0_pgPoints, int32_t* ___1_pgPointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___2_pgEdges, int32_t* ___3_pgEdgeCount, UEncroachingSegment_t3AE1B0B8E50020697D3FA3FFF0C86E406ABFA3C1 ___4_es, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3224,7 +3477,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_SplitSegments_m1B3AA5297FD62E52
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -3239,32 +3491,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_SplitSegments_m1B3AA5297FD62E52
 	int32_t V_7 = 0;
 	int32_t G_B4_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:59>
 		UEncroachingSegment_t3AE1B0B8E50020697D3FA3FFF0C86E406ABFA3C1 L_0 = ___4_es;
 		int32_t L_1 = L_0.___index;
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:60>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_2 = ___2_pgEdges;
 		int32_t L_3 = V_0;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_2)->___m_Buffer, L_3);
 		V_1 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:61>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_5 = ___0_pgPoints;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_6 = V_1;
 		int32_t L_7 = L_6.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_8;
 		L_8 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_5)->___m_Buffer, L_7);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:62>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_9 = ___0_pgPoints;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_10 = V_1;
 		int32_t L_11 = L_10.___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_12;
 		L_12 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_9)->___m_Buffer, L_11);
 		V_2 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:63>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_13 = V_2;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_14;
 		L_14 = float2_op_Addition_m4AE67653598255216C2A7EF14B31D0643185D01E_inline(L_8, L_13, NULL);
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_15;
 		L_15 = float2_op_Multiply_m585BADCC6BB733C1B6E7112A61B6A033CA034073_inline(L_14, (0.5f), NULL);
 		V_3 = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:64>
 		V_4 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:65>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_16 = V_1;
 		int32_t L_17 = L_16.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_18 = V_1;
@@ -3277,6 +3536,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery_SplitSegments_m1B3AA5297FD62E52
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:67>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_21 = V_1;
 		int32_t L_22 = L_21.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_23 = V_1;
@@ -3303,16 +3563,19 @@ IL_006b:
 IL_0071:
 	{
 		V_4 = G_B4_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:68>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_29 = ___0_pgPoints;
 		int32_t* L_30 = ___1_pgPointCount;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_31 = V_3;
 		CHECKED_LOCAL_INIT(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticInit,(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Refinery_InsertVertex_mDEA6F3CFC13A48583A6B3AD57BD4D77807EFBAC5(L_29, L_30, L_31, (&V_4), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:71>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_32 = ___2_pgEdges;
 		int32_t L_33 = V_0;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_34;
 		L_34 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_32)->___m_Buffer, L_33);
 		V_5 = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:72>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_35 = ___2_pgEdges;
 		int32_t L_36 = V_0;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_37 = V_5;
@@ -3322,6 +3585,7 @@ IL_0071:
 		memset((&L_40), 0, sizeof(L_40));
 		int2__ctor_m3A3E2164731A440B2BB4A629D3813C8163FA0236_inline((&L_40), L_38, L_39, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_35)->___m_Buffer, L_36, (L_40));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:73>
 		int32_t* L_41 = ___3_pgEdgeCount;
 		int32_t L_42 = *(L_41);
 		V_6 = L_42;
@@ -3330,6 +3594,7 @@ IL_0071:
 
 IL_00a1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:74>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_43 = ___2_pgEdges;
 		int32_t L_44 = V_6;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_45 = ___2_pgEdges;
@@ -3337,12 +3602,14 @@ IL_00a1:
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_47;
 		L_47 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_45)->___m_Buffer, ((int32_t)il2cpp_codegen_subtract(L_46, 1)));
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_43)->___m_Buffer, L_44, (L_47));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:73>
 		int32_t L_48 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_48, 1));
 	}
 
 IL_00b9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:73>
 		int32_t L_49 = V_6;
 		int32_t L_50 = V_0;
 		if ((((int32_t)L_49) > ((int32_t)((int32_t)il2cpp_codegen_add(L_50, 1)))))
@@ -3351,6 +3618,7 @@ IL_00b9:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:75>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_51 = ___2_pgEdges;
 		int32_t L_52 = V_0;
 		int32_t L_53 = V_4;
@@ -3360,6 +3628,7 @@ IL_00b9:
 		memset((&L_56), 0, sizeof(L_56));
 		int2__ctor_m3A3E2164731A440B2BB4A629D3813C8163FA0236_inline((&L_56), L_53, L_55, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_51)->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_52, 1)), (L_56));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:76>
 		int32_t* L_57 = ___3_pgEdgeCount;
 		int32_t* L_58 = ___3_pgEdgeCount;
 		int32_t L_59 = *(L_58);
@@ -3369,9 +3638,11 @@ IL_00b9:
 
 IL_00de:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:80>
 		int32_t* L_60 = ___1_pgPointCount;
 		int32_t L_61 = *(L_60);
 		V_4 = L_61;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:81>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_62 = ___0_pgPoints;
 		int32_t* L_63 = ___1_pgPointCount;
 		int32_t* L_64 = ___1_pgPointCount;
@@ -3382,6 +3653,7 @@ IL_00de:
 		int32_t L_67 = V_7;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_68 = V_3;
 		IL2CPP_NATIVEARRAY_SET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_62)->___m_Buffer, L_67, (L_68));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:82>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_69 = ___2_pgEdges;
 		int32_t L_70 = V_0;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_71 = V_1;
@@ -3395,6 +3667,7 @@ IL_00de:
 		memset((&L_77), 0, sizeof(L_77));
 		int2__ctor_m3A3E2164731A440B2BB4A629D3813C8163FA0236_inline((&L_77), L_75, L_76, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_69)->___m_Buffer, L_70, (L_77));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:83>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_78 = ___2_pgEdges;
 		int32_t* L_79 = ___3_pgEdgeCount;
 		int32_t* L_80 = ___3_pgEdgeCount;
@@ -3414,10 +3687,11 @@ IL_00de:
 		memset((&L_90), 0, sizeof(L_90));
 		int2__ctor_m3A3E2164731A440B2BB4A629D3813C8163FA0236_inline((&L_90), L_88, L_89, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_78)->___m_Buffer, L_83, (L_90));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:85>
 		return;
 	}
 }
-// Method Definition Index: 57136
+// Method Definition Index: 57301
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Refinery_Condition_mC7B167B5C776B670B2E88E17C10BEB517ED002C1 (int32_t ___0_allocator, float ___1_factorArea, float ___2_targetArea, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___3_pgPoints, int32_t* ___4_pgPointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___5_pgEdges, int32_t* ___6_pgEdgeCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___7_vertices, int32_t* ___8_vertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___9_indices, int32_t* ___10_indexCount, float* ___11_maxArea, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3431,7 +3705,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Refinery_Condition_mC7B167B5C776B670B2E8
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
 	CHECKED_LOCAL(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	bool V_2 = false;
@@ -3454,26 +3727,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Refinery_Condition_mC7B167B5C776B670B2E8
 	int32_t V_15 = 0;
 	float G_B3_0 = 0.0f;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:91>
 		float* L_0 = ___11_maxArea;
 		*(L_0) = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:92>
 		V_0 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:93>
 		V_1 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:94>
 		V_2 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:95>
 		V_3 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:98>
 		V_4 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:98>
 		V_5 = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:98>
 		int32_t* L_1 = ___4_pgPointCount;
 		int32_t L_2 = *(L_1);
 		V_6 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:99>
 		int32_t L_3 = V_6;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_4 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxEdgeCount;
 		int32_t L_5 = ___0_allocator;
 		Array_1__ctor_m783AB46278CFC96F665734A1A24F328888DE6D68((&V_7), L_3, L_4, L_5, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:100>
 		int32_t L_6 = V_6;
 		int32_t L_7 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxTriangleCount;
 		int32_t L_8 = ___0_allocator;
 		Array_1__ctor_mC51C2F85385DC28233D85C4D0D88984C8441154F((&V_8), ((int32_t)il2cpp_codegen_multiply(L_6, 4)), L_7, L_8, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:101>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_9 = ___7_vertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_10 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_9);
 		int32_t* L_11 = ___8_vertexCount;
@@ -3484,6 +3768,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Refinery_Condition_mC7B167B5C776B670B2E8
 		int32_t L_16 = *(L_15);
 		float* L_17 = ___11_maxArea;
 		ModuleHandle_BuildTriangles_m586A97CFDB59709836C155D9FA29BBCDA804F810(L_10, L_12, L_14, L_16, (&V_8), (&V_4), L_17, (&V_1), (&V_0), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:102>
 		float L_18 = ___1_factorArea;
 		if ((!(((float)L_18) == ((float)(0.0f)))))
 		{
@@ -3510,10 +3795,12 @@ IL_0073:
 IL_0083:
 	{
 		___1_factorArea = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:103>
 		float* L_24 = ___11_maxArea;
 		float L_25 = *(L_24);
 		float L_26 = ___1_factorArea;
 		V_9 = ((float)il2cpp_codegen_multiply(L_25, L_26));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:104>
 		float L_27 = V_9;
 		float L_28 = ___2_targetArea;
 		float L_29;
@@ -3524,12 +3811,14 @@ IL_0083:
 
 IL_009b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:111>
 		V_10 = 0;
 		goto IL_00be;
 	}
 
 IL_00a0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:113>
 		int32_t L_30 = V_10;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_31;
 		L_31 = Array_1_get_Item_m24F4B9056178101C3BA5D2B78A55278E403CE9F2((&V_8), L_30, NULL);
@@ -3543,19 +3832,23 @@ IL_00a0:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:115>
 		int32_t L_34 = V_10;
 		V_5 = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:116>
 		goto IL_00c4;
 	}
 
 IL_00b8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:111>
 		int32_t L_35 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_35, 1));
 	}
 
 IL_00be:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:111>
 		int32_t L_36 = V_10;
 		int32_t L_37 = V_4;
 		if ((((int32_t)L_36) < ((int32_t)L_37)))
@@ -3566,6 +3859,7 @@ IL_00be:
 
 IL_00c4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:123>
 		int32_t L_38 = V_5;
 		if ((((int32_t)L_38) == ((int32_t)(-1))))
 		{
@@ -3573,11 +3867,14 @@ IL_00c4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:127>
 		int32_t L_39 = V_5;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_40;
 		L_40 = Array_1_get_Item_m24F4B9056178101C3BA5D2B78A55278E403CE9F2((&V_8), L_39, NULL);
 		V_11 = L_40;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:128>
 		V_12 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:129>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_41 = ___3_pgPoints;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_42 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_41);
 		int32_t* L_43 = ___4_pgPointCount;
@@ -3590,6 +3887,7 @@ IL_00c4:
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_50 = L_49.___c;
 		CHECKED_LOCAL_INIT(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticInit,(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Refinery_FetchEncroachedSegments_m25E99266235C166613D10A7A8880953EB61FC328(L_42, L_44, L_46, L_48, (&V_7), (&V_12), L_50, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:132>
 		int32_t L_51 = V_12;
 		if (!L_51)
 		{
@@ -3597,12 +3895,14 @@ IL_00c4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:134>
 		V_13 = 0;
 		goto IL_0121;
 	}
 
 IL_0106:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:136>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_52 = ___3_pgPoints;
 		int32_t* L_53 = ___4_pgPointCount;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_54 = ___5_pgEdges;
@@ -3612,12 +3912,14 @@ IL_0106:
 		L_57 = Array_1_get_Item_m81E40AB041ADFCFCBF045703D302CEED56A179D7((&V_7), L_56, NULL);
 		CHECKED_LOCAL_INIT(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticInit,(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Refinery_SplitSegments_m1B3AA5297FD62E52E33E1A62EC744CA8FB66D703(L_52, L_53, L_54, L_55, L_57, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:134>
 		int32_t L_58 = V_13;
 		V_13 = ((int32_t)il2cpp_codegen_add(L_58, 1));
 	}
 
 IL_0121:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:134>
 		int32_t L_59 = V_13;
 		int32_t L_60 = V_12;
 		if ((((int32_t)L_59) < ((int32_t)L_60)))
@@ -3631,10 +3933,12 @@ IL_0121:
 
 IL_0129:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:142>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_61 = V_11;
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_62 = L_61.___c;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_63 = L_62.___center;
 		V_14 = L_63;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:143>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_64 = ___3_pgPoints;
 		int32_t* L_65 = ___4_pgPointCount;
 		int32_t* L_66 = ___4_pgPointCount;
@@ -3649,10 +3953,13 @@ IL_0129:
 
 IL_014d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:147>
 		int32_t* L_71 = ___10_indexCount;
 		*(L_71) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:147>
 		int32_t* L_72 = ___8_vertexCount;
 		*(L_72) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:148>
 		int32_t L_73 = ___0_allocator;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_74 = ___3_pgPoints;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_75 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_74);
@@ -3669,9 +3976,13 @@ IL_014d:
 		bool L_86;
 		L_86 = Tessellator_Tessellate_m8BDD691BB7C50A228E620CB5EC752DDEF30DD0BA(L_73, L_75, L_77, L_79, L_81, L_82, L_83, L_84, L_85, NULL);
 		V_3 = L_86;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:151>
 		V_12 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:151>
 		V_4 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:151>
 		V_5 = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:152>
 		bool L_87 = V_3;
 		if (!L_87)
 		{
@@ -3679,6 +3990,7 @@ IL_014d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:153>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_88 = ___7_vertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_89 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_88);
 		int32_t* L_90 = ___8_vertexCount;
@@ -3694,6 +4006,7 @@ IL_014d:
 
 IL_01a6:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:156>
 		int32_t* L_97 = ___4_pgPointCount;
 		int32_t L_98 = *(L_97);
 		int32_t L_99 = V_6;
@@ -3705,16 +4018,19 @@ IL_01a6:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:157>
 		goto IL_01c2;
 	}
 
 IL_01b5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:161>
 		V_2 = (bool)1;
 	}
 
 IL_01b7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:107>
 		bool L_101 = V_2;
 		bool L_102 = V_3;
 		if (((int32_t)(((((int32_t)L_101) == ((int32_t)0))? 1 : 0)&(int32_t)L_102)))
@@ -3725,13 +4041,16 @@ IL_01b7:
 
 IL_01c2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:167>
 		Array_1_Dispose_mE8781CBEF6AF23CF32DECD9AC3D0D27C35B53913((&V_8), Array_1_Dispose_mE8781CBEF6AF23CF32DECD9AC3D0D27C35B53913_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:168>
 		Array_1_Dispose_m069636457CFF8BF40D36D7EDBE9254F8ACAE0458((&V_7), Array_1_Dispose_m069636457CFF8BF40D36D7EDBE9254F8ACAE0458_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:169>
 		bool L_103 = V_2;
 		return L_103;
 	}
 }
-// Method Definition Index: 57137
+// Method Definition Index: 57302
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery__cctor_m6FEFF33E2DA03E40AB24560E6B0A9713E1DD8C7B (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3740,10 +4059,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery__cctor_m6FEFF33E2DA03E40AB24560
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:11>
 		((Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticFields*)il2cpp_codegen_static_fields_for(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_il2cpp_TypeInfo_var))->___kMinAreaFactor = (0.0482000001f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:12>
 		((Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticFields*)il2cpp_codegen_static_fields_for(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_il2cpp_TypeInfo_var))->___kMaxAreaFactor = (0.481999993f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Refinery.cs:14>
 		((Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticFields*)il2cpp_codegen_static_fields_for(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_il2cpp_TypeInfo_var))->___kMaxSteinerCount = ((int32_t)4084);
 		return;
 	}
@@ -3756,7 +4077,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Refinery__cctor_m6FEFF33E2DA03E40AB24560
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57138
+// Method Definition Index: 57303
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_RefineEdges_mFE7B0B0BBFA33DD22ACB4B6DD191A77430ACEAC0 (NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* ___0_refinedEdges, NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* ___1_delaEdges, int32_t* ___2_delaEdgeCount, NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* ___3_voronoiEdges, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3766,7 +4087,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_RefineEdges_mFE7B0B0BBFA33DD22A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -3781,24 +4101,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_RefineEdges_mFE7B0B0BBFA33DD22A
 	int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 V_9;
 	memset((&V_9), 0, sizeof(V_9));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:18>
 		int32_t* L_0 = ___2_delaEdgeCount;
 		int32_t L_1 = *(L_0);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:19>
 		int32_t L_2 = V_0;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_2, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:20>
 		int32_t* L_3 = ___2_delaEdgeCount;
 		*(L_3) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:23>
 		V_2 = 0;
 		goto IL_006c;
 	}
 
 IL_000e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:25>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_4 = ___1_delaEdges;
 		int32_t L_5 = V_2;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_6;
 		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_4)->___m_Buffer, L_5);
 		V_3 = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:26>
 		int32_t L_7 = V_2;
 		int32_t L_8 = V_1;
 		if ((((int32_t)L_7) >= ((int32_t)L_8)))
@@ -3807,11 +4133,13 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:28>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_9 = ___1_delaEdges;
 		int32_t L_10 = V_2;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_9)->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_10, 1)));
 		V_4 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:29>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_12 = V_3;
 		int32_t L_13 = L_12.___x;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_14 = V_4;
@@ -3832,15 +4160,18 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:32>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_20 = V_4;
 		int32_t L_21 = L_20.___z;
 		(&V_3)->___w = L_21;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:33>
 		int32_t L_22 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_22, 1));
 	}
 
 IL_0055:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:37>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_23 = ___0_refinedEdges;
 		int32_t* L_24 = ___2_delaEdgeCount;
 		int32_t* L_25 = ___2_delaEdgeCount;
@@ -3851,12 +4182,14 @@ IL_0055:
 		int32_t L_28 = V_5;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_29 = V_3;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_23)->___m_Buffer, L_28, (L_29));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:23>
 		int32_t L_30 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_30, 1));
 	}
 
 IL_006c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:23>
 		int32_t L_31 = V_2;
 		int32_t L_32 = V_0;
 		if ((((int32_t)L_31) < ((int32_t)L_32)))
@@ -3865,24 +4198,28 @@ IL_006c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:41>
 		V_6 = 0;
 		goto IL_00bb;
 	}
 
 IL_0075:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:43>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_33 = ___0_refinedEdges;
 		int32_t L_34 = V_6;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_35;
 		L_35 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_33)->___m_Buffer, L_34);
 		int32_t L_36 = L_35.___z;
 		V_7 = L_36;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:44>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_37 = ___0_refinedEdges;
 		int32_t L_38 = V_6;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_39;
 		L_39 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_37)->___m_Buffer, L_38);
 		int32_t L_40 = L_39.___w;
 		V_8 = L_40;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:47>
 		int32_t L_41 = V_7;
 		if ((((int32_t)L_41) == ((int32_t)(-1))))
 		{
@@ -3897,10 +4234,12 @@ IL_0075:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:50>
 		int32_t L_43 = V_8;
 		int32_t L_44 = V_7;
 		int32_t L_45 = V_6;
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&V_9), L_43, L_44, L_45, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:51>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_46 = ___3_voronoiEdges;
 		int32_t L_47 = V_6;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_48 = V_9;
@@ -3909,12 +4248,14 @@ IL_0075:
 
 IL_00b5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:41>
 		int32_t L_49 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 	}
 
 IL_00bb:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:41>
 		int32_t L_50 = V_6;
 		int32_t* L_51 = ___2_delaEdgeCount;
 		int32_t L_52 = *(L_51);
@@ -3924,6 +4265,7 @@ IL_00bb:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:55>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_53 = ___0_refinedEdges;
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62 L_54 = (*(NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62*)L_53);
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_55 = ___1_delaEdges;
@@ -3932,24 +4274,27 @@ IL_00bb:
 		int32_t L_58 = *(L_57);
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_Copy_Tisint4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90_mAED47C883701DB8006CCE03104EBF5A466E57B14(L_54, L_56, L_58, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:56>
 		return;
 	}
 }
-// Method Definition Index: 57139
+// Method Definition Index: 57304
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_GetAffectingEdges_mA3AC7CDFDF146FBD210F74C5C7E096B4E2E1970C (int32_t ___0_pointIndex, NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62 ___1_edges, int32_t ___2_edgeCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___3_resultSet, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___4_checkSet, int32_t* ___5_resultCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:61>
 		int32_t* L_0 = ___5_resultCount;
 		*(L_0) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:62>
 		V_0 = 0;
 		goto IL_0047;
 	}
 
 IL_0008:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:64>
 		int32_t L_1 = ___0_pointIndex;
 		int32_t L_2 = V_0;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_3;
@@ -3974,6 +4319,7 @@ IL_0008:
 
 IL_0028:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:65>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_9 = ___3_resultSet;
 		int32_t* L_10 = ___5_resultCount;
 		int32_t* L_11 = ___5_resultCount;
@@ -3988,15 +4334,18 @@ IL_0028:
 
 IL_003a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:66>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_16 = ___4_checkSet;
 		int32_t L_17 = V_0;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_16)->___m_Buffer, L_17, (0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:62>
 		int32_t L_18 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0047:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:62>
 		int32_t L_19 = V_0;
 		int32_t L_20 = ___2_edgeCount;
 		if ((((int32_t)L_19) < ((int32_t)L_20)))
@@ -4005,19 +4354,20 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 57140
+// Method Definition Index: 57305
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_CentroidByPolygon_mA6A11D6B227D9C3B06B320001A359DE43ED438B8 (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_e, NativeArray_1_tFCD22FDBFAF7DF7153A54881DCA04F98B3D0C5FB ___1_triangles, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* ___2_centroid, float* ___3_area, float* ___4_distance, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	float V_2 = 0.0f;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:83>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = ___0_e;
 		int32_t L_1 = L_0.___x;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_2;
@@ -4025,6 +4375,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_CentroidByPolygon_mA6A11D6B227D
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_3 = L_2.___c;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = L_3.___center;
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:84>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_5 = ___0_e;
 		int32_t L_6 = L_5.___y;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_7;
@@ -4032,6 +4383,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_CentroidByPolygon_mA6A11D6B227D
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_8 = L_7.___c;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9 = L_8.___center;
 		V_1 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:85>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_10 = V_0;
 		float L_11 = L_10.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_12 = V_1;
@@ -4041,6 +4393,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_CentroidByPolygon_mA6A11D6B227D
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_16 = V_0;
 		float L_17 = L_16.___y;
 		V_2 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_11, L_13)), ((float)il2cpp_codegen_multiply(L_15, L_17))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:86>
 		float* L_18 = ___4_distance;
 		float* L_19 = ___4_distance;
 		float L_20 = *(L_19);
@@ -4049,11 +4402,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_CentroidByPolygon_mA6A11D6B227D
 		float L_23;
 		L_23 = math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E_inline(L_21, L_22, NULL);
 		*(L_18) = ((float)il2cpp_codegen_add(L_20, L_23));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:87>
 		float* L_24 = ___3_area;
 		float* L_25 = ___3_area;
 		float L_26 = *(L_25);
 		float L_27 = V_2;
 		*(L_24) = ((float)il2cpp_codegen_add(L_26, L_27));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:88>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_28 = ___2_centroid;
 		float* L_29 = (float*)(&L_28->___x);
 		float* L_30 = L_29;
@@ -4064,6 +4419,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_CentroidByPolygon_mA6A11D6B227D
 		float L_35 = L_34.___x;
 		float L_36 = V_2;
 		*(L_30) = ((float)il2cpp_codegen_add(L_31, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_33, L_35)), L_36))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:89>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_37 = ___2_centroid;
 		float* L_38 = (float*)(&L_37->___y);
 		float* L_39 = L_38;
@@ -4074,27 +4430,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen_CentroidByPolygon_mA6A11D6B227D
 		float L_44 = L_43.___y;
 		float L_45 = V_2;
 		*(L_39) = ((float)il2cpp_codegen_add(L_40, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add(L_42, L_44)), L_45))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:90>
 		return;
 	}
 }
-// Method Definition Index: 57141
+// Method Definition Index: 57306
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Smoothen_ConnectTriangles_m6990DF7A3A27EECC6B35C129736B52881A5848EF (NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* ___0_connectedTri, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_affectEdges, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___2_checkSet, NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62 ___3_voronoiEdges, int32_t ___4_triangleCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	bool V_3 = false;
 	int32_t V_4 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:95>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_0 = ___1_affectEdges;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_0)->___m_Buffer, 0);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:96>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_2 = ___1_affectEdges;
 		int32_t L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_2)->___m_Buffer, 0);
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:97>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_4 = ___0_connectedTri;
 		int32_t L_5 = V_0;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_6;
@@ -4108,20 +4467,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Smoothen_ConnectTriangles_m6990DF7A3A27E
 		memset((&L_11), 0, sizeof(L_11));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_11), L_7, L_10, 0, 0, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_4)->___m_Buffer, 0, (L_11));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:98>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_12 = ___2_checkSet;
 		int32_t L_13 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_12)->___m_Buffer, L_13, (1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:100>
 		V_2 = 1;
 		goto IL_01d9;
 	}
 
 IL_0047:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:102>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_14 = ___1_affectEdges;
 		int32_t L_15 = V_2;
 		int32_t L_16;
 		L_16 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_14)->___m_Buffer, L_15);
 		V_1 = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:103>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_17 = ___2_checkSet;
 		int32_t L_18 = V_1;
 		int32_t L_19;
@@ -4132,6 +4495,7 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:105>
 		int32_t L_20 = V_1;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_21;
 		L_21 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, ((&___3_voronoiEdges))->___m_Buffer, L_20);
@@ -4147,6 +4511,7 @@ IL_0047:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:107>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_27 = ___0_connectedTri;
 		int32_t L_28 = V_2;
 		int32_t L_29 = V_1;
@@ -4161,14 +4526,17 @@ IL_0047:
 		memset((&L_35), 0, sizeof(L_35));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_35), L_31, L_34, 0, 0, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_27)->___m_Buffer, L_28, (L_35));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:108>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_36 = ___2_checkSet;
 		int32_t L_37 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_36)->___m_Buffer, L_37, (1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:109>
 		goto IL_01d5;
 	}
 
 IL_00ad:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:113>
 		int32_t L_38 = V_1;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_39;
 		L_39 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, ((&___3_voronoiEdges))->___m_Buffer, L_38);
@@ -4184,6 +4552,7 @@ IL_00ad:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:115>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_45 = ___0_connectedTri;
 		int32_t L_46 = V_2;
 		int32_t L_47 = V_1;
@@ -4198,26 +4567,32 @@ IL_00ad:
 		memset((&L_53), 0, sizeof(L_53));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_53), L_49, L_52, 0, 0, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_45)->___m_Buffer, L_46, (L_53));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:116>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_54 = ___2_checkSet;
 		int32_t L_55 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_54)->___m_Buffer, L_55, (1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:117>
 		goto IL_01d5;
 	}
 
 IL_00ff:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:122>
 		V_3 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:123>
 		V_4 = 0;
 		goto IL_01c7;
 	}
 
 IL_0109:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:125>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_56 = ___1_affectEdges;
 		int32_t L_57 = V_4;
 		int32_t L_58;
 		L_58 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_56)->___m_Buffer, L_57);
 		V_1 = L_58;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:126>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_59 = ___2_checkSet;
 		int32_t L_60 = V_1;
 		int32_t L_61;
@@ -4228,6 +4603,7 @@ IL_0109:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:128>
 		int32_t L_62 = V_1;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_63;
 		L_63 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, ((&___3_voronoiEdges))->___m_Buffer, L_62);
@@ -4243,6 +4619,7 @@ IL_0109:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:130>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_69 = ___0_connectedTri;
 		int32_t L_70 = V_2;
 		int32_t L_71 = V_1;
@@ -4257,15 +4634,19 @@ IL_0109:
 		memset((&L_77), 0, sizeof(L_77));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_77), L_73, L_76, 0, 0, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_69)->___m_Buffer, L_70, (L_77));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:131>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_78 = ___2_checkSet;
 		int32_t L_79 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_78)->___m_Buffer, L_79, (1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:132>
 		V_3 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:133>
 		goto IL_01d0;
 	}
 
 IL_0170:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:135>
 		int32_t L_80 = V_1;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_81;
 		L_81 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, ((&___3_voronoiEdges))->___m_Buffer, L_80);
@@ -4281,6 +4662,7 @@ IL_0170:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:137>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_87 = ___0_connectedTri;
 		int32_t L_88 = V_2;
 		int32_t L_89 = V_1;
@@ -4295,21 +4677,26 @@ IL_0170:
 		memset((&L_95), 0, sizeof(L_95));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_95), L_91, L_94, 0, 0, NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_87)->___m_Buffer, L_88, (L_95));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:138>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_96 = ___2_checkSet;
 		int32_t L_97 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_96)->___m_Buffer, L_97, (1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:139>
 		V_3 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:140>
 		goto IL_01d0;
 	}
 
 IL_01c1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:123>
 		int32_t L_98 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_98, 1));
 	}
 
 IL_01c7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:123>
 		int32_t L_99 = V_4;
 		int32_t L_100 = ___4_triangleCount;
 		if ((((int32_t)L_99) < ((int32_t)L_100)))
@@ -4320,6 +4707,7 @@ IL_01c7:
 
 IL_01d0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:143>
 		bool L_101 = V_3;
 		if (L_101)
 		{
@@ -4327,17 +4715,20 @@ IL_01d0:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:144>
 		return (bool)0;
 	}
 
 IL_01d5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:100>
 		int32_t L_102 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_102, 1));
 	}
 
 IL_01d9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:100>
 		int32_t L_103 = V_2;
 		int32_t L_104 = ___4_triangleCount;
 		if ((((int32_t)L_103) < ((int32_t)L_104)))
@@ -4346,10 +4737,11 @@ IL_01d9:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:147>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57142
+// Method Definition Index: 57307
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Smoothen_Condition_m383E3A926EA8BB2C22CABF4DDE173FA378E720E2 (int32_t ___0_allocator, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___1_pgPoints, int32_t ___2_pgPointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___3_pgEdges, int32_t ___4_pgEdgeCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___5_vertices, int32_t* ___6_vertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___7_indices, int32_t* ___8_indexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4364,7 +4756,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Smoothen_Condition_m383E3A926EA8BB2C22CA
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
 	CHECKED_LOCAL(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -4409,47 +4800,68 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Smoothen_Condition_m383E3A926EA8BB2C22CA
 	int32_t V_31 = 0;
 	int32_t G_B22_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_0 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_1 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_2 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_3 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_4 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_5 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_6 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:156>
 		V_7 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:157>
 		V_8 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:157>
 		V_9 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:158>
 		V_10 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:158>
 		V_11 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:158>
 		V_12 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:159>
 		int32_t* L_0 = ___8_indexCount;
 		int32_t L_1 = *(L_0);
 		int32_t L_2 = ___0_allocator;
 		NativeArray_1__ctor_m331F4361F5DED80035F1E88BBDB17651FE6AA547((&V_13), L_1, L_2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:160>
 		int32_t* L_3 = ___8_indexCount;
 		int32_t L_4 = *(L_3);
 		int32_t L_5 = ___0_allocator;
 		NativeArray_1__ctor_m50971E9B8D8AF92EDA11A7758F8578FB42821251((&V_14), L_4, L_5, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:161>
 		int32_t* L_6 = ___8_indexCount;
 		int32_t L_7 = *(L_6);
 		int32_t L_8 = ___0_allocator;
 		NativeArray_1__ctor_m50971E9B8D8AF92EDA11A7758F8578FB42821251((&V_15), L_7, L_8, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:162>
 		int32_t* L_9 = ___6_vertexCount;
 		int32_t L_10 = *(L_9);
 		int32_t L_11 = ___0_allocator;
 		NativeArray_1__ctor_m50971E9B8D8AF92EDA11A7758F8578FB42821251((&V_16), L_10, L_11, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:163>
 		int32_t* L_12 = ___8_indexCount;
 		int32_t L_13 = *(L_12);
 		int32_t L_14 = ___0_allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_17), L_13, L_14, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:164>
 		int32_t* L_15 = ___8_indexCount;
 		int32_t L_16 = *(L_15);
 		int32_t L_17 = ___0_allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_18), L_16, L_17, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:165>
 		int32_t* L_18 = ___6_vertexCount;
 		int32_t L_19 = *(L_18);
 		int32_t L_20 = ___0_allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_19), L_19, L_20, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:166>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_21 = ___5_vertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_22 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_21);
 		int32_t* L_23 = ___6_vertexCount;
@@ -4460,9 +4872,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Smoothen_Condition_m383E3A926EA8BB2C22CA
 		int32_t L_28 = *(L_27);
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_BuildTrianglesAndEdges_m0E87C5AF269DFD28AA826B3CDD3716333D10D8DC(L_22, L_24, L_26, L_28, (&V_13), (&V_10), (&V_14), (&V_11), (&V_0), (&V_4), (&V_2), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:167>
 		int32_t L_29 = V_11;
 		int32_t L_30 = ___0_allocator;
 		NativeArray_1__ctor_m50971E9B8D8AF92EDA11A7758F8578FB42821251((&V_20), L_29, L_30, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:172>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62 L_31 = V_14;
 		void* L_32;
 		L_32 = NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_Tisint4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90_mBA47EA31CB10113AF51C36FA4975ECA4003124A6_inline(L_31, NULL);
@@ -4470,31 +4884,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Smoothen_Condition_m383E3A926EA8BB2C22CA
 		il2cpp_codegen_initobj((&V_23), sizeof(DelaEdgeCompare_tCEAE5F33AD67D6323446F6D521EB3D3664EE3997));
 		DelaEdgeCompare_tCEAE5F33AD67D6323446F6D521EB3D3664EE3997 L_34 = V_23;
 		ModuleHandle_InsertionSort_Tisint4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90_TisDelaEdgeCompare_tCEAE5F33AD67D6323446F6D521EB3D3664EE3997_mEC2C16531C2D6AF3116827EB3CB21BCF0CD7AC22(L_32, 0, ((int32_t)il2cpp_codegen_subtract(L_33, 1)), L_34, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:178>
 		CHECKED_LOCAL_INIT(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticInit,(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Smoothen_RefineEdges_mFE7B0B0BBFA33DD22ACB4B6DD191A77430ACEAC0((&V_20), (&V_14), (&V_11), (&V_15), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:181>
 		V_24 = 0;
 		goto IL_01ca;
 	}
 
 IL_00f9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:185>
 		int32_t L_35 = V_24;
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62 L_36 = V_14;
 		int32_t L_37 = V_11;
 		CHECKED_LOCAL_INIT(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticInit,(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Smoothen_GetAffectingEdges_mA3AC7CDFDF146FBD210F74C5C7E096B4E2E1970C(L_35, L_36, L_37, (&V_18), (&V_17), (&V_12), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:186>
 		int32_t L_38 = V_12;
 		V_25 = (bool)((!(((uint32_t)L_38) <= ((uint32_t)0)))? 1 : 0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:189>
 		V_26 = 0;
 		goto IL_014e;
 	}
 
 IL_0116:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:192>
 		int32_t L_39 = V_26;
 		int32_t L_40;
 		L_40 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_18))->___m_Buffer, L_39);
 		V_27 = L_40;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:193>
 		int32_t L_41 = V_27;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_42;
 		L_42 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, ((&V_14))->___m_Buffer, L_41);
@@ -4517,18 +4938,22 @@ IL_0116:
 
 IL_0143:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:195>
 		V_25 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:196>
 		goto IL_0154;
 	}
 
 IL_0148:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:189>
 		int32_t L_47 = V_26;
 		V_26 = ((int32_t)il2cpp_codegen_add(L_47, 1));
 	}
 
 IL_014e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:189>
 		int32_t L_48 = V_26;
 		int32_t L_49 = V_12;
 		if ((((int32_t)L_48) < ((int32_t)L_49)))
@@ -4539,6 +4964,7 @@ IL_014e:
 
 IL_0154:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:201>
 		bool L_50 = V_25;
 		if (!L_50)
 		{
@@ -4546,12 +4972,14 @@ IL_0154:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:203>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62 L_51 = V_15;
 		int32_t L_52 = V_12;
 		CHECKED_LOCAL_INIT(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticInit,(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_53;
 		L_53 = Smoothen_ConnectTriangles_m6990DF7A3A27EECC6B35C129736B52881A5848EF((&V_16), (&V_18), (&V_17), L_51, L_52, NULL);
 		V_8 = L_53;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:204>
 		bool L_54 = V_8;
 		if (!L_54)
 		{
@@ -4559,28 +4987,35 @@ IL_0154:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:209>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_55 = ((float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_StaticFields*)il2cpp_codegen_static_fields_for(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_il2cpp_TypeInfo_var))->___zero;
 		V_28 = L_55;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:210>
 		V_29 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:210>
 		V_30 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:211>
 		V_31 = 0;
 		goto IL_01a3;
 	}
 
 IL_0187:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:213>
 		int32_t L_56 = V_31;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_57;
 		L_57 = IL2CPP_NATIVEARRAY_GET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, ((&V_16))->___m_Buffer, L_56);
 		NativeArray_1_tFCD22FDBFAF7DF7153A54881DCA04F98B3D0C5FB L_58 = V_13;
 		CHECKED_LOCAL_INIT(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticInit,(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		Smoothen_CentroidByPolygon_mA6A11D6B227D9C3B06B320001A359DE43ED438B8(L_57, L_58, (&V_28), (&V_29), (&V_30), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:211>
 		int32_t L_59 = V_31;
 		V_31 = ((int32_t)il2cpp_codegen_add(L_59, 1));
 	}
 
 IL_01a3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:211>
 		int32_t L_60 = V_31;
 		int32_t L_61 = V_12;
 		if ((((int32_t)L_60) < ((int32_t)L_61)))
@@ -4589,11 +5024,13 @@ IL_01a3:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:215>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_62 = V_28;
 		float L_63 = V_29;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_64;
 		L_64 = float2_op_Division_m0BDAEF95F8BFBD6A8C44402E534AA625E3920DFB_inline(L_62, ((float)il2cpp_codegen_multiply((3.0f), L_63)), NULL);
 		V_28 = L_64;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:216>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_65 = ___1_pgPoints;
 		int32_t L_66 = V_24;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_67 = V_28;
@@ -4602,12 +5039,14 @@ IL_01a3:
 
 IL_01c4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:181>
 		int32_t L_68 = V_24;
 		V_24 = ((int32_t)il2cpp_codegen_add(L_68, 1));
 	}
 
 IL_01ca:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:181>
 		int32_t L_69 = V_24;
 		int32_t* L_70 = ___6_vertexCount;
 		int32_t L_71 = *(L_70);
@@ -4619,17 +5058,23 @@ IL_01ca:
 
 IL_01d4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:222>
 		int32_t* L_72 = ___8_indexCount;
 		int32_t L_73 = *(L_72);
 		V_21 = L_73;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:222>
 		int32_t* L_74 = ___6_vertexCount;
 		int32_t L_75 = *(L_74);
 		V_22 = L_75;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:223>
 		int32_t* L_76 = ___8_indexCount;
 		*(L_76) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:223>
 		int32_t* L_77 = ___6_vertexCount;
 		*(L_77) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:223>
 		V_10 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:224>
 		bool L_78 = V_8;
 		if (!L_78)
 		{
@@ -4637,6 +5082,7 @@ IL_01d4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:226>
 		int32_t L_79 = ___0_allocator;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_80 = ___1_pgPoints;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_81 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_80);
@@ -4650,6 +5096,7 @@ IL_01d4:
 		bool L_89;
 		L_89 = Tessellator_Tessellate_m8BDD691BB7C50A228E620CB5EC752DDEF30DD0BA(L_79, L_81, L_82, L_83, L_84, L_85, L_86, L_87, L_88, NULL);
 		V_9 = L_89;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:227>
 		bool L_90 = V_9;
 		if (!L_90)
 		{
@@ -4657,6 +5104,7 @@ IL_01d4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:228>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_91 = ___5_vertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_92 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_91);
 		int32_t* L_93 = ___6_vertexCount;
@@ -4671,6 +5119,7 @@ IL_01d4:
 
 IL_0234:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:230>
 		bool L_99 = V_9;
 		if (!L_99)
 		{
@@ -4708,14 +5157,23 @@ IL_0251:
 
 IL_0253:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:234>
 		NativeArray_1_Dispose_mA27E26AE2C01F85D048DF595A0B091D9AB2F85F1((&V_13), NativeArray_1_Dispose_mA27E26AE2C01F85D048DF595A0B091D9AB2F85F1_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:235>
 		NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771((&V_14), NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:236>
 		NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771((&V_20), NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:237>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_17), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:238>
 		NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771((&V_15), NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:239>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_18), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:240>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_19), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:241>
 		NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771((&V_16), NativeArray_1_Dispose_mA250748871471E5981068DD1C8B28705A2568771_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:242>
 		bool L_106 = V_9;
 		if (!L_106)
 		{
@@ -4743,7 +5201,7 @@ IL_029e:
 		return (bool)0;
 	}
 }
-// Method Definition Index: 57143
+// Method Definition Index: 57308
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen__cctor_m791310A7CA48EF742E6EDC2437467F6684AEC333 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4752,9 +5210,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen__cctor_m791310A7CA48EF742E6EDC2
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:12>
 		((Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticFields*)il2cpp_codegen_static_fields_for(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var))->___kMaxAreaTolerance = (1.84200001f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Smoothen.cs:13>
 		((Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticFields*)il2cpp_codegen_static_fields_for(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var))->___kMaxEdgeTolerance = (2.48200011f);
 		return;
 	}
@@ -4767,7 +5226,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Smoothen__cctor_m791310A7CA48EF742E6EDC2
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57144
+// Method Definition Index: 57309
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Tessellator_FindSplit_m5F9EDC12197968CFF587BFFDFBF5A6B1FEE6DAEE (UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 ___0_hull, UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC ___1_edge, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4777,10 +5236,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Tessellator_FindSplit_m5F9EDC12197968CF
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:54>
 		V_0 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:55>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_0 = ___0_hull;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = L_0.___a;
 		float L_2 = L_1.___x;
@@ -4793,6 +5253,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Tessellator_FindSplit_m5F9EDC12197968CF
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:57>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_6 = ___0_hull;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7 = L_6.___a;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_8 = ___0_hull;
@@ -4808,6 +5269,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Tessellator_FindSplit_m5F9EDC12197968CF
 
 IL_0038:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:61>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_13 = ___1_edge;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_14 = L_13.___b;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_15 = ___1_edge;
@@ -4822,6 +5284,7 @@ IL_0038:
 
 IL_0050:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:64>
 		float L_20 = V_0;
 		if ((((float)(0.0f)) == ((float)L_20)))
 		{
@@ -4829,12 +5292,14 @@ IL_0050:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:66>
 		float L_21 = V_0;
 		return L_21;
 	}
 
 IL_005a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:69>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_22 = ___1_edge;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_23 = L_22.___b;
 		float L_24 = L_23.___x;
@@ -4847,6 +5312,7 @@ IL_005a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:71>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_28 = ___0_hull;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_29 = L_28.___a;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_30 = ___0_hull;
@@ -4862,6 +5328,7 @@ IL_005a:
 
 IL_008c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:75>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_35 = ___1_edge;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_36 = L_35.___b;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_37 = ___1_edge;
@@ -4876,6 +5343,7 @@ IL_008c:
 
 IL_00a4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:78>
 		float L_42 = V_0;
 		if ((((float)(0.0f)) == ((float)L_42)))
 		{
@@ -4883,12 +5351,14 @@ IL_00a4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:80>
 		float L_43 = V_0;
 		return L_43;
 	}
 
 IL_00ae:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:82>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_44 = ___0_hull;
 		int32_t L_45 = L_44.___idx;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_46 = ___1_edge;
@@ -4897,17 +5367,18 @@ IL_00ae:
 		return L_48;
 	}
 }
-// Method Definition Index: 57145
+// Method Definition Index: 57310
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_SetAllocator_mA4EFB517CD81B43761BABF846BB8D8BC0368A13A (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:105>
 		int32_t L_0 = ___0_allocator;
 		__this->___m_Allocator = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:106>
 		return;
 	}
 }
-// Method Definition Index: 57146
+// Method Definition Index: 57311
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_AddPoint_mAB19DA3326D88E766FFF17E817C90375FA40F33F (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB ___0_hulls, int32_t ___1_hullCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___2_points, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___3_p, int32_t ___4_idx, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -4918,7 +5389,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_AddPoint_mAB19DA3326D88E766F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	TestHullPointL_tAE58E2065B3D583CCB5D80E3B80B74BF52A8E8FA V_2;
@@ -4935,6 +5405,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_AddPoint_mAB19DA3326D88E766F
 	int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 V_9;
 	memset((&V_9), 0, sizeof(V_9));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:110>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_0 = ___0_hulls;
 		int32_t L_1 = ___1_hullCount;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___3_p;
@@ -4944,6 +5415,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_AddPoint_mAB19DA3326D88E766F
 		int32_t L_4;
 		L_4 = ModuleHandle_GetLower_TisUHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851_Tisfloat2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_TisTestHullPointL_tAE58E2065B3D583CCB5D80E3B80B74BF52A8E8FA_m4B6506B5B16A04DE61D0BEE8C06B0BDB0A5AB991(L_0, L_1, L_2, L_3, NULL);
 		V_0 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:111>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_5 = ___0_hulls;
 		int32_t L_6 = ___1_hullCount;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7 = ___3_p;
@@ -4952,6 +5424,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_AddPoint_mAB19DA3326D88E766F
 		int32_t L_9;
 		L_9 = ModuleHandle_GetUpper_TisUHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851_Tisfloat2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_TisTestHullPointU_t415DB559F465435D84A2A2AB72C46AA1FFFC0ACA_m4BB1C58C5FE148F5686EABEEEC54CA255CA51A8B(L_5, L_6, L_7, L_8, NULL);
 		V_1 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:112>
 		int32_t L_10 = V_0;
 		if ((((int32_t)L_10) < ((int32_t)0)))
 		{
@@ -4968,11 +5441,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_AddPoint_mAB19DA3326D88E766F
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:113>
 		return (bool)0;
 	}
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:114>
 		int32_t L_12 = V_0;
 		V_4 = L_12;
 		goto IL_0222;
@@ -4980,10 +5455,12 @@ IL_0030:
 
 IL_0038:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:116>
 		int32_t L_13 = V_4;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_14;
 		L_14 = IL2CPP_NATIVEARRAY_GET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_hulls))->___m_Buffer, L_13);
 		V_5 = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:118>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_15 = V_5;
 		int32_t L_16 = L_15.___ilcount;
 		V_6 = L_16;
@@ -4992,19 +5469,24 @@ IL_0038:
 
 IL_004e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:121>
 		il2cpp_codegen_initobj((&V_7), sizeof(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:122>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_17 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___ilarray);
 		int32_t L_18 = V_6;
 		int32_t L_19;
 		L_19 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_17, ((int32_t)il2cpp_codegen_subtract(L_18, 1)), NULL);
 		(&V_7)->___x = L_19;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:123>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_20 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___ilarray);
 		int32_t L_21 = V_6;
 		int32_t L_22;
 		L_22 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_20, ((int32_t)il2cpp_codegen_subtract(L_21, 2)), NULL);
 		(&V_7)->___y = L_22;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:124>
 		int32_t L_23 = ___4_idx;
 		(&V_7)->___z = L_23;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:125>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B* L_24 = (Array_1_tA484464E515777F9ED9D26DB75195C55A786304B*)(&__this->___m_Cells);
 		int32_t L_25 = __this->___m_CellCount;
 		V_8 = L_25;
@@ -5013,12 +5495,14 @@ IL_004e:
 		int32_t L_27 = V_8;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_28 = V_7;
 		Array_1_set_Item_m058264C0AD6379AAF812B572C2883ADE494D2038(L_24, L_27, L_28, Array_1_set_Item_m058264C0AD6379AAF812B572C2883ADE494D2038_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:126>
 		int32_t L_29 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_29, 1));
 	}
 
 IL_00b4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:119>
 		int32_t L_30 = V_6;
 		if ((((int32_t)L_30) <= ((int32_t)1)))
 		{
@@ -5050,8 +5534,10 @@ IL_00b4:
 
 IL_00f8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:129>
 		int32_t L_41 = V_6;
 		(&V_5)->___ilcount = ((int32_t)il2cpp_codegen_add(L_41, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:130>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_42 = V_5;
 		int32_t L_43 = L_42.___ilcount;
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_44 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___ilarray);
@@ -5063,15 +5549,18 @@ IL_00f8:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:131>
 		return (bool)0;
 	}
 
 IL_011a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:132>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_46 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___ilarray);
 		int32_t L_47 = V_6;
 		int32_t L_48 = ___4_idx;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_46, L_47, L_48, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:134>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_49 = V_5;
 		int32_t L_50 = L_49.___iucount;
 		V_6 = L_50;
@@ -5080,19 +5569,24 @@ IL_011a:
 
 IL_0135:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:137>
 		il2cpp_codegen_initobj((&V_9), sizeof(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:138>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_51 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___iuarray);
 		int32_t L_52 = V_6;
 		int32_t L_53;
 		L_53 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_51, ((int32_t)il2cpp_codegen_subtract(L_52, 2)), NULL);
 		(&V_9)->___x = L_53;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:139>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_54 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___iuarray);
 		int32_t L_55 = V_6;
 		int32_t L_56;
 		L_56 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_54, ((int32_t)il2cpp_codegen_subtract(L_55, 1)), NULL);
 		(&V_9)->___y = L_56;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:140>
 		int32_t L_57 = ___4_idx;
 		(&V_9)->___z = L_57;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:141>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B* L_58 = (Array_1_tA484464E515777F9ED9D26DB75195C55A786304B*)(&__this->___m_Cells);
 		int32_t L_59 = __this->___m_CellCount;
 		V_8 = L_59;
@@ -5101,12 +5595,14 @@ IL_0135:
 		int32_t L_61 = V_8;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_62 = V_9;
 		Array_1_set_Item_m058264C0AD6379AAF812B572C2883ADE494D2038(L_58, L_61, L_62, Array_1_set_Item_m058264C0AD6379AAF812B572C2883ADE494D2038_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:142>
 		int32_t L_63 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_63, 1));
 	}
 
 IL_019b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:135>
 		int32_t L_64 = V_6;
 		if ((((int32_t)L_64) <= ((int32_t)1)))
 		{
@@ -5138,8 +5634,10 @@ IL_019b:
 
 IL_01df:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:145>
 		int32_t L_75 = V_6;
 		(&V_5)->___iucount = ((int32_t)il2cpp_codegen_add(L_75, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:146>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_76 = V_5;
 		int32_t L_77 = L_76.___iucount;
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_78 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___iuarray);
@@ -5151,24 +5649,29 @@ IL_01df:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:147>
 		return (bool)0;
 	}
 
 IL_0201:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:148>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_80 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___iuarray);
 		int32_t L_81 = V_6;
 		int32_t L_82 = ___4_idx;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_80, L_81, L_82, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:150>
 		int32_t L_83 = V_4;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_84 = V_5;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_hulls))->___m_Buffer, L_83, (L_84));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:114>
 		int32_t L_85 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_85, 1));
 	}
 
 IL_0222:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:114>
 		int32_t L_86 = V_4;
 		int32_t L_87 = V_1;
 		if ((((int32_t)L_86) < ((int32_t)L_87)))
@@ -5177,15 +5680,16 @@ IL_0222:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:152>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57147
+// Method Definition Index: 57312
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_InsertHull_mA0D31C26E379E43890EF01267BBCF159EF6709DA (NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB ___0_Hulls, int32_t ___1_Pos, int32_t* ___2_Count, UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 ___3_Value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:157>
 		int32_t* L_0 = ___2_Count;
 		int32_t L_1 = *(L_0);
 		int32_t L_2;
@@ -5196,6 +5700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_InsertHull_mA0D31C26E379E438
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:159>
 		int32_t* L_3 = ___2_Count;
 		int32_t L_4 = *(L_3);
 		V_0 = L_4;
@@ -5204,17 +5709,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_InsertHull_mA0D31C26E379E438
 
 IL_0012:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:160>
 		int32_t L_5 = V_0;
 		int32_t L_6 = V_0;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_Hulls))->___m_Buffer, ((int32_t)il2cpp_codegen_subtract(L_6, 1)));
 		IL2CPP_NATIVEARRAY_SET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_Hulls))->___m_Buffer, L_5, (L_7));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:159>
 		int32_t L_8 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_8, 1));
 	}
 
 IL_0028:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:159>
 		int32_t L_9 = V_0;
 		int32_t L_10 = ___1_Pos;
 		if ((((int32_t)L_9) > ((int32_t)L_10)))
@@ -5223,9 +5731,11 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:161>
 		int32_t L_11 = ___1_Pos;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_12 = ___3_Value;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_Hulls))->___m_Buffer, L_11, (L_12));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:162>
 		int32_t* L_13 = ___2_Count;
 		int32_t* L_14 = ___2_Count;
 		int32_t L_15 = *(L_14);
@@ -5234,15 +5744,16 @@ IL_0028:
 
 IL_003b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:164>
 		return;
 	}
 }
-// Method Definition Index: 57148
+// Method Definition Index: 57313
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_EraseHull_mEADD90B971E77BA46095C0D1AF8048DD7CCA8555 (NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB ___0_Hulls, int32_t ___1_Pos, int32_t* ___2_Count, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:168>
 		int32_t* L_0 = ___2_Count;
 		int32_t L_1 = *(L_0);
 		int32_t L_2;
@@ -5253,6 +5764,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_EraseHull_mEADD90B971E77BA46
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:170>
 		int32_t L_3 = ___1_Pos;
 		V_0 = L_3;
 		goto IL_0025;
@@ -5260,17 +5772,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_EraseHull_mEADD90B971E77BA46
 
 IL_000f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:171>
 		int32_t L_4 = V_0;
 		int32_t L_5 = V_0;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_6;
 		L_6 = IL2CPP_NATIVEARRAY_GET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_Hulls))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_5, 1)));
 		IL2CPP_NATIVEARRAY_SET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_Hulls))->___m_Buffer, L_4, (L_6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:170>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:170>
 		int32_t L_8 = V_0;
 		int32_t* L_9 = ___2_Count;
 		int32_t L_10 = *(L_9);
@@ -5280,6 +5795,7 @@ IL_0025:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:172>
 		int32_t* L_11 = ___2_Count;
 		int32_t* L_12 = ___2_Count;
 		int32_t L_13 = *(L_12);
@@ -5288,10 +5804,11 @@ IL_0025:
 
 IL_0032:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:174>
 		return;
 	}
 }
-// Method Definition Index: 57149
+// Method Definition Index: 57314
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_SplitHulls_m4B04A2DAA95245E5F9B828C031BADDC5D1B9430E (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB ___0_hulls, int32_t* ___1_hullCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___2_points, UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC ___3_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5301,7 +5818,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_SplitHulls_m4B04A2DAA95245E5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -5312,6 +5828,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_SplitHulls_m4B04A2DAA95245E5
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t V_5 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:178>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_0 = ___0_hulls;
 		int32_t* L_1 = ___1_hullCount;
 		int32_t L_2 = *(L_1);
@@ -5322,6 +5839,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_SplitHulls_m4B04A2DAA95245E5
 		int32_t L_5;
 		L_5 = ModuleHandle_GetLower_TisUHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851_TisUEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC_TisTestHullEventLe_t31D7AEAE7A81060DE460C78D58BB8E7A28034189_mC3F10C6FAE428296725AA03EE5FE0ABB1AD5BD9E(L_0, L_2, L_3, L_4, NULL);
 		V_0 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:179>
 		int32_t L_6 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)0)))
 		{
@@ -5329,30 +5847,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_SplitHulls_m4B04A2DAA95245E5
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:180>
 		return (bool)0;
 	}
 
 IL_001b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:182>
 		int32_t L_7 = V_0;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_8;
 		L_8 = IL2CPP_NATIVEARRAY_GET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_hulls))->___m_Buffer, L_7);
 		V_1 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:185>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_9 = ___3_evt;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_10 = L_9.___a;
 		(&V_2)->___a = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:186>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_11 = ___3_evt;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_12 = L_11.___b;
 		(&V_2)->___b = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:187>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_13 = ___3_evt;
 		int32_t L_14 = L_13.___idx;
 		(&V_2)->___idx = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:189>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_15 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_1)->___iuarray);
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_16 = V_1;
 		int32_t L_17 = L_16.___iucount;
 		int32_t L_18;
 		L_18 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_15, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), NULL);
 		V_3 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:190>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_19 = __this->___m_IUArray;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_20 = V_2;
 		int32_t L_21 = L_20.___idx;
@@ -5362,15 +5887,18 @@ IL_001b:
 		memset((&L_24), 0, sizeof(L_24));
 		ArraySlice_1__ctor_mA775522269234B2F4DC5CD91AB8D9EF84B631D4C((&L_24), L_19, ((int32_t)il2cpp_codegen_multiply(L_21, L_22)), L_23, NULL);
 		(&V_2)->___iuarray = L_24;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:191>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_25 = V_1;
 		int32_t L_26 = L_25.___iucount;
 		(&V_2)->___iucount = L_26;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:192>
 		V_5 = 0;
 		goto IL_00bc;
 	}
 
 IL_009a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:193>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_27 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_2)->___iuarray);
 		int32_t L_28 = V_5;
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_29 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_1)->___iuarray);
@@ -5378,12 +5906,14 @@ IL_009a:
 		int32_t L_31;
 		L_31 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_29, L_30, NULL);
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_27, L_28, L_31, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:192>
 		int32_t L_32 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_32, 1));
 	}
 
 IL_00bc:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:192>
 		int32_t L_33 = V_5;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_34 = V_2;
 		int32_t L_35 = L_34.___iucount;
@@ -5393,13 +5923,17 @@ IL_00bc:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:194>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_36 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_1)->___iuarray);
 		int32_t L_37 = V_3;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_36, 0, L_37, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:195>
 		(&V_1)->___iucount = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:196>
 		int32_t L_38 = V_0;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_39 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_hulls))->___m_Buffer, L_38, (L_39));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:198>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_40 = __this->___m_ILArray;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_41 = V_2;
 		int32_t L_42 = L_41.___idx;
@@ -5409,19 +5943,23 @@ IL_00bc:
 		memset((&L_45), 0, sizeof(L_45));
 		ArraySlice_1__ctor_mA775522269234B2F4DC5CD91AB8D9EF84B631D4C((&L_45), L_40, ((int32_t)il2cpp_codegen_multiply(L_42, L_43)), L_44, NULL);
 		(&V_2)->___ilarray = L_45;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:199>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_46 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_2)->___ilarray);
 		int32_t L_47 = V_3;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_46, 0, L_47, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:200>
 		(&V_2)->___ilcount = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:202>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_48 = ___0_hulls;
 		int32_t L_49 = V_0;
 		int32_t* L_50 = ___1_hullCount;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_51 = V_2;
 		Tessellator_InsertHull_mA0D31C26E379E43890EF01267BBCF159EF6709DA(L_48, ((int32_t)il2cpp_codegen_add(L_49, 1)), L_50, L_51, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:203>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57150
+// Method Definition Index: 57315
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_MergeHulls_m946C8DE8C50075B3C6C5509C01EE6BC75A4AB9BC (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB ___0_hulls, int32_t* ___1_hullCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___2_points, UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC ___3_evt, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5431,7 +5969,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_MergeHulls_m946C8DE8C50075B3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -5443,14 +5980,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_MergeHulls_m946C8DE8C50075B3
 	memset((&V_4), 0, sizeof(V_4));
 	int32_t V_5 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:208>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_0 = ___3_evt;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = L_0.___a;
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:209>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_2 = ___3_evt;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = L_2.___b;
 		(&___3_evt)->___a = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:210>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = V_0;
 		(&___3_evt)->___b = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:211>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_5 = ___0_hulls;
 		int32_t* L_6 = ___1_hullCount;
 		int32_t L_7 = *(L_6);
@@ -5461,6 +6002,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_MergeHulls_m946C8DE8C50075B3
 		int32_t L_10;
 		L_10 = ModuleHandle_GetEqual_TisUHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851_TisUEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC_TisTestHullEventE_tF3DB94D59A3B6C351ADA0E8B205F3BF010C2D683_m24C563417C21F331C36B4646250055BB7AE9BDDE(L_5, L_7, L_8, L_9, NULL);
 		V_1 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:212>
 		int32_t L_11 = V_1;
 		if ((((int32_t)L_11) >= ((int32_t)0)))
 		{
@@ -5468,28 +6010,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_MergeHulls_m946C8DE8C50075B3
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:213>
 		return (bool)0;
 	}
 
 IL_0039:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:215>
 		int32_t L_12 = V_1;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_13;
 		L_13 = IL2CPP_NATIVEARRAY_GET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_hulls))->___m_Buffer, L_12);
 		V_2 = L_13;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:216>
 		int32_t L_14 = V_1;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_15;
 		L_15 = IL2CPP_NATIVEARRAY_GET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_hulls))->___m_Buffer, ((int32_t)il2cpp_codegen_subtract(L_14, 1)));
 		V_3 = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:218>
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_16 = V_2;
 		int32_t L_17 = L_16.___iucount;
 		(&V_3)->___iucount = L_17;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:219>
 		V_5 = 0;
 		goto IL_0081;
 	}
 
 IL_005f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:220>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_18 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_3)->___iuarray);
 		int32_t L_19 = V_5;
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_20 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_2)->___iuarray);
@@ -5497,12 +6045,14 @@ IL_005f:
 		int32_t L_22;
 		L_22 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_20, L_21, NULL);
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_18, L_19, L_22, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:219>
 		int32_t L_23 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_23, 1));
 	}
 
 IL_0081:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:219>
 		int32_t L_24 = V_5;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_25 = V_3;
 		int32_t L_26 = L_25.___iucount;
@@ -5512,34 +6062,40 @@ IL_0081:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:222>
 		int32_t L_27 = V_1;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_28 = V_3;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&___0_hulls))->___m_Buffer, ((int32_t)il2cpp_codegen_subtract(L_27, 1)), (L_28));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:223>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_29 = ___0_hulls;
 		int32_t L_30 = V_1;
 		int32_t* L_31 = ___1_hullCount;
 		Tessellator_EraseHull_mEADD90B971E77BA46095C0D1AF8048DD7CCA8555(L_29, L_30, L_31, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:224>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57151
+// Method Definition Index: 57316
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_InsertUniqueEdge_mE0AA427496701AFFF4A46FEAAB4EB5D0FAB2EC4C (NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___0_edges, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_e, int32_t* ___2_edgeCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:229>
 		il2cpp_codegen_initobj((&V_0), sizeof(TessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:230>
 		V_1 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:231>
 		V_2 = 0;
 		goto IL_0026;
 	}
 
 IL_000e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:232>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___1_e;
 		int32_t L_1 = V_2;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2;
@@ -5552,17 +6108,20 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:233>
 		V_1 = (bool)0;
 	}
 
 IL_0022:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:231>
 		int32_t L_4 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:231>
 		bool L_5 = V_1;
 		if (!L_5)
 		{
@@ -5581,6 +6140,7 @@ IL_0026:
 
 IL_002e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:234>
 		bool L_9 = V_1;
 		if (!L_9)
 		{
@@ -5588,6 +6148,7 @@ IL_002e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:235>
 		int32_t* L_10 = ___2_edgeCount;
 		int32_t* L_11 = ___2_edgeCount;
 		int32_t L_12 = *(L_11);
@@ -5601,10 +6162,11 @@ IL_002e:
 
 IL_0042:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:236>
 		return;
 	}
 }
-// Method Definition Index: 57152
+// Method Definition Index: 57317
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_PrepareDelaunay_m7C667C8DB02C5FC7BC6F03B239CC277C4718965D (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___0_edges, int32_t ___1_edgeCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5615,7 +6177,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_PrepareDelaunay_m7C667C8DB02
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -5648,14 +6209,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_PrepareDelaunay_m7C667C8DB02
 	int32_t G_B7_0 = 0;
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* G_B7_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:240>
 		int32_t L_0 = __this->___m_CellCount;
 		__this->___m_StarCount = ((int32_t)il2cpp_codegen_multiply(L_0, 3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:241>
 		int32_t L_1 = __this->___m_StarCount;
 		int32_t L_2 = __this->___m_Allocator;
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131 L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		NativeArray_1__ctor_mA2FACB91AF9AD23B365CDDF980FBC5C59D67EF44((&L_3), L_1, L_2, 1, NULL);
 		__this->___m_Stars = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:242>
 		int32_t L_4 = __this->___m_StarCount;
 		int32_t L_5 = __this->___m_StarCount;
 		int32_t L_6 = __this->___m_Allocator;
@@ -5663,20 +6227,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_PrepareDelaunay_m7C667C8DB02
 		memset((&L_7), 0, sizeof(L_7));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_7), ((int32_t)il2cpp_codegen_multiply(L_4, L_5)), L_6, 0, NULL);
 		__this->___m_SPArray = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:244>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:245>
 		int32_t L_8 = __this->___m_StarCount;
 		int32_t L_9 = __this->___m_Allocator;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_1), L_8, L_9, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:248>
 		V_2 = 0;
 		goto IL_00ff;
 	}
 
 IL_0062:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:250>
 		int32_t L_10 = V_2;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&___0_edges))->___m_Buffer, L_10);
 		V_3 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:251>
 		int32_t L_12 = V_2;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_13;
 		L_13 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&___0_edges))->___m_Buffer, L_12);
@@ -5715,6 +6284,7 @@ IL_0098:
 IL_00a5:
 	{
 		G_B4_1->___x = G_B4_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:252>
 		int32_t L_24 = V_2;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_25;
 		L_25 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&___0_edges))->___m_Buffer, L_24);
@@ -5753,18 +6323,22 @@ IL_00d7:
 IL_00e4:
 	{
 		G_B7_1->___y = G_B7_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:253>
 		int32_t L_36 = V_2;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_37 = V_3;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&___0_edges))->___m_Buffer, L_36, (L_37));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:254>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_38 = V_1;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_39 = V_3;
 		Tessellator_InsertUniqueEdge_mE0AA427496701AFFF4A46FEAAB4EB5D0FAB2EC4C(L_38, L_39, (&V_0), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:248>
 		int32_t L_40 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_40, 1));
 	}
 
 IL_00ff:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:248>
 		int32_t L_41 = V_2;
 		int32_t L_42 = ___1_edgeCount;
 		if ((((int32_t)L_41) < ((int32_t)L_42)))
@@ -5773,30 +6347,35 @@ IL_00ff:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:257>
 		int32_t L_43 = V_0;
 		int32_t L_44 = __this->___m_Allocator;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_45;
 		memset((&L_45), 0, sizeof(L_45));
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&L_45), L_43, L_44, 1, NULL);
 		__this->___m_Edges = L_45;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:258>
 		V_4 = 0;
 		goto IL_013a;
 	}
 
 IL_011e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:259>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_46 = (NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)(&__this->___m_Edges);
 		int32_t L_47 = V_4;
 		int32_t L_48 = V_4;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_49;
 		L_49 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&V_1))->___m_Buffer, L_48);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, (L_46)->___m_Buffer, L_47, (L_49));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:258>
 		int32_t L_50 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_50, 1));
 	}
 
 IL_013a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:258>
 		int32_t L_51 = V_4;
 		int32_t L_52 = V_0;
 		if ((((int32_t)L_51) < ((int32_t)L_52)))
@@ -5805,7 +6384,9 @@ IL_013a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:260>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_1), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:264>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_53 = __this->___m_Edges;
 		void* L_54;
 		L_54 = NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_mFBD98D652ED1905E2846664F63839A87E887AA32_inline(L_53, NULL);
@@ -5816,17 +6397,20 @@ IL_013a:
 		TessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D L_57 = V_5;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_InsertionSort_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_TisTessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D_m33B34A4DB693449E3C28EF5777FE9C021FC44E66(L_54, 0, ((int32_t)il2cpp_codegen_subtract(L_56, 1)), L_57, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:270>
 		V_6 = 0;
 		goto IL_01c0;
 	}
 
 IL_0173:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:272>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_58 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_59 = V_6;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_60;
 		L_60 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_58)->___m_Buffer, L_59);
 		V_7 = L_60;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:273>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_61 = __this->___m_SPArray;
 		int32_t L_62 = V_6;
 		int32_t L_63 = __this->___m_StarCount;
@@ -5835,17 +6419,21 @@ IL_0173:
 		memset((&L_65), 0, sizeof(L_65));
 		ArraySlice_1__ctor_mA775522269234B2F4DC5CD91AB8D9EF84B631D4C((&L_65), L_61, ((int32_t)il2cpp_codegen_multiply(L_62, L_63)), L_64, NULL);
 		(&V_7)->___points = L_65;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:274>
 		(&V_7)->___pointCount = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:275>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_66 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_67 = V_6;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_68 = V_7;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_66)->___m_Buffer, L_67, (L_68));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:270>
 		int32_t L_69 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_69, 1));
 	}
 
 IL_01c0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:270>
 		int32_t L_70 = V_6;
 		int32_t L_71 = __this->___m_StarCount;
 		if ((((int32_t)L_70) < ((int32_t)L_71)))
@@ -5854,45 +6442,53 @@ IL_01c0:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:279>
 		V_8 = 0;
 		goto IL_032e;
 	}
 
 IL_01d2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:281>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B* L_72 = (Array_1_tA484464E515777F9ED9D26DB75195C55A786304B*)(&__this->___m_Cells);
 		int32_t L_73 = V_8;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_74;
 		L_74 = Array_1_get_Item_m757FC3F70A07C5DB05475C66925EC7457960CE72(L_72, L_73, NULL);
 		int32_t L_75 = L_74.___x;
 		V_9 = L_75;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:282>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B* L_76 = (Array_1_tA484464E515777F9ED9D26DB75195C55A786304B*)(&__this->___m_Cells);
 		int32_t L_77 = V_8;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_78;
 		L_78 = Array_1_get_Item_m757FC3F70A07C5DB05475C66925EC7457960CE72(L_76, L_77, NULL);
 		int32_t L_79 = L_78.___y;
 		V_10 = L_79;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:283>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B* L_80 = (Array_1_tA484464E515777F9ED9D26DB75195C55A786304B*)(&__this->___m_Cells);
 		int32_t L_81 = V_8;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_82;
 		L_82 = Array_1_get_Item_m757FC3F70A07C5DB05475C66925EC7457960CE72(L_80, L_81, NULL);
 		int32_t L_83 = L_82.___z;
 		V_11 = L_83;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:284>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_84 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_85 = V_9;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_86;
 		L_86 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_84)->___m_Buffer, L_85);
 		V_12 = L_86;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:285>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_87 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_88 = V_10;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_89;
 		L_89 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_87)->___m_Buffer, L_88);
 		V_13 = L_89;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:286>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_90 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_91 = V_11;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_92;
 		L_92 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_90)->___m_Buffer, L_91);
 		V_14 = L_92;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:287>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_93 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_12)->___points);
 		int32_t* L_94 = (int32_t*)(&(&V_12)->___pointCount);
 		int32_t* L_95 = L_94;
@@ -5903,6 +6499,7 @@ IL_01d2:
 		int32_t L_98 = V_15;
 		int32_t L_99 = V_10;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_93, L_98, L_99, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:288>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_100 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_12)->___points);
 		int32_t* L_101 = (int32_t*)(&(&V_12)->___pointCount);
 		int32_t* L_102 = L_101;
@@ -5913,6 +6510,7 @@ IL_01d2:
 		int32_t L_105 = V_15;
 		int32_t L_106 = V_11;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_100, L_105, L_106, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:289>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_107 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_13)->___points);
 		int32_t* L_108 = (int32_t*)(&(&V_13)->___pointCount);
 		int32_t* L_109 = L_108;
@@ -5923,6 +6521,7 @@ IL_01d2:
 		int32_t L_112 = V_15;
 		int32_t L_113 = V_11;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_107, L_112, L_113, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:290>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_114 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_13)->___points);
 		int32_t* L_115 = (int32_t*)(&(&V_13)->___pointCount);
 		int32_t* L_116 = L_115;
@@ -5933,6 +6532,7 @@ IL_01d2:
 		int32_t L_119 = V_15;
 		int32_t L_120 = V_9;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_114, L_119, L_120, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:291>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_121 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_14)->___points);
 		int32_t* L_122 = (int32_t*)(&(&V_14)->___pointCount);
 		int32_t* L_123 = L_122;
@@ -5943,6 +6543,7 @@ IL_01d2:
 		int32_t L_126 = V_15;
 		int32_t L_127 = V_9;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_121, L_126, L_127, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:292>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_128 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_14)->___points);
 		int32_t* L_129 = (int32_t*)(&(&V_14)->___pointCount);
 		int32_t* L_130 = L_129;
@@ -5953,24 +6554,29 @@ IL_01d2:
 		int32_t L_133 = V_15;
 		int32_t L_134 = V_10;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_128, L_133, L_134, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:293>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_135 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_136 = V_9;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_137 = V_12;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_135)->___m_Buffer, L_136, (L_137));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:294>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_138 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_139 = V_10;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_140 = V_13;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_138)->___m_Buffer, L_139, (L_140));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:295>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_141 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_142 = V_11;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_143 = V_14;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_141)->___m_Buffer, L_142, (L_143));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:279>
 		int32_t L_144 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_144, 1));
 	}
 
 IL_032e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:279>
 		int32_t L_145 = V_8;
 		int32_t L_146 = __this->___m_CellCount;
 		if ((((int32_t)L_145) < ((int32_t)L_146)))
@@ -5979,25 +6585,28 @@ IL_032e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:298>
 		return;
 	}
 }
-// Method Definition Index: 57153
+// Method Definition Index: 57318
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_OppositeOf_m51EBEB2F6C3AA4C4368F06EFBA7D6AC7153D94FF (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:302>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_0 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_1 = ___1_b;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_2;
 		L_2 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_0)->___m_Buffer, L_1);
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C L_3 = L_2.___points;
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:303>
 		V_1 = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:303>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_4 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_5 = ___1_b;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_6;
@@ -6009,6 +6618,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_OppositeOf_m51EBEB2F6C3AA
 
 IL_0028:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:304>
 		int32_t L_8 = V_1;
 		int32_t L_9;
 		L_9 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2((&V_0), L_8, NULL);
@@ -6019,6 +6629,7 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:305>
 		int32_t L_11 = V_1;
 		int32_t L_12;
 		L_12 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2((&V_0), ((int32_t)il2cpp_codegen_subtract(L_11, 1)), NULL);
@@ -6027,12 +6638,14 @@ IL_0028:
 
 IL_003e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:303>
 		int32_t L_13 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_13, 2));
 	}
 
 IL_0042:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:303>
 		int32_t L_14 = V_1;
 		int32_t L_15 = V_2;
 		if ((((int32_t)L_14) < ((int32_t)L_15)))
@@ -6041,10 +6654,11 @@ IL_0042:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:306>
 		return (-1);
 	}
 }
-// Method Definition Index: 57154
+// Method Definition Index: 57319
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindConstraint_m8C298A05DAA5AEABE7A4FBC42119CE453CCEE70B (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6054,7 +6668,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindConstraint_m8C298A05D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	TestEdgePointE_t9B795E592D22BFA3923F36046FBED4C707F87731 V_1;
@@ -6068,6 +6681,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindConstraint_m8C298A05D
 	int32_t G_B6_0 = 0;
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* G_B6_1 = NULL;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:322>
 		int32_t L_0 = ___0_a;
 		int32_t L_1 = ___1_b;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -6094,6 +6708,7 @@ IL_0009:
 IL_000a:
 	{
 		G_B3_1->___x = G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:323>
 		int32_t L_4 = ___0_a;
 		int32_t L_5 = ___1_b;
 		if ((((int32_t)L_4) > ((int32_t)L_5)))
@@ -6120,6 +6735,7 @@ IL_0018:
 IL_0019:
 	{
 		G_B6_1->___y = G_B6_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:324>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_8 = __this->___m_Edges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_9 = (NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)(&__this->___m_Edges);
 		int32_t L_10;
@@ -6133,10 +6749,9 @@ IL_0019:
 		return L_13;
 	}
 }
-// Method Definition Index: 57155
+// Method Definition Index: 57320
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB585426040622CC04B707D2D101 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_i, int32_t ___1_j, int32_t ___2_k, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D V_1;
@@ -6145,21 +6760,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB5
 	memset((&V_2), 0, sizeof(V_2));
 	int32_t V_3 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:329>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_0 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_1 = ___0_i;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_2;
 		L_2 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_0)->___m_Buffer, L_1);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:330>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_3 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_4 = ___1_j;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_5;
 		L_5 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_3)->___m_Buffer, L_4);
 		V_1 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:331>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_6 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_7 = ___2_k;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_8;
 		L_8 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_6)->___m_Buffer, L_7);
 		V_2 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:332>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_9 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_0)->___points);
 		int32_t* L_10 = (int32_t*)(&(&V_0)->___pointCount);
 		int32_t* L_11 = L_10;
@@ -6170,6 +6789,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB5
 		int32_t L_14 = V_3;
 		int32_t L_15 = ___1_j;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_9, L_14, L_15, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:333>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_16 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_0)->___points);
 		int32_t* L_17 = (int32_t*)(&(&V_0)->___pointCount);
 		int32_t* L_18 = L_17;
@@ -6180,6 +6800,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB5
 		int32_t L_21 = V_3;
 		int32_t L_22 = ___2_k;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_16, L_21, L_22, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:334>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_23 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_1)->___points);
 		int32_t* L_24 = (int32_t*)(&(&V_1)->___pointCount);
 		int32_t* L_25 = L_24;
@@ -6190,6 +6811,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB5
 		int32_t L_28 = V_3;
 		int32_t L_29 = ___2_k;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_23, L_28, L_29, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:335>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_30 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_1)->___points);
 		int32_t* L_31 = (int32_t*)(&(&V_1)->___pointCount);
 		int32_t* L_32 = L_31;
@@ -6200,6 +6822,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB5
 		int32_t L_35 = V_3;
 		int32_t L_36 = ___0_i;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_30, L_35, L_36, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:336>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_37 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_2)->___points);
 		int32_t* L_38 = (int32_t*)(&(&V_2)->___pointCount);
 		int32_t* L_39 = L_38;
@@ -6210,6 +6833,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB5
 		int32_t L_42 = V_3;
 		int32_t L_43 = ___0_i;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_37, L_42, L_43, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:337>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_44 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_2)->___points);
 		int32_t* L_45 = (int32_t*)(&(&V_2)->___pointCount);
 		int32_t* L_46 = L_45;
@@ -6220,25 +6844,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_AddTriangle_m368B2829F3C9DB5
 		int32_t L_49 = V_3;
 		int32_t L_50 = ___1_j;
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F(L_44, L_49, L_50, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:338>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_51 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_52 = ___0_i;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_53 = V_0;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_51)->___m_Buffer, L_52, (L_53));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:339>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_54 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_55 = ___1_j;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_56 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_54)->___m_Buffer, L_55, (L_56));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:340>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_57 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_58 = ___2_k;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_59 = V_2;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_57)->___m_Buffer, L_58, (L_59));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:341>
 		return;
 	}
 }
-// Method Definition Index: 57156
+// Method Definition Index: 57321
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_RemovePair_mEBD24E1F27599434AACF043513A31E15E619A722 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_r, int32_t ___1_j, int32_t ___2_k, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C V_1;
@@ -6246,15 +6873,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_RemovePair_mEBD24E1F27599434
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:345>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_0 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_1 = ___0_r;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_2;
 		L_2 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_0)->___m_Buffer, L_1);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:346>
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_3 = V_0;
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C L_4 = L_3.___points;
 		V_1 = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:347>
 		V_2 = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:347>
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_5 = V_0;
 		int32_t L_6 = L_5.___pointCount;
 		V_3 = L_6;
@@ -6263,6 +6894,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_RemovePair_mEBD24E1F27599434
 
 IL_001f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:349>
 		int32_t L_7 = V_2;
 		int32_t L_8;
 		L_8 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2((&V_1), ((int32_t)il2cpp_codegen_subtract(L_7, 1)), NULL);
@@ -6283,36 +6915,44 @@ IL_001f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:351>
 		int32_t L_13 = V_2;
 		int32_t L_14 = V_3;
 		int32_t L_15;
 		L_15 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2((&V_1), ((int32_t)il2cpp_codegen_subtract(L_14, 2)), NULL);
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F((&V_1), ((int32_t)il2cpp_codegen_subtract(L_13, 1)), L_15, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:352>
 		int32_t L_16 = V_2;
 		int32_t L_17 = V_3;
 		int32_t L_18;
 		L_18 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2((&V_1), ((int32_t)il2cpp_codegen_subtract(L_17, 1)), NULL);
 		ArraySlice_1_set_Item_mADEF003ACA9C794E39B0FB1D804D293D28A2C43F((&V_1), L_16, L_18, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:353>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C L_19 = V_1;
 		(&V_0)->___points = L_19;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:354>
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_20 = V_0;
 		int32_t L_21 = L_20.___pointCount;
 		(&V_0)->___pointCount = ((int32_t)il2cpp_codegen_subtract(L_21, 2));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:355>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_22 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_23 = ___0_r;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_24 = V_0;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_22)->___m_Buffer, L_23, (L_24));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:356>
 		return;
 	}
 
 IL_0082:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:347>
 		int32_t L_25 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_25, 2));
 	}
 
 IL_0086:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:347>
 		int32_t L_26 = V_2;
 		int32_t L_27 = V_3;
 		if ((((int32_t)L_26) < ((int32_t)L_27)))
@@ -6321,66 +6961,76 @@ IL_0086:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:359>
 		return;
 	}
 }
-// Method Definition Index: 57157
+// Method Definition Index: 57322
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_RemoveTriangle_mCDAD43898EDAAF2471D468CC05E1686F16390338 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_i, int32_t ___1_j, int32_t ___2_k, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:363>
 		int32_t L_0 = ___0_i;
 		int32_t L_1 = ___1_j;
 		int32_t L_2 = ___2_k;
 		Tessellator_RemovePair_mEBD24E1F27599434AACF043513A31E15E619A722(__this, L_0, L_1, L_2, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:364>
 		int32_t L_3 = ___1_j;
 		int32_t L_4 = ___2_k;
 		int32_t L_5 = ___0_i;
 		Tessellator_RemovePair_mEBD24E1F27599434AACF043513A31E15E619A722(__this, L_3, L_4, L_5, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:365>
 		int32_t L_6 = ___2_k;
 		int32_t L_7 = ___0_i;
 		int32_t L_8 = ___1_j;
 		Tessellator_RemovePair_mEBD24E1F27599434AACF043513A31E15E619A722(__this, L_6, L_7, L_8, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:366>
 		return;
 	}
 }
-// Method Definition Index: 57158
+// Method Definition Index: 57323
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_EdgeFlip_m0713360E35D5361727B68956E5F81BE8DE6409D5 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_i, int32_t ___1_j, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:370>
 		int32_t L_0 = ___0_i;
 		int32_t L_1 = ___1_j;
 		int32_t L_2;
 		L_2 = Tessellator_OppositeOf_m51EBEB2F6C3AA4C4368F06EFBA7D6AC7153D94FF(__this, L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:371>
 		int32_t L_3 = ___1_j;
 		int32_t L_4 = ___0_i;
 		int32_t L_5;
 		L_5 = Tessellator_OppositeOf_m51EBEB2F6C3AA4C4368F06EFBA7D6AC7153D94FF(__this, L_3, L_4, NULL);
 		V_1 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:372>
 		int32_t L_6 = ___0_i;
 		int32_t L_7 = ___1_j;
 		int32_t L_8 = V_0;
 		Tessellator_RemoveTriangle_mCDAD43898EDAAF2471D468CC05E1686F16390338(__this, L_6, L_7, L_8, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:373>
 		int32_t L_9 = ___1_j;
 		int32_t L_10 = ___0_i;
 		int32_t L_11 = V_1;
 		Tessellator_RemoveTriangle_mCDAD43898EDAAF2471D468CC05E1686F16390338(__this, L_9, L_10, L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:374>
 		int32_t L_12 = ___0_i;
 		int32_t L_13 = V_1;
 		int32_t L_14 = V_0;
 		Tessellator_AddTriangle_m368B2829F3C9DB585426040622CC04B707D2D101(__this, L_12, L_13, L_14, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:375>
 		int32_t L_15 = ___1_j;
 		int32_t L_16 = V_0;
 		int32_t L_17 = V_1;
 		Tessellator_AddTriangle_m368B2829F3C9DB585426040622CC04B707D2D101(__this, L_15, L_16, L_17, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:376>
 		return;
 	}
 }
-// Method Definition Index: 57159
+// Method Definition Index: 57324
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Flip_m13B3EBF0E2A13DFC11ECA48EFF19EAE043F6B37E (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_points, Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* ___1_stack, int32_t* ___2_stackCount, int32_t ___3_a, int32_t ___4_b, int32_t ___5_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6391,15 +7041,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Flip_m13B3EBF0E2A13DFC11ECA4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:380>
 		int32_t L_0 = ___3_a;
 		int32_t L_1 = ___4_b;
 		int32_t L_2;
 		L_2 = Tessellator_OppositeOf_m51EBEB2F6C3AA4C4368F06EFBA7D6AC7153D94FF(__this, L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:382>
 		int32_t L_3 = V_0;
 		if ((((int32_t)L_3) >= ((int32_t)0)))
 		{
@@ -6407,11 +7058,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Flip_m13B3EBF0E2A13DFC11ECA4
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:384>
 		return (bool)1;
 	}
 
 IL_0011:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:387>
 		int32_t L_4 = ___4_b;
 		int32_t L_5 = ___3_a;
 		if ((((int32_t)L_4) >= ((int32_t)L_5)))
@@ -6420,18 +7073,25 @@ IL_0011:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:389>
 		int32_t L_6 = ___3_a;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:390>
 		int32_t L_7 = ___4_b;
 		___3_a = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:391>
 		___4_b = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:392>
 		int32_t L_8 = ___5_x;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:393>
 		int32_t L_9 = V_0;
 		___5_x = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:394>
 		V_0 = L_8;
 	}
 
 IL_0025:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:397>
 		int32_t L_10 = ___3_a;
 		int32_t L_11 = ___4_b;
 		int32_t L_12;
@@ -6442,11 +7102,13 @@ IL_0025:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:399>
 		return (bool)1;
 	}
 
 IL_0034:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:402>
 		int32_t L_13 = ___3_a;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_14;
 		L_14 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_points))->___m_Buffer, L_13);
@@ -6468,6 +7130,7 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:404>
 		int32_t* L_22 = ___2_stackCount;
 		int32_t L_23 = *(L_22);
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_24 = ___1_stack;
@@ -6479,11 +7142,13 @@ IL_0034:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:405>
 		return (bool)0;
 	}
 
 IL_006c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:406>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_26 = ___1_stack;
 		int32_t* L_27 = ___2_stackCount;
 		int32_t* L_28 = ___2_stackCount;
@@ -6494,6 +7159,7 @@ IL_006c:
 		int32_t L_31 = V_1;
 		int32_t L_32 = ___3_a;
 		Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E(L_26, L_31, L_32, Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:407>
 		Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2* L_33 = ___1_stack;
 		int32_t* L_34 = ___2_stackCount;
 		int32_t* L_35 = ___2_stackCount;
@@ -6508,10 +7174,11 @@ IL_006c:
 
 IL_008e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:410>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57160
+// Method Definition Index: 57325
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Array_1_tA484464E515777F9ED9D26DB75195C55A786304B Tessellator_GetCells_mB437D95E3716AB42E8314AD2FDA5939359701FF5 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t* ___0_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6520,7 +7187,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Array_1_tA484464E515777F9ED9D26DB75195C55A786
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_1_set_Item_m058264C0AD6379AAF812B572C2883ADE494D2038_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Array_1_tA484464E515777F9ED9D26DB75195C55A786304B V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -6535,14 +7201,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Array_1_tA484464E515777F9ED9D26DB75195C55A786
 	memset((&V_8), 0, sizeof(V_8));
 	int32_t V_9 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:415>
 		int32_t L_0 = __this->___m_NumPoints;
 		int32_t L_1 = __this->___m_NumPoints;
 		int32_t L_2 = __this->___m_NumPoints;
 		int32_t L_3 = __this->___m_Allocator;
 		Array_1__ctor_m2A0CFBE505AA933BE3E30DF2EE3A776D3D1601CA((&V_0), ((int32_t)il2cpp_codegen_multiply(L_0, 4)), ((int32_t)il2cpp_codegen_multiply(L_1, ((int32_t)il2cpp_codegen_add(L_2, 1)))), L_3, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:416>
 		int32_t* L_4 = ___0_count;
 		*(L_4) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:417>
 		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:417>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_5 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_6;
 		L_6 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_5)->___m_Length);
@@ -6552,13 +7222,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Array_1_tA484464E515777F9ED9D26DB75195C55A786
 
 IL_003b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:419>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_7 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_8 = V_1;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_9;
 		L_9 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_7)->___m_Buffer, L_8);
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C L_10 = L_9.___points;
 		V_3 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:420>
 		V_4 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:420>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_11 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_12 = V_1;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_13;
@@ -6570,14 +7243,17 @@ IL_003b:
 
 IL_0065:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:422>
 		int32_t L_15 = V_4;
 		int32_t L_16;
 		L_16 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2((&V_3), L_15, NULL);
 		V_6 = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:423>
 		int32_t L_17 = V_4;
 		int32_t L_18;
 		L_18 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2((&V_3), ((int32_t)il2cpp_codegen_add(L_17, 1)), NULL);
 		V_7 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:424>
 		int32_t L_19 = V_1;
 		int32_t L_20 = V_6;
 		int32_t L_21 = V_7;
@@ -6589,13 +7265,18 @@ IL_0065:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:426>
 		il2cpp_codegen_initobj((&V_8), sizeof(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:427>
 		int32_t L_23 = V_1;
 		(&V_8)->___x = L_23;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:428>
 		int32_t L_24 = V_6;
 		(&V_8)->___y = L_24;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:429>
 		int32_t L_25 = V_7;
 		(&V_8)->___z = L_25;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:430>
 		int32_t* L_26 = ___0_count;
 		int32_t* L_27 = ___0_count;
 		int32_t L_28 = *(L_27);
@@ -6609,12 +7290,14 @@ IL_0065:
 
 IL_00c0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:420>
 		int32_t L_32 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_32, 2));
 	}
 
 IL_00c6:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:420>
 		int32_t L_33 = V_4;
 		int32_t L_34 = V_5;
 		if ((((int32_t)L_33) < ((int32_t)L_34)))
@@ -6623,12 +7306,14 @@ IL_00c6:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:417>
 		int32_t L_35 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_35, 1));
 	}
 
 IL_00d0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:417>
 		int32_t L_36 = V_1;
 		int32_t L_37 = V_2;
 		if ((((int32_t)L_36) < ((int32_t)L_37)))
@@ -6637,11 +7322,12 @@ IL_00d0:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:435>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B L_38 = V_0;
 		return L_38;
 	}
 }
-// Method Definition Index: 57161
+// Method Definition Index: 57326
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_ApplyDelaunay_m3EBAE2BEB105FCE3934097D31293B98EC37D1DE3 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_points, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___1_edges, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6653,7 +7339,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_ApplyDelaunay_m3EBAE2BEB105F
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	Array_1_t20A1B306CFF7B2DBB8F63D18171BA78C21ECE1B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -6681,6 +7366,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_ApplyDelaunay_m3EBAE2BEB105F
 	int32_t G_B41_0 = 0;
 	int32_t G_B44_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:442>
 		int32_t L_0 = __this->___m_CellCount;
 		if (L_0)
 		{
@@ -6688,43 +7374,53 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_ApplyDelaunay_m3EBAE2BEB105F
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:443>
 		return (bool)0;
 	}
 
 IL_000a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:445>
 		int32_t L_1 = __this->___m_NumPoints;
 		int32_t L_2 = __this->___m_NumPoints;
 		int32_t L_3 = __this->___m_NumPoints;
 		int32_t L_4 = __this->___m_Allocator;
 		Array_1__ctor_m990AA5DC56D4A5E8A3073D13DF26DB67202F218D((&V_0), ((int32_t)il2cpp_codegen_multiply(L_1, 4)), ((int32_t)il2cpp_codegen_multiply(L_2, ((int32_t)il2cpp_codegen_add(L_3, 1)))), L_4, 0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:446>
 		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:447>
 		V_2 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:449>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_5 = ___1_edges;
 		int32_t L_6 = __this->___m_NumEdges;
 		Tessellator_PrepareDelaunay_m7C667C8DB02C5FC7BC6F03B239CC277C4718965D(__this, L_5, L_6, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:450>
 		V_4 = 0;
 		goto IL_014f;
 	}
 
 IL_0048:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:452>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_7 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_8 = V_4;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_9;
 		L_9 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_7)->___m_Buffer, L_8);
 		V_5 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:453>
 		V_6 = 1;
 		goto IL_013b;
 	}
 
 IL_005f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:455>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_10 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___points);
 		int32_t L_11 = V_6;
 		int32_t L_12;
 		L_12 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_10, L_11, NULL);
 		V_7 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:457>
 		int32_t L_13 = V_7;
 		int32_t L_14 = V_4;
 		if ((((int32_t)L_13) < ((int32_t)L_14)))
@@ -6733,6 +7429,7 @@ IL_005f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:462>
 		int32_t L_15 = V_4;
 		int32_t L_16 = V_7;
 		int32_t L_17;
@@ -6743,18 +7440,22 @@ IL_005f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:467>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_18 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___points);
 		int32_t L_19 = V_6;
 		int32_t L_20;
 		L_20 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_18, ((int32_t)il2cpp_codegen_subtract(L_19, 1)), NULL);
 		V_8 = L_20;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:467>
 		V_9 = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:468>
 		V_10 = 1;
 		goto IL_00ce;
 	}
 
 IL_00a2:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:470>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_21 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___points);
 		int32_t L_22 = V_10;
 		int32_t L_23;
@@ -6766,22 +7467,26 @@ IL_00a2:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:472>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_25 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_5)->___points);
 		int32_t L_26 = V_10;
 		int32_t L_27;
 		L_27 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_25, L_26, NULL);
 		V_9 = L_27;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:473>
 		goto IL_00d9;
 	}
 
 IL_00c8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:468>
 		int32_t L_28 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_28, 2));
 	}
 
 IL_00ce:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:468>
 		int32_t L_29 = V_10;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_30 = V_5;
 		int32_t L_31 = L_30.___pointCount;
@@ -6793,6 +7498,7 @@ IL_00ce:
 
 IL_00d9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:477>
 		int32_t L_32 = V_9;
 		if ((((int32_t)L_32) < ((int32_t)0)))
 		{
@@ -6800,6 +7506,7 @@ IL_00d9:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:482>
 		int32_t L_33 = V_4;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_34;
 		L_34 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_points))->___m_Buffer, L_33);
@@ -6821,6 +7528,7 @@ IL_00d9:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:484>
 		int32_t L_42 = V_1;
 		int32_t L_43;
 		L_43 = Array_1_get_Length_m512BFB65408F71E9C66D4E4E26C61CD638DC4B3B((&V_0), NULL);
@@ -6830,17 +7538,21 @@ IL_00d9:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:486>
 		V_2 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:487>
 		goto IL_0149;
 	}
 
 IL_0119:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:490>
 		int32_t L_44 = V_1;
 		int32_t L_45 = L_44;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_45, 1));
 		int32_t L_46 = V_4;
 		Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E((&V_0), L_45, L_46, Array_1_set_Item_mE1BB6021ADB9D162D87C7A241A1913821FC8738E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:491>
 		int32_t L_47 = V_1;
 		int32_t L_48 = L_47;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_48, 1));
@@ -6850,12 +7562,14 @@ IL_0119:
 
 IL_0135:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:453>
 		int32_t L_50 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_50, 2));
 	}
 
 IL_013b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:453>
 		int32_t L_51 = V_6;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_52 = V_5;
 		int32_t L_53 = L_52.___pointCount;
@@ -6867,12 +7581,14 @@ IL_013b:
 
 IL_0149:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:450>
 		int32_t L_54 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_54, 1));
 	}
 
 IL_014f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:450>
 		bool L_55 = V_2;
 		if (!L_55)
 		{
@@ -6890,6 +7606,7 @@ IL_014f:
 
 IL_015f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:496>
 		int32_t L_58 = __this->___m_NumPoints;
 		int32_t L_59 = __this->___m_NumPoints;
 		V_3 = ((int32_t)il2cpp_codegen_multiply(L_58, L_59));
@@ -6898,41 +7615,52 @@ IL_015f:
 
 IL_0172:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:499>
 		int32_t L_60 = V_1;
 		int32_t L_61;
 		L_61 = Array_1_get_Item_mFC1398F91C622A351FDA5A5106D23AFF3380EAC8((&V_0), ((int32_t)il2cpp_codegen_subtract(L_60, 1)), NULL);
 		V_11 = L_61;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:500>
 		int32_t L_62 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_62, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:501>
 		int32_t L_63 = V_1;
 		int32_t L_64;
 		L_64 = Array_1_get_Item_mFC1398F91C622A351FDA5A5106D23AFF3380EAC8((&V_0), ((int32_t)il2cpp_codegen_subtract(L_63, 1)), NULL);
 		V_12 = L_64;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:502>
 		int32_t L_65 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_65, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:504>
 		V_13 = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:504>
 		V_14 = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:505>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_66 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		int32_t L_67 = V_12;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_68;
 		L_68 = IL2CPP_NATIVEARRAY_GET_ITEM(UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D, (L_66)->___m_Buffer, L_67);
 		V_15 = L_68;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:506>
 		V_16 = 1;
 		goto IL_01ea;
 	}
 
 IL_01ac:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:508>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_69 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_15)->___points);
 		int32_t L_70 = V_16;
 		int32_t L_71;
 		L_71 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_69, ((int32_t)il2cpp_codegen_subtract(L_70, 1)), NULL);
 		V_17 = L_71;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:509>
 		ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C* L_72 = (ArraySlice_1_t62CE85979628F3D63985E52623CBDB8E8CEDF91C*)(&(&V_15)->___points);
 		int32_t L_73 = V_16;
 		int32_t L_74;
 		L_74 = ArraySlice_1_get_Item_m6B9DF200F92E0EAFEA44C056156D79D8DC1BB7B2(L_72, L_73, NULL);
 		V_18 = L_74;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:510>
 		int32_t L_75 = V_17;
 		int32_t L_76 = V_11;
 		if ((!(((uint32_t)L_75) == ((uint32_t)L_76))))
@@ -6941,6 +7669,7 @@ IL_01ac:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:512>
 		int32_t L_77 = V_18;
 		V_14 = L_77;
 		goto IL_01e4;
@@ -6948,6 +7677,7 @@ IL_01ac:
 
 IL_01da:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:514>
 		int32_t L_78 = V_18;
 		int32_t L_79 = V_11;
 		if ((!(((uint32_t)L_78) == ((uint32_t)L_79))))
@@ -6956,18 +7686,21 @@ IL_01da:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:516>
 		int32_t L_80 = V_17;
 		V_13 = L_80;
 	}
 
 IL_01e4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:506>
 		int32_t L_81 = V_16;
 		V_16 = ((int32_t)il2cpp_codegen_add(L_81, 2));
 	}
 
 IL_01ea:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:506>
 		int32_t L_82 = V_16;
 		UStar_tF8CA0D7A7A3197E68176CA173B07251554C7465D L_83 = V_15;
 		int32_t L_84 = L_83.___pointCount;
@@ -6977,6 +7710,7 @@ IL_01ea:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:520>
 		int32_t L_85 = V_13;
 		if ((((int32_t)L_85) < ((int32_t)0)))
 		{
@@ -6991,6 +7725,7 @@ IL_01ea:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:525>
 		int32_t L_87 = V_12;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_88;
 		L_88 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_points))->___m_Buffer, L_87);
@@ -7012,9 +7747,11 @@ IL_01ea:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:530>
 		int32_t L_96 = V_12;
 		int32_t L_97 = V_11;
 		Tessellator_EdgeFlip_m0713360E35D5361727B68956E5F81BE8DE6409D5(__this, L_96, L_97, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:532>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_98 = ___0_points;
 		int32_t L_99 = V_13;
 		int32_t L_100 = V_12;
@@ -7022,6 +7759,7 @@ IL_01ea:
 		bool L_102;
 		L_102 = Tessellator_Flip_m13B3EBF0E2A13DFC11ECA48EFF19EAE043F6B37E(__this, L_98, (&V_0), (&V_1), L_99, L_100, L_101, NULL);
 		V_2 = L_102;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:533>
 		bool L_103 = V_2;
 		if (!L_103)
 		{
@@ -7047,6 +7785,7 @@ IL_0262:
 IL_0263:
 	{
 		V_2 = (bool)G_B35_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:534>
 		bool L_109 = V_2;
 		if (!L_109)
 		{
@@ -7072,6 +7811,7 @@ IL_027a:
 IL_027b:
 	{
 		V_2 = (bool)G_B38_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:535>
 		bool L_115 = V_2;
 		if (!L_115)
 		{
@@ -7097,6 +7837,7 @@ IL_0292:
 IL_0293:
 	{
 		V_2 = (bool)G_B41_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:536>
 		bool L_121 = V_2;
 		if (!L_121)
 		{
@@ -7123,6 +7864,7 @@ IL_02a2:
 
 IL_02a3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:497>
 		int32_t L_124 = V_1;
 		bool L_125 = V_2;
 		if (((int32_t)(((((int32_t)L_124) > ((int32_t)0))? 1 : 0)&(int32_t)L_125)))
@@ -7131,12 +7873,14 @@ IL_02a3:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:539>
 		Array_1_Dispose_m2385987230C627563ADAFF30E1021A05759D432D((&V_0), Array_1_Dispose_m2385987230C627563ADAFF30E1021A05759D432D_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:540>
 		bool L_126 = V_2;
 		return L_126;
 	}
 }
-// Method Definition Index: 57162
+// Method Definition Index: 57327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindNeighbor_m4AE85A1B57B627BFFA88DCDEAD448A90ABA518D2 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, Array_1_tA484464E515777F9ED9D26DB75195C55A786304B ___0_cells, int32_t ___1_count, int32_t ___2_a, int32_t ___3_b, int32_t ___4_c, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7146,7 +7890,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindNeighbor_m4AE85A1B57B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -7155,12 +7898,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindNeighbor_m4AE85A1B57B
 	TestCellE_tDA5225ACCA6F88D496E0DDE91B654903048FA32B V_4;
 	memset((&V_4), 0, sizeof(V_4));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:555>
 		int32_t L_0 = ___2_a;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:555>
 		int32_t L_1 = ___3_b;
 		V_1 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:555>
 		int32_t L_2 = ___4_c;
 		V_2 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:556>
 		int32_t L_3 = ___3_b;
 		int32_t L_4 = ___4_c;
 		if ((((int32_t)L_3) >= ((int32_t)L_4)))
@@ -7169,6 +7916,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindNeighbor_m4AE85A1B57B
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:558>
 		int32_t L_5 = ___3_b;
 		int32_t L_6 = ___2_a;
 		if ((((int32_t)L_5) >= ((int32_t)L_6)))
@@ -7177,10 +7925,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindNeighbor_m4AE85A1B57B
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:560>
 		int32_t L_7 = ___3_b;
 		V_0 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:561>
 		int32_t L_8 = ___4_c;
 		V_1 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:562>
 		int32_t L_9 = ___2_a;
 		V_2 = L_9;
 		goto IL_002a;
@@ -7188,6 +7939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Tessellator_FindNeighbor_m4AE85A1B57B
 
 IL_001d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:565>
 		int32_t L_10 = ___4_c;
 		int32_t L_11 = ___2_a;
 		if ((((int32_t)L_10) >= ((int32_t)L_11)))
@@ -7196,16 +7948,20 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:567>
 		int32_t L_12 = ___4_c;
 		V_0 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:568>
 		int32_t L_13 = ___2_a;
 		V_1 = L_13;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:569>
 		int32_t L_14 = ___3_b;
 		V_2 = L_14;
 	}
 
 IL_002a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:572>
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_15) >= ((int32_t)0)))
 		{
@@ -7213,17 +7969,22 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:574>
 		return (-1);
 	}
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:578>
 		int32_t L_16 = V_0;
 		(&V_3)->___x = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:579>
 		int32_t L_17 = V_1;
 		(&V_3)->___y = L_17;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:580>
 		int32_t L_18 = V_2;
 		(&V_3)->___z = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:581>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B L_19 = ___0_cells;
 		int32_t L_20 = ___1_count;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_21 = V_3;
@@ -7235,7 +7996,7 @@ IL_0030:
 		return L_23;
 	}
 }
-// Method Definition Index: 57163
+// Method Definition Index: 57328
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Array_1_tA484464E515777F9ED9D26DB75195C55A786304B Tessellator_Constrain_mE03BF84FFC41B013F4ECF27462D5B69268CF0F4A (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t* ___0_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7247,7 +8008,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Array_1_tA484464E515777F9ED9D26DB75195C55A786
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	Array_1_tA484464E515777F9ED9D26DB75195C55A786304B V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -7282,32 +8042,40 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Array_1_tA484464E515777F9ED9D26DB75195C55A786
 	int32_t G_B15_0 = 0;
 	int32_t G_B20_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:586>
 		int32_t* L_0 = ___0_count;
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B L_1;
 		L_1 = Tessellator_GetCells_mB437D95E3716AB42E8314AD2FDA5939359701FF5(__this, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:587>
 		int32_t* L_2 = ___0_count;
 		int32_t L_3 = *(L_2);
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:588>
 		V_7 = 0;
 		goto IL_0094;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:590>
 		int32_t L_4 = V_7;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_5;
 		L_5 = Array_1_get_Item_m757FC3F70A07C5DB05475C66925EC7457960CE72((&V_0), L_4, NULL);
 		V_8 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:591>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_6 = V_8;
 		int32_t L_7 = L_6.___x;
 		V_9 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:591>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_8 = V_8;
 		int32_t L_9 = L_8.___y;
 		V_10 = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:591>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_10 = V_8;
 		int32_t L_11 = L_10.___z;
 		V_11 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:592>
 		int32_t L_12 = V_10;
 		int32_t L_13 = V_11;
 		if ((((int32_t)L_12) >= ((int32_t)L_13)))
@@ -7316,6 +8084,7 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:594>
 		int32_t L_14 = V_10;
 		int32_t L_15 = V_9;
 		if ((((int32_t)L_14) >= ((int32_t)L_15)))
@@ -7324,10 +8093,13 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:596>
 		int32_t L_16 = V_10;
 		(&V_8)->___x = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:597>
 		int32_t L_17 = V_11;
 		(&V_8)->___y = L_17;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:598>
 		int32_t L_18 = V_9;
 		(&V_8)->___z = L_18;
 		goto IL_0083;
@@ -7335,6 +8107,7 @@ IL_0013:
 
 IL_0062:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:601>
 		int32_t L_19 = V_11;
 		int32_t L_20 = V_9;
 		if ((((int32_t)L_19) >= ((int32_t)L_20)))
@@ -7343,25 +8116,31 @@ IL_0062:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:603>
 		int32_t L_21 = V_11;
 		(&V_8)->___x = L_21;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:604>
 		int32_t L_22 = V_9;
 		(&V_8)->___y = L_22;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:605>
 		int32_t L_23 = V_10;
 		(&V_8)->___z = L_23;
 	}
 
 IL_0083:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:608>
 		int32_t L_24 = V_7;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_25 = V_8;
 		Array_1_set_Item_m058264C0AD6379AAF812B572C2883ADE494D2038((&V_0), L_24, L_25, Array_1_set_Item_m058264C0AD6379AAF812B572C2883ADE494D2038_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:588>
 		int32_t L_26 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0094:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:588>
 		int32_t L_27 = V_7;
 		int32_t L_28 = V_1;
 		if ((((int32_t)L_27) < ((int32_t)L_28)))
@@ -7370,6 +8149,7 @@ IL_0094:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:613>
 		void* L_29;
 		L_29 = Array_1_get_UnsafePtr_m078034F3C18158A53F8080DC949C47814619FABF((&V_0), NULL);
 		int32_t* L_30 = ___0_count;
@@ -7378,53 +8158,67 @@ IL_0094:
 		TessCellCompare_tE943E2AF0DEC689290E61FF07F1FE05CBAB8D0E8 L_32 = V_12;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_InsertionSort_Tisint3_t18873F121F1EF24ECE875EAB01170B69E1B498C5_TisTessCellCompare_tE943E2AF0DEC689290E61FF07F1FE05CBAB8D0E8_m73D770458E77B6EB3CF0B076E185F079D24FC6F1(L_29, 0, ((int32_t)il2cpp_codegen_subtract(L_31, 1)), L_32, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:619>
 		int32_t L_33 = V_1;
 		int32_t L_34 = __this->___m_Allocator;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_35;
 		memset((&L_35), 0, sizeof(L_35));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_35), L_33, L_34, 1, NULL);
 		__this->___m_Flags = L_35;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:620>
 		int32_t L_36 = V_1;
 		int32_t L_37 = __this->___m_Allocator;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_38;
 		memset((&L_38), 0, sizeof(L_38));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_38), ((int32_t)il2cpp_codegen_multiply(L_36, 3)), L_37, 1, NULL);
 		__this->___m_Neighbors = L_38;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:621>
 		int32_t L_39 = V_1;
 		int32_t L_40 = __this->___m_Allocator;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_41;
 		memset((&L_41), 0, sizeof(L_41));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_41), ((int32_t)il2cpp_codegen_multiply(L_39, 3)), L_40, 1, NULL);
 		__this->___m_Constraints = L_41;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:622>
 		int32_t L_42 = V_1;
 		int32_t L_43 = __this->___m_Allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_2), ((int32_t)il2cpp_codegen_multiply(L_42, 3)), L_43, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:623>
 		int32_t L_44 = V_1;
 		int32_t L_45 = __this->___m_Allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_3), ((int32_t)il2cpp_codegen_multiply(L_44, 3)), L_45, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:625>
 		V_4 = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:625>
 		V_5 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:625>
 		V_6 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:627>
 		V_13 = 0;
 		goto IL_0234;
 	}
 
 IL_0127:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:629>
 		int32_t L_46 = V_13;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_47;
 		L_47 = Array_1_get_Item_m757FC3F70A07C5DB05475C66925EC7457960CE72((&V_0), L_46, NULL);
 		V_14 = L_47;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:630>
 		V_15 = 0;
 		goto IL_0226;
 	}
 
 IL_013a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:632>
 		int32_t L_48 = V_15;
 		V_16 = L_48;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:632>
 		int32_t L_49 = V_15;
 		V_17 = ((int32_t)(((int32_t)il2cpp_codegen_add(L_49, 1))%3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:633>
 		int32_t L_50 = V_16;
 		if (!L_50)
 		{
@@ -7463,6 +8257,7 @@ IL_0161:
 IL_0168:
 	{
 		V_16 = G_B15_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:634>
 		int32_t L_58 = V_17;
 		if (!L_58)
 		{
@@ -7501,11 +8296,13 @@ IL_0185:
 IL_018c:
 	{
 		V_17 = G_B20_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:636>
 		int32_t L_66 = V_17;
 		int32_t L_67 = V_16;
 		int32_t L_68;
 		L_68 = Tessellator_OppositeOf_m51EBEB2F6C3AA4C4368F06EFBA7D6AC7153D94FF(__this, L_66, L_67, NULL);
 		V_18 = L_68;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:637>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_69 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Neighbors);
 		int32_t L_70 = V_13;
 		int32_t L_71 = V_15;
@@ -7521,6 +8318,7 @@ IL_018c:
 		V_20 = L_79;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_69)->___m_Buffer, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(3, L_70)), L_71)), (L_79));
 		int32_t L_80 = V_20;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:638>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_81 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Constraints);
 		int32_t L_82 = V_13;
 		int32_t L_83 = V_15;
@@ -7533,12 +8331,14 @@ IL_018c:
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_81)->___m_Buffer, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(3, L_82)), L_83)), (L_87));
 		int32_t L_88 = V_20;
 		V_19 = L_88;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:639>
 		if ((((int32_t)L_80) >= ((int32_t)0)))
 		{
 			goto IL_0220;
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:641>
 		int32_t L_89 = V_19;
 		if (!L_89)
 		{
@@ -7546,6 +8346,7 @@ IL_018c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:643>
 		int32_t L_90 = V_5;
 		int32_t L_91 = L_90;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_91, 1));
@@ -7556,11 +8357,13 @@ IL_018c:
 
 IL_0202:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:647>
 		int32_t L_93 = V_6;
 		int32_t L_94 = L_93;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_94, 1));
 		int32_t L_95 = V_13;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, ((&V_3))->___m_Buffer, L_94, (L_95));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:648>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_96 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Flags);
 		int32_t L_97 = V_13;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_96)->___m_Buffer, L_97, (1));
@@ -7568,12 +8371,14 @@ IL_0202:
 
 IL_0220:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:630>
 		int32_t L_98 = V_15;
 		V_15 = ((int32_t)il2cpp_codegen_add(L_98, 1));
 	}
 
 IL_0226:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:630>
 		int32_t L_99 = V_15;
 		if ((((int32_t)L_99) < ((int32_t)3)))
 		{
@@ -7581,12 +8386,14 @@ IL_0226:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:627>
 		int32_t L_100 = V_13;
 		V_13 = ((int32_t)il2cpp_codegen_add(L_100, 1));
 	}
 
 IL_0234:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:627>
 		int32_t L_101 = V_13;
 		int32_t L_102 = V_1;
 		if ((((int32_t)L_101) < ((int32_t)L_102)))
@@ -7600,12 +8407,15 @@ IL_0234:
 
 IL_0241:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:658>
 		int32_t L_103 = V_6;
 		int32_t L_104;
 		L_104 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_3))->___m_Buffer, ((int32_t)il2cpp_codegen_subtract(L_103, 1)));
 		V_21 = L_104;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:659>
 		int32_t L_105 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_105, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:660>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_106 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Flags);
 		int32_t L_107 = V_21;
 		int32_t L_108;
@@ -7617,25 +8427,30 @@ IL_0241:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:665>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_110 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Flags);
 		int32_t L_111 = V_21;
 		int32_t L_112 = V_4;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_110)->___m_Buffer, L_111, (L_112));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:666>
 		int32_t L_113 = V_21;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_114;
 		L_114 = Array_1_get_Item_m757FC3F70A07C5DB05475C66925EC7457960CE72((&V_0), L_113, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:667>
 		V_22 = 0;
 		goto IL_02fa;
 	}
 
 IL_0287:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:669>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_115 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Neighbors);
 		int32_t L_116 = V_21;
 		int32_t L_117 = V_22;
 		int32_t L_118;
 		L_118 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_115)->___m_Buffer, ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(3, L_116)), L_117)));
 		V_23 = L_118;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:670>
 		int32_t L_119 = V_23;
 		if ((((int32_t)L_119) < ((int32_t)0)))
 		{
@@ -7653,6 +8468,7 @@ IL_0287:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:672>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_123 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Constraints);
 		int32_t L_124 = V_21;
 		int32_t L_125 = V_22;
@@ -7664,6 +8480,7 @@ IL_0287:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:674>
 		int32_t L_127 = V_5;
 		int32_t L_128 = L_127;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_128, 1));
@@ -7674,11 +8491,13 @@ IL_0287:
 
 IL_02d5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:678>
 		int32_t L_130 = V_6;
 		int32_t L_131 = L_130;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_131, 1));
 		int32_t L_132 = V_23;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, ((&V_3))->___m_Buffer, L_131, (L_132));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:679>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_133 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Flags);
 		int32_t L_134 = V_23;
 		int32_t L_135 = V_4;
@@ -7687,12 +8506,14 @@ IL_02d5:
 
 IL_02f4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:667>
 		int32_t L_136 = V_22;
 		V_22 = ((int32_t)il2cpp_codegen_add(L_136, 1));
 	}
 
 IL_02fa:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:667>
 		int32_t L_137 = V_22;
 		if ((((int32_t)L_137) < ((int32_t)3)))
 		{
@@ -7702,6 +8523,7 @@ IL_02fa:
 
 IL_02ff:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:656>
 		int32_t L_138 = V_6;
 		if ((((int32_t)L_138) > ((int32_t)0)))
 		{
@@ -7709,23 +8531,27 @@ IL_02ff:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:685>
 		V_24 = 0;
 		goto IL_0324;
 	}
 
 IL_030c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:686>
 		int32_t L_139 = V_24;
 		int32_t L_140 = V_24;
 		int32_t L_141;
 		L_141 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&V_2))->___m_Buffer, L_140);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, ((&V_3))->___m_Buffer, L_139, (L_141));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:685>
 		int32_t L_142 = V_24;
 		V_24 = ((int32_t)il2cpp_codegen_add(L_142, 1));
 	}
 
 IL_0324:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:685>
 		int32_t L_143 = V_24;
 		int32_t L_144 = V_5;
 		if ((((int32_t)L_143) < ((int32_t)L_144)))
@@ -7734,15 +8560,19 @@ IL_0324:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:687>
 		int32_t L_145 = V_5;
 		V_6 = L_145;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:688>
 		V_5 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:689>
 		int32_t L_146 = V_4;
 		V_4 = ((-L_146));
 	}
 
 IL_0336:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:654>
 		int32_t L_147 = V_6;
 		if ((((int32_t)L_147) > ((int32_t)0)))
 		{
@@ -7757,13 +8587,16 @@ IL_0336:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:692>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_3), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:693>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_2), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:694>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B L_149 = V_0;
 		return L_149;
 	}
 }
-// Method Definition Index: 57164
+// Method Definition Index: 57329
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6A78CEABEA568D17A3863F22D6B40CC1F747EBA7 Tessellator_RemoveExterior_m12BF5B52FA4E5170A656B1A206A776B3DDF10902 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t* ___0_cellCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7772,7 +8605,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6A78CEABEA568D17A3863F22D6B40C
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Array_1_Dispose_mDF0C9F93DC391B8D928419BBD984E6073862F3CF_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	Array_1_tA484464E515777F9ED9D26DB75195C55A786304B V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -7781,21 +8613,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t6A78CEABEA568D17A3863F22D6B40C
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:699>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:700>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B L_0;
 		L_0 = Tessellator_Constrain_mE03BF84FFC41B013F4ECF27462D5B69268CF0F4A(__this, (&V_0), NULL);
 		V_1 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:701>
 		int32_t L_1 = V_0;
 		int32_t L_2 = __this->___m_Allocator;
 		NativeArray_1__ctor_mF6C966080B926D75CA413609C902BB0AEC386B15((&V_2), L_1, L_2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:702>
 		int32_t* L_3 = ___0_cellCount;
 		*(L_3) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:703>
 		V_3 = 0;
 		goto IL_004f;
 	}
 
 IL_0021:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:705>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_4 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Flags);
 		int32_t L_5 = V_3;
 		int32_t L_6;
@@ -7806,6 +8644,7 @@ IL_0021:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:707>
 		int32_t* L_7 = ___0_cellCount;
 		int32_t* L_8 = ___0_cellCount;
 		int32_t L_9 = *(L_8);
@@ -7821,12 +8660,14 @@ IL_0021:
 
 IL_004b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:703>
 		int32_t L_14 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_004f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:703>
 		int32_t L_15 = V_3;
 		int32_t L_16 = V_0;
 		if ((((int32_t)L_15) < ((int32_t)L_16)))
@@ -7835,12 +8676,14 @@ IL_004f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:711>
 		Array_1_Dispose_mDF0C9F93DC391B8D928419BBD984E6073862F3CF((&V_1), Array_1_Dispose_mDF0C9F93DC391B8D928419BBD984E6073862F3CF_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:712>
 		NativeArray_1_t6A78CEABEA568D17A3863F22D6B40CC1F747EBA7 L_17 = V_2;
 		return L_17;
 	}
 }
-// Method Definition Index: 57165
+// Method Definition Index: 57330
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Triangulate_mFE20400B229BF00CD043B48554CF5B754D4F78DB (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_points, int32_t ___1_pointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___2_edges, int32_t ___3_edgeCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7852,7 +8695,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Triangulate_mFE20400B229BF00
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -7896,16 +8738,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Triangulate_mFE20400B229BF00
 	int32_t V_24 = 0;
 	int32_t V_25 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:736>
 		int32_t L_0 = ___3_edgeCount;
 		__this->___m_NumEdges = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:737>
 		int32_t L_1 = ___3_edgeCount;
 		__this->___m_NumHulls = ((int32_t)il2cpp_codegen_multiply(L_1, 2));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:738>
 		int32_t L_2 = ___1_pointCount;
 		__this->___m_NumPoints = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:739>
 		__this->___m_CellCount = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:740>
 		int32_t L_3 = __this->___m_NumHulls;
 		int32_t L_4 = __this->___m_NumHulls;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(L_3, ((int32_t)il2cpp_codegen_add(L_4, 1))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:741>
 		int32_t L_5 = V_0;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_6 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxTriangleCount;
@@ -7914,54 +8762,69 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Triangulate_mFE20400B229BF00
 		memset((&L_8), 0, sizeof(L_8));
 		Array_1__ctor_m2A0CFBE505AA933BE3E30DF2EE3A776D3D1601CA((&L_8), L_5, L_6, L_7, 0, NULL);
 		__this->___m_Cells = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:742>
 		int32_t L_9 = V_0;
 		int32_t L_10 = __this->___m_Allocator;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_11;
 		memset((&L_11), 0, sizeof(L_11));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_11), L_9, L_10, 1, NULL);
 		__this->___m_ILArray = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:743>
 		int32_t L_12 = V_0;
 		int32_t L_13 = __this->___m_Allocator;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_14;
 		memset((&L_14), 0, sizeof(L_14));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_14), L_12, L_13, 1, NULL);
 		__this->___m_IUArray = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:745>
 		int32_t L_15 = __this->___m_NumPoints;
 		int32_t L_16 = __this->___m_Allocator;
 		NativeArray_1__ctor_m8DC53C4266356EABBE690F288671863352068DD0((&V_1), ((int32_t)il2cpp_codegen_multiply(L_15, 8)), L_16, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:746>
 		V_2 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:748>
 		int32_t L_17 = __this->___m_NumPoints;
 		int32_t L_18 = __this->___m_NumEdges;
 		int32_t L_19 = __this->___m_Allocator;
 		NativeArray_1__ctor_m91FC177351EA74AEB15483CD55923B5E1A46306C((&V_3), ((int32_t)il2cpp_codegen_add(L_17, ((int32_t)il2cpp_codegen_multiply(L_18, 2)))), L_19, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:749>
 		V_4 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:751>
 		V_8 = 0;
 		goto IL_00f7;
 	}
 
 IL_00ab:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:753>
 		il2cpp_codegen_initobj((&V_9), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:754>
 		int32_t L_20 = V_8;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_21;
 		L_21 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_points))->___m_Buffer, L_20);
 		(&V_9)->___a = L_21;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:755>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_22 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&(&V_9)->___b);
 		il2cpp_codegen_initobj(L_22, sizeof(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:756>
 		int32_t L_23 = V_8;
 		(&V_9)->___idx = L_23;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:757>
 		(&V_9)->___type = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:758>
 		int32_t L_24 = V_4;
 		int32_t L_25 = L_24;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_26 = V_9;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC, ((&V_3))->___m_Buffer, L_25, (L_26));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:751>
 		int32_t L_27 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_27, 1));
 	}
 
 IL_00f7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:751>
 		int32_t L_28 = V_8;
 		int32_t L_29 = __this->___m_NumPoints;
 		if ((((int32_t)L_28) < ((int32_t)L_29)))
@@ -7970,26 +8833,31 @@ IL_00f7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:761>
 		V_10 = 0;
 		goto IL_0361;
 	}
 
 IL_0109:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:763>
 		int32_t L_30 = V_10;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_31;
 		L_31 = IL2CPP_NATIVEARRAY_GET_ITEM(int2_tB123E869131C6102341F8F9AA01726E0E7C2768D, ((&___2_edges))->___m_Buffer, L_30);
 		V_11 = L_31;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:764>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_32 = V_11;
 		int32_t L_33 = L_32.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_34;
 		L_34 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_points))->___m_Buffer, L_33);
 		V_12 = L_34;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:765>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_35 = V_11;
 		int32_t L_36 = L_35.___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_37;
 		L_37 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_points))->___m_Buffer, L_36);
 		V_13 = L_37;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:766>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_38 = V_12;
 		float L_39 = L_38.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_40 = V_13;
@@ -8000,27 +8868,39 @@ IL_0109:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:768>
 		il2cpp_codegen_initobj((&V_14), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:769>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_42 = V_12;
 		(&V_14)->___a = L_42;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:770>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_43 = V_13;
 		(&V_14)->___b = L_43;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:771>
 		int32_t L_44 = V_10;
 		(&V_14)->___idx = L_44;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:772>
 		(&V_14)->___type = 2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:774>
 		il2cpp_codegen_initobj((&V_15), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:775>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_45 = V_13;
 		(&V_15)->___a = L_45;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:776>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_46 = V_12;
 		(&V_15)->___b = L_46;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:777>
 		int32_t L_47 = V_10;
 		(&V_15)->___idx = L_47;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:778>
 		(&V_15)->___type = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:780>
 		int32_t L_48 = V_4;
 		int32_t L_49 = L_48;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_49, 1));
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_50 = V_14;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC, ((&V_3))->___m_Buffer, L_49, (L_50));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:781>
 		int32_t L_51 = V_4;
 		int32_t L_52 = L_51;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_52, 1));
@@ -8031,6 +8911,7 @@ IL_0109:
 
 IL_01bf:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:783>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_54 = V_12;
 		float L_55 = L_54.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_56 = V_13;
@@ -8041,27 +8922,39 @@ IL_01bf:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:785>
 		il2cpp_codegen_initobj((&V_16), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:786>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_58 = V_13;
 		(&V_16)->___a = L_58;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:787>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_59 = V_12;
 		(&V_16)->___b = L_59;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:788>
 		int32_t L_60 = V_10;
 		(&V_16)->___idx = L_60;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:789>
 		(&V_16)->___type = 2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:791>
 		il2cpp_codegen_initobj((&V_17), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:792>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_61 = V_12;
 		(&V_17)->___a = L_61;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:793>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_62 = V_13;
 		(&V_17)->___b = L_62;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:794>
 		int32_t L_63 = V_10;
 		(&V_17)->___idx = L_63;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:795>
 		(&V_17)->___type = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:797>
 		int32_t L_64 = V_4;
 		int32_t L_65 = L_64;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_65, 1));
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_66 = V_16;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC, ((&V_3))->___m_Buffer, L_65, (L_66));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:798>
 		int32_t L_67 = V_4;
 		int32_t L_68 = L_67;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_68, 1));
@@ -8072,6 +8965,7 @@ IL_01bf:
 
 IL_024a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:802>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_70 = V_12;
 		float L_71 = L_70.___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_72 = V_13;
@@ -8082,27 +8976,39 @@ IL_024a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:804>
 		il2cpp_codegen_initobj((&V_18), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:805>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_74 = V_12;
 		(&V_18)->___a = L_74;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:806>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_75 = V_13;
 		(&V_18)->___b = L_75;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:807>
 		int32_t L_76 = V_10;
 		(&V_18)->___idx = L_76;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:808>
 		(&V_18)->___type = 2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:810>
 		il2cpp_codegen_initobj((&V_19), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:811>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_77 = V_13;
 		(&V_19)->___a = L_77;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:812>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_78 = V_12;
 		(&V_19)->___b = L_78;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:813>
 		int32_t L_79 = V_10;
 		(&V_19)->___idx = L_79;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:814>
 		(&V_19)->___type = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:816>
 		int32_t L_80 = V_4;
 		int32_t L_81 = L_80;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_81, 1));
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_82 = V_18;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC, ((&V_3))->___m_Buffer, L_81, (L_82));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:817>
 		int32_t L_83 = V_4;
 		int32_t L_84 = L_83;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_84, 1));
@@ -8113,6 +9019,7 @@ IL_024a:
 
 IL_02d5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:819>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_86 = V_12;
 		float L_87 = L_86.___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_88 = V_13;
@@ -8123,27 +9030,39 @@ IL_02d5:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:821>
 		il2cpp_codegen_initobj((&V_20), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:822>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_90 = V_13;
 		(&V_20)->___a = L_90;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:823>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_91 = V_12;
 		(&V_20)->___b = L_91;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:824>
 		int32_t L_92 = V_10;
 		(&V_20)->___idx = L_92;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:825>
 		(&V_20)->___type = 2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:827>
 		il2cpp_codegen_initobj((&V_21), sizeof(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:828>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_93 = V_12;
 		(&V_21)->___a = L_93;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:829>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_94 = V_13;
 		(&V_21)->___b = L_94;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:830>
 		int32_t L_95 = V_10;
 		(&V_21)->___idx = L_95;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:831>
 		(&V_21)->___type = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:833>
 		int32_t L_96 = V_4;
 		int32_t L_97 = L_96;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_97, 1));
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_98 = V_20;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC, ((&V_3))->___m_Buffer, L_97, (L_98));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:834>
 		int32_t L_99 = V_4;
 		int32_t L_100 = L_99;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_100, 1));
@@ -8153,12 +9072,14 @@ IL_02d5:
 
 IL_035b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:761>
 		int32_t L_102 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_102, 1));
 	}
 
 IL_0361:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:761>
 		int32_t L_103 = V_10;
 		int32_t L_104 = __this->___m_NumEdges;
 		if ((((int32_t)L_103) < ((int32_t)L_104)))
@@ -8167,6 +9088,7 @@ IL_0361:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:841>
 		NativeArray_1_tAACD4F5DD4D0CFC6074F3FFD30C5577A155ACC60 L_105 = V_3;
 		void* L_106;
 		L_106 = NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisUEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC_m0FE44AB92BB8CB695B2AFA9358D66DAD70BA1200_inline(L_105, NULL);
@@ -8175,7 +9097,9 @@ IL_0361:
 		TessEventCompare_tEB52FDAC601F47A6A5F3930C73AFDB32B63F7F79 L_108 = V_22;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_InsertionSort_TisUEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC_TisTessEventCompare_tEB52FDAC601F47A6A5F3930C73AFDB32B63F7F79_mAFF0E7351FDEE876EABBA054389BE06979821D9B(L_106, 0, ((int32_t)il2cpp_codegen_subtract(L_107, 1)), L_108, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:847>
 		V_5 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:848>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_109;
 		L_109 = IL2CPP_NATIVEARRAY_GET_ITEM(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC, ((&V_3))->___m_Buffer, 0);
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_110 = L_109.___a;
@@ -8189,17 +9113,23 @@ IL_0361:
 		float L_116;
 		L_116 = math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline((2.0f), (-16.0f), NULL);
 		V_6 = ((float)il2cpp_codegen_subtract(L_111, ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_add((1.0f), L_115)), L_116))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:850>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_117 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&(&V_7)->___a);
 		float L_118 = V_6;
 		L_117->___x = L_118;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:851>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_119 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&(&V_7)->___a);
 		L_119->___y = (1.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:852>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_120 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&(&V_7)->___b);
 		float L_121 = V_6;
 		L_120->___x = L_121;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:853>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* L_122 = (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5*)(&(&V_7)->___b);
 		L_122->___y = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:854>
 		(&V_7)->___idx = (-1);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:855>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_123 = __this->___m_ILArray;
 		int32_t L_124 = __this->___m_NumHulls;
 		int32_t L_125 = __this->___m_NumHulls;
@@ -8208,6 +9138,7 @@ IL_0361:
 		memset((&L_127), 0, sizeof(L_127));
 		ArraySlice_1__ctor_mA775522269234B2F4DC5CD91AB8D9EF84B631D4C((&L_127), L_123, ((int32_t)il2cpp_codegen_multiply(L_124, L_125)), L_126, NULL);
 		(&V_7)->___ilarray = L_127;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:856>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_128 = __this->___m_IUArray;
 		int32_t L_129 = __this->___m_NumHulls;
 		int32_t L_130 = __this->___m_NumHulls;
@@ -8216,14 +9147,19 @@ IL_0361:
 		memset((&L_132), 0, sizeof(L_132));
 		ArraySlice_1__ctor_mA775522269234B2F4DC5CD91AB8D9EF84B631D4C((&L_132), L_128, ((int32_t)il2cpp_codegen_multiply(L_129, L_130)), L_131, NULL);
 		(&V_7)->___iuarray = L_132;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:857>
 		(&V_7)->___ilcount = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:858>
 		(&V_7)->___iucount = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:859>
 		int32_t L_133 = V_2;
 		int32_t L_134 = L_133;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_134, 1));
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_135 = V_7;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851, ((&V_1))->___m_Buffer, L_134, (L_135));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:862>
 		V_23 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:862>
 		int32_t L_136 = V_4;
 		V_24 = L_136;
 		goto IL_04fe;
@@ -8231,6 +9167,7 @@ IL_0361:
 
 IL_0484:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:865>
 		int32_t L_137 = V_23;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_138;
 		L_138 = IL2CPP_NATIVEARRAY_GET_ITEM(UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC, ((&V_3))->___m_Buffer, L_137);
@@ -8255,6 +9192,7 @@ IL_0484:
 
 IL_049f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:869>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_142 = V_1;
 		int32_t L_143 = V_2;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_144 = ___0_points;
@@ -8269,11 +9207,13 @@ IL_049f:
 		bool L_151;
 		L_151 = Tessellator_AddPoint_mAB19DA3326D88E766FFF17E817C90375FA40F33F(__this, L_142, L_143, L_144, L_147, L_150, NULL);
 		V_5 = L_151;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:871>
 		goto IL_04f4;
 	}
 
 IL_04c8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:875>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_152 = V_1;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_153 = ___0_points;
 		int32_t L_154 = V_23;
@@ -8282,11 +9222,13 @@ IL_04c8:
 		bool L_156;
 		L_156 = Tessellator_SplitHulls_m4B04A2DAA95245E5F9B828C031BADDC5D1B9430E(__this, L_152, (&V_2), L_153, L_155, NULL);
 		V_5 = L_156;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:877>
 		goto IL_04f4;
 	}
 
 IL_04df:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:881>
 		NativeArray_1_t4826BA73390AB58313C2659BFC62C895AD3B08AB L_157 = V_1;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_158 = ___0_points;
 		int32_t L_159 = V_23;
@@ -8299,6 +9241,7 @@ IL_04df:
 
 IL_04f4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:886>
 		bool L_162 = V_5;
 		if (!L_162)
 		{
@@ -8306,12 +9249,14 @@ IL_04f4:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:862>
 		int32_t L_163 = V_23;
 		V_23 = ((int32_t)il2cpp_codegen_add(L_163, 1));
 	}
 
 IL_04fe:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:862>
 		int32_t L_164 = V_23;
 		int32_t L_165 = V_24;
 		if ((((int32_t)L_164) < ((int32_t)L_165)))
@@ -8322,13 +9267,16 @@ IL_04fe:
 
 IL_0504:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:890>
 		NativeArray_1_Dispose_mE4D6664827F8C885FE75D0D55CF356E11F056DC5((&V_3), NativeArray_1_Dispose_mE4D6664827F8C885FE75D0D55CF356E11F056DC5_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:891>
 		NativeArray_1_Dispose_m84085AE6A5A1D01D26D4E0744A287443068B5F22((&V_1), NativeArray_1_Dispose_m84085AE6A5A1D01D26D4E0744A287443068B5F22_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:892>
 		bool L_166 = V_5;
 		return L_166;
 	}
 }
-// Method Definition Index: 57166
+// Method Definition Index: 57331
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Tessellate_m8BDD691BB7C50A228E620CB5EC752DDEF30DD0BA (int32_t ___0_allocator, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___1_pgPoints, int32_t ___2_pgPointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___3_pgEdges, int32_t ___4_pgEdgeCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___5_outputVertices, int32_t* ___6_vertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___7_outputIndices, int32_t* ___8_indexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8337,7 +9285,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Tessellate_m8BDD691BB7C50A22
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_m294381CD64F01D951BA5AD68B012318251A88005_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -8354,12 +9301,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Tessellate_m8BDD691BB7C50A22
 	int32_t G_B3_0 = 0;
 	int32_t G_B14_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:898>
 		il2cpp_codegen_initobj((&V_0), sizeof(Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:899>
 		int32_t L_0 = ___0_allocator;
 		Tessellator_SetAllocator_mA4EFB517CD81B43761BABF846BB8D8BC0368A13A_inline((&V_0), L_0, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:900>
 		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:900>
 		V_2 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:901>
 		V_3 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:903>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_1 = ___1_pgPoints;
 		int32_t L_2 = ___2_pgPointCount;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_3 = ___3_pgEdges;
@@ -8367,6 +9320,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Tessellator_Tessellate_m8BDD691BB7C50A22
 		bool L_5;
 		L_5 = Tessellator_Triangulate_mFE20400B229BF00CD043B48554CF5B754D4F78DB((&V_0), L_1, L_2, L_3, L_4, NULL);
 		V_3 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:904>
 		bool L_6 = V_3;
 		if (!L_6)
 		{
@@ -8390,6 +9344,7 @@ IL_0031:
 IL_0032:
 	{
 		V_3 = (bool)G_B3_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:906>
 		bool L_10 = V_3;
 		if (!L_10)
 		{
@@ -8397,33 +9352,39 @@ IL_0032:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:909>
 		NativeArray_1_t6A78CEABEA568D17A3863F22D6B40CC1F747EBA7 L_11;
 		L_11 = Tessellator_RemoveExterior_m12BF5B52FA4E5170A656B1A206A776B3DDF10902((&V_0), (&V_2), NULL);
 		V_4 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:910>
 		V_5 = 0;
 		goto IL_0117;
 	}
 
 IL_004c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:912>
 		int32_t L_12 = V_5;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_13;
 		L_13 = IL2CPP_NATIVEARRAY_GET_ITEM(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5, ((&V_4))->___m_Buffer, L_12);
 		int32_t L_14 = L_13.___x;
 		uint16_t L_15 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(L_14,NULL));
 		V_6 = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:913>
 		int32_t L_16 = V_5;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_17;
 		L_17 = IL2CPP_NATIVEARRAY_GET_ITEM(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5, ((&V_4))->___m_Buffer, L_16);
 		int32_t L_18 = L_17.___y;
 		uint16_t L_19 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(L_18,NULL));
 		V_7 = L_19;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:914>
 		int32_t L_20 = V_5;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_21;
 		L_21 = IL2CPP_NATIVEARRAY_GET_ITEM(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5, ((&V_4))->___m_Buffer, L_20);
 		int32_t L_22 = L_21.___z;
 		uint16_t L_23 = (il2cpp_codegen_conv<uint16_t,int32_t,int32_t,false,false>(L_22,NULL));
 		V_8 = L_23;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:915>
 		uint16_t L_24 = V_6;
 		uint16_t L_25 = V_7;
 		if ((((int32_t)L_24) == ((int32_t)L_25)))
@@ -8448,6 +9409,7 @@ IL_004c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:917>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_30 = ___7_outputIndices;
 		int32_t* L_31 = ___8_indexCount;
 		int32_t* L_32 = ___8_indexCount;
@@ -8458,6 +9420,7 @@ IL_004c:
 		int32_t L_35 = V_9;
 		uint16_t L_36 = V_6;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_30)->___m_Buffer, L_35, ((int32_t)L_36));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:918>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_37 = ___7_outputIndices;
 		int32_t* L_38 = ___8_indexCount;
 		int32_t* L_39 = ___8_indexCount;
@@ -8468,6 +9431,7 @@ IL_004c:
 		int32_t L_42 = V_9;
 		uint16_t L_43 = V_8;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_37)->___m_Buffer, L_42, ((int32_t)L_43));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:919>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_44 = ___7_outputIndices;
 		int32_t* L_45 = ___8_indexCount;
 		int32_t* L_46 = ___8_indexCount;
@@ -8482,6 +9446,7 @@ IL_004c:
 
 IL_00d6:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:921>
 		int32_t L_51 = V_5;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_52;
 		L_52 = IL2CPP_NATIVEARRAY_GET_ITEM(int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5, ((&V_4))->___m_Buffer, L_51);
@@ -8502,12 +9467,14 @@ IL_00d6:
 		int32_t L_63;
 		L_63 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(L_61, L_62, NULL);
 		V_1 = L_63;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:910>
 		int32_t L_64 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_64, 1));
 	}
 
 IL_0117:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:910>
 		int32_t L_65 = V_5;
 		int32_t L_66 = V_2;
 		if ((((int32_t)L_65) < ((int32_t)L_66)))
@@ -8516,6 +9483,7 @@ IL_0117:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:923>
 		int32_t L_67 = V_1;
 		if (L_67)
 		{
@@ -8536,12 +9504,14 @@ IL_0125:
 IL_0128:
 	{
 		V_1 = G_B14_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:924>
 		V_10 = 0;
 		goto IL_0152;
 	}
 
 IL_012e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:925>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_69 = ___5_outputVertices;
 		int32_t* L_70 = ___6_vertexCount;
 		int32_t* L_71 = ___6_vertexCount;
@@ -8554,12 +9524,14 @@ IL_012e:
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_76;
 		L_76 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___1_pgPoints))->___m_Buffer, L_75);
 		IL2CPP_NATIVEARRAY_SET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_69)->___m_Buffer, L_74, (L_76));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:924>
 		int32_t L_77 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_77, 1));
 	}
 
 IL_0152:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:924>
 		int32_t L_78 = V_10;
 		int32_t L_79 = V_1;
 		if ((((int32_t)L_78) < ((int32_t)L_79)))
@@ -8568,17 +9540,20 @@ IL_0152:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:926>
 		NativeArray_1_Dispose_m294381CD64F01D951BA5AD68B012318251A88005((&V_4), NativeArray_1_Dispose_m294381CD64F01D951BA5AD68B012318251A88005_RuntimeMethod_var);
 	}
 
 IL_015e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:929>
 		Tessellator_Cleanup_m226D9291027CED6890BAD0952AD1BBC511B34A15((&V_0), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:930>
 		bool L_80 = V_3;
 		return L_80;
 	}
 }
-// Method Definition Index: 57167
+// Method Definition Index: 57332
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_Cleanup_m226D9291027CED6890BAD0952AD1BBC511B34A15 (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8590,8 +9565,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_Cleanup_m226D9291027CED6890B
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:984>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_0 = (NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)(&__this->___m_Edges);
 		bool L_1;
 		L_1 = NativeArray_1_get_IsCreated_m805D454932F0DDB636B0E273DD0597EBD4251102_inline(L_0, NULL);
@@ -8601,12 +9576,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tessellator_Cleanup_m226D9291027CED6890B
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:984>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_2 = (NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)(&__this->___m_Edges);
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0(L_2, NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
 	}
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:985>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_3 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		bool L_4;
 		L_4 = NativeArray_1_get_IsCreated_m976E15B43A87CADEE146CD086C5FF8462BC48563_inline(L_3, NULL);
@@ -8616,12 +9593,14 @@ IL_0018:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:985>
 		NativeArray_1_t5C6007492812CF4242218CF8F004648044901131* L_5 = (NativeArray_1_t5C6007492812CF4242218CF8F004648044901131*)(&__this->___m_Stars);
 		NativeArray_1_Dispose_m14C0E00A68D640838CCE4273A3BE765E0DAAA649(L_5, NativeArray_1_Dispose_m14C0E00A68D640838CCE4273A3BE765E0DAAA649_RuntimeMethod_var);
 	}
 
 IL_0030:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:986>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_6 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_SPArray);
 		bool L_7;
 		L_7 = NativeArray_1_get_IsCreated_m547C5D2E203906703FFE7232167A21D2A03D54C0_inline(L_6, NULL);
@@ -8631,12 +9610,14 @@ IL_0030:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:986>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_8 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_SPArray);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_8, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 	}
 
 IL_0048:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:987>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B* L_9 = (Array_1_tA484464E515777F9ED9D26DB75195C55A786304B*)(&__this->___m_Cells);
 		bool L_10;
 		L_10 = Array_1_get_IsCreated_m5A02D8413597927ABFB7CF798A4D663226DF8F91(L_9, NULL);
@@ -8646,12 +9627,14 @@ IL_0048:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:987>
 		Array_1_tA484464E515777F9ED9D26DB75195C55A786304B* L_11 = (Array_1_tA484464E515777F9ED9D26DB75195C55A786304B*)(&__this->___m_Cells);
 		Array_1_Dispose_mDF0C9F93DC391B8D928419BBD984E6073862F3CF(L_11, Array_1_Dispose_mDF0C9F93DC391B8D928419BBD984E6073862F3CF_RuntimeMethod_var);
 	}
 
 IL_0060:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:988>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_12 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_ILArray);
 		bool L_13;
 		L_13 = NativeArray_1_get_IsCreated_m547C5D2E203906703FFE7232167A21D2A03D54C0_inline(L_12, NULL);
@@ -8661,12 +9644,14 @@ IL_0060:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:988>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_14 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_ILArray);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_14, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 	}
 
 IL_0078:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:989>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_15 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_IUArray);
 		bool L_16;
 		L_16 = NativeArray_1_get_IsCreated_m547C5D2E203906703FFE7232167A21D2A03D54C0_inline(L_15, NULL);
@@ -8676,12 +9661,14 @@ IL_0078:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:989>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_17 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_IUArray);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_17, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 	}
 
 IL_0090:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:990>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_18 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Flags);
 		bool L_19;
 		L_19 = NativeArray_1_get_IsCreated_m547C5D2E203906703FFE7232167A21D2A03D54C0_inline(L_18, NULL);
@@ -8691,12 +9678,14 @@ IL_0090:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:990>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_20 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Flags);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_20, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 	}
 
 IL_00a8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:991>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_21 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Neighbors);
 		bool L_22;
 		L_22 = NativeArray_1_get_IsCreated_m547C5D2E203906703FFE7232167A21D2A03D54C0_inline(L_21, NULL);
@@ -8706,12 +9695,14 @@ IL_00a8:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:991>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_23 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Neighbors);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_23, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 	}
 
 IL_00c0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:992>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_24 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Constraints);
 		bool L_25;
 		L_25 = NativeArray_1_get_IsCreated_m547C5D2E203906703FFE7232167A21D2A03D54C0_inline(L_24, NULL);
@@ -8721,12 +9712,14 @@ IL_00c0:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:992>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_26 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___m_Constraints);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_26, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 	}
 
 IL_00d8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:993>
 		return;
 	}
 }
@@ -8738,7 +9731,7 @@ IL_00d8:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57168
+// Method Definition Index: 57333
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullPointL_Test_m18877FB5843FE8D4DD328BB7BCDE931EBFA46693 (TestHullPointL_tAE58E2065B3D583CCB5D80E3B80B74BF52A8E8FA* __this, UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 ___0_h, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_p, float* ___2_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8748,8 +9741,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullPointL_Test_m18877FB5843FE8D4DD3
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:38>
 		float* L_0 = ___2_t;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_1 = ___0_h;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = L_1.___a;
@@ -8760,6 +9753,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullPointL_Test_m18877FB5843FE8D4DD3
 		float L_6;
 		L_6 = ModuleHandle_OrientFast_mB730E0C098869FB30ABC3FF3DC995C7C6923B197(L_2, L_4, L_5, NULL);
 		*(L_0) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:39>
 		float* L_7 = ___2_t;
 		float L_8 = *(L_7);
 		return (bool)((((float)L_8) < ((float)(0.0f)))? 1 : 0);
@@ -8781,7 +9775,7 @@ IL2CPP_EXTERN_C  bool TestHullPointL_Test_m18877FB5843FE8D4DD328BB7BCDE931EBFA46
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57169
+// Method Definition Index: 57334
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullPointU_Test_m2908103836AE765EC092AD78A74CC8BDEB9F157F (TestHullPointU_t415DB559F465435D84A2A2AB72C46AA1FFFC0ACA* __this, UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 ___0_h, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_p, float* ___2_t, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8791,8 +9785,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullPointU_Test_m2908103836AE765EC09
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:47>
 		float* L_0 = ___2_t;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_1 = ___0_h;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = L_1.___a;
@@ -8803,6 +9797,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullPointU_Test_m2908103836AE765EC09
 		float L_6;
 		L_6 = ModuleHandle_OrientFast_mB730E0C098869FB30ABC3FF3DC995C7C6923B197(L_2, L_4, L_5, NULL);
 		*(L_0) = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:48>
 		float* L_7 = ___2_t;
 		float L_8 = *(L_7);
 		return (bool)((((float)L_8) > ((float)(0.0f)))? 1 : 0);
@@ -8824,17 +9819,18 @@ IL2CPP_EXTERN_C  bool TestHullPointU_Test_m2908103836AE765EC092AD78A74CC8BDEB9F1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57170
+// Method Definition Index: 57335
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullEventLe_Test_mE4A69DEA940F348593DF85539D65CA497D21122F (TestHullEventLe_t31D7AEAE7A81060DE460C78D58BB8E7A28034189* __this, UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 ___0_h, UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC ___1_p, float* ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:89>
 		float* L_0 = ___2_t;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_1 = ___0_h;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_2 = ___1_p;
 		float L_3;
 		L_3 = Tessellator_FindSplit_m5F9EDC12197968CFF587BFFDFBF5A6B1FEE6DAEE(L_1, L_2, NULL);
 		*(L_0) = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:90>
 		float* L_4 = ___2_t;
 		float L_5 = *(L_4);
 		return (bool)((((int32_t)((!(((float)L_5) <= ((float)(0.0f))))? 1 : 0)) == ((int32_t)0))? 1 : 0);
@@ -8856,17 +9852,18 @@ IL2CPP_EXTERN_C  bool TestHullEventLe_Test_mE4A69DEA940F348593DF85539D65CA497D21
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57171
+// Method Definition Index: 57336
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestHullEventE_Test_m81AF26294EA07D3E0B604664E5E9A2A93E6F885A (TestHullEventE_tF3DB94D59A3B6C351ADA0E8B205F3BF010C2D683* __this, UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 ___0_h, UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC ___1_p, float* ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:98>
 		float* L_0 = ___2_t;
 		UHull_tBA3DC6A41F928298B0D924EDFE00150F307BA851 L_1 = ___0_h;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_2 = ___1_p;
 		float L_3;
 		L_3 = Tessellator_FindSplit_m5F9EDC12197968CFF587BFFDFBF5A6B1FEE6DAEE(L_1, L_2, NULL);
 		*(L_0) = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:99>
 		float* L_4 = ___2_t;
 		float L_5 = *(L_4);
 		return (bool)((((float)L_5) == ((float)(0.0f)))? 1 : 0);
@@ -8888,14 +9885,15 @@ IL2CPP_EXTERN_C  bool TestHullEventE_Test_m81AF26294EA07D3E0B604664E5E9A2A93E6F8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57172
+// Method Definition Index: 57337
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestEdgePointE_Test_mB86135C841A666EAD19492D44F60A2BF29843083 (TestEdgePointE_t9B795E592D22BFA3923F36046FBED4C707F87731* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_h, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_p, float* ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:313>
 		il2cpp_codegen_initobj((&V_0), sizeof(TessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:314>
 		float* L_0 = ___2_t;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1 = ___0_h;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_p;
@@ -8903,6 +9901,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestEdgePointE_Test_mB86135C841A666EAD19
 		L_3 = TessEdgeCompare_Compare_m23809F44B81AA362D3E1990474C7F6EA4AFFA5BD((&V_0), L_1, L_2, NULL);
 		float L_4 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_3,NULL));
 		*(L_0) = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:315>
 		float* L_5 = ___2_t;
 		float L_6 = *(L_5);
 		return (bool)((((float)L_6) == ((float)(0.0f)))? 1 : 0);
@@ -8924,14 +9923,15 @@ IL2CPP_EXTERN_C  bool TestEdgePointE_Test_mB86135C841A666EAD19492D44F60A2BF29843
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57173
+// Method Definition Index: 57338
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestCellE_Test_m7C3C98372D96C65ACD81F573257FAA61AFF3838C (TestCellE_tDA5225ACCA6F88D496E0DDE91B654903048FA32B* __this, int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_h, int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___1_p, float* ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TessCellCompare_tE943E2AF0DEC689290E61FF07F1FE05CBAB8D0E8 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:547>
 		il2cpp_codegen_initobj((&V_0), sizeof(TessCellCompare_tE943E2AF0DEC689290E61FF07F1FE05CBAB8D0E8));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:548>
 		float* L_0 = ___2_t;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_1 = ___0_h;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_2 = ___1_p;
@@ -8939,6 +9939,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TestCellE_Test_m7C3C98372D96C65ACD81F573
 		L_3 = TessCellCompare_Compare_m15FA15FD0171E82116C4B076EA8F7173763A883B((&V_0), L_1, L_2, NULL);
 		float L_4 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_3,NULL));
 		*(L_0) = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:549>
 		float* L_5 = ___2_t;
 		float L_6 = *(L_5);
 		return (bool)((((float)L_6) == ((float)(0.0f)))? 1 : 0);
@@ -9008,11 +10009,11 @@ IL2CPP_EXTERN_C  bool TestCellE_Test_m7C3C98372D96C65ACD81F573257FAA61AFF3838C_A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57175
+// Method Definition Index: 57340
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t XCompare_Compare_m0E999F4E85D8325A587A0323F3517731128EDCAC (XCompare_t8B9655A42F1FE0B6A891ED0987DBB40F84565921* __this, double ___0_a, double ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:81>
 		double L_0 = ___0_a;
 		double L_1 = ___1_b;
 		if ((((double)L_0) < ((double)L_1)))
@@ -9045,7 +10046,7 @@ IL2CPP_EXTERN_C  int32_t XCompare_Compare_m0E999F4E85D8325A587A0323F3517731128ED
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57176
+// Method Definition Index: 57341
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0BF161FF1FFEA43D01D51632B9CA5A3E62 (IntersectionCompare_t55AEC0C1EA3E72D47855DAA918380C538C5BFE20* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_a, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9055,7 +10056,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int2_tB123E869131C6102341F8F9AA01726E0E7C2768D V_1;
@@ -9069,30 +10069,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 	memset((&V_5), 0, sizeof(V_5));
 	int32_t V_6 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:95>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_0 = (Array_1_t250B968A91CBE95FEEC415D43259633F051316FE*)(&__this->___edges);
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_1 = ___0_a;
 		int32_t L_2 = L_1.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_3;
 		L_3 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_0, L_2, NULL);
 		V_0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:96>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_4 = (Array_1_t250B968A91CBE95FEEC415D43259633F051316FE*)(&__this->___edges);
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_5 = ___0_a;
 		int32_t L_6 = L_5.___y;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_7;
 		L_7 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_4, L_6, NULL);
 		V_1 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:97>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_8 = (Array_1_t250B968A91CBE95FEEC415D43259633F051316FE*)(&__this->___edges);
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_9 = ___1_b;
 		int32_t L_10 = L_9.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_11;
 		L_11 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_8, L_10, NULL);
 		V_2 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:98>
 		Array_1_t250B968A91CBE95FEEC415D43259633F051316FE* L_12 = (Array_1_t250B968A91CBE95FEEC415D43259633F051316FE*)(&__this->___edges);
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_13 = ___1_b;
 		int32_t L_14 = L_13.___y;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_15;
 		L_15 = Array_1_get_Item_mDB5F2A236F3EBDE8068F82F67D5CC69EBA296102(L_12, L_14, NULL);
 		V_3 = L_15;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:100>
 		U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD* L_16 = (U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD*)(&__this->___xvasort);
 		double* L_17 = (double*)(&L_16->___FixedElementField);
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_18 = (Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0*)(&__this->___points);
@@ -9102,6 +10107,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		L_21 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_18, L_20, NULL);
 		double L_22 = L_21.___x;
 		*(L_17) = L_22;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:101>
 		U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD* L_23 = (U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD*)(&__this->___xvasort);
 		double* L_24 = (double*)(&L_23->___FixedElementField);
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_25 = (Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0*)(&__this->___points);
@@ -9111,6 +10117,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		L_28 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_25, L_27, NULL);
 		double L_29 = L_28.___x;
 		*(((double*)il2cpp_codegen_add((intptr_t)L_24, 8))) = L_29;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:102>
 		U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD* L_30 = (U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD*)(&__this->___xvasort);
 		double* L_31 = (double*)(&L_30->___FixedElementField);
 		intptr_t L_32 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
@@ -9121,6 +10128,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		L_36 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_33, L_35, NULL);
 		double L_37 = L_36.___x;
 		*(((double*)il2cpp_codegen_add((intptr_t)L_31, ((intptr_t)il2cpp_codegen_multiply(L_32, 8))))) = L_37;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:103>
 		U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD* L_38 = (U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD*)(&__this->___xvasort);
 		double* L_39 = (double*)(&L_38->___FixedElementField);
 		intptr_t L_40 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(3,NULL));
@@ -9131,6 +10139,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		L_44 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_41, L_43, NULL);
 		double L_45 = L_44.___x;
 		*(((double*)il2cpp_codegen_add((intptr_t)L_39, ((intptr_t)il2cpp_codegen_multiply(L_40, 8))))) = L_45;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:105>
 		U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B* L_46 = (U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B*)(&__this->___xvbsort);
 		double* L_47 = (double*)(&L_46->___FixedElementField);
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_48 = (Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0*)(&__this->___points);
@@ -9140,6 +10149,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		L_51 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_48, L_50, NULL);
 		double L_52 = L_51.___x;
 		*(L_47) = L_52;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:106>
 		U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B* L_53 = (U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B*)(&__this->___xvbsort);
 		double* L_54 = (double*)(&L_53->___FixedElementField);
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_55 = (Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0*)(&__this->___points);
@@ -9149,6 +10159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		L_58 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_55, L_57, NULL);
 		double L_59 = L_58.___x;
 		*(((double*)il2cpp_codegen_add((intptr_t)L_54, 8))) = L_59;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:107>
 		U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B* L_60 = (U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B*)(&__this->___xvbsort);
 		double* L_61 = (double*)(&L_60->___FixedElementField);
 		intptr_t L_62 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(2,NULL));
@@ -9159,6 +10170,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		L_66 = Array_1_get_Item_m3E701E09DBB2703CB9617BC90F6A504A365BF8C8(L_63, L_65, NULL);
 		double L_67 = L_66.___x;
 		*(((double*)il2cpp_codegen_add((intptr_t)L_61, ((intptr_t)il2cpp_codegen_multiply(L_62, 8))))) = L_67;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:108>
 		U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B* L_68 = (U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B*)(&__this->___xvbsort);
 		double* L_69 = (double*)(&L_68->___FixedElementField);
 		intptr_t L_70 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(3,NULL));
@@ -9172,8 +10184,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD* L_76 = (U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD*)(&__this->___xvasort);
 		double* L_77 = (double*)(&L_76->___FixedElementField);
 		V_4 = L_77;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:110>
 		double* L_78 = V_4;
 		uintptr_t L_79 = (il2cpp_codegen_conv<uintptr_t,double*,intptr_t,false,false>(L_78,NULL));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:112>
 		il2cpp_codegen_initobj((&V_5), sizeof(XCompare_t8B9655A42F1FE0B6A891ED0987DBB40F84565921));
 		XCompare_t8B9655A42F1FE0B6A891ED0987DBB40F84565921 L_80 = V_5;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
@@ -9183,19 +10197,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t IntersectionCompare_Compare_mD3312B0B
 		U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B* L_82 = (U3CxvbsortU3Ee__FixedBuffer_tDB685050620DB34B627C24A793BFF8ACDD7B112B*)(&__this->___xvbsort);
 		double* L_83 = (double*)(&L_82->___FixedElementField);
 		V_4 = L_83;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:115>
 		double* L_84 = V_4;
 		uintptr_t L_85 = (il2cpp_codegen_conv<uintptr_t,double*,intptr_t,false,false>(L_84,NULL));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:117>
 		il2cpp_codegen_initobj((&V_5), sizeof(XCompare_t8B9655A42F1FE0B6A891ED0987DBB40F84565921));
 		XCompare_t8B9655A42F1FE0B6A891ED0987DBB40F84565921 L_86 = V_5;
 		ModuleHandle_InsertionSort_TisDouble_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F_TisXCompare_t8B9655A42F1FE0B6A891ED0987DBB40F84565921_m54051C6156BB14E3515ECE5594EC909B20AF43C3((void*)L_85, 0, 3, L_86, NULL);
 		uintptr_t L_87 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_4 = (double*)L_87;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:120>
 		V_6 = 0;
 		goto IL_021f;
 	}
 
 IL_01bf:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:121>
 		U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD* L_88 = (U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD*)(&__this->___xvasort);
 		double* L_89 = (double*)(&L_88->___FixedElementField);
 		int32_t L_90 = V_6;
@@ -9212,6 +10230,7 @@ IL_01bf:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:122>
 		U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD* L_98 = (U3CxvasortU3Ee__FixedBuffer_t93E38F3C28792540D8D0484D49B897A0153750AD*)(&__this->___xvasort);
 		double* L_99 = (double*)(&L_98->___FixedElementField);
 		int32_t L_100 = V_6;
@@ -9238,12 +10257,14 @@ IL_0217:
 
 IL_0219:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:120>
 		int32_t L_108 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_108, 1));
 	}
 
 IL_021f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:120>
 		int32_t L_109 = V_6;
 		if ((((int32_t)L_109) < ((int32_t)4)))
 		{
@@ -9251,6 +10272,7 @@ IL_021f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:123>
 		Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0* L_110 = (Array_1_tC5F2ECDE991D788111F03316CFE8633816E837F0*)(&__this->___points);
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_111 = V_0;
 		int32_t L_112 = L_111.___x;
@@ -9309,7 +10331,7 @@ IL2CPP_EXTERN_C  int32_t IntersectionCompare_Compare_mD3312B0BF161FF1FFEA43D01D5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57177
+// Method Definition Index: 57342
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessEventCompare_Compare_mEB90ADA724375D909C125F4765FEAF9373626A47 (TessEventCompare_tEB52FDAC601F47A6A5F3930C73AFDB32B63F7F79* __this, UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC ___0_a, UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC ___1_b, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9319,11 +10341,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessEventCompare_Compare_mEB90ADA7243
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	int32_t V_1 = 0;
 	float V_2 = 0.0f;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:131>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_0 = ___0_a;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = L_0.___a;
 		float L_2 = L_1.___x;
@@ -9331,6 +10353,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessEventCompare_Compare_mEB90ADA7243
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = L_3.___a;
 		float L_5 = L_4.___x;
 		V_0 = ((float)il2cpp_codegen_subtract(L_2, L_5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:132>
 		float L_6 = V_0;
 		if ((((float)(0.0f)) == ((float)L_6)))
 		{
@@ -9338,6 +10361,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessEventCompare_Compare_mEB90ADA7243
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:133>
 		float L_7 = V_0;
 		if ((((float)L_7) > ((float)(0.0f))))
 		{
@@ -9355,6 +10379,7 @@ IL_002a:
 
 IL_002c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:135>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_8 = ___0_a;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9 = L_8.___a;
 		float L_10 = L_9.___y;
@@ -9362,6 +10387,7 @@ IL_002c:
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_12 = L_11.___a;
 		float L_13 = L_12.___y;
 		V_0 = ((float)il2cpp_codegen_subtract(L_10, L_13));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:136>
 		float L_14 = V_0;
 		if ((((float)(0.0f)) == ((float)L_14)))
 		{
@@ -9369,6 +10395,7 @@ IL_002c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:137>
 		float L_15 = V_0;
 		if ((((float)L_15) > ((float)(0.0f))))
 		{
@@ -9386,11 +10413,13 @@ IL_0056:
 
 IL_0058:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:139>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_16 = ___0_a;
 		int32_t L_17 = L_16.___type;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_18 = ___1_b;
 		int32_t L_19 = L_18.___type;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_17, L_19));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:140>
 		int32_t L_20 = V_1;
 		if (!L_20)
 		{
@@ -9398,12 +10427,14 @@ IL_0058:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:141>
 		int32_t L_21 = V_1;
 		return L_21;
 	}
 
 IL_006b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:143>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_22 = ___0_a;
 		int32_t L_23 = L_22.___type;
 		if (!L_23)
@@ -9412,6 +10443,7 @@ IL_006b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:145>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_24 = ___0_a;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_25 = L_24.___a;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_26 = ___0_a;
@@ -9422,6 +10454,7 @@ IL_006b:
 		float L_30;
 		L_30 = ModuleHandle_OrientFast_mB730E0C098869FB30ABC3FF3DC995C7C6923B197(L_25, L_27, L_29, NULL);
 		V_2 = L_30;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:146>
 		float L_31 = V_2;
 		if ((((float)(0.0f)) == ((float)L_31)))
 		{
@@ -9429,6 +10462,7 @@ IL_006b:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:148>
 		float L_32 = V_2;
 		if ((((float)L_32) > ((float)(0.0f))))
 		{
@@ -9446,6 +10480,7 @@ IL_009d:
 
 IL_009f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:152>
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_33 = ___0_a;
 		int32_t L_34 = L_33.___idx;
 		UEvent_t81CE84F34955D2A2DE962ADE28CDE659605FB2AC L_35 = ___1_b;
@@ -9469,17 +10504,18 @@ IL2CPP_EXTERN_C  int32_t TessEventCompare_Compare_mEB90ADA724375D909C125F4765FEA
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57178
+// Method Definition Index: 57343
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessEdgeCompare_Compare_m23809F44B81AA362D3E1990474C7F6EA4AFFA5BD (TessEdgeCompare_t40D624951690FDB5F6B3B98121C26D1A736B001D* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_a, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:160>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_a;
 		int32_t L_1 = L_0.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_b;
 		int32_t L_3 = L_2.___x;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:161>
 		int32_t L_4 = V_0;
 		if (!L_4)
 		{
@@ -9487,17 +10523,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessEdgeCompare_Compare_m23809F44B81A
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:162>
 		int32_t L_5 = V_0;
 		return L_5;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:163>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_6 = ___0_a;
 		int32_t L_7 = L_6.___y;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_8 = ___1_b;
 		int32_t L_9 = L_8.___y;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_7, L_9));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:164>
 		int32_t L_10 = V_0;
 		return L_10;
 	}
@@ -9518,17 +10557,18 @@ IL2CPP_EXTERN_C  int32_t TessEdgeCompare_Compare_m23809F44B81AA362D3E1990474C7F6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57179
+// Method Definition Index: 57344
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessCellCompare_Compare_m15FA15FD0171E82116C4B076EA8F7173763A883B (TessCellCompare_tE943E2AF0DEC689290E61FF07F1FE05CBAB8D0E8* __this, int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___0_a, int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:172>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_0 = ___0_a;
 		int32_t L_1 = L_0.___x;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_2 = ___1_b;
 		int32_t L_3 = L_2.___x;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:173>
 		int32_t L_4 = V_0;
 		if (!L_4)
 		{
@@ -9536,17 +10576,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessCellCompare_Compare_m15FA15FD0171
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:174>
 		int32_t L_5 = V_0;
 		return L_5;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:175>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_6 = ___0_a;
 		int32_t L_7 = L_6.___y;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_8 = ___1_b;
 		int32_t L_9 = L_8.___y;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_7, L_9));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:176>
 		int32_t L_10 = V_0;
 		if (!L_10)
 		{
@@ -9554,17 +10597,20 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:177>
 		int32_t L_11 = V_0;
 		return L_11;
 	}
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:178>
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_12 = ___0_a;
 		int32_t L_13 = L_12.___z;
 		int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5 L_14 = ___1_b;
 		int32_t L_15 = L_14.___z;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_13, L_15));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:179>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
@@ -9585,17 +10631,18 @@ IL2CPP_EXTERN_C  int32_t TessCellCompare_Compare_m15FA15FD0171E82116C4B076EA8F71
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57180
+// Method Definition Index: 57345
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessJunctionCompare_Compare_mE2073A6A7C54F22AD4A3FE6F0A064BDCD62FC793 (TessJunctionCompare_tEEF1F02E694C8FDA41A05C025620FE3E7671384B* __this, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___0_a, int2_tB123E869131C6102341F8F9AA01726E0E7C2768D ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:187>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_0 = ___0_a;
 		int32_t L_1 = L_0.___x;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_2 = ___1_b;
 		int32_t L_3 = L_2.___x;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:188>
 		int32_t L_4 = V_0;
 		if (!L_4)
 		{
@@ -9603,17 +10650,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessJunctionCompare_Compare_mE2073A6A
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:189>
 		int32_t L_5 = V_0;
 		return L_5;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:190>
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_6 = ___0_a;
 		int32_t L_7 = L_6.___y;
 		int2_tB123E869131C6102341F8F9AA01726E0E7C2768D L_8 = ___1_b;
 		int32_t L_9 = L_8.___y;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_7, L_9));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:191>
 		int32_t L_10 = V_0;
 		return L_10;
 	}
@@ -9634,17 +10684,18 @@ IL2CPP_EXTERN_C  int32_t TessJunctionCompare_Compare_mE2073A6A7C54F22AD4A3FE6F0A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57181
+// Method Definition Index: 57346
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DelaEdgeCompare_Compare_mEBCEEFF69871C7807E6698DFB6631294359FAC9D (DelaEdgeCompare_tCEAE5F33AD67D6323446F6D521EB3D3664EE3997* __this, int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___0_a, int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:199>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_0 = ___0_a;
 		int32_t L_1 = L_0.___x;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_2 = ___1_b;
 		int32_t L_3 = L_2.___x;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, L_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:200>
 		int32_t L_4 = V_0;
 		if (!L_4)
 		{
@@ -9652,17 +10703,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t DelaEdgeCompare_Compare_mEBCEEFF69871
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:201>
 		int32_t L_5 = V_0;
 		return L_5;
 	}
 
 IL_0013:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:202>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_6 = ___0_a;
 		int32_t L_7 = L_6.___y;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_8 = ___1_b;
 		int32_t L_9 = L_8.___y;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_7, L_9));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:203>
 		int32_t L_10 = V_0;
 		if (!L_10)
 		{
@@ -9670,17 +10724,20 @@ IL_0013:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:204>
 		int32_t L_11 = V_0;
 		return L_11;
 	}
 
 IL_0026:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:205>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_12 = ___0_a;
 		int32_t L_13 = L_12.___z;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_14 = ___1_b;
 		int32_t L_15 = L_14.___z;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_13, L_15));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:206>
 		int32_t L_16 = V_0;
 		if (!L_16)
 		{
@@ -9688,17 +10745,20 @@ IL_0026:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:207>
 		int32_t L_17 = V_0;
 		return L_17;
 	}
 
 IL_0039:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:208>
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_18 = ___0_a;
 		int32_t L_19 = L_18.___w;
 		int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90 L_20 = ___1_b;
 		int32_t L_21 = L_20.___w;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_19, L_21));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:209>
 		int32_t L_22 = V_0;
 		return L_22;
 	}
@@ -9719,46 +10779,53 @@ IL2CPP_EXTERN_C  int32_t DelaEdgeCompare_Compare_mEBCEEFF69871C7807E6698DFB66312
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57182
+// Method Definition Index: 57347
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA TessLink_CreateLink_m3BCDA5E704BA80C3EFD6F38B3DFF193F9598A9B3 (int32_t ___0_count, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:221>
 		il2cpp_codegen_initobj((&V_0), sizeof(TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:222>
 		int32_t L_0 = ___0_count;
 		int32_t L_1 = ___1_allocator;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_2;
 		memset((&L_2), 0, sizeof(L_2));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_2), L_0, L_1, 1, NULL);
 		(&V_0)->___roots = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:223>
 		int32_t L_3 = ___0_count;
 		int32_t L_4 = ___1_allocator;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&L_5), L_3, L_4, 1, NULL);
 		(&V_0)->___ranks = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:225>
 		V_1 = 0;
 		goto IL_004a;
 	}
 
 IL_002a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:227>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_6 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&(&V_0)->___roots);
 		int32_t L_7 = V_1;
 		int32_t L_8 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_6)->___m_Buffer, L_7, (L_8));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:228>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_9 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&(&V_0)->___ranks);
 		int32_t L_10 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_9)->___m_Buffer, L_10, (0));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:225>
 		int32_t L_11 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_004a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:225>
 		int32_t L_12 = V_1;
 		int32_t L_13 = ___0_count;
 		if ((((int32_t)L_12) < ((int32_t)L_13)))
@@ -9767,11 +10834,12 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:230>
 		TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA L_14 = V_0;
 		return L_14;
 	}
 }
-// Method Definition Index: 57183
+// Method Definition Index: 57348
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TessLink_DestroyLink_m48C86B3994FF9B9529862C31A25D431F687CFB14 (TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA ___0_link, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9780,21 +10848,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TessLink_DestroyLink_m48C86B3994FF9B9529
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:235>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_0 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&(&___0_link)->___ranks);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_0, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:236>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_1 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&(&___0_link)->___roots);
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E(L_1, NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:237>
 		return;
 	}
 }
-// Method Definition Index: 57184
+// Method Definition Index: 57349
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessLink_Find_m7103801F4569EC10C2A79136996EC8420E19BE32 (TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA* __this, int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:241>
 		int32_t L_0 = ___0_x;
 		V_0 = L_0;
 		goto IL_0012;
@@ -9802,6 +10872,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t TessLink_Find_m7103801F4569EC10C2A791
 
 IL_0004:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:244>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_1 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_2 = ___0_x;
 		int32_t L_3;
@@ -9811,6 +10882,7 @@ IL_0004:
 
 IL_0012:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:242>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_4 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_5 = ___0_x;
 		int32_t L_6;
@@ -9827,19 +10899,23 @@ IL_0012:
 
 IL_0023:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:248>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_8 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_9 = V_0;
 		int32_t L_10;
 		L_10 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_8)->___m_Buffer, L_9);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:249>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_11 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_12 = V_0;
 		int32_t L_13 = ___0_x;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_11)->___m_Buffer, L_12, (L_13));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:250>
 		V_0 = L_10;
 	}
 
 IL_003d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:246>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_14 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_15 = V_0;
 		int32_t L_16;
@@ -9851,14 +10927,14 @@ IL_003d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:252>
 		int32_t L_18 = ___0_x;
 		return L_18;
 	}
 }
-// Method Definition Index: 57185
+// Method Definition Index: 57350
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TessLink_Link_m9AF60807921C3ECD97F4DBFFD49A3C0BEBC89281 (TessLink_tBE0C4C9F5D763303C3222DDDC2FE73F947D1E4EA* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -9866,14 +10942,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TessLink_Link_m9AF60807921C3ECD97F4DBFFD
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:257>
 		int32_t L_0 = ___0_x;
 		int32_t L_1;
 		L_1 = TessLink_Find_m7103801F4569EC10C2A79136996EC8420E19BE32(__this, L_0, NULL);
 		V_0 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:258>
 		int32_t L_2 = ___1_y;
 		int32_t L_3;
 		L_3 = TessLink_Find_m7103801F4569EC10C2A79136996EC8420E19BE32(__this, L_2, NULL);
 		V_1 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:259>
 		int32_t L_4 = V_0;
 		int32_t L_5 = V_1;
 		if ((!(((uint32_t)L_4) == ((uint32_t)L_5))))
@@ -9882,21 +10961,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TessLink_Link_m9AF60807921C3ECD97F4DBFFD
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:261>
 		return;
 	}
 
 IL_0015:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:263>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_6 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___ranks);
 		int32_t L_7 = V_0;
 		int32_t L_8;
 		L_8 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_6)->___m_Buffer, L_7);
 		V_2 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:264>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_9 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___ranks);
 		int32_t L_10 = V_1;
 		int32_t L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_9)->___m_Buffer, L_10);
 		V_3 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:265>
 		int32_t L_12 = V_2;
 		int32_t L_13 = V_3;
 		if ((((int32_t)L_12) >= ((int32_t)L_13)))
@@ -9905,6 +10988,7 @@ IL_0015:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:267>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_14 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_15 = V_0;
 		int32_t L_16 = V_1;
@@ -9914,6 +10998,7 @@ IL_0015:
 
 IL_0041:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:269>
 		int32_t L_17 = V_3;
 		int32_t L_18 = V_2;
 		if ((((int32_t)L_17) >= ((int32_t)L_18)))
@@ -9922,6 +11007,7 @@ IL_0041:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:271>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_19 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_20 = V_1;
 		int32_t L_21 = V_0;
@@ -9931,10 +11017,12 @@ IL_0041:
 
 IL_0053:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:275>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_22 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___roots);
 		int32_t L_23 = V_1;
 		int32_t L_24 = V_0;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_22)->___m_Buffer, L_23, (L_24));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:276>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_25 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___ranks);
 		int32_t L_26 = V_0;
 		V_4 = L_26;
@@ -9946,6 +11034,7 @@ IL_0053:
 		int32_t L_30 = V_4;
 		int32_t L_31 = V_5;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_27)->___m_Buffer, L_30, (L_31));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:278>
 		return;
 	}
 }
@@ -9957,14 +11046,15 @@ IL_0053:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57193
+// Method Definition Index: 57358
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ModuleHandle_OrientFast_mB730E0C098869FB30ABC3FF3DC995C7C6923B197 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___2_c, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:430>
 		V_0 = (1.11022302E-16f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:431>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___1_b;
 		float L_1 = L_0.___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_a;
@@ -9982,6 +11072,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ModuleHandle_OrientFast_mB730E0C098869F
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_14 = ___1_b;
 		float L_15 = L_14.___y;
 		V_1 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_1, L_3)), ((float)il2cpp_codegen_subtract(L_5, L_7)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_9, L_11)), ((float)il2cpp_codegen_subtract(L_13, L_15))))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:432>
 		float L_16 = V_1;
 		float L_17;
 		L_17 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_16, NULL);
@@ -9992,23 +11083,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ModuleHandle_OrientFast_mB730E0C098869F
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:432>
 		return (0.0f);
 	}
 
 IL_004d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:433>
 		float L_19 = V_1;
 		return L_19;
 	}
 }
-// Method Definition Index: 57194
+// Method Definition Index: 57359
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double ModuleHandle_OrientFastDouble_m63788CBA02B15E1891D178CF9D18F8E95795591D (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_a, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_b, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___2_c, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	double V_0 = 0.0;
 	double V_1 = 0.0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:439>
 		V_0 = (1.1102230246251565E-16);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:440>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___1_b;
 		double L_1 = L_0.___y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___0_a;
@@ -10026,6 +11120,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double ModuleHandle_OrientFastDouble_m63788CB
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_14 = ___1_b;
 		double L_15 = L_14.___y;
 		V_1 = ((double)il2cpp_codegen_subtract(((double)il2cpp_codegen_multiply(((double)il2cpp_codegen_subtract(L_1, L_3)), ((double)il2cpp_codegen_subtract(L_5, L_7)))), ((double)il2cpp_codegen_multiply(((double)il2cpp_codegen_subtract(L_9, L_11)), ((double)il2cpp_codegen_subtract(L_13, L_15))))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:441>
 		double L_16 = V_1;
 		double L_17;
 		L_17 = math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline(L_16, NULL);
@@ -10036,19 +11131,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double ModuleHandle_OrientFastDouble_m63788CB
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:441>
 		return (0.0);
 	}
 
 IL_0055:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:442>
 		double L_19 = V_1;
 		return L_19;
 	}
 }
-// Method Definition Index: 57195
+// Method Definition Index: 57360
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 ModuleHandle_CircumCircle_mE48EEF7FC4FD0F1240E02718C7C612E7C758ECE2 (UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F ___0_tri, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -10063,6 +11159,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 	UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 V_11;
 	memset((&V_11), 0, sizeof(V_11));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:447>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_0 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = L_0.___va;
 		float L_2 = L_1.___x;
@@ -10070,6 +11167,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = L_3.___va;
 		float L_5 = L_4.___x;
 		V_0 = ((float)il2cpp_codegen_multiply(L_2, L_5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:448>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_6 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7 = L_6.___vb;
 		float L_8 = L_7.___x;
@@ -10077,6 +11175,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_10 = L_9.___vb;
 		float L_11 = L_10.___x;
 		V_1 = ((float)il2cpp_codegen_multiply(L_8, L_11));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:449>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_12 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_13 = L_12.___vc;
 		float L_14 = L_13.___x;
@@ -10084,6 +11183,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_16 = L_15.___vc;
 		float L_17 = L_16.___x;
 		V_2 = ((float)il2cpp_codegen_multiply(L_14, L_17));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:450>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_18 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_19 = L_18.___va;
 		float L_20 = L_19.___y;
@@ -10091,6 +11191,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_22 = L_21.___va;
 		float L_23 = L_22.___y;
 		V_3 = ((float)il2cpp_codegen_multiply(L_20, L_23));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:451>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_24 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_25 = L_24.___vb;
 		float L_26 = L_25.___y;
@@ -10098,6 +11199,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_28 = L_27.___vb;
 		float L_29 = L_28.___y;
 		V_4 = ((float)il2cpp_codegen_multiply(L_26, L_29));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:452>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_30 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_31 = L_30.___vc;
 		float L_32 = L_31.___y;
@@ -10105,6 +11207,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_34 = L_33.___vc;
 		float L_35 = L_34.___y;
 		V_5 = ((float)il2cpp_codegen_multiply(L_32, L_35));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:453>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_36 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_37 = L_36.___vb;
 		float L_38 = L_37.___x;
@@ -10130,6 +11233,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_58 = L_57.___va;
 		float L_59 = L_58.___x;
 		V_6 = ((float)il2cpp_codegen_multiply((2.0f), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_38, L_41)), ((float)il2cpp_codegen_subtract(L_44, L_47)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_50, L_53)), ((float)il2cpp_codegen_subtract(L_56, L_59))))))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:454>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_60 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_61 = L_60.___vc;
 		float L_62 = L_61.___y;
@@ -10152,6 +11256,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float L_79 = V_3;
 		float L_80 = V_6;
 		V_7 = ((float)(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_62, L_65)), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_66, L_67)), L_68)), L_69)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_72, L_75)), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_76, L_77)), L_78)), L_79))))))/L_80));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:455>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_81 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_82 = L_81.___va;
 		float L_83 = L_82.___x;
@@ -10174,16 +11279,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		float L_100 = V_3;
 		float L_101 = V_6;
 		V_8 = ((float)(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_83, L_86)), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_87, L_88)), L_89)), L_90)))), ((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_subtract(L_93, L_96)), ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_add(((float)il2cpp_codegen_subtract(L_97, L_98)), L_99)), L_100))))))/L_101));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:456>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_102 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_103 = L_102.___va;
 		float L_104 = L_103.___x;
 		float L_105 = V_7;
 		V_9 = ((float)il2cpp_codegen_subtract(L_104, L_105));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:457>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_106 = ___0_tri;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_107 = L_106.___va;
 		float L_108 = L_107.___y;
 		float L_109 = V_8;
 		V_10 = ((float)il2cpp_codegen_subtract(L_108, L_109));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:458>
 		il2cpp_codegen_initobj((&V_11), sizeof(UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156));
 		float L_110 = V_7;
 		float L_111 = V_8;
@@ -10202,10 +11310,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UCircle_t867F766ACBC8203697A5637D6046595BBCA3
 		return L_118;
 	}
 }
-// Method Definition Index: 57196
+// Method Definition Index: 57361
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ModuleHandle_TriangleArea_m0F509FF02CA76D37A03A0FD058AA5DE01FBDC785 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_va, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_vb, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___2_vc, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
@@ -10213,21 +11320,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ModuleHandle_TriangleArea_m0F509FF02CA7
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:468>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_va;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___0_va;
 		float L_3 = L_2.___y;
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&V_0), L_1, L_3, (0.0f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:469>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___1_vb;
 		float L_5 = L_4.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6 = ___1_vb;
 		float L_7 = L_6.___y;
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&V_1), L_5, L_7, (0.0f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:470>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_8 = ___2_vc;
 		float L_9 = L_8.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_10 = ___2_vc;
 		float L_11 = L_10.___y;
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&V_2), L_9, L_11, (0.0f), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:471>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_12 = V_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13 = V_1;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14;
@@ -10238,16 +11349,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ModuleHandle_TriangleArea_m0F509FF02CA7
 		L_17 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_15, L_16, NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_18;
 		L_18 = math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline(L_14, L_17, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:472>
 		float L_19 = L_18.___z;
 		float L_20;
 		L_20 = math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline(L_19, NULL);
 		return ((float)il2cpp_codegen_multiply(L_20, (0.5f)));
 	}
 }
-// Method Definition Index: 57197
+// Method Definition Index: 57362
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ModuleHandle_IsInsideCircle_mEACECBF9D888F5D7F076666C4DD6944EED31D150 (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_a, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_b, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___2_c, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___3_p, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
@@ -10262,38 +11373,48 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ModuleHandle_IsInsideCircle_mEACECBF9D88
 	memset((&V_10), 0, sizeof(V_10));
 	float V_11 = 0.0f;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:508>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_a;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_a;
 		float L_2;
 		L_2 = math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6_inline(L_0, L_1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:509>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___1_b;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_4 = ___1_b;
 		float L_5;
 		L_5 = math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6_inline(L_3, L_4, NULL);
 		V_0 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:510>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_6 = ___2_c;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7 = ___2_c;
 		float L_8;
 		L_8 = math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6_inline(L_6, L_7, NULL);
 		V_1 = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:512>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9 = ___0_a;
 		float L_10 = L_9.___x;
 		V_2 = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:513>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_11 = ___0_a;
 		float L_12 = L_11.___y;
 		V_3 = L_12;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:514>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_13 = ___1_b;
 		float L_14 = L_13.___x;
 		V_4 = L_14;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:515>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_15 = ___1_b;
 		float L_16 = L_15.___y;
 		V_5 = L_16;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:516>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_17 = ___2_c;
 		float L_18 = L_17.___x;
 		V_6 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:517>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_19 = ___2_c;
 		float L_20 = L_19.___y;
 		V_7 = L_20;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:519>
 		float L_21 = L_2;
 		float L_22 = V_7;
 		float L_23 = V_5;
@@ -10313,6 +11434,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ModuleHandle_IsInsideCircle_mEACECBF9D88
 		float L_37 = V_5;
 		float L_38 = V_3;
 		V_8 = ((float)(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_21, ((float)il2cpp_codegen_subtract(L_22, L_23)))), ((float)il2cpp_codegen_multiply(L_24, ((float)il2cpp_codegen_subtract(L_25, L_26)))))), ((float)il2cpp_codegen_multiply(L_27, ((float)il2cpp_codegen_subtract(L_28, L_29))))))/((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_30, ((float)il2cpp_codegen_subtract(L_31, L_32)))), ((float)il2cpp_codegen_multiply(L_33, ((float)il2cpp_codegen_subtract(L_34, L_35)))))), ((float)il2cpp_codegen_multiply(L_36, ((float)il2cpp_codegen_subtract(L_37, L_38))))))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:521>
 		float L_39 = V_6;
 		float L_40 = V_4;
 		float L_41 = V_0;
@@ -10331,25 +11453,31 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ModuleHandle_IsInsideCircle_mEACECBF9D88
 		float L_54 = V_4;
 		float L_55 = V_2;
 		V_9 = ((float)(((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_21, ((float)il2cpp_codegen_subtract(L_39, L_40)))), ((float)il2cpp_codegen_multiply(L_41, ((float)il2cpp_codegen_subtract(L_42, L_43)))))), ((float)il2cpp_codegen_multiply(L_44, ((float)il2cpp_codegen_subtract(L_45, L_46))))))/((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_47, ((float)il2cpp_codegen_subtract(L_48, L_49)))), ((float)il2cpp_codegen_multiply(L_50, ((float)il2cpp_codegen_subtract(L_51, L_52)))))), ((float)il2cpp_codegen_multiply(L_53, ((float)il2cpp_codegen_subtract(L_54, L_55))))))));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:524>
 		il2cpp_codegen_initobj((&V_10), sizeof(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:525>
 		float L_56 = V_8;
 		(&V_10)->___x = ((float)(L_56/(2.0f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:526>
 		float L_57 = V_9;
 		(&V_10)->___y = ((float)(L_57/(2.0f)));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:527>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_58 = ___0_a;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_59 = V_10;
 		float L_60;
 		L_60 = math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E_inline(L_58, L_59, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:528>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_61 = ___3_p;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_62 = V_10;
 		float L_63;
 		L_63 = math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E_inline(L_61, L_62, NULL);
 		V_11 = L_63;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:529>
 		float L_64 = V_11;
 		return (bool)((((float)((float)il2cpp_codegen_subtract(L_60, L_64))) > ((float)(9.99999975E-06f)))? 1 : 0);
 	}
 }
-// Method Definition Index: 57198
+// Method Definition Index: 57363
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTriangles_m586A97CFDB59709836C155D9FA29BBCDA804F810 (NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_vertices, int32_t ___1_vertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C ___2_indices, int32_t ___3_indexCount, Array_1_tEDB765CEBB8986A86DF3B516AB00B5E25E927A7C* ___4_triangles, int32_t* ___5_triangleCount, float* ___6_maxArea, float* ___7_avgArea, float* ___8_minArea, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10360,7 +11488,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTriangles_m586A97CFDB5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -10369,42 +11496,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTriangles_m586A97CFDB5
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:687>
 		V_0 = 0;
 		goto IL_00d1;
 	}
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:689>
 		il2cpp_codegen_initobj((&V_1), sizeof(UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:690>
 		int32_t L_0 = V_0;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, L_0);
 		V_2 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:691>
 		int32_t L_2 = V_0;
 		int32_t L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_2, 1)));
 		V_3 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:692>
 		int32_t L_4 = V_0;
 		int32_t L_5;
 		L_5 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_4, 2)));
 		V_4 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:693>
 		int32_t L_6 = V_2;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_6);
 		(&V_1)->___va = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:694>
 		int32_t L_8 = V_3;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9;
 		L_9 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_8);
 		(&V_1)->___vb = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:695>
 		int32_t L_10 = V_4;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_10);
 		(&V_1)->___vc = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:696>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_12 = V_1;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_13;
 		L_13 = ModuleHandle_CircumCircle_mE48EEF7FC4FD0F1240E02718C7C612E7C758ECE2(L_12, NULL);
 		(&V_1)->___c = L_13;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:697>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_14 = V_1;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_15 = L_14.___va;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_16 = V_1;
@@ -10414,6 +11551,7 @@ IL_0007:
 		float L_20;
 		L_20 = ModuleHandle_TriangleArea_m0F509FF02CA76D37A03A0FD058AA5DE01FBDC785(L_15, L_17, L_19, NULL);
 		(&V_1)->___area = L_20;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:698>
 		float* L_21 = ___6_maxArea;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_22 = V_1;
 		float L_23 = L_22.___area;
@@ -10422,6 +11560,7 @@ IL_0007:
 		float L_26;
 		L_26 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_23, L_25, NULL);
 		*(L_21) = L_26;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:699>
 		float* L_27 = ___8_minArea;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_28 = V_1;
 		float L_29 = L_28.___area;
@@ -10430,12 +11569,14 @@ IL_0007:
 		float L_32;
 		L_32 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_29, L_31, NULL);
 		*(L_27) = L_32;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:700>
 		float* L_33 = ___7_avgArea;
 		float* L_34 = ___7_avgArea;
 		float L_35 = *(L_34);
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_36 = V_1;
 		float L_37 = L_36.___area;
 		*(L_33) = ((float)il2cpp_codegen_add(L_35, L_37));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:701>
 		Array_1_tEDB765CEBB8986A86DF3B516AB00B5E25E927A7C* L_38 = ___4_triangles;
 		int32_t* L_39 = ___5_triangleCount;
 		int32_t* L_40 = ___5_triangleCount;
@@ -10446,12 +11587,14 @@ IL_0007:
 		int32_t L_43 = V_5;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_44 = V_1;
 		Array_1_set_Item_mD41E6A148B64690B76A2EBF095290D8F8559FDEB(L_38, L_43, L_44, Array_1_set_Item_mD41E6A148B64690B76A2EBF095290D8F8559FDEB_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:687>
 		int32_t L_45 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_45, 3));
 	}
 
 IL_00d1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:687>
 		int32_t L_46 = V_0;
 		int32_t L_47 = ___3_indexCount;
 		if ((((int32_t)L_46) < ((int32_t)L_47)))
@@ -10460,6 +11603,7 @@ IL_00d1:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:703>
 		float* L_48 = ___7_avgArea;
 		float* L_49 = ___7_avgArea;
 		float L_50 = *(L_49);
@@ -10467,10 +11611,11 @@ IL_00d1:
 		int32_t L_52 = *(L_51);
 		float L_53 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_52,NULL));
 		*(L_48) = ((float)(L_50/L_53));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:704>
 		return;
 	}
 }
-// Method Definition Index: 57199
+// Method Definition Index: 57364
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTriangles_m12705284A2755628F00E330BACC3D7C5DA933713 (NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_vertices, int32_t ___1_vertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C ___2_indices, int32_t ___3_indexCount, NativeArray_1_tFCD22FDBFAF7DF7153A54881DCA04F98B3D0C5FB* ___4_triangles, int32_t* ___5_triangleCount, float* ___6_maxArea, float* ___7_avgArea, float* ___8_minArea, float* ___9_maxEdge, float* ___10_avgEdge, float* ___11_minEdge, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10480,7 +11625,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTriangles_m12705284A27
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -10492,42 +11636,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTriangles_m12705284A27
 	float V_7 = 0.0f;
 	int32_t V_8 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:709>
 		V_0 = 0;
 		goto IL_0173;
 	}
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:711>
 		il2cpp_codegen_initobj((&V_1), sizeof(UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:712>
 		int32_t L_0 = V_0;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, L_0);
 		V_2 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:713>
 		int32_t L_2 = V_0;
 		int32_t L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_2, 1)));
 		V_3 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:714>
 		int32_t L_4 = V_0;
 		int32_t L_5;
 		L_5 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_4, 2)));
 		V_4 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:715>
 		int32_t L_6 = V_2;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_6);
 		(&V_1)->___va = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:716>
 		int32_t L_8 = V_3;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9;
 		L_9 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_8);
 		(&V_1)->___vb = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:717>
 		int32_t L_10 = V_4;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_10);
 		(&V_1)->___vc = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:718>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_12 = V_1;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_13;
 		L_13 = ModuleHandle_CircumCircle_mE48EEF7FC4FD0F1240E02718C7C612E7C758ECE2(L_12, NULL);
 		(&V_1)->___c = L_13;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:720>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_14 = V_1;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_15 = L_14.___va;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_16 = V_1;
@@ -10537,6 +11691,7 @@ IL_0007:
 		float L_20;
 		L_20 = ModuleHandle_TriangleArea_m0F509FF02CA76D37A03A0FD058AA5DE01FBDC785(L_15, L_17, L_19, NULL);
 		(&V_1)->___area = L_20;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:721>
 		float* L_21 = ___6_maxArea;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_22 = V_1;
 		float L_23 = L_22.___area;
@@ -10545,6 +11700,7 @@ IL_0007:
 		float L_26;
 		L_26 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_23, L_25, NULL);
 		*(L_21) = L_26;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:722>
 		float* L_27 = ___8_minArea;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_28 = V_1;
 		float L_29 = L_28.___area;
@@ -10553,12 +11709,14 @@ IL_0007:
 		float L_32;
 		L_32 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_29, L_31, NULL);
 		*(L_27) = L_32;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:723>
 		float* L_33 = ___7_avgArea;
 		float* L_34 = ___7_avgArea;
 		float L_35 = *(L_34);
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_36 = V_1;
 		float L_37 = L_36.___area;
 		*(L_33) = ((float)il2cpp_codegen_add(L_35, L_37));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:725>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_38 = V_1;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_39 = L_38.___va;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_40 = V_1;
@@ -10566,6 +11724,7 @@ IL_0007:
 		float L_42;
 		L_42 = math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E_inline(L_39, L_41, NULL);
 		V_5 = L_42;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:726>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_43 = V_1;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_44 = L_43.___vb;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_45 = V_1;
@@ -10573,6 +11732,7 @@ IL_0007:
 		float L_47;
 		L_47 = math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E_inline(L_44, L_46, NULL);
 		V_6 = L_47;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:727>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_48 = V_1;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_49 = L_48.___vc;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_50 = V_1;
@@ -10580,6 +11740,7 @@ IL_0007:
 		float L_52;
 		L_52 = math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E_inline(L_49, L_51, NULL);
 		V_7 = L_52;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:728>
 		float* L_53 = ___9_maxEdge;
 		float L_54 = V_5;
 		float* L_55 = ___9_maxEdge;
@@ -10587,6 +11748,7 @@ IL_0007:
 		float L_57;
 		L_57 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_54, L_56, NULL);
 		*(L_53) = L_57;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:729>
 		float* L_58 = ___9_maxEdge;
 		float L_59 = V_6;
 		float* L_60 = ___9_maxEdge;
@@ -10594,6 +11756,7 @@ IL_0007:
 		float L_62;
 		L_62 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_59, L_61, NULL);
 		*(L_58) = L_62;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:730>
 		float* L_63 = ___9_maxEdge;
 		float L_64 = V_7;
 		float* L_65 = ___9_maxEdge;
@@ -10601,6 +11764,7 @@ IL_0007:
 		float L_67;
 		L_67 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_64, L_66, NULL);
 		*(L_63) = L_67;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:731>
 		float* L_68 = ___11_minEdge;
 		float L_69 = V_5;
 		float* L_70 = ___11_minEdge;
@@ -10608,6 +11772,7 @@ IL_0007:
 		float L_72;
 		L_72 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_69, L_71, NULL);
 		*(L_68) = L_72;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:732>
 		float* L_73 = ___11_minEdge;
 		float L_74 = V_6;
 		float* L_75 = ___11_minEdge;
@@ -10615,6 +11780,7 @@ IL_0007:
 		float L_77;
 		L_77 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_74, L_76, NULL);
 		*(L_73) = L_77;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:733>
 		float* L_78 = ___11_minEdge;
 		float L_79 = V_7;
 		float* L_80 = ___11_minEdge;
@@ -10622,21 +11788,25 @@ IL_0007:
 		float L_82;
 		L_82 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_79, L_81, NULL);
 		*(L_78) = L_82;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:735>
 		float* L_83 = ___10_avgEdge;
 		float* L_84 = ___10_avgEdge;
 		float L_85 = *(L_84);
 		float L_86 = V_5;
 		*(L_83) = ((float)il2cpp_codegen_add(L_85, L_86));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:736>
 		float* L_87 = ___10_avgEdge;
 		float* L_88 = ___10_avgEdge;
 		float L_89 = *(L_88);
 		float L_90 = V_6;
 		*(L_87) = ((float)il2cpp_codegen_add(L_89, L_90));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:737>
 		float* L_91 = ___10_avgEdge;
 		float* L_92 = ___10_avgEdge;
 		float L_93 = *(L_92);
 		float L_94 = V_7;
 		*(L_91) = ((float)il2cpp_codegen_add(L_93, L_94));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:738>
 		NativeArray_1_tFCD22FDBFAF7DF7153A54881DCA04F98B3D0C5FB* L_95 = ___4_triangles;
 		int32_t* L_96 = ___5_triangleCount;
 		int32_t* L_97 = ___5_triangleCount;
@@ -10647,12 +11817,14 @@ IL_0007:
 		int32_t L_100 = V_8;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_101 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F, (L_95)->___m_Buffer, L_100, (L_101));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:709>
 		int32_t L_102 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_102, 3));
 	}
 
 IL_0173:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:709>
 		int32_t L_103 = V_0;
 		int32_t L_104 = ___3_indexCount;
 		if ((((int32_t)L_103) < ((int32_t)L_104)))
@@ -10661,6 +11833,7 @@ IL_0173:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:740>
 		float* L_105 = ___7_avgArea;
 		float* L_106 = ___7_avgArea;
 		float L_107 = *(L_106);
@@ -10668,16 +11841,18 @@ IL_0173:
 		int32_t L_109 = *(L_108);
 		float L_110 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_109,NULL));
 		*(L_105) = ((float)(L_107/L_110));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:741>
 		float* L_111 = ___10_avgEdge;
 		float* L_112 = ___10_avgEdge;
 		float L_113 = *(L_112);
 		int32_t L_114 = ___3_indexCount;
 		float L_115 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_114,NULL));
 		*(L_111) = ((float)(L_113/L_115));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:742>
 		return;
 	}
 }
-// Method Definition Index: 57200
+// Method Definition Index: 57365
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTrianglesAndEdges_m0E87C5AF269DFD28AA826B3CDD3716333D10D8DC (NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_vertices, int32_t ___1_vertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C ___2_indices, int32_t ___3_indexCount, NativeArray_1_tFCD22FDBFAF7DF7153A54881DCA04F98B3D0C5FB* ___4_triangles, int32_t* ___5_triangleCount, NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* ___6_delaEdges, int32_t* ___7_delaEdgeCount, float* ___8_maxArea, float* ___9_avgArea, float* ___10_minArea, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10687,7 +11862,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTrianglesAndEdges_m0E8
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -10696,42 +11870,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_BuildTrianglesAndEdges_m0E8
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:747>
 		V_0 = 0;
 		goto IL_0169;
 	}
 
 IL_0007:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:749>
 		il2cpp_codegen_initobj((&V_1), sizeof(UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:750>
 		int32_t L_0 = V_0;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, L_0);
 		V_2 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:751>
 		int32_t L_2 = V_0;
 		int32_t L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_2, 1)));
 		V_3 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:752>
 		int32_t L_4 = V_0;
 		int32_t L_5;
 		L_5 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, ((&___2_indices))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_4, 2)));
 		V_4 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:753>
 		int32_t L_6 = V_2;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_6);
 		(&V_1)->___va = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:754>
 		int32_t L_8 = V_3;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_9;
 		L_9 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_8);
 		(&V_1)->___vb = L_9;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:755>
 		int32_t L_10 = V_4;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, ((&___0_vertices))->___m_Buffer, L_10);
 		(&V_1)->___vc = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:756>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_12 = V_1;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		UCircle_t867F766ACBC8203697A5637D6046595BBCA3A156 L_13;
 		L_13 = ModuleHandle_CircumCircle_mE48EEF7FC4FD0F1240E02718C7C612E7C758ECE2(L_12, NULL);
 		(&V_1)->___c = L_13;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:757>
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_14 = V_1;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_15 = L_14.___va;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_16 = V_1;
@@ -10741,6 +11925,7 @@ IL_0007:
 		float L_20;
 		L_20 = ModuleHandle_TriangleArea_m0F509FF02CA76D37A03A0FD058AA5DE01FBDC785(L_15, L_17, L_19, NULL);
 		(&V_1)->___area = L_20;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:758>
 		float* L_21 = ___8_maxArea;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_22 = V_1;
 		float L_23 = L_22.___area;
@@ -10749,6 +11934,7 @@ IL_0007:
 		float L_26;
 		L_26 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_23, L_25, NULL);
 		*(L_21) = L_26;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:759>
 		float* L_27 = ___10_minArea;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_28 = V_1;
 		float L_29 = L_28.___area;
@@ -10757,12 +11943,14 @@ IL_0007:
 		float L_32;
 		L_32 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_29, L_31, NULL);
 		*(L_27) = L_32;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:760>
 		float* L_33 = ___9_avgArea;
 		float* L_34 = ___9_avgArea;
 		float L_35 = *(L_34);
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_36 = V_1;
 		float L_37 = L_36.___area;
 		*(L_33) = ((float)il2cpp_codegen_add(L_35, L_37));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:761>
 		int32_t L_38 = V_2;
 		int32_t L_39 = V_3;
 		int32_t L_40 = V_4;
@@ -10770,6 +11958,7 @@ IL_0007:
 		memset((&L_41), 0, sizeof(L_41));
 		int3__ctor_m728D5259FC6D7A9F27902F843AA4DE8D18BA699A_inline((&L_41), L_38, L_39, L_40, NULL);
 		(&V_1)->___indices = L_41;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:764>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_42 = ___6_delaEdges;
 		int32_t* L_43 = ___7_delaEdgeCount;
 		int32_t* L_44 = ___7_delaEdgeCount;
@@ -10792,6 +11981,7 @@ IL_0007:
 		memset((&L_56), 0, sizeof(L_56));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_56), L_50, L_53, L_55, (-1), NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_42)->___m_Buffer, L_47, (L_56));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:765>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_57 = ___6_delaEdges;
 		int32_t* L_58 = ___7_delaEdgeCount;
 		int32_t* L_59 = ___7_delaEdgeCount;
@@ -10814,6 +12004,7 @@ IL_0007:
 		memset((&L_71), 0, sizeof(L_71));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_71), L_65, L_68, L_70, (-1), NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_57)->___m_Buffer, L_62, (L_71));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:766>
 		NativeArray_1_t2E87C5C3A9E2CE7790C5229150C0DEDA038B4A62* L_72 = ___6_delaEdges;
 		int32_t* L_73 = ___7_delaEdgeCount;
 		int32_t* L_74 = ___7_delaEdgeCount;
@@ -10836,6 +12027,7 @@ IL_0007:
 		memset((&L_86), 0, sizeof(L_86));
 		int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline((&L_86), L_80, L_83, L_85, (-1), NULL);
 		IL2CPP_NATIVEARRAY_SET_ITEM(int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90, (L_72)->___m_Buffer, L_77, (L_86));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:767>
 		NativeArray_1_tFCD22FDBFAF7DF7153A54881DCA04F98B3D0C5FB* L_87 = ___4_triangles;
 		int32_t* L_88 = ___5_triangleCount;
 		int32_t* L_89 = ___5_triangleCount;
@@ -10846,12 +12038,14 @@ IL_0007:
 		int32_t L_92 = V_5;
 		UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F L_93 = V_1;
 		IL2CPP_NATIVEARRAY_SET_ITEM(UTriangle_t6D4513C8A4054BEEC30F937F14BBE005BC4A141F, (L_87)->___m_Buffer, L_92, (L_93));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:747>
 		int32_t L_94 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_94, 3));
 	}
 
 IL_0169:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:747>
 		int32_t L_95 = V_0;
 		int32_t L_96 = ___3_indexCount;
 		if ((((int32_t)L_95) < ((int32_t)L_96)))
@@ -10860,6 +12054,7 @@ IL_0169:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:769>
 		float* L_97 = ___9_avgArea;
 		float* L_98 = ___9_avgArea;
 		float L_99 = *(L_98);
@@ -10867,10 +12062,11 @@ IL_0169:
 		int32_t L_101 = *(L_100);
 		float L_102 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_101,NULL));
 		*(L_97) = ((float)(L_99/L_102));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:770>
 		return;
 	}
 }
-// Method Definition Index: 57201
+// Method Definition Index: 57366
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_CopyGraph_m252F22C6F52D7C0127B7018F57BEFFFC6318C933 (NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___0_srcPoints, int32_t ___1_srcPointCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___2_dstPoints, int32_t* ___3_dstPointCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___4_srcEdges, int32_t ___5_srcEdgeCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___6_dstEdges, int32_t* ___7_dstEdgeCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10880,29 +12076,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_CopyGraph_m252F22C6F52D7C01
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:774>
 		int32_t* L_0 = ___7_dstEdgeCount;
 		int32_t L_1 = ___5_srcEdgeCount;
 		*(L_0) = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:775>
 		int32_t* L_2 = ___3_dstPointCount;
 		int32_t L_3 = ___1_srcPointCount;
 		*(L_2) = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:776>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_4 = ___4_srcEdges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_5 = ___6_dstEdges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_6 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_5);
 		int32_t L_7 = ___5_srcEdgeCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_Copy_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_m0A8EFED002679E86BD26FE272C94F15EF499188C(L_4, L_6, L_7, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:777>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_8 = ___0_srcPoints;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_9 = ___2_dstPoints;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_10 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_9);
 		int32_t L_11 = ___1_srcPointCount;
 		ModuleHandle_Copy_Tisfloat2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_m3511275DEDAE8796D0946FBB823C2D067A78B265(L_8, L_10, L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:778>
 		return;
 	}
 }
-// Method Definition Index: 57202
+// Method Definition Index: 57367
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_CopyGeometry_mC624C9E9BAF848691126393A250C12BA0C2AFE22 (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C ___0_srcIndices, int32_t ___1_srcIndexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___2_dstIndices, int32_t* ___3_dstIndexCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___4_srcVertices, int32_t ___5_srcVertexCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___6_dstVertices, int32_t* ___7_dstVertexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10912,29 +12112,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_CopyGeometry_mC624C9E9BAF84
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:782>
 		int32_t* L_0 = ___3_dstIndexCount;
 		int32_t L_1 = ___1_srcIndexCount;
 		*(L_0) = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:783>
 		int32_t* L_2 = ___7_dstVertexCount;
 		int32_t L_3 = ___5_srcVertexCount;
 		*(L_2) = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:784>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_4 = ___0_srcIndices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_5 = ___2_dstIndices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_6 = (*(NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)L_5);
 		int32_t L_7 = ___1_srcIndexCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_Copy_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m166F3791ABE6DE4CB1314F7A01F564D7C0CE3EE0(L_4, L_6, L_7, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:785>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_8 = ___4_srcVertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_9 = ___6_dstVertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_10 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_9);
 		int32_t L_11 = ___5_srcVertexCount;
 		ModuleHandle_Copy_Tisfloat2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_m3511275DEDAE8796D0946FBB823C2D067A78B265(L_8, L_10, L_11, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:786>
 		return;
 	}
 }
-// Method Definition Index: 57203
+// Method Definition Index: 57368
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_TransferOutput_m7A99555660193A30073D98B329661B5B8A4197AF (NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___0_srcEdges, int32_t ___1_srcEdgeCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___2_dstEdges, int32_t* ___3_dstEdgeCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C ___4_srcIndices, int32_t ___5_srcIndexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___6_dstIndices, int32_t* ___7_dstIndexCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___8_srcVertices, int32_t ___9_srcVertexCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___10_dstVertices, int32_t* ___11_dstVertexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10944,51 +12148,59 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_TransferOutput_m7A995556601
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:790>
 		int32_t* L_0 = ___3_dstEdgeCount;
 		int32_t L_1 = ___1_srcEdgeCount;
 		*(L_0) = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:791>
 		int32_t* L_2 = ___7_dstIndexCount;
 		int32_t L_3 = ___5_srcIndexCount;
 		*(L_2) = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:792>
 		int32_t* L_4 = ___11_dstVertexCount;
 		int32_t L_5 = ___9_srcVertexCount;
 		*(L_4) = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:793>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_6 = ___0_srcEdges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_7 = ___2_dstEdges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_8 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_7);
 		int32_t L_9 = ___1_srcEdgeCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_Copy_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_m0A8EFED002679E86BD26FE272C94F15EF499188C(L_6, L_8, L_9, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:794>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_10 = ___4_srcIndices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_11 = ___6_dstIndices;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_12 = (*(NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)L_11);
 		int32_t L_13 = ___5_srcIndexCount;
 		ModuleHandle_Copy_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m166F3791ABE6DE4CB1314F7A01F564D7C0CE3EE0(L_10, L_12, L_13, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:795>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_14 = ___8_srcVertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_15 = ___10_dstVertices;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_16 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_15);
 		int32_t L_17 = ___9_srcVertexCount;
 		ModuleHandle_Copy_Tisfloat2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_m3511275DEDAE8796D0946FBB823C2D067A78B265(L_14, L_16, L_17, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:796>
 		return;
 	}
 }
-// Method Definition Index: 57204
+// Method Definition Index: 57369
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_Reorder_mB61357D99A51E017925D090422DCFFC0ECB2A10F (int32_t ___0_startVertexCount, int32_t ___1_index, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___2_indices, int32_t* ___3_indexCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___4_vertices, int32_t* ___5_vertexCount, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	bool V_0 = false;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:827>
 		V_0 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:829>
 		V_1 = 0;
 		goto IL_0018;
 	}
 
 IL_0006:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:831>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_0 = ___2_indices;
 		int32_t L_1 = V_1;
 		int32_t L_2;
@@ -11000,18 +12212,22 @@ IL_0006:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:832>
 		V_0 = (bool)1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:833>
 		goto IL_001d;
 	}
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:829>
 		int32_t L_4 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_4, 1));
 	}
 
 IL_0018:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:829>
 		int32_t L_5 = V_1;
 		int32_t* L_6 = ___3_indexCount;
 		int32_t L_7 = *(L_6);
@@ -11023,6 +12239,7 @@ IL_0018:
 
 IL_001d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:836>
 		bool L_8 = V_0;
 		if (L_8)
 		{
@@ -11030,10 +12247,12 @@ IL_001d:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:838>
 		int32_t* L_9 = ___5_vertexCount;
 		int32_t* L_10 = ___5_vertexCount;
 		int32_t L_11 = *(L_10);
 		*(L_9) = ((int32_t)il2cpp_codegen_subtract(L_11, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:839>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_12 = ___4_vertices;
 		int32_t L_13 = ___1_index;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_14 = ___4_vertices;
@@ -11042,12 +12261,14 @@ IL_001d:
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_17;
 		L_17 = IL2CPP_NATIVEARRAY_GET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_14)->___m_Buffer, L_16);
 		IL2CPP_NATIVEARRAY_SET_ITEM(float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5, (L_12)->___m_Buffer, L_13, (L_17));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:840>
 		V_2 = 0;
 		goto IL_0056;
 	}
 
 IL_003e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:841>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_18 = ___2_indices;
 		int32_t L_19 = V_2;
 		int32_t L_20;
@@ -11060,6 +12281,7 @@ IL_003e:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:842>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_23 = ___2_indices;
 		int32_t L_24 = V_2;
 		int32_t L_25 = ___1_index;
@@ -11068,12 +12290,14 @@ IL_003e:
 
 IL_0052:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:840>
 		int32_t L_26 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_26, 1));
 	}
 
 IL_0056:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:840>
 		int32_t L_27 = V_2;
 		int32_t* L_28 = ___3_indexCount;
 		int32_t L_29 = *(L_28);
@@ -11085,10 +12309,11 @@ IL_0056:
 
 IL_005b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:845>
 		return;
 	}
 }
-// Method Definition Index: 57205
+// Method Definition Index: 57370
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_VertexCleanupConditioner_m0582D0D8D33101FACF45B7DE2A10D2882D678E57 (int32_t ___0_startVertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___1_indices, int32_t* ___2_indexCount, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___3_vertices, int32_t* ___4_vertexCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11098,9 +12323,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_VertexCleanupConditioner_m0
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:851>
 		int32_t L_0 = ___0_startVertexCount;
 		V_0 = L_0;
 		goto IL_0014;
@@ -11108,6 +12333,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle_VertexCleanupConditioner_m0
 
 IL_0004:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:853>
 		int32_t L_1 = ___0_startVertexCount;
 		int32_t L_2 = V_0;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_3 = ___1_indices;
@@ -11116,12 +12342,14 @@ IL_0004:
 		int32_t* L_6 = ___4_vertexCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_Reorder_mB61357D99A51E017925D090422DCFFC0ECB2A10F(L_1, L_2, L_3, L_4, L_5, L_6, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:851>
 		int32_t L_7 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_0014:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:851>
 		int32_t L_8 = V_0;
 		int32_t* L_9 = ___4_vertexCount;
 		int32_t L_10 = *(L_9);
@@ -11131,10 +12359,11 @@ IL_0014:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:856>
 		return;
 	}
 }
-// Method Definition Index: 57206
+// Method Definition Index: 57371
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 ModuleHandle_Tessellate_m9B23D8DDAB759228651BBC8D682A4F6E75A72504 (int32_t ___0_allocator, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___1_points, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___2_edges, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___3_outVertices, int32_t* ___4_outVertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___5_outIndices, int32_t* ___6_outIndexCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___7_outEdges, int32_t* ___8_outEdgeCount, bool ___9_runPlanarGraph, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11149,7 +12378,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
 	CHECKED_LOCAL(PlanarGraph_t98A2912A6C3B490AF048A955BCEC6469E31EB9FC_StaticInit);
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	bool V_1 = false;
@@ -11171,14 +12399,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 	int32_t V_11 = 0;
 	int32_t V_12 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:890>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ((float4_t545A994996126766890C1F28B43EA823F2410190_StaticFields*)il2cpp_codegen_static_fields_for(float4_t545A994996126766890C1F28B43EA823F2410190_il2cpp_TypeInfo_var))->___zero;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:891>
 		int32_t* L_1 = ___8_outEdgeCount;
 		*(L_1) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:891>
 		int32_t* L_2 = ___6_outIndexCount;
 		*(L_2) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:891>
 		int32_t* L_3 = ___4_outVertexCount;
 		*(L_3) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:892>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_4 = ___1_points;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_5 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_4);
 		V_7 = L_5;
@@ -11205,16 +12438,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 
 IL_003a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:893>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_11 = V_0;
 		return L_11;
 	}
 
 IL_003c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:896>
 		V_1 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:896>
 		V_2 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:897>
 		V_3 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:897>
 		V_4 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:898>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_12 = ___2_edges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_13 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_12);
 		V_8 = L_13;
@@ -11222,6 +12461,7 @@ IL_003c:
 		L_14 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_8))->___m_Length);
 		int32_t L_15 = ___0_allocator;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_5), ((int32_t)il2cpp_codegen_multiply(L_14, 8)), L_15, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:899>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_16 = ___1_points;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_17 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_16);
 		V_7 = L_17;
@@ -11229,6 +12469,7 @@ IL_003c:
 		L_18 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_7))->___m_Length);
 		int32_t L_19 = ___0_allocator;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_6), ((int32_t)il2cpp_codegen_multiply(L_18, 4)), L_19, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:902>
 		bool L_20 = ___9_runPlanarGraph;
 		if (!L_20)
 		{
@@ -11236,6 +12477,7 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:904>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_21 = ___2_edges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_22 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_21);
 		V_8 = L_22;
@@ -11247,6 +12489,7 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:906>
 		int32_t L_24 = ___0_allocator;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_25 = ___1_points;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_26 = ___1_points;
@@ -11269,24 +12512,28 @@ IL_003c:
 
 IL_00bf:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:912>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_34 = ___2_edges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_35 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_34);
 		V_8 = L_35;
 		int32_t L_36;
 		L_36 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_8))->___m_Length);
 		V_3 = L_36;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:913>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_37 = ___1_points;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_38 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_37);
 		V_7 = L_38;
 		int32_t L_39;
 		L_39 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_7))->___m_Length);
 		V_4 = L_39;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:914>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_40 = ___2_edges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_41 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_40);
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_42 = V_5;
 		int32_t L_43 = V_3;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_Copy_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_m0A8EFED002679E86BD26FE272C94F15EF499188C(L_41, L_42, L_43, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:915>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_44 = ___1_points;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_45 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_44);
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_46 = V_6;
@@ -11296,6 +12543,7 @@ IL_00bf:
 
 IL_00fd:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:930>
 		bool L_48 = V_1;
 		if (L_48)
 		{
@@ -11303,6 +12551,7 @@ IL_00fd:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:932>
 		int32_t* L_49 = ___8_outEdgeCount;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_50 = ___2_edges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_51 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_50);
@@ -11310,6 +12559,7 @@ IL_00fd:
 		int32_t L_52;
 		L_52 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_8))->___m_Length);
 		*(L_49) = L_52;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:933>
 		int32_t* L_53 = ___4_outVertexCount;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_54 = ___1_points;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_55 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_54);
@@ -11317,6 +12567,7 @@ IL_00fd:
 		int32_t L_56;
 		L_56 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_7))->___m_Length);
 		*(L_53) = L_56;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:934>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_57 = ___2_edges;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_58 = (*(NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D*)L_57);
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_59 = ___7_outEdges;
@@ -11328,6 +12579,7 @@ IL_00fd:
 		L_63 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_8))->___m_Length);
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_Copy_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_m0A8EFED002679E86BD26FE272C94F15EF499188C(L_58, L_60, L_63, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:935>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_64 = ___1_points;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_65 = (*(NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C*)L_64);
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* L_66 = ___3_outVertices;
@@ -11342,6 +12594,7 @@ IL_00fd:
 
 IL_0165:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:939>
 		int32_t L_71 = V_4;
 		if ((((int32_t)L_71) <= ((int32_t)2)))
 		{
@@ -11356,14 +12609,19 @@ IL_0165:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:942>
 		int32_t L_73 = V_4;
 		int32_t L_74 = ___0_allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_9), ((int32_t)il2cpp_codegen_multiply(L_73, 8)), L_74, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:943>
 		int32_t L_75 = V_4;
 		int32_t L_76 = ___0_allocator;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_10), ((int32_t)il2cpp_codegen_multiply(L_75, 4)), L_76, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:944>
 		V_11 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:944>
 		V_12 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:945>
 		int32_t L_77 = ___0_allocator;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_78 = V_6;
 		int32_t L_79 = V_4;
@@ -11372,6 +12630,7 @@ IL_0165:
 		bool L_82;
 		L_82 = Tessellator_Tessellate_m8BDD691BB7C50A228E620CB5EC752DDEF30DD0BA(L_77, L_78, L_79, L_80, L_81, (&V_10), (&V_12), (&V_9), (&V_11), NULL);
 		V_1 = L_82;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:946>
 		bool L_83 = V_1;
 		if (!L_83)
 		{
@@ -11379,6 +12638,7 @@ IL_0165:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:949>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_84 = V_5;
 		int32_t L_85 = V_3;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_86 = ___7_outEdges;
@@ -11393,6 +12653,7 @@ IL_0165:
 		int32_t* L_95 = ___4_outVertexCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_TransferOutput_m7A99555660193A30073D98B329661B5B8A4197AF(L_84, L_85, L_86, L_87, L_88, L_89, L_90, L_91, L_92, L_93, L_94, L_95, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:950>
 		bool L_96 = V_2;
 		if (!L_96)
 		{
@@ -11400,25 +12661,31 @@ IL_0165:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:951>
 		int32_t* L_97 = ___8_outEdgeCount;
 		*(L_97) = 0;
 	}
 
 IL_01c9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:953>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_10), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:954>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_9), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
 	}
 
 IL_01d7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:958>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_6), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:959>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_5), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:960>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_98 = V_0;
 		return L_98;
 	}
 }
-// Method Definition Index: 57207
+// Method Definition Index: 57372
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 ModuleHandle_Subdivide_m7695E07CA65BE4E7B230BB2FC86CF152F5CF4B8C (int32_t ___0_allocator, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C ___1_points, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D ___2_edges, NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C* ___3_outVertices, int32_t* ___4_outVertexCount, NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* ___5_outIndices, int32_t* ___6_outIndexCount, NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* ___7_outEdges, int32_t* ___8_outEdgeCount, float ___9_areaFactor, float ___10_targetArea, int32_t ___11_refineIterations, int32_t ___12_smoothenIterations, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11437,7 +12704,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	CHECKED_LOCAL(Refinery_t33B331751427ACCCF68A07A7F171547E70BA425E_StaticInit);
 	CHECKED_LOCAL(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticInit);
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -11465,14 +12731,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 	memset((&V_17), 0, sizeof(V_17));
 	int32_t G_B7_0 = 0;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:966>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ((float4_t545A994996126766890C1F28B43EA823F2410190_StaticFields*)il2cpp_codegen_static_fields_for(float4_t545A994996126766890C1F28B43EA823F2410190_il2cpp_TypeInfo_var))->___zero;
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:967>
 		int32_t* L_1 = ___8_outEdgeCount;
 		*(L_1) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:967>
 		int32_t* L_2 = ___6_outIndexCount;
 		*(L_2) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:967>
 		int32_t* L_3 = ___4_outVertexCount;
 		*(L_3) = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:968>
 		int32_t L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_points))->___m_Length);
 		if ((((int32_t)L_4) < ((int32_t)3)))
@@ -11501,21 +12772,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 
 IL_0033:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:969>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_8 = V_0;
 		return L_8;
 	}
 
 IL_0035:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:972>
 		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:972>
 		V_2 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:973>
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_9 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxIndexCount;
 		int32_t L_10 = ___0_allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_3), L_9, L_10, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:974>
 		int32_t L_11 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxVertexCount;
 		int32_t L_12 = ___0_allocator;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_4), L_11, L_12, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:975>
 		int32_t L_13 = ___0_allocator;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_14 = ___1_points;
 		int32_t L_15;
@@ -11526,7 +12803,9 @@ IL_0035:
 		bool L_18;
 		L_18 = Tessellator_Tessellate_m8BDD691BB7C50A228E620CB5EC752DDEF30DD0BA(L_13, L_14, L_15, L_16, L_17, (&V_4), (&V_2), (&V_3), (&V_1), NULL);
 		V_5 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:978>
 		V_6 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:979>
 		float L_19 = ___10_targetArea;
 		if ((!(((float)L_19) == ((float)(0.0f)))))
 		{
@@ -11547,6 +12826,7 @@ IL_008f:
 IL_0090:
 	{
 		V_7 = (bool)G_B7_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:980>
 		bool L_21 = V_5;
 		bool L_22 = V_7;
 		if (!((int32_t)((int32_t)L_21&(int32_t)L_22)))
@@ -11555,32 +12835,45 @@ IL_0090:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:983>
 		V_8 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:984>
 		V_9 = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:985>
 		V_10 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:985>
 		V_11 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:985>
 		V_12 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:985>
 		V_13 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:986>
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_23 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxEdgeCount;
 		int32_t L_24 = ___0_allocator;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_14), L_23, L_24, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:987>
 		int32_t L_25 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxVertexCount;
 		int32_t L_26 = ___0_allocator;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_15), L_25, L_26, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:988>
 		int32_t L_27 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxIndexCount;
 		int32_t L_28 = ___0_allocator;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_16), L_27, L_28, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:989>
 		int32_t L_29 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxVertexCount;
 		int32_t L_30 = ___0_allocator;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_17), L_29, L_30, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:990>
 		(&V_0)->___x = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:991>
 		int32_t L_31 = ___11_refineIterations;
 		int32_t L_32 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxRefineIterations;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_33;
 		L_33 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_31, L_32, NULL);
 		___11_refineIterations = L_33;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:993>
 		float L_34 = ___10_targetArea;
 		if ((((float)L_34) == ((float)(0.0f))))
 		{
@@ -11588,6 +12881,7 @@ IL_0090:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:996>
 		float L_35 = ___10_targetArea;
 		V_9 = ((float)(L_35/(10.0f)));
 		goto IL_01b4;
@@ -11595,6 +12889,7 @@ IL_0090:
 
 IL_0123:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1001>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_36 = ___1_points;
 		int32_t L_37;
 		L_37 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_points))->___m_Length);
@@ -11603,11 +12898,13 @@ IL_0123:
 		L_39 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___2_edges))->___m_Length);
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_CopyGraph_m252F22C6F52D7C0127B7018F57BEFFFC6318C933(L_36, L_37, (&V_15), (&V_11), L_38, L_39, (&V_14), (&V_10), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1002>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_40 = V_3;
 		int32_t L_41 = V_1;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_42 = V_4;
 		int32_t L_43 = V_2;
 		ModuleHandle_CopyGeometry_mC624C9E9BAF848691126393A250C12BA0C2AFE22(L_40, L_41, (&V_16), (&V_12), L_42, L_43, (&V_17), (&V_13), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1003>
 		int32_t L_44 = ___0_allocator;
 		float L_45 = ___9_areaFactor;
 		float L_46 = ___10_targetArea;
@@ -11615,6 +12912,7 @@ IL_0123:
 		bool L_47;
 		L_47 = Refinery_Condition_mC7B167B5C776B670B2E88E17C10BEB517ED002C1(L_44, L_45, L_46, (&V_15), (&V_11), (&V_14), (&V_10), (&V_17), (&V_13), (&V_16), (&V_12), (&V_8), NULL);
 		V_6 = L_47;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1005>
 		bool L_48 = V_6;
 		if (!L_48)
 		{
@@ -11630,8 +12928,10 @@ IL_0123:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1008>
 		float L_51 = ___9_areaFactor;
 		(&V_0)->___x = L_51;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1009>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_52 = V_14;
 		int32_t L_53 = V_10;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_54 = ___7_outEdges;
@@ -11646,21 +12946,26 @@ IL_0123:
 		int32_t* L_63 = ___4_outVertexCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_TransferOutput_m7A99555660193A30073D98B329661B5B8A4197AF(L_52, L_53, L_54, L_55, L_56, L_57, L_58, L_59, L_60, L_61, L_62, L_63, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1010>
 		goto IL_02a7;
 	}
 
 IL_01a4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1013>
 		V_6 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1014>
 		float L_64 = ___10_targetArea;
 		float L_65 = V_9;
 		___10_targetArea = ((float)il2cpp_codegen_add(L_64, L_65));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1015>
 		int32_t L_66 = ___11_refineIterations;
 		___11_refineIterations = ((int32_t)il2cpp_codegen_subtract(L_66, 1));
 	}
 
 IL_01b4:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:998>
 		float L_67 = ___10_targetArea;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_68 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxArea;
@@ -11683,6 +12988,7 @@ IL_01b4:
 
 IL_01ce:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1019>
 		float L_71 = ___9_areaFactor;
 		if ((((float)L_71) == ((float)(0.0f))))
 		{
@@ -11690,10 +12996,12 @@ IL_01ce:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1022>
 		float L_72 = ___9_areaFactor;
 		float L_73;
 		L_73 = math_lerp_m423F11A12747412B2474820FE4F122CBEFDE64FE_inline((0.100000001f), (0.540000021f), ((float)(((float)il2cpp_codegen_subtract(L_72, (0.0500000007f)))/(0.449999988f))), NULL);
 		___9_areaFactor = L_73;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1023>
 		float L_74 = ___9_areaFactor;
 		V_9 = ((float)(L_74/(10.0f)));
 		goto IL_0296;
@@ -11701,6 +13009,7 @@ IL_01ce:
 
 IL_0208:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1028>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_75 = ___1_points;
 		int32_t L_76;
 		L_76 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_points))->___m_Length);
@@ -11709,11 +13018,13 @@ IL_0208:
 		L_78 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___2_edges))->___m_Length);
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_CopyGraph_m252F22C6F52D7C0127B7018F57BEFFFC6318C933(L_75, L_76, (&V_15), (&V_11), L_77, L_78, (&V_14), (&V_10), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1029>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C L_79 = V_3;
 		int32_t L_80 = V_1;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_81 = V_4;
 		int32_t L_82 = V_2;
 		ModuleHandle_CopyGeometry_mC624C9E9BAF848691126393A250C12BA0C2AFE22(L_79, L_80, (&V_16), (&V_12), L_81, L_82, (&V_17), (&V_13), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1030>
 		int32_t L_83 = ___0_allocator;
 		float L_84 = ___9_areaFactor;
 		float L_85 = ___10_targetArea;
@@ -11721,6 +13032,7 @@ IL_0208:
 		bool L_86;
 		L_86 = Refinery_Condition_mC7B167B5C776B670B2E88E17C10BEB517ED002C1(L_83, L_84, L_85, (&V_15), (&V_11), (&V_14), (&V_10), (&V_17), (&V_13), (&V_16), (&V_12), (&V_8), NULL);
 		V_6 = L_86;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1032>
 		bool L_87 = V_6;
 		if (!L_87)
 		{
@@ -11736,8 +13048,10 @@ IL_0208:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1035>
 		float L_90 = ___9_areaFactor;
 		(&V_0)->___x = L_90;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1036>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_91 = V_14;
 		int32_t L_92 = V_10;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_93 = ___7_outEdges;
@@ -11752,21 +13066,26 @@ IL_0208:
 		int32_t* L_102 = ___4_outVertexCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_TransferOutput_m7A99555660193A30073D98B329661B5B8A4197AF(L_91, L_92, L_93, L_94, L_95, L_96, L_97, L_98, L_99, L_100, L_101, L_102, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1037>
 		goto IL_02a7;
 	}
 
 IL_0286:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1040>
 		V_6 = (bool)0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1041>
 		float L_103 = ___9_areaFactor;
 		float L_104 = V_9;
 		___9_areaFactor = ((float)il2cpp_codegen_add(L_103, L_104));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1042>
 		int32_t L_105 = ___11_refineIterations;
 		___11_refineIterations = ((int32_t)il2cpp_codegen_subtract(L_105, 1));
 	}
 
 IL_0296:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1025>
 		float L_106 = ___9_areaFactor;
 		if ((!(((float)L_106) < ((float)(0.800000012f)))))
 		{
@@ -11783,6 +13102,7 @@ IL_0296:
 
 IL_02a7:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1046>
 		bool L_108 = V_6;
 		if (!L_108)
 		{
@@ -11790,6 +13110,7 @@ IL_02a7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1050>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_109 = V_0;
 		float L_110 = L_109.___x;
 		if ((((float)L_110) == ((float)(0.0f))))
@@ -11798,6 +13119,7 @@ IL_02a7:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1051>
 		int32_t L_111 = V_2;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_VertexCleanupConditioner_m0582D0D8D33101FACF45B7DE2A10D2882D678E57(L_111, (&V_16), (&V_12), (&V_17), (&V_13), NULL);
@@ -11805,7 +13127,9 @@ IL_02a7:
 
 IL_02c9:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1055>
 		(&V_0)->___y = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1056>
 		int32_t L_112 = ___12_smoothenIterations;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_113 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxSmoothenIterations;
@@ -11817,6 +13141,7 @@ IL_02c9:
 
 IL_02e6:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1059>
 		int32_t L_115 = ___0_allocator;
 		int32_t L_116 = V_11;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_117 = V_14;
@@ -11824,15 +13149,18 @@ IL_02e6:
 		CHECKED_LOCAL_INIT(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_StaticInit,(Smoothen_t86582BF53D207F6A09C3EE2D57615B2B631A3127_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		bool L_119;
 		L_119 = Smoothen_Condition_m383E3A926EA8BB2C22CABF4DDE173FA378E720E2(L_115, (&V_15), L_116, L_117, L_118, (&V_17), (&V_13), (&V_16), (&V_12), NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1060>
 		if (!L_119)
 		{
 			goto IL_032f;
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1063>
 		int32_t L_120 = ___12_smoothenIterations;
 		float L_121 = (il2cpp_codegen_conv<float,int32_t,int32_t,false,false>(L_120,NULL));
 		(&V_0)->___y = L_121;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1064>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_122 = V_14;
 		int32_t L_123 = V_10;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D* L_124 = ___7_outEdges;
@@ -11847,12 +13175,14 @@ IL_02e6:
 		int32_t* L_133 = ___4_outVertexCount;
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ModuleHandle_TransferOutput_m7A99555660193A30073D98B329661B5B8A4197AF(L_122, L_123, L_124, L_125, L_126, L_127, L_128, L_129, L_130, L_131, L_132, L_133, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1065>
 		int32_t L_134 = ___12_smoothenIterations;
 		___12_smoothenIterations = ((int32_t)il2cpp_codegen_subtract(L_134, 1));
 	}
 
 IL_032a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1057>
 		int32_t L_135 = ___12_smoothenIterations;
 		if ((((int32_t)L_135) > ((int32_t)0)))
 		{
@@ -11862,6 +13192,7 @@ IL_032a:
 
 IL_032f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1070>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_136 = V_0;
 		float L_137 = L_136.___y;
 		if ((((float)L_137) == ((float)(0.0f))))
@@ -11870,6 +13201,7 @@ IL_032f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1071>
 		int32_t L_138 = V_2;
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_139 = ___5_outIndices;
 		int32_t* L_140 = ___6_outIndexCount;
@@ -11881,14 +13213,19 @@ IL_032f:
 
 IL_0349:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1074>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_17), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1075>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_16), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1076>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_15), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1077>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_14), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
 	}
 
 IL_0365:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1081>
 		bool L_143 = V_5;
 		if (!L_143)
 		{
@@ -11903,6 +13240,7 @@ IL_0365:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1084>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_145 = ___2_edges;
 		int32_t L_146;
 		L_146 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___2_edges))->___m_Length);
@@ -11922,13 +13260,16 @@ IL_0365:
 
 IL_038a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1088>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_4), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1089>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_3), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:1090>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_157 = V_0;
 		return L_157;
 	}
 }
-// Method Definition Index: 57208
+// Method Definition Index: 57373
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle__cctor_m65A8673674906F9A0A532FE0E6EA8C5F3921DECC (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11937,16 +13278,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle__cctor_m65A8673674906F9A0A5
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:286>
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxArea = ((int32_t)65536);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:287>
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxEdgeCount = ((int32_t)65536);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:288>
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxIndexCount = ((int32_t)65536);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:289>
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxVertexCount = ((int32_t)65536);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:290>
 		int32_t L_0 = ((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxIndexCount;
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxTriangleCount = ((int32_t)(L_0/3));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:291>
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxRefineIterations = ((int32_t)48);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:292>
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kMaxSmoothenIterations = ((int32_t)256);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/UTess.cs:293>
 		((ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticFields*)il2cpp_codegen_static_fields_for(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var))->___kIncrementAreaFactor = (1.20000005f);
 		return;
 	}
@@ -11959,7 +13307,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ModuleHandle__cctor_m65A8673674906F9A0A5
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 57209
+// Method Definition Index: 57374
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Geometry_Generate_mBEAE2BC7A84FCA2602B3AC326711BF9F28DB7A6B (GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* ___0__params, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11972,7 +13320,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Geometry_Generate_mBEAE2BC7A84FCA2602
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -12002,9 +13349,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Geometry_Generate_mBEAE2BC7A84FCA2602
 	NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D V_17;
 	memset((&V_17), 0, sizeof(V_17));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:38>
 		V_0 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:38>
 		V_1 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:38>
 		V_2 = 0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:43>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_0 = ___0__params;
 		intptr_t* L_1 = (intptr_t*)(&L_0->___edges);
 		void* L_2;
@@ -12014,6 +13365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Geometry_Generate_mBEAE2BC7A84FCA2602
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_5;
 		L_5 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_Tisint2_tB123E869131C6102341F8F9AA01726E0E7C2768D_mEC907181309BA2C551260AA07767B2405F99AA1E(L_2, L_4, 1, NULL);
 		V_3 = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:44>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_6 = ___0__params;
 		intptr_t* L_7 = (intptr_t*)(&L_6->___points);
 		void* L_8;
@@ -12023,31 +13375,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Geometry_Generate_mBEAE2BC7A84FCA2602
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_11;
 		L_11 = NativeArrayUnsafeUtility_ConvertExistingDataToNativeArray_Tisfloat2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5_mBC79CCBD6D37EB730854041078188FB49FC94E68(L_8, L_10, 1, NULL);
 		V_4 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:45>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_12 = ___0__params;
 		int32_t L_13 = L_12->___maxIndexCount;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_5), L_13, 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:46>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_14 = ___0__params;
 		int32_t L_15 = L_14->___maxIndexCount;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_6), L_15, 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:47>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_16 = ___0__params;
 		int32_t L_17 = L_16->___maxVertexCount;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_7), L_17, 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:56>
 		V_8 = ((int32_t)64);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:57>
 		int32_t L_18;
 		L_18 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_4))->___m_Length);
 		V_9 = L_18;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:58>
 		int32_t L_19 = V_9;
 		int32_t L_20 = V_8;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_10), ((int32_t)il2cpp_codegen_multiply(L_19, L_20)), 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:59>
 		int32_t L_21 = V_9;
 		int32_t L_22 = V_8;
 		NativeArray_1__ctor_mB7BB23924A114599D399A5EC6C00B2B6407CF66D((&V_11), ((int32_t)il2cpp_codegen_multiply(L_21, L_22)), 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:60>
 		int32_t L_23 = V_9;
 		int32_t L_24 = V_8;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_12), ((int32_t)il2cpp_codegen_multiply(L_23, L_24)), 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:61>
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_25;
 		L_25 = ModuleHandle_Tessellate_m9B23D8DDAB759228651BBC8D682A4F6E75A72504(2, (&V_4), (&V_3), (&V_10), (&V_13), (&V_11), (&V_14), (&V_12), (&V_15), (bool)1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:63>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_26 = ___0__params;
 		float L_27 = L_26->___areaFactor;
 		if ((((float)(0.0f)) == ((float)L_27)))
@@ -12056,14 +13418,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Geometry_Generate_mBEAE2BC7A84FCA2602
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:65>
 		int32_t L_28 = V_13;
 		NativeArray_1__ctor_m3F073274644350A3AB96A6DC9FAEAA1CF55D49ED((&V_16), L_28, 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:66>
 		int32_t L_29 = V_15;
 		NativeArray_1__ctor_mF8809BF4D122FB7E065C55A567CC2C168FB52B6E((&V_17), L_29, 2, 1, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:67>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_30 = V_10;
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_31 = V_16;
 		int32_t L_32 = V_13;
 		NativeArray_1_Copy_m4FDC0BE35B63C2BD24232972A085AE12D7BD8170(L_30, L_31, L_32, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:68>
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_33 = V_12;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_34 = V_17;
 		int32_t L_35 = V_15;
@@ -12073,6 +13439,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Geometry_Generate_mBEAE2BC7A84FCA2602
 
 IL_00f1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:72>
 		NativeArray_1_tB2C0A4BD42DDC767D3B622ACDDD0A5E3898E0F9C L_36 = V_16;
 		NativeArray_1_tB7ABBF577BB1C93E1A5C402B4AB54D049F98738D L_37 = V_17;
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_38 = ___0__params;
@@ -12084,6 +13451,7 @@ IL_00f1:
 		CHECKED_LOCAL_INIT(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_StaticInit,(ModuleHandle_t5D0F96F84469E2969C2509C1965812B79964CC83_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_44;
 		L_44 = ModuleHandle_Subdivide_m7695E07CA65BE4E7B230BB2FC86CF152F5CF4B8C(2, L_36, L_37, (&V_7), (&V_1), (&V_6), (&V_0), (&V_5), (&V_2), L_39, (0.0f), L_41, L_43, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:73>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_45 = ___0__params;
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_46 = ___0__params;
 		float L_47 = L_46->___areaFactor;
@@ -12092,6 +13460,7 @@ IL_00f1:
 
 IL_0131:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:70>
 		int32_t L_48 = V_0;
 		if (L_48)
 		{
@@ -12109,6 +13478,7 @@ IL_0131:
 
 IL_0141:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:75>
 		int32_t L_51 = V_0;
 		if (!L_51)
 		{
@@ -12116,6 +13486,7 @@ IL_0141:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:77>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_52 = ___0__params;
 		intptr_t* L_53 = (intptr_t*)(&L_52->___indices);
 		void* L_54;
@@ -12126,6 +13497,7 @@ IL_0141:
 		int32_t L_57 = V_0;
 		int64_t L_58 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_57, 4)),NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_54, L_56, L_58, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:78>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_59 = ___0__params;
 		intptr_t* L_60 = (intptr_t*)(&L_59->___vertices);
 		void* L_61;
@@ -12141,13 +13513,16 @@ IL_0141:
 
 IL_017f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:80>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_17), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:81>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_16), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
 		goto IL_01d3;
 	}
 
 IL_018f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:85>
 		int32_t L_67 = V_14;
 		if (!L_67)
 		{
@@ -12155,6 +13530,7 @@ IL_018f:
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:87>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_68 = ___0__params;
 		intptr_t* L_69 = (intptr_t*)(&L_68->___indices);
 		void* L_70;
@@ -12165,6 +13541,7 @@ IL_018f:
 		int32_t L_73 = V_14;
 		int64_t L_74 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(L_73, 4)),NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_70, L_72, L_74, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:88>
 		GenerateParams_t8064DF192A7F39074039D885ACD47161E55B8BC7* L_75 = ___0__params;
 		intptr_t* L_76 = (intptr_t*)(&L_75->___vertices);
 		void* L_77;
@@ -12180,20 +13557,30 @@ IL_018f:
 
 IL_01d0:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:90>
 		int32_t L_83 = V_14;
 		V_0 = L_83;
 	}
 
 IL_01d3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:93>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_12), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:94>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_11), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:95>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_10), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:96>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_3), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:97>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_4), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:98>
 		NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0((&V_5), NativeArray_1_Dispose_m16834832CCD09F7D4D5AE7A31308B437A3C37ED0_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:99>
 		NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E((&V_6), NativeArray_1_Dispose_m05C674E687B921C37722A6A1FF938FD56574642E_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:100>
 		NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA((&V_7), NativeArray_1_Dispose_m7980162AEAF54A574BA086A397B2F628A24AA1EA_RuntimeMethod_var);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/Geometry.cs:103>
 		int32_t L_84 = V_0;
 		return L_84;
 	}
@@ -12209,11 +13596,11 @@ IL_01d3:
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 57263
+// Method Definition Index: 57432
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:856>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -12232,11 +13619,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 57272
+// Method Definition Index: 57441
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:988>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -12255,11 +13642,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 57294
+// Method Definition Index: 57464
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1870>
 		double L_0 = ___0_x;
 		uint64_t L_1;
 		L_1 = math_asulong_m4A02E9CC42088E02B70595F3FF081997E32B1240_inline(L_0, NULL);
@@ -12268,34 +13655,36 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_abs_m8E0FD394B44ED382
 		return L_2;
 	}
 }
-// Method Definition Index: 57261
+// Method Definition Index: 57428
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool math_isinf_mA647848BE0B9F3CBFEADC9D8D4C4442E3DE9C81D_inline (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:646>
 		double L_0 = ___0_x;
 		double L_1;
 		L_1 = math_abs_m8E0FD394B44ED382E004559E96514F5FB2891874_inline(L_0, NULL);
 		return (bool)((((double)L_1) == ((double)(std::numeric_limits<double>::infinity())))? 1 : 0);
 	}
 }
-// Method Definition Index: 57579
+// Method Definition Index: 57748
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void int2__ctor_m3A3E2164731A440B2BB4A629D3813C8163FA0236_inline (int2_tB123E869131C6102341F8F9AA01726E0E7C2768D* __this, int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:38>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:39>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 57332
+// Method Definition Index: 57500
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_distance_m5074AF0C14449C8E73F3848A696C0AC0A4529856_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3744>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___1_y;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___0_x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2;
@@ -12305,11 +13694,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_distance_m5074AF0C144
 		return L_3;
 	}
 }
-// Method Definition Index: 57271
+// Method Definition Index: 57440
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 math_min_mF6B469CC259B3ED64BA40F2C40B54D64AD856E8D_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:966>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_y;
@@ -12328,11 +13717,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B8011
 		return L_10;
 	}
 }
-// Method Definition Index: 57439
+// Method Definition Index: 57610
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Multiply_m585BADCC6BB733C1B6E7112A61B6A033CA034073_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:230>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -12345,11 +13734,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_6;
 	}
 }
-// Method Definition Index: 57416
+// Method Definition Index: 57586
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 double2_op_Implicit_m74C9A4D7F53C16A3EA78193E678BB59876072EC4_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:215>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_v;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -12357,23 +13746,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B8011
 		return L_1;
 	}
 }
-// Method Definition Index: 57430
+// Method Definition Index: 57600
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:38>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:39>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 57444
+// Method Definition Index: 57614
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Subtraction_mCCB4A350BBE1DE0F03B1797A959F453F4E978DD2_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:267>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
@@ -12388,11 +13779,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_8;
 	}
 }
-// Method Definition Index: 57339
+// Method Definition Index: 57507
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool math_any_mBD8A9FC848E44CFECECD1F3561BB6210FC501601_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3993>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		if ((!(((float)L_1) == ((float)(0.0f)))))
@@ -12411,11 +13802,11 @@ IL_001e:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 57441
+// Method Definition Index: 57612
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Addition_m4AE67653598255216C2A7EF14B31D0643185D01E_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:245>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_rhs;
@@ -12430,11 +13821,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_8;
 	}
 }
-// Method Definition Index: 57322
+// Method Definition Index: 57490
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m72F92CD182EA796A7AE60037E20FD5884A47DE9A_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3613>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float L_2;
@@ -12444,11 +13835,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m72F92CD182EA79
 		return L_3;
 	}
 }
-// Method Definition Index: 57290
+// Method Definition Index: 57460
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_abs_m60792D8BFB76DDDECDF8445E2DA227F0A9F5FD51_inline (int32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1814>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___0_x;
 		int32_t L_2;
@@ -12456,11 +13847,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_abs_m60792D8BFB76DDD
 		return L_2;
 	}
 }
-// Method Definition Index: 57286
+// Method Definition Index: 57455
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E71372670DC5FF9032A5ABB340D1B8_inline (float ___0_valueToClamp, float ___1_lowerBound, float ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1700>
 		float L_0 = ___1_lowerBound;
 		float L_1 = ___2_upperBound;
 		float L_2 = ___0_valueToClamp;
@@ -12471,11 +13862,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_clamp_m625E0B30E9E7137
 		return L_4;
 	}
 }
-// Method Definition Index: 57277
+// Method Definition Index: 57446
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1062>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -12503,27 +13894,31 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 57603
+// Method Definition Index: 57774
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void int4__ctor_m83582D6A269AF85A04F69700D1168A95F59ABE94_inline (int4_t6DC3FEACC0DD1EAE4D5B897188E8D669BC4DAB90* __this, int32_t ___0_x, int32_t ___1_y, int32_t ___2_z, int32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:44>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:45>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:46>
 		int32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:47>
 		int32_t L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 57330
+// Method Definition Index: 57498
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_distance_m389C70E2E13972E30066C60F13EBC63FCB896B5E_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3715>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___1_y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -12533,11 +13928,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_distance_m389C70E2E139
 		return L_3;
 	}
 }
-// Method Definition Index: 57446
+// Method Definition Index: 57616
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float2_op_Division_m0BDAEF95F8BFBD6A8C44402E534AA625E3920DFB_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:296>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -12550,11 +13945,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_6;
 	}
 }
-// Method Definition Index: 57291
+// Method Definition Index: 57461
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1845>
 		float L_0 = ___0_x;
 		uint32_t L_1;
 		L_1 = math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline(L_0, NULL);
@@ -12563,7 +13958,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5AB
 		return L_2;
 	}
 }
-// Method Definition Index: 57313
+// Method Definition Index: 57481
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76212364E11403963ED647A40_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12573,8 +13968,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:2893>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -12588,17 +13983,18 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_pow_m2329867DA30D06C76
 		return L_7;
 	}
 }
-// Method Definition Index: 57145
+// Method Definition Index: 57310
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Tessellator_SetAllocator_mA4EFB517CD81B43761BABF846BB8D8BC0368A13A_inline (Tessellator_tA047E8E5A54C2A27342CE6021CBCAFEE5A487397* __this, int32_t ___0_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:105>
 		int32_t L_0 = ___0_allocator;
 		__this->___m_Allocator = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/Tessellator.cs:106>
 		return;
 	}
 }
-// Method Definition Index: 57316
+// Method Definition Index: 57484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -12608,8 +14004,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3383>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -12620,25 +14016,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522
 		return L_4;
 	}
 }
-// Method Definition Index: 57464
+// Method Definition Index: 57634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:41>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:42>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:43>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 57476
+// Method Definition Index: 57646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:305>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -12657,13 +14056,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 57335
+// Method Definition Index: 57503
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3824>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline((&___1_y), NULL);
@@ -12682,11 +14081,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_7;
 	}
 }
-// Method Definition Index: 57295
+// Method Definition Index: 57465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1961>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_y;
@@ -12698,11 +14097,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7))));
 	}
 }
-// Method Definition Index: 57266
+// Method Definition Index: 57435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:930>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -12730,25 +14129,28 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 57596
+// Method Definition Index: 57767
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void int3__ctor_m728D5259FC6D7A9F27902F843AA4DE8D18BA699A_inline (int3_t18873F121F1EF24ECE875EAB01170B69E1B498C5* __this, int32_t ___0_x, int32_t ___1_y, int32_t ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:41>
 		int32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:42>
 		int32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:43>
 		int32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/int3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 57282
+// Method Definition Index: 57451
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lerp_m423F11A12747412B2474820FE4F122CBEFDE64FE_inline (float ___0_start, float ___1_end, float ___2_t, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1124>
 		float L_0 = ___0_start;
 		float L_1 = ___2_t;
 		float L_2 = ___1_end;
@@ -12756,11 +14158,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lerp_m423F11A12747412B
 		return ((float)il2cpp_codegen_add(L_0, ((float)il2cpp_codegen_multiply(L_1, ((float)il2cpp_codegen_subtract(L_2, L_3))))));
 	}
 }
-// Method Definition Index: 57284
+// Method Definition Index: 57453
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_clamp_mAC089580E6D865AEFD963A6629C5D63F79FFED80_inline (int32_t ___0_valueToClamp, int32_t ___1_lowerBound, int32_t ___2_upperBound, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1617>
 		int32_t L_0 = ___1_lowerBound;
 		int32_t L_1 = ___2_upperBound;
 		int32_t L_2 = ___0_valueToClamp;
@@ -12780,70 +14182,70 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* IntPtr_ToPointer_m1A0612EED
 		return (void*)(L_0);
 	}
 }
-// Method Definition Index: 31769
+// Method Definition Index: 31802
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisIl2CppFullySharedGenericStruct_m4AB802D5B1B296D0F976C1E7631699B0C4A4D00F_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1204>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 31771
+// Method Definition Index: 31804
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafeBufferPointerWithoutChecks_TisIl2CppFullySharedGenericStruct_m0BC1578CE50C348FF9B616BD602021A69F647803_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1225>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 57121
+// Method Definition Index: 57286
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ArraySlice_1_get_Length_m8BBC7601A167AB6968EEF314D58192B421415ED6_fshared_inline (ArraySlice_1_t2D23A06D4878D2549D0473DCBC321BF9247AEF97* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/U2DRuntime/Managed/UTess2D/ArraySlice.cs:211>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
 }
-// Method Definition Index: 31663
+// Method Definition Index: 31696
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m527A2C3B75C25BFF29D1D9EA88C81172FF4F5A5A_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:241>
 		void* L_0 = __this->___m_Buffer;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 57256
+// Method Definition Index: 57423
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t math_asulong_m4A02E9CC42088E02B70595F3FF081997E32B1240_inline (double ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:423>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,double*,intptr_t,false,false>((&___0_x),NULL));
 		int64_t L_1 = *(((int64_t*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 57260
+// Method Definition Index: 57427
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_asdouble_mC5FC17B5AC6B7499B8F4A41452ED96FE42CD47FE_inline (uint64_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:564>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint64_t*,intptr_t,false,false>((&___0_x),NULL));
 		double L_1 = *(((double*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 57417
+// Method Definition Index: 57587
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 double2_op_Subtraction_m67502A42893C82380E2D7EBA93BBA38608EE165C_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_lhs, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:267>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_lhs;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_rhs;
@@ -12858,11 +14260,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double2_t2124FB15A5BDCC0BD48B8011
 		return L_8;
 	}
 }
-// Method Definition Index: 57325
+// Method Definition Index: 57493
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_length_m837A6F6AEF00B625DC89A4DD620711F8D5D07F23_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3638>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_1 = ___0_x;
 		double L_2;
@@ -12872,11 +14274,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_length_m837A6F6AEF00B
 		return L_3;
 	}
 }
-// Method Definition Index: 57270
+// Method Definition Index: 57439
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_min_m0FE602D1D067A088CD976F627157B646C58C4324_inline (double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:959>
 		double L_0 = ___1_y;
 		bool L_1;
 		L_1 = Double_IsNaN_mF2BC6D1FD4813179B2CAE58D29770E42830D0883_inline(L_0, NULL);
@@ -12904,31 +14306,35 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 57414
+// Method Definition Index: 57584
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void double2__ctor_m487A8F3AC9F7351E0245C42A4F1C30A8E81D3DCC_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, double ___0_x, double ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:38>
 		double L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:39>
 		double L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 57415
+// Method Definition Index: 57585
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void double2__ctor_mD8205F92ACC18C6C1DF8519B506B2CAF64F13EFE_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83* __this, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:146>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
 		__this->___x = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:147>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_3 = ___0_v;
 		float L_4 = L_3.___y;
 		double L_5 = (il2cpp_codegen_conv<double,float,float,false,false>(L_4,NULL));
 		__this->___y = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/double2.gen.cs:148>
 		return;
 	}
 }
@@ -12943,31 +14349,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F76
 		return (bool)((((int32_t)((int32_t)(L_1&((int32_t)2147483647LL)))) > ((int32_t)((int32_t)2139095040)))? 1 : 0);
 	}
 }
-// Method Definition Index: 57252
+// Method Definition Index: 57419
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:351>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>((&___0_x),NULL));
 		int32_t L_1 = ((int32_t)*(((uint32_t*)L_0)));
 		return L_1;
 	}
 }
-// Method Definition Index: 57257
+// Method Definition Index: 57424
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:483>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>((&___0_x),NULL));
 		float L_1 = *(((float*)L_0));
 		return L_1;
 	}
 }
-// Method Definition Index: 57488
+// Method Definition Index: 57657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1403>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -12977,11 +14383,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 57472
+// Method Definition Index: 57642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:261>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -13000,11 +14406,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 57298
+// Method Definition Index: 57468
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_dot_mD379D6F278BC8EAA14F5ABB9561B64981E205319_inline (double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___0_x, double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1990>
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_0 = ___0_x;
 		double L_1 = L_0.___x;
 		double2_t2124FB15A5BDCC0BD48B80116D4B24DC9DCA9D83 L_2 = ___1_y;
@@ -13016,7 +14422,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_dot_mD379D6F278BC8EAA
 		return ((double)il2cpp_codegen_add(((double)il2cpp_codegen_multiply(L_1, L_3)), ((double)il2cpp_codegen_multiply(L_5, L_7))));
 	}
 }
-// Method Definition Index: 57317
+// Method Definition Index: 57485
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D5EDFE9ACDD5A73C52A7B26E3B_inline (double ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13026,8 +14432,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR double math_sqrt_mDC4796421CC1F6D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3408>
 		double L_0 = ___0_x;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		double L_1;

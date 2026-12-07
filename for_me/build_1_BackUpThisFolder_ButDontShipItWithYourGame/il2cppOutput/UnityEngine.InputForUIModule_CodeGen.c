@@ -148,6 +148,7 @@ extern void InputManagerProvider__ctor_mC4E650E293572ED9614B1D46AEBF456AE57DE002
 extern void InputManagerProvider_Initialize_m6D43886B1338BD826DF2A90099FD77903F8CEFC3 (void);
 extern void InputManagerProvider_Shutdown_mE988584ABA2B1758DAC933141D1F9763202B93D6 (void);
 extern void InputManagerProvider_Update_mDAB6B7A932DDFE1089BA5792743919A2B21F85CA (void);
+extern void InputManagerProvider_LowestFreeFingerIndex_m0B4EE1DCBBC7CF86E5641E76E9AF78876F965A1B (void);
 extern void InputManagerProvider_CheckTouchEvents_m2E19A96BC0262F0724541F72B33525FFAAD9B3E3 (void);
 extern void InputManagerProvider_DetectPen_mA2B3A042573149D98ECAFAA4E419CC66F5EF2A74 (void);
 extern void InputManagerProvider_PenStatusToButton_m69F1EE1E22F7C8FD32FE8EFB0E2839C134EEF9D7 (void);
@@ -223,7 +224,7 @@ extern void EventSanitizer_Reset_m3B7D88555BBA84A9C4EFF2A2770AB161D09F20EB (void
 extern void EventSanitizer_BeforeProviderUpdate_m65F246118381B43BCAD668849185ECEF7C52C971 (void);
 extern void EventSanitizer_AfterProviderUpdate_m3CD0CF9D1169DE1B1B9A96A564069E282B48E9AA (void);
 extern void EventSanitizer_Inspect_m9B438E50B9AE5E6CAF8E03679C90D02D11ACCF73 (void);
-static Il2CppMethodPointer s_methodPointers[247] = 
+static Il2CppMethodPointer s_methodPointers[248] = 
 {
 	EmbeddedAttribute__ctor_m7FE582A5F1727A40CE5DB1AF01F069CA2AE53CE3,
 	RefSafetyRulesAttribute__ctor_m29A1A4E195A437EEA1FA9FEFCF24908951ACD43A,
@@ -378,6 +379,7 @@ static Il2CppMethodPointer s_methodPointers[247] =
 	InputManagerProvider_Initialize_m6D43886B1338BD826DF2A90099FD77903F8CEFC3,
 	InputManagerProvider_Shutdown_mE988584ABA2B1758DAC933141D1F9763202B93D6,
 	InputManagerProvider_Update_mDAB6B7A932DDFE1089BA5792743919A2B21F85CA,
+	InputManagerProvider_LowestFreeFingerIndex_m0B4EE1DCBBC7CF86E5641E76E9AF78876F965A1B,
 	InputManagerProvider_CheckTouchEvents_m2E19A96BC0262F0724541F72B33525FFAAD9B3E3,
 	InputManagerProvider_DetectPen_mA2B3A042573149D98ECAFAA4E419CC66F5EF2A74,
 	InputManagerProvider_PenStatusToButton_m69F1EE1E22F7C8FD32FE8EFB0E2839C134EEF9D7,
@@ -528,15 +530,15 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[28] =
 	{ 0x0600006B, TextInputEvent_get_eventSource_mD08759B60A91AAC1DD74CD97AABA7F47C1332CF2_AdjustorThunk },
 	{ 0x0600006E, TextInputEvent_get_eventModifiers_m0C34160E76D9DE9F4D307C6EDF4BBF7319BB6E78_AdjustorThunk },
 	{ 0x06000070, TextInputEvent_ToString_m14C55E0242789C632CFE6B231E3C5844BB9C8ABB_AdjustorThunk },
-	{ 0x060000B5, ButtonEventsIterator_MoveNext_m742C90ADEB41243BAA32EE2380C5831ED1792A74_AdjustorThunk },
-	{ 0x060000B6, ButtonEventsIterator_Reset_m178B46B30A239DE2E1A29E7AA98FF1513EDA17F0_AdjustorThunk },
-	{ 0x060000B7, ButtonEventsIterator_System_Collections_IEnumerator_get_Current_mF2064D9D36208EBC155BF0F8150CC36B046AE329_AdjustorThunk },
+	{ 0x060000B6, ButtonEventsIterator_MoveNext_m742C90ADEB41243BAA32EE2380C5831ED1792A74_AdjustorThunk },
+	{ 0x060000B7, ButtonEventsIterator_Reset_m178B46B30A239DE2E1A29E7AA98FF1513EDA17F0_AdjustorThunk },
+	{ 0x060000B8, ButtonEventsIterator_System_Collections_IEnumerator_get_Current_mF2064D9D36208EBC155BF0F8150CC36B046AE329_AdjustorThunk },
 };
 IL2CPP_EXTERN_C const Il2CppCodeGenModule g_UnityEngine_InputForUIModule_CodeGenModule;
 const Il2CppCodeGenModule g_UnityEngine_InputForUIModule_CodeGenModule = 
 {
 	"UnityEngine.InputForUIModule.dll",
-	247,
+	248,
 	s_methodPointers,
 	28,
 	s_adjustorThunks,

@@ -3249,21 +3249,23 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 47948
+// Method Definition Index: 48080
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_Initialize_m8C2B031A60CCC0C6F22DAB2C896C559479B1F88D (SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479* __this, InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* ___0_instanceDataSystem, InstanceCuller_tA685900A6409379DB011B2919CDDC1F3BFBFE966* ___1_culler, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:40>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_0 = ___0_instanceDataSystem;
 		__this->___m_InstanceDataSystem = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_InstanceDataSystem), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:41>
 		InstanceCuller_tA685900A6409379DB011B2919CDDC1F3BFBFE966* L_1 = ___1_culler;
 		__this->___m_Culler = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Culler), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:42>
 		return;
 	}
 }
-// Method Definition Index: 47949
+// Method Definition Index: 48081
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_Dispose_m7437C94907EEAE6900161D5FB4437D9D9E744074 (SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3272,12 +3274,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_Dispose_m743
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_m921D007BB17D47849CD74AB7FA825547CB828BBC_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* G_B2_0 = NULL;
 	GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* G_B1_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:46>
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184* L_0 = (NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184*)(&__this->___m_CPUUploadBuffer);
 		NativeArray_1_Dispose_m921D007BB17D47849CD74AB7FA825547CB828BBC(L_0, NativeArray_1_Dispose_m921D007BB17D47849CD74AB7FA825547CB828BBC_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:47>
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_1 = __this->___m_GPUUploadBuffer;
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_2 = L_1;
 		if (L_2)
@@ -3299,6 +3302,7 @@ IL_0017:
 
 IL_001c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:49>
 		ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_3 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 		bool L_4;
 		L_4 = ParallelBitArray_get_IsCreated_m31B6CFD3C95548F523C3D074463B827B7CD7A535(L_3, NULL);
@@ -3308,20 +3312,22 @@ IL_001c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:50>
 		ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_5 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 		ParallelBitArray_Dispose_m24CBECA125F3D0090E9786E6AF56CB2E6DE452C6(L_5, NULL);
 	}
 
 IL_0034:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 47950
+// Method Definition Index: 48082
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_OnBeginContextRendering_m4D429E28448D0A140AE735CB514C239A2619D954 (SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:55>
 		ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_0 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 		bool L_1;
 		L_1 = ParallelBitArray_get_IsCreated_m31B6CFD3C95548F523C3D074463B827B7CD7A535(L_0, NULL);
@@ -3331,16 +3337,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_OnBeginConte
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:56>
 		ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_2 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 		ParallelBitArray_Dispose_m24CBECA125F3D0090E9786E6AF56CB2E6DE452C6(L_2, NULL);
 	}
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:57>
 		return;
 	}
 }
-// Method Definition Index: 47951
+// Method Definition Index: 48083
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateGPUData_m25FCDA06225D036038E04FD10097AD3962F45019 (SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3352,7 +3360,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateGPUDat
 	}
 	CHECKED_LOCAL(SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479_StaticInit);
 	CHECKED_LOCAL(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit);
-	//<source_info:<no-source>:1>
 	ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 V_1;
@@ -3375,6 +3382,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateGPUDat
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_11;
 	memset((&V_11), 0, sizeof(V_11));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:61>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_0 = __this->___m_InstanceDataSystem;
 		NullCheck(L_0);
 		int32_t L_1;
@@ -3385,16 +3393,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateGPUDat
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:62>
 		return;
 	}
 
 IL_000e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:64>
 		InstanceCuller_tA685900A6409379DB011B2919CDDC1F3BFBFE966* L_2 = __this->___m_Culler;
 		NullCheck(L_2);
 		ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317 L_3;
 		L_3 = InstanceCuller_GetCompactedVisibilityMasks_mED15105E7567F79042B542B56B4DE2ABEDE14C26(L_2, (bool)0, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:66>
 		bool L_4;
 		L_4 = ParallelBitArray_get_IsCreated_m31B6CFD3C95548F523C3D074463B827B7CD7A535((&V_0), NULL);
 		if (L_4)
@@ -3403,11 +3414,13 @@ IL_000e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:67>
 		return;
 	}
 
 IL_0025:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:69>
 		CHECKED_LOCAL_INIT(SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479_StaticInit,(SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_5 = ((SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479_StaticFields*)il2cpp_codegen_static_fields_for(SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479_il2cpp_TypeInfo_var))->___k_UpdateGPUData;
 		V_7 = L_5;
@@ -3428,6 +3441,7 @@ FINALLY_012b:
 		try
 		{
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:71>
 				InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_7 = __this->___m_InstanceDataSystem;
 				NullCheck(L_7);
 				NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C L_8;
@@ -3436,6 +3450,7 @@ FINALLY_012b:
 				int32_t L_9;
 				L_9 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_8))->___m_Length);
 				V_2 = L_9;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:73>
 				ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_10 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 				bool L_11;
 				L_11 = ParallelBitArray_get_IsCreated_m31B6CFD3C95548F523C3D074463B827B7CD7A535(L_10, NULL);
@@ -3445,6 +3460,7 @@ FINALLY_012b:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:74>
 				int32_t L_12 = V_2;
 				ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317 L_13;
 				memset((&L_13), 0, sizeof(L_13));
@@ -3455,6 +3471,7 @@ FINALLY_012b:
 
 IL_0066_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:75>
 				ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_14 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 				int32_t L_15;
 				L_15 = ParallelBitArray_get_Length_m82FE0E2AC9FAB29DA67E28FFAEA04EB642955B08_inline(L_14, NULL);
@@ -3465,6 +3482,7 @@ IL_0066_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:76>
 				ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_17 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 				int32_t L_18 = V_2;
 				ParallelBitArray_Resize_mA268182EEF9B41198BFC3780A74CF12D9B232011(L_17, L_18, NULL);
@@ -3472,22 +3490,27 @@ IL_0066_1:
 
 IL_0080_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:78>
 				CHECKED_LOCAL_INIT(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_StaticInit,(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				bool L_19;
 				L_19 = Application_get_isPlaying_m25B0ABDFEF54F5370CD3F263A813540843D00F34(NULL);
 				V_3 = (bool)((((int32_t)L_19) == ((int32_t)0))? 1 : 0);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:79>
 				AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_20;
 				L_20 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(3, NULL);
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_21;
 				memset((&L_21), 0, sizeof(L_21));
 				NativeList_1__ctor_mFA7BCD03DD99B59F40B5DE3EA29D242F01D86988((&L_21), L_20, NULL);
 				V_4 = L_21;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:80>
 				AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_22;
 				L_22 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(3, NULL);
 				NativeList_1_tFE7952B5C306B3ABF1A85DF42956B696B4BCF5DC L_23;
 				memset((&L_23), 0, sizeof(L_23));
 				NativeList_1__ctor_m35799C0CFA6E16DDB0DB2720C37F56A31014D29C((&L_23), L_22, NULL);
 				V_5 = L_23;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:82>
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:83>
 				InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_24 = __this->___m_InstanceDataSystem;
 				ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* L_25 = (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317*)(&__this->___m_ProcessedThisFrameTreeBits);
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_26 = V_4;
@@ -3495,6 +3518,7 @@ IL_0080_1:
 				bool L_28 = V_3;
 				NullCheck(L_24);
 				InstanceDataSystem_GetVisibleTreeInstances_m3D9D560F8DE0B022FDD775D580194A7905494C65(L_24, (&V_0), L_25, L_26, L_27, L_28, (&V_6), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:85>
 				int32_t L_29;
 				L_29 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_4), NULL);
 				if ((((int32_t)L_29) <= ((int32_t)0)))
@@ -3503,6 +3527,7 @@ IL_0080_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:90>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_30;
 				L_30 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_4), NULL);
 				V_11 = L_30;
@@ -3510,6 +3535,7 @@ IL_0080_1:
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_32;
 				L_32 = NativeArray_1_GetSubArray_mF3EF0A3420A794B7385084E397EE27688715FE1A((&V_11), 0, L_31, NULL);
 				V_9 = L_32;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:91>
 				NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C L_33;
 				L_33 = NativeList_1_AsArray_mDD9590C17DD493AFFEFADEF0D927B0AF1EDAAD14((&V_5), NULL);
 				V_8 = L_33;
@@ -3517,6 +3543,7 @@ IL_0080_1:
 				NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C L_35;
 				L_35 = NativeArray_1_GetSubArray_mF9859B73C8B04FE2136D339F27042DFA7AB2227C((&V_8), 0, L_34, NULL);
 				V_10 = L_35;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:93>
 				int32_t L_36;
 				L_36 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_9))->___m_Length);
 				if ((((int32_t)L_36) <= ((int32_t)0)))
@@ -3525,6 +3552,7 @@ IL_0080_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:94>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_37 = V_9;
 				NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C L_38 = V_10;
 				SpeedTreeWindGPUDataUpdater_UpdateSpeedTreeWindAndUploadWindParamsToGPU_m70D4551BBED637D14FBE962B01FB45FC16FBC129(__this, L_37, L_38, (bool)1, NULL);
@@ -3532,6 +3560,7 @@ IL_0080_1:
 
 IL_0106_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:96>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_39;
 				L_39 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_4), NULL);
 				NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C L_40;
@@ -3541,8 +3570,11 @@ IL_0106_1:
 
 IL_011b_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:101>
 				NativeList_1_Dispose_mE6F4B29B241FAB69A5FFD3245D1BB29FBDAF8254((&V_4), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:102>
 				NativeList_1_Dispose_m4E734E41A08E07ADD53AFE661AA0155D86EAE58A((&V_5), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:103>
 				goto IL_0139;
 			}
 		}
@@ -3558,10 +3590,11 @@ IL_011b_1:
 
 IL_0139:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:103>
 		return;
 	}
 }
-// Method Definition Index: 47952
+// Method Definition Index: 48084
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateSpeedTreeWindAndUploadWindParamsToGPU_m70D4551BBED637D14FBE962B01FB45FC16FBC129 (SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479* __this, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___0_treeRenderers, NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C ___1_treeInstances, bool ___2_history, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3570,7 +3603,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateSpeedT
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_mB7356672FF7B43E7BA9814A15428B812950C65CA_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	DefaultGPUComponents_t82526036543FE83028B697F42223C5759AB404C8* V_0 = NULL;
 	NativeArray_1_t727E0B11B40EA7D6477F67D79DA7B7F7C383735E V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -3584,6 +3616,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateSpeedT
 	NativeArray_1_tB58D1BE7997E66C484A0FCC487D9A3D3A7D31AEC V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:107>
 		int32_t L_0;
 		L_0 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_treeRenderers))->___m_Length);
 		if (L_0)
@@ -3592,24 +3625,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_UpdateSpeedT
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:108>
 		return;
 	}
 
 IL_000a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:110>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_1 = __this->___m_InstanceDataSystem;
 		NullCheck(L_1);
 		DefaultGPUComponents_t82526036543FE83028B697F42223C5759AB404C8* L_2;
 		L_2 = InstanceDataSystem_get_defaultGPUComponents_mF08C495B952F9CE16DD89E16E0A4B99C1C3139D2(L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:115>
 		int32_t L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_treeInstances))->___m_Length);
 		NativeArray_1__ctor_mD0F26C30D505CF393A50CEAD19D9BAAD3E77CB87((&V_1), L_3, 3, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:116>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_4 = __this->___m_InstanceDataSystem;
 		NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C L_5 = ___1_treeInstances;
 		NativeArray_1_t727E0B11B40EA7D6477F67D79DA7B7F7C383735E L_6 = V_1;
 		NullCheck(L_4);
 		InstanceDataSystem_QueryInstanceGPUIndices_m597D38606CF43D02204BB2959B7A7F31F139DFEF(L_4, L_5, L_6, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:118>
 		bool L_7 = ___2_history;
 		if (L_7)
 		{
@@ -3617,6 +3655,7 @@ IL_000a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:119>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_8 = __this->___m_InstanceDataSystem;
 		NativeArray_1_t727E0B11B40EA7D6477F67D79DA7B7F7C383735E L_9 = V_1;
 		NullCheck(L_8);
@@ -3625,6 +3664,7 @@ IL_000a:
 
 IL_0042:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:121>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_10 = __this->___m_InstanceDataSystem;
 		DefaultGPUComponents_t82526036543FE83028B697F42223C5759AB404C8* L_11 = V_0;
 		NativeArray_1_tB58D1BE7997E66C484A0FCC487D9A3D3A7D31AEC L_12 = L_11->___speedTreeWind;
@@ -3634,28 +3674,34 @@ IL_0042:
 		GPUInstanceUploadData_t85D9703A5D569631949FB6F6815934B14265701B L_14;
 		L_14 = InstanceDataSystem_CreateInstanceUploadData_m0628BDBBC7C50041AC58FEBAB0BC894F8722411E(L_10, L_12, L_13, 3, NULL);
 		V_2 = L_14;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:123>
 		int32_t L_15;
 		L_15 = GPUInstanceUploadData_get_uploadDataUIntSize_m78F1C15C46186B0616E010B8ABE4B00D5780CB95_inline((&V_2), NULL);
 		SpeedTreeWindGPUDataUpdater_EnsureUploadBufferUintCount_m7482F5B7AD8C6813017093846D7F4503F1354FB0(__this, L_15, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:125>
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184* L_16 = (NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184*)(&__this->___m_CPUUploadBuffer);
 		int32_t L_17;
 		L_17 = GPUInstanceUploadData_get_uploadDataUIntSize_m78F1C15C46186B0616E010B8ABE4B00D5780CB95_inline((&V_2), NULL);
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_18;
 		L_18 = NativeArray_1_GetSubArray_m56388ADC749D33D1E947C1D397D134D3844DC374(L_16, 0, L_17, NULL);
 		V_3 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:127>
 		il2cpp_codegen_initobj((&V_4), sizeof(SpeedTreeWindParamsBufferIterator_t1A1ABDB77C12F567E52E4779294882FD6099D8BA));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:128>
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_19 = V_3;
 		void* L_20;
 		L_20 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mCF93808CC5FB2F98EFE996D2E958CDB16E0E429D_inline(L_19, NULL);
 		intptr_t L_21;
 		L_21 = IntPtr_op_Explicit_mE2CEC14C61FD5E2159A03EA2AD97F5CDC5BB9F4D(L_20, NULL);
 		(&V_4)->___bufferPtr = L_21;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:129>
 		V_5 = 0;
 		goto IL_00cd;
 	}
 
 IL_009c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:130>
 		U3CuintParamOffsetsU3Ee__FixedBuffer_t2E4363F4BFA3E7F576BD772F2D3538C28A9C4D52* L_22 = (U3CuintParamOffsetsU3Ee__FixedBuffer_t2E4363F4BFA3E7F576BD772F2D3538C28A9C4D52*)(&(&V_4)->___uintParamOffsets);
 		int32_t* L_23 = (int32_t*)(&L_22->___FixedElementField);
 		int32_t L_24 = V_5;
@@ -3669,12 +3715,14 @@ IL_009c:
 		int32_t L_30;
 		L_30 = GPUInstanceUploadData_PrepareComponentWrite_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m687A69FA14F7885667092DA9236AABA3D0FD8DAA((&V_2), L_29, NULL);
 		*(((int32_t*)il2cpp_codegen_add((intptr_t)L_23, ((intptr_t)il2cpp_codegen_multiply(L_25, 4))))) = L_30;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:129>
 		int32_t L_31 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_31, 1));
 	}
 
 IL_00cd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:129>
 		int32_t L_32 = V_5;
 		if ((((int32_t)L_32) < ((int32_t)((int32_t)16))))
 		{
@@ -3682,35 +3730,44 @@ IL_00cd:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:131>
 		int32_t L_33;
 		L_33 = UnsafeUtility_SizeOf_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m2842DB279BEAD40C9CB39EC85BDE2241798CFFF7_inline(NULL);
 		int32_t L_34;
 		L_34 = UnsafeUtility_SizeOf_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mD5B3C428BB4E25A820C242BF663DC5471EFFA654_inline(NULL);
 		(&V_4)->___uintStride = ((int32_t)(L_33/L_34));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:132>
 		(&V_4)->___elementOffset = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:133>
 		int32_t L_35;
 		L_35 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_treeInstances))->___m_Length);
 		(&V_4)->___elementsCount = L_35;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:134>
 		ReadOnlySpan_1_t48362DFB63F63089AE9628BE8FD9AAEE1B48D686 L_36;
 		L_36 = NativeArray_1_op_Implicit_m2B911461D495298ECA2A5BAE90E0B5D735A1742C((&___0_treeRenderers), NULL);
 		SpeedTreeWindParamsBufferIterator_t1A1ABDB77C12F567E52E4779294882FD6099D8BA L_37 = V_4;
 		bool L_38 = ___2_history;
 		SpeedTreeWindManager_UpdateWindAndWriteBufferWindParams_m797D216456C652B207A2A09B87B885C5731ACD82(L_36, L_37, L_38, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:136>
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_39 = __this->___m_GPUUploadBuffer;
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_40 = V_3;
 		NullCheck(L_39);
 		GraphicsBuffer_SetData_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mFD3B032963A1C4E55F636C13ACE6258080E0D714(L_39, L_40, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:138>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_41 = __this->___m_InstanceDataSystem;
 		NativeArray_1_t727E0B11B40EA7D6477F67D79DA7B7F7C383735E L_42 = V_1;
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_43 = __this->___m_GPUUploadBuffer;
 		NullCheck(L_41);
 		InstanceDataSystem_UploadDataToGPU_m58C898D66C3060ABF941EEA8BF9F0CE4AFD89663(L_41, L_42, L_43, (&V_2), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:140>
 		GPUInstanceUploadData_Dispose_m6080470B8437E052866C8F5D11BAB4B4451B3D73((&V_2), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:141>
 		NativeArray_1_Dispose_mB7356672FF7B43E7BA9814A15428B812950C65CA((&V_1), NativeArray_1_Dispose_mB7356672FF7B43E7BA9814A15428B812950C65CA_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 47953
+// Method Definition Index: 48085
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_EnsureUploadBufferUintCount_m7482F5B7AD8C6813017093846D7F4503F1354FB0 (SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479* __this, int32_t ___0_uintCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3720,7 +3777,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_EnsureUpload
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_m921D007BB17D47849CD74AB7FA825547CB828BBC_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t G_B3_0 = 0;
@@ -3729,6 +3785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater_EnsureUpload
 	GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* G_B8_0 = NULL;
 	GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* G_B7_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:146>
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184* L_0 = (NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184*)(&__this->___m_CPUUploadBuffer);
 		bool L_1;
 		L_1 = NativeArray_1_get_IsCreated_m1589AA18BC64ECF5AA79D95DCE5D7887E98B70AA_inline(L_0, NULL);
@@ -3752,6 +3809,7 @@ IL_0010:
 
 IL_001b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:147>
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_4 = __this->___m_GPUUploadBuffer;
 		if (!L_4)
 		{
@@ -3770,7 +3828,9 @@ IL_001b:
 
 IL_002f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:150>
 		V_0 = G_B5_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:152>
 		int32_t L_7 = ___0_uintCount;
 		int32_t L_8 = V_0;
 		if ((((int32_t)L_7) <= ((int32_t)L_8)))
@@ -3779,13 +3839,16 @@ IL_002f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:155>
 		int32_t L_9 = V_0;
 		int32_t L_10 = ___0_uintCount;
 		int32_t L_11;
 		L_11 = math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline(((int32_t)il2cpp_codegen_multiply(L_9, 2)), L_10, NULL);
 		V_1 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:157>
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184* L_12 = (NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184*)(&__this->___m_CPUUploadBuffer);
 		NativeArray_1_Dispose_m921D007BB17D47849CD74AB7FA825547CB828BBC(L_12, NativeArray_1_Dispose_m921D007BB17D47849CD74AB7FA825547CB828BBC_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:158>
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_13 = __this->___m_GPUUploadBuffer;
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_14 = L_13;
 		if (L_14)
@@ -3807,11 +3870,13 @@ IL_0055:
 
 IL_005a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:160>
 		int32_t L_15 = V_1;
 		NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 L_16;
 		memset((&L_16), 0, sizeof(L_16));
 		NativeArray_1__ctor_m75E60949F4AE81A148CE446B1DC84D8E27C108CD((&L_16), L_15, 4, 1, NULL);
 		__this->___m_CPUUploadBuffer = L_16;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:161>
 		int32_t L_17 = V_1;
 		GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1* L_18 = (GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1*)il2cpp_codegen_object_new(GraphicsBuffer_t91FACD3CD78588C25C361C453D1A2FE055EC4AF1_il2cpp_TypeInfo_var);
 		GraphicsBuffer__ctor_mBDE2A119B58AD582F79CFE8071F47001965D14F4(L_18, ((int32_t)32), L_17, 4, NULL);
@@ -3821,10 +3886,11 @@ IL_005a:
 
 IL_0077:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:165>
 		return;
 	}
 }
-// Method Definition Index: 47954
+// Method Definition Index: 48086
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater__ctor_m831E9B93F45773A532C5E8D094F5C6BCA937238D (SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -3833,7 +3899,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater__ctor_m831E9
 		return;
 	}
 }
-// Method Definition Index: 47955
+// Method Definition Index: 48087
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater__cctor_mE8A8F6430FB803FC6073C77F9DAE263D191D0DFA (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3844,14 +3910,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater__cctor_mE8A8
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralD082436BE6FEE5284C9D8ADC057CF403E629DF5F);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:21>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_0;
 		L_0 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_1), L_0, _stringLiteral7D87920706495131D2B612172A81C0A6EE36E394, ((int32_t)4096), NULL);
 		((SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479_StaticFields*)il2cpp_codegen_static_fields_for(SpeedTreeWindGPUDataUpdater_t2375D366BA7232336438B03C945853D6E2727479_il2cpp_TypeInfo_var))->___k_UpdateGPUData = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:29>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/SpeedTreeWindGPUDataUpdater.cs:30>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_2;
 		L_2 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_3;
@@ -3869,25 +3938,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SpeedTreeWindGPUDataUpdater__cctor_mE8A8
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 47956
+// Method Definition Index: 48088
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* WorldProcessor_get_meshRendererProcessor_mB89160CC216CE09CDDC0A064AB5ACC445EE8CAFC (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:123>
 		MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_0 = __this->___m_MeshRendererProcessor;
 		return L_0;
 	}
 }
-// Method Definition Index: 47957
+// Method Definition Index: 48089
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* WorldProcessor_get_lodDGroupProcessor_mBF196F074717392F741C0530500D4C11B9A20E90 (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:124>
 		LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* L_0 = __this->___m_LODGroupProcessor;
 		return L_0;
 	}
 }
-// Method Definition Index: 47958
+// Method Definition Index: 48090
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_Initialize_mF4CD0586CCBC076B8E98AD8A44DE0997CE592B72 (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, GPUDrivenProcessor_tB1BC3D8A5CF027C45CB4015CE5C88705BB717E08* ___0_gpuDrivenProcessor, ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* ___1_objectDispatcher, GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* ___2_context, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3897,92 +3966,110 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_Initialize_mF4CD0586CCBC0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:128>
 		GPUDrivenProcessor_tB1BC3D8A5CF027C45CB4015CE5C88705BB717E08* L_0 = ___0_gpuDrivenProcessor;
 		__this->___m_GPUDrivenProcessor = L_0;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GPUDrivenProcessor), (void*)L_0);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:129>
 		ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_1 = ___1_objectDispatcher;
 		__this->___m_ObjectDispatcher = L_1;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ObjectDispatcher), (void*)L_1);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:130>
 		GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* L_2 = ___2_context;
 		__this->___m_GRDContext = L_2;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_GRDContext), (void*)L_2);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:131>
 		GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* L_3 = ___2_context;
 		NullCheck(L_3);
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_4;
 		L_4 = GPUResidentContext_get_instanceDataSystem_m66C3AD633C02AB0D90EE1D22DFA2ACD539D23C84_inline(L_3, NULL);
 		__this->___m_InstanceDataSystem = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_InstanceDataSystem), (void*)L_4);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:132>
 		GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* L_5 = ___2_context;
 		NullCheck(L_5);
 		InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_6;
 		L_6 = GPUResidentContext_get_batcher_mF4E4C965396F7699F15CE0ADD331CB9C0A5214CE_inline(L_5, NULL);
 		__this->___m_Batcher = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Batcher), (void*)L_6);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:133>
 		GPUDrivenProcessor_tB1BC3D8A5CF027C45CB4015CE5C88705BB717E08* L_7 = ___0_gpuDrivenProcessor;
 		GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* L_8 = ___2_context;
 		LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* L_9 = (LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E*)il2cpp_codegen_object_new(LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E_il2cpp_TypeInfo_var);
 		LODGroupProcessor__ctor_m75A64DA3086DDAF1C0D2D6695A1BE9DA21917D46(L_9, L_7, L_8, NULL);
 		__this->___m_LODGroupProcessor = L_9;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LODGroupProcessor), (void*)L_9);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:134>
 		GPUDrivenProcessor_tB1BC3D8A5CF027C45CB4015CE5C88705BB717E08* L_10 = ___0_gpuDrivenProcessor;
 		GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* L_11 = ___2_context;
 		MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_12 = (MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989*)il2cpp_codegen_object_new(MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989_il2cpp_TypeInfo_var);
 		MeshRendererProcessor__ctor_m068D7F44426D2EB7F1CDBD7ED371DC92A5E2CB77(L_12, L_10, L_11, NULL);
 		__this->___m_MeshRendererProcessor = L_12;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MeshRendererProcessor), (void*)L_12);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:136>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_13;
 		L_13 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(4, NULL);
 		NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813 L_14;
 		memset((&L_14), 0, sizeof(L_14));
 		NativeList_1__ctor_mA8BD60D9E357767726366206D633ACD5421F4E64((&L_14), ((int32_t)16), L_13, NULL);
 		__this->___m_MeshRendererUpdateBatches = L_14;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:137>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_15;
 		L_15 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(4, NULL);
 		NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4 L_16;
 		memset((&L_16), 0, sizeof(L_16));
 		NativeList_1__ctor_mE6B0233DEDEC40507A81C95331B1D6835FA500B3((&L_16), ((int32_t)16), L_15, NULL);
 		__this->___m_LODGroupUpdateBatches = L_16;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:138>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_17;
 		L_17 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(4, NULL);
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9 L_18;
 		memset((&L_18), 0, sizeof(L_18));
 		NativeList_1__ctor_m5DBB23FD0FFA3129361BA68B5DFF05A3D9ED15AC((&L_18), ((int32_t)16), L_17, NULL);
 		__this->___m_MeshRendererDeletionBatches = L_18;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:139>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_19;
 		L_19 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(4, NULL);
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9 L_20;
 		memset((&L_20), 0, sizeof(L_20));
 		NativeList_1__ctor_m5DBB23FD0FFA3129361BA68B5DFF05A3D9ED15AC((&L_20), ((int32_t)16), L_19, NULL);
 		__this->___m_LODGroupDeletionBatches = L_20;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:140>
 		return;
 	}
 }
-// Method Definition Index: 47959
+// Method Definition Index: 48091
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_Dispose_m15AEEE9AF6A434EDE58C5983FA776D5E8FC39D10 (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:144>
 		NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813* L_0 = (NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813*)(&__this->___m_MeshRendererUpdateBatches);
 		NativeList_1_Dispose_mE1563D31E606A7524B6F6740C541E648ECC6B02E(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:145>
 		NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4* L_1 = (NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4*)(&__this->___m_LODGroupUpdateBatches);
 		NativeList_1_Dispose_m8DFBE80307C078888FE3CAA268439C5DEE8BB44D(L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:146>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_2 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_MeshRendererDeletionBatches);
 		NativeList_1_Dispose_mB3CD53F3E8C1E768D35FF21A95A4AF017D4812F6(L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:147>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_3 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_LODGroupDeletionBatches);
 		NativeList_1_Dispose_mB3CD53F3E8C1E768D35FF21A95A4AF017D4812F6(L_3, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:148>
 		MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_4 = __this->___m_MeshRendererProcessor;
 		NullCheck(L_4);
 		MeshRendererProcessor_Dispose_m3CEEF0DF8589E96EE16E7533ED286A6785324523(L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:150>
 		__this->___m_MeshRendererProcessor = (MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_MeshRendererProcessor), (void*)(MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989*)NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:151>
 		__this->___m_LODGroupProcessor = (LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E*)NULL;
 		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_LODGroupProcessor), (void*)(LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E*)NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:152>
 		return;
 	}
 }
-// Method Definition Index: 47960
+// Method Definition Index: 48092
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_Update_mEF4B49DAC55E3C81AF92BD21EB6251F5BD7C8FFF (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -3999,7 +4086,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_Update_mEF4B49DAC55E3C81A
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit);
-	//<source_info:<no-source>:1>
 	AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F V_1;
@@ -4039,6 +4125,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_Update_mEF4B49DAC55E3C81A
 	JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 V_18;
 	memset((&V_18), 0, sizeof(V_18));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:156>
 		CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_0 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_Update;
 		V_14 = L_0;
@@ -4059,13 +4146,21 @@ FINALLY_0467:
 		try
 		{
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:158>
 				il2cpp_codegen_initobj((&V_1), sizeof(TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F));
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:159>
 				il2cpp_codegen_initobj((&V_2), sizeof(TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F));
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:160>
 				il2cpp_codegen_initobj((&V_3), sizeof(TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F));
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:161>
 				il2cpp_codegen_initobj((&V_4), sizeof(TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F));
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:162>
 				il2cpp_codegen_initobj((&V_5), sizeof(TransformDispatchData_tDD80F62146EC1E25A25FD4C562BED0C52731E1B4));
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:163>
 				il2cpp_codegen_initobj((&V_6), sizeof(TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F));
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:164>
 				il2cpp_codegen_initobj((&V_7), sizeof(TransformDispatchData_tDD80F62146EC1E25A25FD4C562BED0C52731E1B4));
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:169>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_2 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_FetchAllChanges;
 				V_14 = L_2;
@@ -4085,41 +4180,49 @@ FINALLY_00c4_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:171>
 					ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_4 = __this->___m_ObjectDispatcher;
 					NullCheck(L_4);
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_5;
 					L_5 = ObjectDispatcher_GetTypeChangesAndClear_TisMesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_m815939888DE3D2906DA83716E96633DEDD479C8B(L_4, 3, (bool)1, (bool)1, ObjectDispatcher_GetTypeChangesAndClear_TisMesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4_m815939888DE3D2906DA83716E96633DEDD479C8B_RuntimeMethod_var);
 					V_1 = L_5;
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:172>
 					ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_6 = __this->___m_ObjectDispatcher;
 					NullCheck(L_6);
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_7;
 					L_7 = ObjectDispatcher_GetTypeChangesAndClear_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m26DDB5DA92262DBFE26F53C77DC86971CCA7145E(L_6, 3, (bool)0, (bool)1, ObjectDispatcher_GetTypeChangesAndClear_TisMaterial_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3_m26DDB5DA92262DBFE26F53C77DC86971CCA7145E_RuntimeMethod_var);
 					V_2 = L_7;
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:173>
 					ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_8 = __this->___m_ObjectDispatcher;
 					NullCheck(L_8);
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_9;
 					L_9 = ObjectDispatcher_GetTypeChangesAndClear_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_m0BA9DAE0D1A191ADB985AE426A727922792F5B75(L_8, 3, (bool)0, (bool)1, ObjectDispatcher_GetTypeChangesAndClear_TisCamera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_m0BA9DAE0D1A191ADB985AE426A727922792F5B75_RuntimeMethod_var);
 					V_3 = L_9;
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:174>
 					ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_10 = __this->___m_ObjectDispatcher;
 					NullCheck(L_10);
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_11;
 					L_11 = ObjectDispatcher_GetTypeChangesAndClear_TisLODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A_mFCCDA5A10F448CF8FF70B5CA6DC09B631B528AA8(L_10, 3, (bool)0, (bool)1, ObjectDispatcher_GetTypeChangesAndClear_TisLODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A_mFCCDA5A10F448CF8FF70B5CA6DC09B631B528AA8_RuntimeMethod_var);
 					V_4 = L_11;
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:175>
 					ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_12 = __this->___m_ObjectDispatcher;
 					NullCheck(L_12);
 					TransformDispatchData_tDD80F62146EC1E25A25FD4C562BED0C52731E1B4 L_13;
 					L_13 = ObjectDispatcher_GetTransformChangesAndClear_TisLODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A_mDEB7DD3B198B59D0716CF2353A2D2DBA419BAEAD(L_12, 0, 3, ObjectDispatcher_GetTransformChangesAndClear_TisLODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A_mDEB7DD3B198B59D0716CF2353A2D2DBA419BAEAD_RuntimeMethod_var);
 					V_5 = L_13;
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:176>
 					ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_14 = __this->___m_ObjectDispatcher;
 					NullCheck(L_14);
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_15;
 					L_15 = ObjectDispatcher_GetTypeChangesAndClear_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_mDB080F3A400018256AD1E54C7F30D8A8ECEC19DE(L_14, 3, (bool)0, (bool)1, ObjectDispatcher_GetTypeChangesAndClear_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_mDB080F3A400018256AD1E54C7F30D8A8ECEC19DE_RuntimeMethod_var);
 					V_6 = L_15;
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:177>
 					ObjectDispatcher_tEAB1C719841725D9587A7F17646D5D467D498D69* L_16 = __this->___m_ObjectDispatcher;
 					NullCheck(L_16);
 					TransformDispatchData_tDD80F62146EC1E25A25FD4C562BED0C52731E1B4 L_17;
 					L_17 = ObjectDispatcher_GetTransformChangesAndClear_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m5771BAA041C3E095532BE8362B06CC9AD6AD79B4(L_16, 0, 3, ObjectDispatcher_GetTransformChangesAndClear_TisMeshRenderer_t4B7747212F0B88244BB7790C61AE124BFC15BAAE_m5771BAA041C3E095532BE8362B06CC9AD6AD79B4_RuntimeMethod_var);
 					V_7 = L_17;
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:178>
 					goto IL_00d2_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4134,6 +4237,7 @@ FINALLY_00c4_1:
 
 IL_00d2_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:180>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_18 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_3)->___changedID);
 				int32_t L_19;
 				L_19 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_18)->___m_Length);
@@ -4143,6 +4247,7 @@ IL_00d2_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:182>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_20 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessCameraChanges;
 				V_14 = L_20;
@@ -4162,16 +4267,19 @@ FINALLY_0115_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:184>
 					InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_22 = __this->___m_InstanceDataSystem;
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_23 = V_3;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_24 = L_23.___changedID;
 					NullCheck(L_22);
 					InstanceDataSystem_AddCameras_m526D7D98C9F32429F1CDBEFF9D8420B4B75CF9EC(L_22, L_24, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:185>
 					InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_25 = __this->___m_InstanceDataSystem;
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_26 = V_3;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_27 = L_26.___destroyedID;
 					NullCheck(L_25);
 					InstanceDataSystem_RemoveCameras_m7E107ACBA9DFC3FD758A7F649DBE2ED35941E91B(L_25, L_27, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:186>
 					goto IL_0123_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4186,21 +4294,31 @@ FINALLY_0115_1:
 
 IL_0123_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:189>
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:190>
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:191>
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:192>
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:193>
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:194>
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:195>
 				TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_28 = V_2;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_29 = L_28.___changedID;
 				TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_30 = V_2;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_31 = L_30.___destroyedID;
 				WorldProcessor_ClassifyMaterials_mAAF52D444FAEE0C5B43621CCC8F212106AF2146C(__this, L_29, L_31, (&V_8), (&V_9), (&V_10), (&V_11), 3, NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:197>
 				TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_32 = V_1;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_33 = L_32.___changedID;
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_34;
 				L_34 = WorldProcessor_FindOnlyUsedMeshes_m531CF3EB0D641BA4F69EE90EB00F132BFD4FC990(__this, L_33, 3, NULL);
 				V_12 = L_34;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:199>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_35;
 				L_35 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_8), NULL);
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_36;
 				L_36 = WorldProcessor_FindUnsupportedRenderers_m2EF53EFA70788079AAE6B58713102CD1A9570069(__this, L_35, 3, NULL);
 				V_13 = L_36;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:201>
 				int32_t L_37;
 				L_37 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_13), NULL);
 				if ((((int32_t)L_37) <= ((int32_t)0)))
@@ -4209,6 +4327,7 @@ IL_0123_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:203>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_38 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_DestroyUnsupportedRenderers;
 				V_14 = L_38;
@@ -4228,6 +4347,7 @@ FINALLY_01a6_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:205>
 					GPUDrivenProcessor_tB1BC3D8A5CF027C45CB4015CE5C88705BB717E08* L_40 = __this->___m_GPUDrivenProcessor;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_41;
 					L_41 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_13), NULL);
@@ -4236,11 +4356,13 @@ FINALLY_01a6_1:
 					L_42 = NativeArray_1_op_Implicit_m2B911461D495298ECA2A5BAE90E0B5D735A1742C((&V_16), NULL);
 					NullCheck(L_40);
 					GPUDrivenProcessor_DisableGPUDrivenRendering_m77FFF6BE8DD5F615396B40D4AC4AB2714A51A3A4(L_40, L_42, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:206>
 					MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_43 = __this->___m_MeshRendererProcessor;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_44;
 					L_44 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_13), NULL);
 					NullCheck(L_43);
 					MeshRendererProcessor_DestroyInstances_m0D88DC57254D69E7A212B83F8C75813F846EF4F4(L_43, L_44, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:221>
 					goto IL_01b4_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4255,16 +4377,19 @@ FINALLY_01a6_1:
 
 IL_01b4_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:224>
 				InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_45 = __this->___m_Batcher;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_46;
 				L_46 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_10), NULL);
 				NullCheck(L_45);
 				InstanceCullingBatcher_DestroyMaterials_mEFE3D07509C748587C9F72DFBEDF4AB803647879(L_45, L_46, NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:225>
 				InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_47 = __this->___m_Batcher;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_48;
 				L_48 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_8), NULL);
 				NullCheck(L_47);
 				InstanceCullingBatcher_DestroyMaterials_mEFE3D07509C748587C9F72DFBEDF4AB803647879(L_47, L_48, NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:227>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_49 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_1)->___destroyedID);
 				int32_t L_50;
 				L_50 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_49)->___m_Length);
@@ -4274,6 +4399,7 @@ IL_01b4_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:229>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_51 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_DestroyMeshes;
 				V_14 = L_51;
@@ -4293,9 +4419,11 @@ FINALLY_024c_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:231>
 					AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_53;
 					L_53 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(3, NULL);
 					NativeList_1__ctor_m35799C0CFA6E16DDB0DB2720C37F56A31014D29C((&V_17), L_53, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:232>
 					InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_54 = __this->___m_InstanceDataSystem;
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_55 = V_1;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_56 = L_55.___destroyedID;
@@ -4305,17 +4433,21 @@ FINALLY_024c_1:
 					L_58 = InstanceDataSystem_ScheduleQuerySortedMeshInstancesJob_m16B5A1B0DE36D6255652EB1877FDA69B3E36F63B(L_54, L_56, L_57, NULL);
 					V_18 = L_58;
 					JobHandle_Complete_mDCED35A125AAB37EDDAB2E31C805B4904B614A4A((&V_18), NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:233>
 					InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_59 = __this->___m_Batcher;
 					NativeArray_1_t8E042B4249B3126F27EE49887D2507798DC25F2C L_60;
 					L_60 = NativeList_1_AsArray_mDD9590C17DD493AFFEFADEF0D927B0AF1EDAAD14((&V_17), NULL);
 					NullCheck(L_59);
 					InstanceCullingBatcher_DestroyDrawInstances_m53512A8BD8DF31ADE89587FD55D5B4226F9F6A44(L_59, L_60, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:235>
 					InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_61 = __this->___m_Batcher;
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_62 = V_1;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_63 = L_62.___destroyedID;
 					NullCheck(L_61);
 					InstanceCullingBatcher_DestroyMeshes_m0DDEDC31643B9060C0AC48C4A97EE302151EEB73(L_61, L_63, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:236>
 					NativeList_1_Dispose_m4E734E41A08E07ADD53AFE661AA0155D86EAE58A((&V_17), NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:237>
 					goto IL_025a_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4330,6 +4462,7 @@ FINALLY_024c_1:
 
 IL_025a_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:240>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_64 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_4)->___changedID);
 				int32_t L_65;
 				L_65 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_64)->___m_Length);
@@ -4339,6 +4472,7 @@ IL_025a_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:242>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_66 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessLODGroupChanges;
 				V_14 = L_66;
@@ -4358,11 +4492,13 @@ FINALLY_028e_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:244>
 					LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* L_68 = __this->___m_LODGroupProcessor;
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_69 = V_4;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_70 = L_69.___changedID;
 					NullCheck(L_68);
 					LODGroupProcessor_ProcessGameObjectChanges_m7FE82FD13D12DFF5A7A093FC0F2501E5A812AB20(L_68, L_70, (bool)0, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:245>
 					goto IL_029c_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4377,6 +4513,7 @@ FINALLY_028e_1:
 
 IL_029c_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:248>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_71 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_5)->___transformedID);
 				int32_t L_72;
 				L_72 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_71)->___m_Length);
@@ -4386,6 +4523,7 @@ IL_029c_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:250>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_73 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessLODGroupTransformChanges;
 				V_14 = L_73;
@@ -4405,11 +4543,13 @@ FINALLY_02d0_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:252>
 					LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* L_75 = __this->___m_LODGroupProcessor;
 					TransformDispatchData_tDD80F62146EC1E25A25FD4C562BED0C52731E1B4 L_76 = V_5;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_77 = L_76.___transformedID;
 					NullCheck(L_75);
 					LODGroupProcessor_ProcessGameObjectChanges_m7FE82FD13D12DFF5A7A093FC0F2501E5A812AB20(L_75, L_77, (bool)1, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:253>
 					goto IL_02de_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4424,6 +4564,7 @@ FINALLY_02d0_1:
 
 IL_02de_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:256>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_78 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_4)->___destroyedID);
 				int32_t L_79;
 				L_79 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_78)->___m_Length);
@@ -4433,6 +4574,7 @@ IL_02de_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:257>
 				LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* L_80 = __this->___m_LODGroupProcessor;
 				TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_81 = V_4;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_82 = L_81.___destroyedID;
@@ -4442,6 +4584,7 @@ IL_02de_1:
 
 IL_02ff_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:259>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_83 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_6)->___changedID);
 				int32_t L_84;
 				L_84 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_83)->___m_Length);
@@ -4451,6 +4594,7 @@ IL_02ff_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:261>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_85 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessMeshRendererChanges;
 				V_14 = L_85;
@@ -4470,11 +4614,13 @@ FINALLY_0332_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:263>
 					MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_87 = __this->___m_MeshRendererProcessor;
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_88 = V_6;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_89 = L_88.___changedID;
 					NullCheck(L_87);
 					MeshRendererProcessor_ProcessGameObjectChanges_m61499D3A52ED8003C261D49CBF0337692B882FC1(L_87, L_89, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:264>
 					goto IL_0340_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4489,6 +4635,7 @@ FINALLY_0332_1:
 
 IL_0340_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:267>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_90 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_7)->___transformedID);
 				int32_t L_91;
 				L_91 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_90)->___m_Length);
@@ -4498,6 +4645,7 @@ IL_0340_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:269>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_92 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessMeshRendererTransformChanges;
 				V_14 = L_92;
@@ -4517,9 +4665,11 @@ FINALLY_036e_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:271>
 					MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_94 = __this->___m_MeshRendererProcessor;
 					NullCheck(L_94);
 					MeshRendererProcessor_ProcessGameObjectTransformChanges_m204766A6F1F23468333655B89454E105F799DDBE(L_94, (&V_7), NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:272>
 					goto IL_037c_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4534,6 +4684,7 @@ FINALLY_036e_1:
 
 IL_037c_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:275>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_95 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&(&V_6)->___destroyedID);
 				int32_t L_96;
 				L_96 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_95)->___m_Length);
@@ -4543,6 +4694,7 @@ IL_037c_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:277>
 				MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_97 = __this->___m_MeshRendererProcessor;
 				TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_98 = V_6;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_99 = L_98.___destroyedID;
@@ -4552,6 +4704,7 @@ IL_037c_1:
 
 IL_039d_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:283>
 				CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_100 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessRendererMaterialAndMeshChanges;
 				V_14 = L_100;
@@ -4571,6 +4724,10 @@ FINALLY_03d6_1:
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:285>
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:286>
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:287>
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:288>
 					MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_102 = __this->___m_MeshRendererProcessor;
 					TypeDispatchData_tF20A8BD105729A9AA353F600381DFB39DD8BF21F L_103 = V_6;
 					NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_104 = L_103.___changedID;
@@ -4582,6 +4739,7 @@ FINALLY_03d6_1:
 					L_107 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_12), NULL);
 					NullCheck(L_102);
 					MeshRendererProcessor_ProcessRendererMaterialAndMeshChanges_m8083397D5F9E18245AF3FF3E64758A6D6942C2A4(L_102, L_104, L_105, L_106, L_107, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:289>
 					goto IL_03e4_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4603,13 +4761,17 @@ IL_03e4_1:
 
 FINALLY_03ed_1:
 					{
+						//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:299>
 						WorldProcessor_ClearUpdateBatches_mA6CF7503D0D45FBBD09E221C34AEA3B56B57C84D(__this, NULL);
+						//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:300>
 						return;
 					}
 				});
 				try
 				{
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:293>
 					WorldProcessor_ProcessUpdateBatches_m3A3C938875AAB0595AC3DFCB9494E845D2C2808E(__this, NULL);
+					//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:294>
 					goto IL_03f4_1;
 				}
 				catch(Il2CppNativeThreadAbortException&)
@@ -4624,25 +4786,41 @@ FINALLY_03ed_1:
 
 IL_03f4_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:302>
 				InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_108 = __this->___m_InstanceDataSystem;
 				NullCheck(L_108);
 				InstanceDataSystem_UpdateInstanceMotions_m05909BD1A10D8276143896CABCAF847B6F16704F(L_108, NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:303>
 				InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_109 = __this->___m_InstanceDataSystem;
 				NullCheck(L_109);
 				InstanceDataSystem_ValidateTotalTreeCount_m6856BCB955CAC79F2ACDBC4AA3D3EBC34631091C(L_109, NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:305>
 				NativeList_1_Dispose_mE6F4B29B241FAB69A5FFD3245D1BB29FBDAF8254((&V_13), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:306>
 				NativeList_1_Dispose_mE6F4B29B241FAB69A5FFD3245D1BB29FBDAF8254((&V_9), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:307>
 				NativeList_1_Dispose_mE6F4B29B241FAB69A5FFD3245D1BB29FBDAF8254((&V_8), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:308>
 				NativeList_1_Dispose_mE6F4B29B241FAB69A5FFD3245D1BB29FBDAF8254((&V_10), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:309>
 				NativeList_1_Dispose_m4EA947656D1800E357E3DA68162134A823689EA4((&V_11), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:310>
 				NativeList_1_Dispose_mE6F4B29B241FAB69A5FFD3245D1BB29FBDAF8254((&V_12), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:311>
 				TransformDispatchData_Dispose_m1C2E3B8C249D6E8785C19CC17C7ACBA4167A31BF((&V_7), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:312>
 				TypeDispatchData_Dispose_m5E70993B62AFC8BB19163A8D7711BD3B5CC9424C((&V_6), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:313>
 				TransformDispatchData_Dispose_m1C2E3B8C249D6E8785C19CC17C7ACBA4167A31BF((&V_5), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:314>
 				TypeDispatchData_Dispose_m5E70993B62AFC8BB19163A8D7711BD3B5CC9424C((&V_4), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:315>
 				TypeDispatchData_Dispose_m5E70993B62AFC8BB19163A8D7711BD3B5CC9424C((&V_3), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:316>
 				TypeDispatchData_Dispose_m5E70993B62AFC8BB19163A8D7711BD3B5CC9424C((&V_2), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:317>
 				TypeDispatchData_Dispose_m5E70993B62AFC8BB19163A8D7711BD3B5CC9424C((&V_1), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:318>
 				goto IL_0475;
 			}
 		}
@@ -4658,18 +4836,19 @@ IL_03f4_1:
 
 IL_0475:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:318>
 		return;
 	}
 }
-// Method Definition Index: 47961
+// Method Definition Index: 48093
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_PushMeshRendererUpdateBatches_m9197ED49C4E67114E684233DFEC338CB016DE053 (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, NativeArray_1_tB387B92856E0D7853921BD6F5CC35E0435111992 ___0_batches, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_t1741439B5CBF77106028B457C5C1EF63D374CDBF V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:322>
 		Enumerator_t1741439B5CBF77106028B457C5C1EF63D374CDBF L_0;
 		L_0 = NativeArray_1_GetEnumerator_mEFC55A1347C19EA109A09AC4F3030DCCB0ED119A((&___0_batches), NULL);
 		V_0 = L_0;
@@ -4692,16 +4871,20 @@ FINALLY_0031:
 
 IL_000a_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:322>
 				MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 L_1;
 				L_1 = Enumerator_get_Current_m4C065C6331BA4D1643F1AEDFB3623E814EA23D17_inline((&V_0), NULL);
 				V_1 = L_1;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:324>
 				MeshRendererUpdateBatch_Validate_m948C48621BC5CB8B2E439A63600B4B1A50938A6A((&V_1), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:325>
 				NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813* L_2 = (NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813*)(&__this->___m_MeshRendererUpdateBatches);
 				NativeList_1_Add_m5B13DDB541D5A597904EB6D2C3B802BF6D023294(L_2, (&V_1), NULL);
 			}
 
 IL_0026_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:322>
 				bool L_3;
 				L_3 = Enumerator_MoveNext_m24C93DE73E0241E068D0CB189EB03559C44177D9_inline((&V_0), NULL);
 				if (L_3)
@@ -4725,18 +4908,19 @@ IL_0026_1:
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:327>
 		return;
 	}
 }
-// Method Definition Index: 47962
+// Method Definition Index: 48094
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_PushLODGroupUpdateBatches_m9ACA904790A20CC4839FE05CB7A5726379117FB2 (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, NativeArray_1_t3AF93AFF0EEEABCE487DD58142263C36EB5A1E34 ___0_batches, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_tABBEA01484A5579D92232865E2ABC500B5FC9524 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:331>
 		Enumerator_tABBEA01484A5579D92232865E2ABC500B5FC9524 L_0;
 		L_0 = NativeArray_1_GetEnumerator_m3AA02645B2BC1F9238D1558482054AD76F7B9BAA((&___0_batches), NULL);
 		V_0 = L_0;
@@ -4759,16 +4943,20 @@ FINALLY_0031:
 
 IL_000a_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:331>
 				LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 L_1;
 				L_1 = Enumerator_get_Current_m41B4C9EEE53428D153BF06187BCA6D49E21FCD7F_inline((&V_0), NULL);
 				V_1 = L_1;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:333>
 				LODGroupUpdateBatch_Validate_mA39BD01E5C171EF2E951CD5E66E8FE59F3B83E98((&V_1), NULL);
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:334>
 				NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4* L_2 = (NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4*)(&__this->___m_LODGroupUpdateBatches);
 				NativeList_1_Add_mCE645F077A736D2FF6FDA5F7837E056182A41F70(L_2, (&V_1), NULL);
 			}
 
 IL_0026_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:331>
 				bool L_3;
 				L_3 = Enumerator_MoveNext_m667E0F04205B98BFD54ECF2FFEDF4F533C6A7A3B_inline((&V_0), NULL);
 				if (L_3)
@@ -4792,35 +4980,37 @@ IL_0026_1:
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:336>
 		return;
 	}
 }
-// Method Definition Index: 47963
+// Method Definition Index: 48095
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_PushMeshRendererDeletionBatch_m1DCD7E982C601B06B36271B05749388BD4530A9B (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064 ___0_batches, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:340>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_0 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_MeshRendererDeletionBatches);
 		NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064 L_1 = ___0_batches;
 		NativeList_1_AddRange_mF3C0AF57D3CA5D31A40431A8552E446E63432CBA(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:341>
 		return;
 	}
 }
-// Method Definition Index: 47964
+// Method Definition Index: 48096
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_PushLODGroupDeletionBatch_mA0475E4D66F857D89F56EBB629C457F240393BEF (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064 ___0_batches, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:345>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_0 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_LODGroupDeletionBatches);
 		NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064 L_1 = ___0_batches;
 		NativeList_1_AddRange_mF3C0AF57D3CA5D31A40431A8552E446E63432CBA(L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:346>
 		return;
 	}
 }
-// Method Definition Index: 47965
+// Method Definition Index: 48097
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ProcessUpdateBatches_m3A3C938875AAB0595AC3DFCB9494E845D2C2808E (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_1;
@@ -4830,6 +5020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ProcessUpdateBatches_m3A3
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:350>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_0 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_LODGroupDeletionBatches);
 		Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5 L_1;
 		L_1 = NativeList_1_GetEnumerator_mB972B06B2E14D00AA144B082A2C3DD0F0CC9A89C(L_0, NULL);
@@ -4853,9 +5044,11 @@ FINALLY_002d:
 
 IL_000e_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:350>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_2;
 				L_2 = Enumerator_get_Current_m2F4A5A3C7633EB2F6EEEA3E49A4F96B42D08A2D1_inline((&V_0), NULL);
 				V_1 = L_2;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:351>
 				LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* L_3 = __this->___m_LODGroupProcessor;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_4 = V_1;
 				NullCheck(L_3);
@@ -4864,6 +5057,7 @@ IL_000e_1:
 
 IL_0022_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:350>
 				bool L_5;
 				L_5 = Enumerator_MoveNext_m1F30926545324417C5786B8D90ED4142214FD4FC_inline((&V_0), NULL);
 				if (L_5)
@@ -4887,6 +5081,7 @@ IL_0022_1:
 
 IL_003b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:353>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_6 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_MeshRendererDeletionBatches);
 		Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5 L_7;
 		L_7 = NativeList_1_GetEnumerator_mB972B06B2E14D00AA144B082A2C3DD0F0CC9A89C(L_6, NULL);
@@ -4910,9 +5105,11 @@ FINALLY_0068:
 
 IL_0049_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:353>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_8;
 				L_8 = Enumerator_get_Current_m2F4A5A3C7633EB2F6EEEA3E49A4F96B42D08A2D1_inline((&V_0), NULL);
 				V_2 = L_8;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:355>
 				MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_9 = __this->___m_MeshRendererProcessor;
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_10 = V_2;
 				NullCheck(L_9);
@@ -4921,6 +5118,7 @@ IL_0049_1:
 
 IL_005d_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:353>
 				bool L_11;
 				L_11 = Enumerator_MoveNext_m1F30926545324417C5786B8D90ED4142214FD4FC_inline((&V_0), NULL);
 				if (L_11)
@@ -4944,12 +5142,14 @@ IL_005d_1:
 
 IL_0076:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:362>
 		V_3 = 0;
 		goto IL_0095;
 	}
 
 IL_007a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:364>
 		LODGroupProcessor_t232DCB35F90BE46AB805498CC20989213D4EF51E* L_12 = __this->___m_LODGroupProcessor;
 		NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4* L_13 = (NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4*)(&__this->___m_LODGroupUpdateBatches);
 		int32_t L_14 = V_3;
@@ -4957,12 +5157,14 @@ IL_007a:
 		L_15 = NativeList_1_ElementAt_m98D1E4C6E00DCAA25C5BBAE2711DE184F92E364D(L_13, L_14, NULL);
 		NullCheck(L_12);
 		LODGroupProcessor_ProcessUpdateBatch_mA1DAB67E670899118D2287FB5D028039F397AE72(L_12, L_15, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:362>
 		int32_t L_16 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0095:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:362>
 		int32_t L_17 = V_3;
 		NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4* L_18 = (NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4*)(&__this->___m_LODGroupUpdateBatches);
 		int32_t L_19;
@@ -4973,12 +5175,14 @@ IL_0095:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:367>
 		V_4 = 0;
 		goto IL_00c6;
 	}
 
 IL_00a8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:369>
 		MeshRendererProcessor_tF7DBB12F11456E3F007388940E9A6B6E2A1DB989* L_20 = __this->___m_MeshRendererProcessor;
 		NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813* L_21 = (NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813*)(&__this->___m_MeshRendererUpdateBatches);
 		int32_t L_22 = V_4;
@@ -4986,12 +5190,14 @@ IL_00a8:
 		L_23 = NativeList_1_ElementAt_m3D4BA05A63A1A03D25E0D16E7DA127949641A47D(L_21, L_22, NULL);
 		NullCheck(L_20);
 		MeshRendererProcessor_ProcessUpdateBatch_m7E91CA3389EFF90DA0A64B44EEA4B0E33ADC52B9(L_20, L_23, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:367>
 		int32_t L_24 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_24, 1));
 	}
 
 IL_00c6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:367>
 		int32_t L_25 = V_4;
 		NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813* L_26 = (NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813*)(&__this->___m_MeshRendererUpdateBatches);
 		int32_t L_27;
@@ -5002,10 +5208,11 @@ IL_00c6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:371>
 		return;
 	}
 }
-// Method Definition Index: 47966
+// Method Definition Index: 48098
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ClearUpdateBatches_mA6CF7503D0D45FBBD09E221C34AEA3B56B57C84D (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5014,7 +5221,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ClearUpdateBatches_mA6CF7
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_m65BC72E64B8CD28BEA3541E3A17A113247A69C44_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_1;
@@ -5030,6 +5236,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ClearUpdateBatches_mA6CF7
 	LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:375>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_0 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_MeshRendererDeletionBatches);
 		Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5 L_1;
 		L_1 = NativeList_1_GetEnumerator_mB972B06B2E14D00AA144B082A2C3DD0F0CC9A89C(L_0, NULL);
@@ -5053,14 +5260,17 @@ FINALLY_0028:
 
 IL_000e_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:375>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_2;
 				L_2 = Enumerator_get_Current_m2F4A5A3C7633EB2F6EEEA3E49A4F96B42D08A2D1_inline((&V_0), NULL);
 				V_1 = L_2;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:376>
 				NativeArray_1_Dispose_m65BC72E64B8CD28BEA3541E3A17A113247A69C44((&V_1), NativeArray_1_Dispose_m65BC72E64B8CD28BEA3541E3A17A113247A69C44_RuntimeMethod_var);
 			}
 
 IL_001d_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:375>
 				bool L_3;
 				L_3 = Enumerator_MoveNext_m1F30926545324417C5786B8D90ED4142214FD4FC_inline((&V_0), NULL);
 				if (L_3)
@@ -5084,8 +5294,10 @@ IL_001d_1:
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:377>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_4 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_MeshRendererDeletionBatches);
 		NativeList_1_Clear_m68AA2B22F1F9B1A6C923FF4509A3AFB244A2777B(L_4, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:379>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_5 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_LODGroupDeletionBatches);
 		Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5 L_6;
 		L_6 = NativeList_1_GetEnumerator_mB972B06B2E14D00AA144B082A2C3DD0F0CC9A89C(L_5, NULL);
@@ -5109,14 +5321,17 @@ FINALLY_0069:
 
 IL_004f_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:379>
 				NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_7;
 				L_7 = Enumerator_get_Current_m2F4A5A3C7633EB2F6EEEA3E49A4F96B42D08A2D1_inline((&V_0), NULL);
 				V_2 = L_7;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:380>
 				NativeArray_1_Dispose_m65BC72E64B8CD28BEA3541E3A17A113247A69C44((&V_2), NativeArray_1_Dispose_m65BC72E64B8CD28BEA3541E3A17A113247A69C44_RuntimeMethod_var);
 			}
 
 IL_005e_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:379>
 				bool L_8;
 				L_8 = Enumerator_MoveNext_m1F30926545324417C5786B8D90ED4142214FD4FC_inline((&V_0), NULL);
 				if (L_8)
@@ -5140,8 +5355,10 @@ IL_005e_1:
 
 IL_0077:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:381>
 		NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9* L_9 = (NativeList_1_t23CFC491E4A563C73D7769D213C5CA09331D4FD9*)(&__this->___m_LODGroupDeletionBatches);
 		NativeList_1_Clear_m68AA2B22F1F9B1A6C923FF4509A3AFB244A2777B(L_9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:383>
 		NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813* L_10 = (NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813*)(&__this->___m_MeshRendererUpdateBatches);
 		Enumerator_t1741439B5CBF77106028B457C5C1EF63D374CDBF L_11;
 		L_11 = NativeList_1_GetEnumerator_mCB6439C25BB1656481D62098F91015B9A8C7B0AB(L_10, NULL);
@@ -5165,14 +5382,17 @@ FINALLY_00ab:
 
 IL_0090_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:383>
 				MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 L_12;
 				L_12 = Enumerator_get_Current_m4C065C6331BA4D1643F1AEDFB3623E814EA23D17_inline((&V_3), NULL);
 				V_4 = L_12;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:384>
 				MeshRendererUpdateBatch_Dispose_m08725BA09B1AEFAAD2A697F87F9FAE14AB581244((&V_4), NULL);
 			}
 
 IL_00a0_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:383>
 				bool L_13;
 				L_13 = Enumerator_MoveNext_m24C93DE73E0241E068D0CB189EB03559C44177D9_inline((&V_3), NULL);
 				if (L_13)
@@ -5196,8 +5416,10 @@ IL_00a0_1:
 
 IL_00b9:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:385>
 		NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813* L_14 = (NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813*)(&__this->___m_MeshRendererUpdateBatches);
 		NativeList_1_Clear_mC3C32DEBEA4AB355901331BF695729661B4DE7A6(L_14, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:387>
 		NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4* L_15 = (NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4*)(&__this->___m_LODGroupUpdateBatches);
 		Enumerator_tABBEA01484A5579D92232865E2ABC500B5FC9524 L_16;
 		L_16 = NativeList_1_GetEnumerator_m39690C4671F63C662006D028DF609E334BC6BA9D(L_15, NULL);
@@ -5221,14 +5443,17 @@ FINALLY_00ee:
 
 IL_00d3_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:387>
 				LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 L_17;
 				L_17 = Enumerator_get_Current_m41B4C9EEE53428D153BF06187BCA6D49E21FCD7F_inline((&V_5), NULL);
 				V_6 = L_17;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:388>
 				LODGroupUpdateBatch_Dispose_mFBE974E62590762EE21DB5A341908077D463C193((&V_6), NULL);
 			}
 
 IL_00e3_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:387>
 				bool L_18;
 				L_18 = Enumerator_MoveNext_m667E0F04205B98BFD54ECF2FFEDF4F533C6A7A3B_inline((&V_5), NULL);
 				if (L_18)
@@ -5252,12 +5477,14 @@ IL_00e3_1:
 
 IL_00fc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:389>
 		NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4* L_19 = (NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4*)(&__this->___m_LODGroupUpdateBatches);
 		NativeList_1_Clear_mAA2BB5DD904AE5352B51066DC6B723B51E729697(L_19, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:390>
 		return;
 	}
 }
-// Method Definition Index: 47967
+// Method Definition Index: 48099
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ClassifyMaterials_mAAF52D444FAEE0C5B43621CCC8F212106AF2146C (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___0_allChangedMaterials, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___1_allDestroyedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___2_unsupportedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_changedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___4_destroyedMaterials, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* ___5_changedMaterialDatas, int32_t ___6_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5267,7 +5494,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ClassifyMaterials_mAAF52D
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit);
-	//<source_info:<no-source>:1>
 	AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD V_1;
@@ -5275,6 +5501,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor_ClassifyMaterials_mAAF52D
 	NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A V_2;
 	memset((&V_2), 0, sizeof(V_2));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:400>
 		CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_0 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ClassifyMaterials;
 		V_1 = L_0;
@@ -5294,6 +5521,14 @@ FINALLY_0030:
 		});
 		try
 		{
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:402>
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:403>
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:404>
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:405>
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:406>
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:407>
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:408>
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:409>
 			InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_2 = __this->___m_Batcher;
 			NullCheck(L_2);
 			NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A L_3;
@@ -5305,6 +5540,7 @@ FINALLY_0030:
 			NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* L_7 = ___5_changedMaterialDatas;
 			int32_t L_8 = ___6_allocator;
 			WorldProcessorBurst_ClassifyMaterials_mC7C9FB688F1C1A0398806B6BE7684BDFD8D4D332((&V_2), (&___0_allChangedMaterials), (&___1_allDestroyedMaterials), L_4, L_5, L_6, L_7, L_8, NULL);
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:410>
 			goto IL_003e;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -5319,10 +5555,11 @@ FINALLY_0030:
 
 IL_003e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:411>
 		return;
 	}
 }
-// Method Definition Index: 47968
+// Method Definition Index: 48100
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 WorldProcessor_FindOnlyUsedMeshes_m531CF3EB0D641BA4F69EE90EB00F132BFD4FC990 (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___0_changedMeshes, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5332,7 +5569,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB5
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit);
-	//<source_info:<no-source>:1>
 	NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 V_1;
@@ -5342,6 +5578,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB5
 	NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:417>
 		CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_0 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_FindOnlyUsedMeshes;
 		V_2 = L_0;
@@ -5361,6 +5598,7 @@ FINALLY_0028:
 		});
 		try
 		{
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:419>
 			InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_2 = __this->___m_Batcher;
 			NullCheck(L_2);
 			NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F L_3;
@@ -5368,6 +5606,7 @@ FINALLY_0028:
 			V_3 = L_3;
 			int32_t L_4 = ___1_allocator;
 			WorldProcessorBurst_FindOnlyUsedMeshes_m2829EF0E1D728E6A336F9B07052D8B5238DE3474((&V_3), (&___0_changedMeshes), L_4, (&V_0), NULL);
+			//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:420>
 			goto IL_0036;
 		}
 		catch(Il2CppNativeThreadAbortException&)
@@ -5382,11 +5621,12 @@ FINALLY_0028:
 
 IL_0036:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:422>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_5 = V_0;
 		return L_5;
 	}
 }
-// Method Definition Index: 47969
+// Method Definition Index: 48101
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 WorldProcessor_FindUnsupportedRenderers_m2EF53EFA70788079AAE6B58713102CD1A9570069 (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 ___0_unsupportedMaterials, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5398,7 +5638,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB5
 	}
 	CHECKED_LOCAL(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit);
 	CHECKED_LOCAL(RenderWorld_t538AFF724BDF690CE8660C7894594C7617FD62A9_StaticInit);
-	//<source_info:<no-source>:1>
 	NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 V_1;
@@ -5411,6 +5650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB5
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_5;
 	memset((&V_5), 0, sizeof(V_5));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:429>
 		CHECKED_LOCAL_INIT(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticInit,(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_0 = ((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_FindUnsupportedRenderers;
 		V_2 = L_0;
@@ -5431,6 +5671,7 @@ FINALLY_004f:
 		try
 		{
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:431>
 				int32_t L_2 = ___1_allocator;
 				AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_3;
 				L_3 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(L_2, NULL);
@@ -5438,6 +5679,7 @@ FINALLY_004f:
 				memset((&L_4), 0, sizeof(L_4));
 				NativeList_1__ctor_mFA7BCD03DD99B59F40B5DE3EA29D242F01D86988((&L_4), L_3, NULL);
 				V_0 = L_4;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:433>
 				int32_t L_5;
 				L_5 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_unsupportedMaterials))->___m_Length);
 				if ((((int32_t)L_5) <= ((int32_t)0)))
@@ -5446,11 +5688,13 @@ FINALLY_004f:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:435>
 				InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_6 = __this->___m_InstanceDataSystem;
 				NullCheck(L_6);
 				RenderWorld_t538AFF724BDF690CE8660C7894594C7617FD62A9* L_7;
 				L_7 = InstanceDataSystem_get_renderWorld_m655FF38F2B8DE0E18FA88E1CDDADF15BC7280E90(L_6, NULL);
 				V_3 = L_7;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:437>
 				RenderWorld_t538AFF724BDF690CE8660C7894594C7617FD62A9* L_8 = V_3;
 				CHECKED_LOCAL_INIT(RenderWorld_t538AFF724BDF690CE8660C7894594C7617FD62A9_StaticInit,(RenderWorld_t538AFF724BDF690CE8660C7894594C7617FD62A9_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 				NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0 L_9;
@@ -5465,6 +5709,7 @@ FINALLY_004f:
 
 IL_004d_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:439>
 				goto IL_005d;
 			}
 		}
@@ -5480,11 +5725,12 @@ IL_004d_1:
 
 IL_005d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:441>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_12 = V_0;
 		return L_12;
 	}
 }
-// Method Definition Index: 47970
+// Method Definition Index: 48102
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor__ctor_m9A86212732004CC4CF4329EA516DBC0CE14A0F4D (WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5493,7 +5739,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor__ctor_m9A86212732004CC4CF
 		return;
 	}
 }
-// Method Definition Index: 47971
+// Method Definition Index: 48103
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor__cctor_m17D393EC3D3D768FA7FDAB465356F32D024AD754 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5515,80 +5761,105 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessor__cctor_m17D393EC3D3D768FA
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFD1960BB380A2E9DC64A84313647DB962C3FAF56);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:19>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_0;
 		L_0 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_1;
 		memset((&L_1), 0, sizeof(L_1));
 		ProfilerMarker__ctor_m5958260A54C3A7F358A71AACDF47BA28178A5AB7_inline((&L_1), L_0, _stringLiteral196D9ABE12289289B17352445F5D45B1CD2E547D, NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_Update = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:26>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:27>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_2;
 		L_2 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_3;
 		memset((&L_3), 0, sizeof(L_3));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_3), L_2, _stringLiteralFD1960BB380A2E9DC64A84313647DB962C3FAF56, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_FetchAllChanges = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:33>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:34>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_4;
 		L_4 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_5;
 		memset((&L_5), 0, sizeof(L_5));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_5), L_4, _stringLiteral0426E2C59E156DCBE5FE7CA958CC5FBA9EDCC7DE, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessCameraChanges = L_5;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:41>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_6;
 		L_6 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_7;
 		memset((&L_7), 0, sizeof(L_7));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_7), L_6, _stringLiteral4DBCD47258A98CBB065430E86DDD3233E5357327, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_DestroyUnsupportedRenderers = L_7;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:48>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:49>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_8;
 		L_8 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_9;
 		memset((&L_9), 0, sizeof(L_9));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_9), L_8, _stringLiteral275334955E0FAE4A08A377FFF4F46F61286AE9F4, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_DestroyMeshes = L_9;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:55>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:56>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_10;
 		L_10 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_11;
 		memset((&L_11), 0, sizeof(L_11));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_11), L_10, _stringLiteral3800254CB5F20BED5DFE2AD098AE699DF091E34E, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessLODGroupChanges = L_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:63>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_12;
 		L_12 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_13;
 		memset((&L_13), 0, sizeof(L_13));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_13), L_12, _stringLiteralBBF081890864A9F25AEDF2243DC87A305599A40D, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessLODGroupTransformChanges = L_13;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:70>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_14;
 		L_14 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_15;
 		memset((&L_15), 0, sizeof(L_15));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_15), L_14, _stringLiteral152F859A9C7502F007B94DC439C16939A99C9949, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessMeshRendererChanges = L_15;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:77>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_16;
 		L_16 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_17;
 		memset((&L_17), 0, sizeof(L_17));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_17), L_16, _stringLiteral2C6DE4C0A25CA8F527396FCB52C0BAAEBD052874, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessMeshRendererTransformChanges = L_17;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:85>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_18;
 		L_18 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_19;
 		memset((&L_19), 0, sizeof(L_19));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_19), L_18, _stringLiteralA0659736229A4B9A3FE4C031B8C69B748343E35C, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ProcessRendererMaterialAndMeshChanges = L_19;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:92>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_20;
 		L_20 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_21;
 		memset((&L_21), 0, sizeof(L_21));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_21), L_20, _stringLiteralE9D86A9EDD3944D737EBF6702AD41717F4D45F3B, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_ClassifyMaterials = L_21;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:98>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:99>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_22;
 		L_22 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_23;
 		memset((&L_23), 0, sizeof(L_23));
 		ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline((&L_23), L_22, _stringLiteral4BFE15EC57301A413AEC9E0C65C1ABFCE62FBF49, ((int32_t)4096), NULL);
 		((WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_StaticFields*)il2cpp_codegen_static_fields_for(WorldProcessor_t624CFDE0A3710C21A41577B158054564A2F94E87_il2cpp_TypeInfo_var))->___k_FindOnlyUsedMeshes = L_23;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:106>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessor.cs:107>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_24;
 		L_24 = ProfilerCategory_get_Render_m75FA486CEF056FE3B5F5DD1E3DCE8943B080DC93(NULL);
 		ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD L_25;
@@ -5698,7 +5969,7 @@ extern "C" void CDECL ReversePInvokeWrapper_WorldProcessorBurst_FindUnsupportedR
 	WorldProcessorBurst_FindUnsupportedRenderersU24BurstManaged_mA6856FB22898B27C2F980DB8ED44623CD4803B1F_inline(___0_unsupportedMaterials, ___1_materialArrays, ___2_renderers, ___3_unsupportedRenderers, NULL);
 
 }
-// Method Definition Index: 47972
+// Method Definition Index: 48104
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_ClassifyMaterials_mC7C9FB688F1C1A0398806B6BE7684BDFD8D4D332 (NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* ___0_materialMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_allChangedMaterials, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_allDestroyedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_supportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___4_unsupportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___5_destroyedMaterials, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* ___6_supportedChangedMaterialDatas, int32_t ___7_allocator, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5715,7 +5986,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_ClassifyMaterials_mC
 		return;
 	}
 }
-// Method Definition Index: 47973
+// Method Definition Index: 48105
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnlyUsedMeshes_m2829EF0E1D728E6A336F9B07052D8B5238DE3474 (NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* ___0_meshMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_changedMeshes, int32_t ___2_allocator, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_usedMeshes, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5728,7 +5999,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnlyUsedMeshes_m
 		return;
 	}
 }
-// Method Definition Index: 47974
+// Method Definition Index: 48106
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindUnsupportedRenderers_m0751C6F04F039112ACD6EDB49A56006EBEEA1BE6 (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___0_unsupportedMaterials, NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* ___1_materialArrays, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_renderers, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_unsupportedRenderers, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -5741,10 +6012,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindUnsupportedRende
 		return;
 	}
 }
-// Method Definition Index: 47975
+// Method Definition Index: 48107
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_ClassifyMaterialsU24BurstManaged_mBDAF4375C60EB10EAC16A0D4499F3B85F5E68764 (NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* ___0_materialMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_allChangedMaterials, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_allDestroyedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_supportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___4_unsupportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___5_destroyedMaterials, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* ___6_supportedChangedMaterialDatas, int32_t ___7_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Enumerator_tBDECD9E8DE672E33BAA72A6CB665098B9A80D7D2 V_1;
@@ -5765,9 +6035,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_ClassifyMaterialsU24
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_9;
 	memset((&V_9), 0, sizeof(V_9));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:20>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_0;
 		L_0 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(2, NULL);
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&V_0), ((int32_t)16), L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:22>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_1 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_2 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_1);
 		V_2 = L_2;
@@ -5793,9 +6065,11 @@ FINALLY_004e:
 
 IL_0020_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:22>
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_4;
 				L_4 = Enumerator_get_Current_m082904A72B094229815F426574539DC310D61BB0_inline((&V_1), NULL);
 				V_3 = L_4;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:24>
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* L_5 = ___0_materialMap;
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A L_6 = (*(NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A*)L_5);
 				V_4 = L_6;
@@ -5808,11 +6082,13 @@ IL_0020_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:25>
 				NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391((&V_0), (&V_3), NULL);
 			}
 
 IL_0043_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:22>
 				bool L_9;
 				L_9 = Enumerator_MoveNext_m19B83B8A8391A6A1F2D8EAC3F6778052BAFE745B_inline((&V_1), NULL);
 				if (L_9)
@@ -5836,6 +6112,7 @@ IL_0043_1:
 
 IL_005c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:28>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_10 = ___3_supportedChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_11 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_12 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_11);
@@ -5849,6 +6126,7 @@ IL_005c:
 		memset((&L_16), 0, sizeof(L_16));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_16), L_13, L_15, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_10 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:29>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_17 = ___4_unsupportedChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_18 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_19 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_18);
@@ -5862,6 +6140,7 @@ IL_005c:
 		memset((&L_23), 0, sizeof(L_23));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_23), L_20, L_22, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_17 = L_23;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:30>
 		NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* L_24 = ___6_supportedChangedMaterialDatas;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_25 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_26 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_25);
@@ -5875,6 +6154,7 @@ IL_005c:
 		memset((&L_30), 0, sizeof(L_30));
 		NativeList_1__ctor_mE77E89042ED54480729B0116E86CA944E314BC07((&L_30), L_27, L_29, NULL);
 		*(NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6*)L_24 = L_30;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:32>
 		bool L_31;
 		L_31 = NativeList_1_get_IsEmpty_m1C4854E5EB1E7D90F0DAB822D99E675670F89265_inline((&V_0), NULL);
 		if (L_31)
@@ -5883,18 +6163,25 @@ IL_005c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:34>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_32 = ___4_unsupportedChangedMaterials;
 		int32_t L_33;
 		L_33 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_32, L_33, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:35>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_34 = ___3_supportedChangedMaterials;
 		int32_t L_35;
 		L_35 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_34, L_35, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:36>
 		NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* L_36 = ___6_supportedChangedMaterialDatas;
 		int32_t L_37;
 		L_37 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		NativeList_1_Resize_mCAB947FFC59061090D4F328DAE3C962E749D6C10(L_36, L_37, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:41>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_38;
 		L_38 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_0), NULL);
 		V_2 = L_38;
@@ -5921,14 +6208,17 @@ IL_005c:
 		int32_t L_49;
 		L_49 = GPUDrivenProcessor_ClassifyMaterials_m1962D8042347DF1EA4B87F0533B81041A8CC1BB3(L_39, L_42, L_45, L_48, NULL);
 		V_5 = L_49;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:43>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_50 = ___4_unsupportedChangedMaterials;
 		int32_t L_51 = V_5;
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_50, L_51, 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:44>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_52 = ___3_supportedChangedMaterials;
 		int32_t L_53;
 		L_53 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		int32_t L_54 = V_5;
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_52, ((int32_t)il2cpp_codegen_subtract(L_53, L_54)), 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:45>
 		NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* L_55 = ___6_supportedChangedMaterialDatas;
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_56 = ___3_supportedChangedMaterials;
 		int32_t L_57;
@@ -5938,6 +6228,7 @@ IL_005c:
 
 IL_0164:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:48>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_58 = ___5_destroyedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_59 = ___2_allDestroyedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_60 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_59);
@@ -5951,6 +6242,7 @@ IL_0164:
 		memset((&L_64), 0, sizeof(L_64));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_64), L_61, L_63, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_58 = L_64;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:50>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_65 = ___2_allDestroyedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_66 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_65);
 		V_2 = L_66;
@@ -5976,9 +6268,11 @@ FINALLY_01e5:
 
 IL_0196_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:50>
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_68;
 				L_68 = Enumerator_get_Current_m082904A72B094229815F426574539DC310D61BB0_inline((&V_1), NULL);
 				V_9 = L_68;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:53>
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* L_69 = ___0_materialMap;
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A L_70 = (*(NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A*)L_69);
 				V_4 = L_70;
@@ -5991,6 +6285,7 @@ IL_0196_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:59>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_73 = ___3_supportedChangedMaterials;
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_74 = (*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_73);
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_75 = V_9;
@@ -6002,6 +6297,7 @@ IL_0196_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:63>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_77 = ___4_unsupportedChangedMaterials;
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_78 = (*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_77);
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_79 = V_9;
@@ -6013,12 +6309,14 @@ IL_0196_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:66>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_81 = ___5_destroyedMaterials;
 				NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391(L_81, (&V_9), NULL);
 			}
 
 IL_01da_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:50>
 				bool L_82;
 				L_82 = Enumerator_MoveNext_m19B83B8A8391A6A1F2D8EAC3F6778052BAFE745B_inline((&V_1), NULL);
 				if (L_82)
@@ -6042,13 +6340,13 @@ IL_01da_1:
 
 IL_01f3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 47976
+// Method Definition Index: 48108
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnlyUsedMeshesU24BurstManaged_mCDDEAB4AD50E4BE8A48362EF67C6D841FCBFE1B0 (NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* ___0_meshMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_changedMeshes, int32_t ___2_allocator, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_usedMeshes, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_tBDECD9E8DE672E33BAA72A6CB665098B9A80D7D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_1;
@@ -6058,6 +6356,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnlyUsedMeshesU2
 	NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:76>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_0 = ___3_usedMeshes;
 		int32_t L_1 = ___2_allocator;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_2;
@@ -6066,6 +6365,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnlyUsedMeshesU2
 		memset((&L_3), 0, sizeof(L_3));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_3), ((int32_t)16), L_2, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:78>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_4 = ___1_changedMeshes;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_5 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_4);
 		V_1 = L_5;
@@ -6091,9 +6391,11 @@ FINALLY_0050:
 
 IL_0024_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:78>
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_7;
 				L_7 = Enumerator_get_Current_m082904A72B094229815F426574539DC310D61BB0_inline((&V_0), NULL);
 				V_2 = L_7;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:80>
 				NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* L_8 = ___0_meshMap;
 				NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F L_9 = (*(NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F*)L_8);
 				V_3 = L_9;
@@ -6106,12 +6408,14 @@ IL_0024_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:81>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_12 = ___3_usedMeshes;
 				NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391(L_12, (&V_2), NULL);
 			}
 
 IL_0045_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:78>
 				bool L_13;
 				L_13 = Enumerator_MoveNext_m19B83B8A8391A6A1F2D8EAC3F6778052BAFE745B_inline((&V_0), NULL);
 				if (L_13)
@@ -6135,13 +6439,13 @@ IL_0045_1:
 
 IL_005e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:83>
 		return;
 	}
 }
-// Method Definition Index: 47977
+// Method Definition Index: 48109
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindUnsupportedRenderersU24BurstManaged_mA6856FB22898B27C2F980DB8ED44623CD4803B1F (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___0_unsupportedMaterials, NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* ___1_materialArrays, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_renderers, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_unsupportedRenderers, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	EmbeddedArray32_1_tB435A10C3DB5E0B01F53C5CF569FEF40BB061A96 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -6155,12 +6459,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindUnsupportedRende
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:91>
 		V_0 = 0;
 		goto IL_0063;
 	}
 
 IL_0004:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:93>
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* L_0 = ___1_materialArrays;
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0 L_1 = (*(NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0*)L_0);
 		V_3 = L_1;
@@ -6168,6 +6474,7 @@ IL_0004:
 		EmbeddedArray32_1_tB435A10C3DB5E0B01F53C5CF569FEF40BB061A96 L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(EmbeddedArray32_1_tB435A10C3DB5E0B01F53C5CF569FEF40BB061A96, ((&V_3))->___m_Buffer, L_2);
 		V_1 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:94>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_4 = ___2_renderers;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_5 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_4);
 		V_4 = L_5;
@@ -6175,16 +6482,19 @@ IL_0004:
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&V_4))->___m_Buffer, L_6);
 		V_2 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:96>
 		V_5 = 0;
 		goto IL_0054;
 	}
 
 IL_002a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:98>
 		int32_t L_8 = V_5;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9;
 		L_9 = EmbeddedArray32_1_get_Item_m49A247D2C6DB1034041300109FC4C9F1EEA08A6F((&V_1), L_8, NULL);
 		V_6 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:100>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_10 = ___0_unsupportedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_11 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_10);
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_12 = V_6;
@@ -6196,19 +6506,23 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:102>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_14 = ___3_unsupportedRenderers;
 		NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391(L_14, (&V_2), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:103>
 		goto IL_005f;
 	}
 
 IL_004e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:96>
 		int32_t L_15 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0054:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:96>
 		int32_t L_16 = V_5;
 		int32_t L_17;
 		L_17 = EmbeddedArray32_1_get_Length_m9BDCC734C8518E08B89B31C3A9609B2A9553C342_inline((&V_1), NULL);
@@ -6220,12 +6534,14 @@ IL_0054:
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:91>
 		int32_t L_18 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0063:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:91>
 		int32_t L_19 = V_0;
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* L_20 = ___1_materialArrays;
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0 L_21 = (*(NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0*)L_20);
@@ -6238,6 +6554,7 @@ IL_0063:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:107>
 		return;
 	}
 }
@@ -6277,7 +6594,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_ClassifyMaterials_0000037AU24Postfi
 	il2cppPInvokeFunc(___0_materialMap, ___1_allChangedMaterials, ___2_allDestroyedMaterials, ___3_supportedChangedMaterials, ___4_unsupportedChangedMaterials, ___5_destroyedMaterials, ___6_supportedChangedMaterialDatas, ___7_allocator);
 
 }
-// Method Definition Index: 47978
+// Method Definition Index: 48110
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24PostfixBurstDelegate__ctor_m110A9C781D4073744E10233858B90F163CCF8D1E (ClassifyMaterials_0000037AU24PostfixBurstDelegate_t43613E095BFB6D3F1A1131C093649B34B1906B3C* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6320,14 +6637,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24PostfixBurs
 	}
 	__this->___extra_arg = (intptr_t)ClassifyMaterials_0000037AU24PostfixBurstDelegate_Invoke_mBFD59AE56BA87F14955418D35ED5128CD51FF177_Multicast;
 }
-// Method Definition Index: 47979
+// Method Definition Index: 48111
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24PostfixBurstDelegate_Invoke_mBFD59AE56BA87F14955418D35ED5128CD51FF177 (ClassifyMaterials_0000037AU24PostfixBurstDelegate_t43613E095BFB6D3F1A1131C093649B34B1906B3C* __this, NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* ___0_materialMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_allChangedMaterials, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_allDestroyedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_supportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___4_unsupportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___5_destroyedMaterials, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* ___6_supportedChangedMaterialDatas, int32_t ___7_allocator, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A*, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6*, int32_t, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_materialMap, ___1_allChangedMaterials, ___2_allDestroyedMaterials, ___3_supportedChangedMaterials, ___4_unsupportedChangedMaterials, ___5_destroyedMaterials, ___6_supportedChangedMaterialDatas, ___7_allocator, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 47980
+// Method Definition Index: 48112
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ClassifyMaterials_0000037AU24PostfixBurstDelegate_BeginInvoke_m635A687E51D9C0403919C67B3013EFCF0967B843 (ClassifyMaterials_0000037AU24PostfixBurstDelegate_t43613E095BFB6D3F1A1131C093649B34B1906B3C* __this, NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* ___0_materialMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_allChangedMaterials, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_allDestroyedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_supportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___4_unsupportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___5_destroyedMaterials, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* ___6_supportedChangedMaterialDatas, int32_t ___7_allocator, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___8_p, RuntimeObject* ___9_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6352,7 +6669,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ClassifyMaterials_0000037AU24P
 	__d_args[7] = Box(Allocator_t996642592271AAD9EE688F142741D512C07B5824_il2cpp_TypeInfo_var, &___7_allocator);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___8_p, (RuntimeObject*)___9_p);
 }
-// Method Definition Index: 47981
+// Method Definition Index: 48113
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24PostfixBurstDelegate_EndInvoke_m10785BC4380AEA78A11F28618B7F5EFEC7683C7A (ClassifyMaterials_0000037AU24PostfixBurstDelegate_t43613E095BFB6D3F1A1131C093649B34B1906B3C* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6366,7 +6683,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24PostfixBurs
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 47982
+// Method Definition Index: 48114
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24BurstDirectCall_ClearFunctionPointer_m7DFA5523F783465E6E3D56D756CDFCCD3535C4D9 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6381,7 +6698,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24BurstDirect
 		return;
 	}
 }
-// Method Definition Index: 47983
+// Method Definition Index: 48115
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24BurstDirectCall_GetFunctionPointerDiscard_m1AB71D5DCFB80F8DB2BD03B79054265919C184F7 (intptr_t* ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6424,7 +6741,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 47984
+// Method Definition Index: 48116
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t ClassifyMaterials_0000037AU24BurstDirectCall_GetFunctionPointer_mE1A267C662EDE388DBA6C20A8E40F28D44E4ADC3 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6438,7 +6755,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t ClassifyMaterials_0000037AU24BurstDi
 		return L_1;
 	}
 }
-// Method Definition Index: 47985
+// Method Definition Index: 48117
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClassifyMaterials_0000037AU24BurstDirectCall_Invoke_mE098E3EC45D03B83268ED63B36265FD0D0A688D6 (NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* ___0_materialMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_allChangedMaterials, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_allDestroyedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_supportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___4_unsupportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___5_destroyedMaterials, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* ___6_supportedChangedMaterialDatas, int32_t ___7_allocator, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6535,7 +6852,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_FindOnlyUsedMeshes_0000037BU24Postf
 	il2cppPInvokeFunc(___0_meshMap, ___1_changedMeshes, ___2_allocator, ___3_usedMeshes);
 
 }
-// Method Definition Index: 47986
+// Method Definition Index: 48118
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate__ctor_m47262162DEF488C445E5901312C9CFF19F5C686E (FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_t79B14BBC7F1436043DB9155EAB935414A950D0D3* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6578,14 +6895,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24PostfixBur
 	}
 	__this->___extra_arg = (intptr_t)FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_Invoke_m9C7E9A29E3DB2525E28123D5A2011B22EA96EAD4_Multicast;
 }
-// Method Definition Index: 47987
+// Method Definition Index: 48119
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_Invoke_m9C7E9A29E3DB2525E28123D5A2011B22EA96EAD4 (FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_t79B14BBC7F1436043DB9155EAB935414A950D0D3* __this, NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* ___0_meshMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_changedMeshes, int32_t ___2_allocator, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_usedMeshes, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F*, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*, int32_t, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_meshMap, ___1_changedMeshes, ___2_allocator, ___3_usedMeshes, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 47988
+// Method Definition Index: 48120
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_BeginInvoke_m6BDBC303EBE23506CEFEDA130E2B92B98D81B139 (FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_t79B14BBC7F1436043DB9155EAB935414A950D0D3* __this, NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* ___0_meshMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_changedMeshes, int32_t ___2_allocator, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_usedMeshes, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___4_p, RuntimeObject* ___5_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6605,7 +6922,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FindOnlyUsedMeshes_0000037BU24
 	__d_args[3] = Box(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53_il2cpp_TypeInfo_var, &*___3_usedMeshes);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___4_p, (RuntimeObject*)___5_p);
 }
-// Method Definition Index: 47989
+// Method Definition Index: 48121
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_EndInvoke_mB811C5ACFC9256C94AF6A4AC1085027C2915894E (FindOnlyUsedMeshes_0000037BU24PostfixBurstDelegate_t79B14BBC7F1436043DB9155EAB935414A950D0D3* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6619,7 +6936,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24PostfixBur
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 47990
+// Method Definition Index: 48122
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24BurstDirectCall_ClearFunctionPointer_m97D65D79B1B5AF3380E7DD4C5A04F326AFA2A4B3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6634,7 +6951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24BurstDirec
 		return;
 	}
 }
-// Method Definition Index: 47991
+// Method Definition Index: 48123
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24BurstDirectCall_GetFunctionPointerDiscard_m30F3ED5A3AB906AF1893EE92954A3DC3ADCC883F (intptr_t* ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6677,7 +6994,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 47992
+// Method Definition Index: 48124
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t FindOnlyUsedMeshes_0000037BU24BurstDirectCall_GetFunctionPointer_m34BF7D7FBF66F409361773979589DBC88100DF8A (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6691,7 +7008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t FindOnlyUsedMeshes_0000037BU24BurstD
 		return L_1;
 	}
 }
-// Method Definition Index: 47993
+// Method Definition Index: 48125
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindOnlyUsedMeshes_0000037BU24BurstDirectCall_Invoke_m16EF5426EEA9DC2558DF5CCFBACB85048E4E2715 (NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* ___0_meshMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_changedMeshes, int32_t ___2_allocator, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_usedMeshes, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6780,7 +7097,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_FindUnsupportedRenderers_0000037CU2
 	il2cppPInvokeFunc(___0_unsupportedMaterials, ___1_materialArrays, ___2_renderers, ___3_unsupportedRenderers);
 
 }
-// Method Definition Index: 47994
+// Method Definition Index: 48126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate__ctor_m526634B0BDF40E867E58AF48B3BA88FC993874BC (FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_t8D955755838F2421FC97945F5FACBFDB37DB2F2E* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6823,14 +7140,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24Post
 	}
 	__this->___extra_arg = (intptr_t)FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_Invoke_m3926607BE1085A585102D63E692EB0E38D16A475_Multicast;
 }
-// Method Definition Index: 47995
+// Method Definition Index: 48127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_Invoke_m3926607BE1085A585102D63E692EB0E38D16A475 (FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_t8D955755838F2421FC97945F5FACBFDB37DB2F2E* __this, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___0_unsupportedMaterials, NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* ___1_materialArrays, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_renderers, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_unsupportedRenderers, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*, NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0*, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_unsupportedMaterials, ___1_materialArrays, ___2_renderers, ___3_unsupportedRenderers, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 47996
+// Method Definition Index: 48128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_BeginInvoke_m1B267EDE837974CA136DC2904EF19675DBF74E37 (FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_t8D955755838F2421FC97945F5FACBFDB37DB2F2E* __this, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___0_unsupportedMaterials, NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* ___1_materialArrays, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_renderers, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_unsupportedRenderers, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___4_p, RuntimeObject* ___5_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6849,7 +7166,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* FindUnsupportedRenderers_00000
 	__d_args[3] = Box(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53_il2cpp_TypeInfo_var, &*___3_unsupportedRenderers);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___4_p, (RuntimeObject*)___5_p);
 }
-// Method Definition Index: 47997
+// Method Definition Index: 48129
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_EndInvoke_m0BD352D603278D0909AC0B9D460AAD7A59812D36 (FindUnsupportedRenderers_0000037CU24PostfixBurstDelegate_t8D955755838F2421FC97945F5FACBFDB37DB2F2E* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6863,7 +7180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24Post
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 47998
+// Method Definition Index: 48130
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24BurstDirectCall_ClearFunctionPointer_m0B854E71B6D3D972F63AD887CE30FC061191A5C3 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6878,7 +7195,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24Burs
 		return;
 	}
 }
-// Method Definition Index: 47999
+// Method Definition Index: 48131
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24BurstDirectCall_GetFunctionPointerDiscard_mFB3E71184920683C4D31A5A5EF894C72EC9417D9 (intptr_t* ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6921,7 +7238,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 48000
+// Method Definition Index: 48132
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t FindUnsupportedRenderers_0000037CU24BurstDirectCall_GetFunctionPointer_m654DC4DB6B67D3E3AAC630C29B265E96A844E8C3 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -6935,7 +7252,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t FindUnsupportedRenderers_0000037CU24
 		return L_1;
 	}
 }
-// Method Definition Index: 48001
+// Method Definition Index: 48133
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FindUnsupportedRenderers_0000037CU24BurstDirectCall_Invoke_m3C46AD2AD44ADA07C7FC9750D81F7822336B17CA (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___0_unsupportedMaterials, NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* ___1_materialArrays, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_renderers, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_unsupportedRenderers, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6996,11 +7313,11 @@ IL_0021:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48002
+// Method Definition Index: 48134
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E AABB_get_min_mD70AE741408915C6142AE43F014171D433301B37 (AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/AABB.cs:13>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = __this->___center;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = __this->___extents;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
@@ -7008,11 +7325,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_2;
 	}
 }
-// Method Definition Index: 48003
+// Method Definition Index: 48135
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E AABB_get_max_m7DF5F4FB38ED64E92AC208BB55247E11A5BF44FD (AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/AABB.cs:14>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = __this->___center;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = __this->___extents;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2;
@@ -7020,7 +7337,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D
 		return L_2;
 	}
 }
-// Method Definition Index: 48004
+// Method Definition Index: 48136
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AABB_ToString_mB0C529C757F63FD0F78316C90D2B86206159B678 (AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7029,8 +7346,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AABB_ToString_mB0C529C757F63FD0F783
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3608EF012853B73B01D7308B206EE8F0BD3891EB);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/AABB.cs:19>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = __this->___center;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0;
 		RuntimeObject* L_2 = Box(float3_t7600B73F092B37F484B12910A5269F30C778D31E_il2cpp_TypeInfo_var, &L_1);
@@ -7058,13 +7375,13 @@ IL2CPP_EXTERN_C  String_t* AABB_ToString_mB0C529C757F63FD0F78316C90D2B86206159B6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48005
+// Method Definition Index: 48137
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A AABBExtensions_ToAABB_m367412CA9980E495609B7267A2CC04AE39AF2402 (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 ___0_bounds, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/AABB.cs:27>
 		il2cpp_codegen_initobj((&V_0), sizeof(AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		L_0 = Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline((&___0_bounds), NULL);
@@ -7080,13 +7397,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982
 		return L_4;
 	}
 }
-// Method Definition Index: 48006
+// Method Definition Index: 48138
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 AABBExtensions_ToBounds_m7CAFEDB45226C652830072153F7236BA97C6C520 (AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A ___0_aabb, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/AABB.cs:32>
 		il2cpp_codegen_initobj((&V_0), sizeof(Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3));
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A L_0 = ___0_aabb;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___center;
@@ -7110,13 +7427,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD3
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48017
+// Method Definition Index: 48149
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Line_t8D244028CB246A8809C238B421BD36B0631DA731 Line_LineOfPlaneIntersectingPlane_mAF1F473D4067F69D2C34BC6FAF8F674DBD610D23 (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_a, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Line_t8D244028CB246A8809C238B421BD36B0631DA731 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:18>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:19>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:21>
 		il2cpp_codegen_initobj((&V_0), sizeof(Line_t8D244028CB246A8809C238B421BD36B0631DA731));
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_a;
 		float L_1 = L_0.___w;
@@ -7144,11 +7464,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Line_t8D244028CB246A8809C238B421BD36B0631DA73
 		return L_12;
 	}
 }
-// Method Definition Index: 48018
+// Method Definition Index: 48150
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 Line_PlaneContainingLineAndPoint_m82E75A20788C2383326256ECB7BFD0A49D0E4880 (Line_t8D244028CB246A8809C238B421BD36B0631DA731 ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:27>
 		Line_t8D244028CB246A8809C238B421BD36B0631DA731 L_0 = ___0_a;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___m;
 		Line_t8D244028CB246A8809C238B421BD36B0631DA731 L_2 = ___0_a;
@@ -7169,11 +7489,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 		return L_11;
 	}
 }
-// Method Definition Index: 48019
+// Method Definition Index: 48151
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 Line_PlaneContainingLineWithNormalPerpendicularToVector_m6DB90944910282EB2263C072D61197F051539EBA (Line_t8D244028CB246A8809C238B421BD36B0631DA731 ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:33>
 		Line_t8D244028CB246A8809C238B421BD36B0631DA731 L_0 = ___0_a;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___t;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_b;
@@ -7198,24 +7518,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48020
+// Method Definition Index: 48152
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReceiverPlanes_IsSignBitSet_m115EC872F6B26CBF654D849659242E76E7850A09 (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:44>
 		float L_0 = ___0_x;
 		uint32_t L_1;
 		L_1 = math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:45>
 		return (bool)((!(((uint32_t)((int32_t)((uint32_t)L_1>>((int32_t)31)))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 48021
+// Method Definition Index: 48153
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 ReceiverPlanes_LightFacingFrustumPlaneSubArray_m995D1E681E0ED63DFA8489C582A2FCBAF1C9356B (ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:50>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_0 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&__this->___planes);
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_1;
 		L_1 = NativeList_1_AsArray_mD1E540EB5C863F0EDCA8396DE9541D9E5EC2A180(L_0, NULL);
@@ -7226,13 +7547,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t4020B6981295FB915DCE82EF368535
 		return L_3;
 	}
 }
-// Method Definition Index: 48022
+// Method Definition Index: 48154
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 ReceiverPlanes_SilhouettePlaneSubArray_m851F735918EE9297C64815C42AAD446BCBE55F4B (ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:55>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_0 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&__this->___planes);
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_1;
 		L_1 = NativeList_1_AsArray_mD1E540EB5C863F0EDCA8396DE9541D9E5EC2A180(L_0, NULL);
@@ -7247,13 +7568,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t4020B6981295FB915DCE82EF368535
 		return L_6;
 	}
 }
-// Method Definition Index: 48023
+// Method Definition Index: 48155
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2 ReceiverPlanes_CreateEmptyForTesting_m31C17EE66110F80DE225AC49E8AC79ED4D838ADB (int32_t ___0_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:63>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:64>
 		il2cpp_codegen_initobj((&V_0), sizeof(ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2));
 		int32_t L_0 = ___0_allocator;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_1;
@@ -7267,11 +7592,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1F
 		return L_3;
 	}
 }
-// Method Definition Index: 48024
+// Method Definition Index: 48156
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ReceiverPlanes_Dispose_m41B7E2C645F7367533FA107EC7E9B3C1923D971E (ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_job, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:69>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_0 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&__this->___planes);
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_1 = ___0_job;
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2;
@@ -7279,10 +7604,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 		return L_2;
 	}
 }
-// Method Definition Index: 48025
+// Method Definition Index: 48157
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2 ReceiverPlanes_Create_mB53449C117AA6108D5F00315F573CE710945A81F (BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* ___0_cc, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2 V_1;
@@ -7335,6 +7659,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1F
 	memset((&V_31), 0, sizeof(V_31));
 	int32_t G_B8_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:74>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:78>
 		il2cpp_codegen_initobj((&V_1), sizeof(ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2));
 		int32_t L_0 = ___1_allocator;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_1;
@@ -7346,6 +7675,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1F
 		(&V_1)->___lightFacingPlaneCount = 0;
 		ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2 L_3 = V_1;
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:80>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_4 = ___0_cc;
 		int32_t L_5 = L_4->___viewType;
 		if ((!(((uint32_t)L_5) == ((uint32_t)2))))
@@ -7362,7 +7692,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:82>
 		V_2 = (bool)0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:83>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_8 = ___0_cc;
 		NativeArray_1_t73992261AA60020B6BE20D83C50B3F925CC89F31 L_9 = L_8->___cullingSplits;
 		V_3 = L_9;
@@ -7374,6 +7706,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:85>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_11 = ___0_cc;
 		NativeArray_1_t73992261AA60020B6BE20D83C50B3F925CC89F31 L_12 = L_11->___cullingSplits;
 		V_3 = L_12;
@@ -7381,6 +7714,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverPlanes_t9D967C79EE213E2C558D93A943C1F
 		L_13 = IL2CPP_NATIVEARRAY_GET_ITEM(CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0, ((&V_3))->___m_Buffer, 0);
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_14 = L_13.___cullingMatrix;
 		V_4 = L_14;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:86>
 		float L_15;
 		L_15 = Matrix4x4_get_Item_m771C2EE3A3BFFBAC9F2AD07FFCAAF6146C1BE92A_inline((&V_4), ((int32_t)15), NULL);
 		if ((!(((float)L_15) == ((float)(1.0f)))))
@@ -7423,6 +7757,7 @@ IL_00a5:
 
 IL_00a6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:88>
 		bool L_19 = V_2;
 		if (!L_19)
 		{
@@ -7430,6 +7765,7 @@ IL_00a6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:90>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_20 = ___0_cc;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* L_21 = (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6*)(&L_20->___localToWorldMatrix);
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_22;
@@ -7439,13 +7775,16 @@ IL_00a6:
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
 		L_24 = Vector4_op_Implicit_m0217ADDC8CADDB93ACBABB17A50207698DAB0071_inline(L_23, NULL);
 		V_5 = L_24;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:93>
 		V_6 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:94>
 		V_7 = 0;
 		goto IL_011d;
 	}
 
 IL_00cc:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:96>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_25 = ___0_cc;
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_26 = L_25->___cullingPlanes;
 		V_9 = L_26;
@@ -7455,11 +7794,13 @@ IL_00cc:
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_30;
 		L_30 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&V_9))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_28, L_29)));
 		V_8 = L_30;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:97>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
 		L_31 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_8), NULL);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_32 = V_5;
 		float L_33;
 		L_33 = Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline(L_31, L_32, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:98>
 		bool L_34;
 		L_34 = ReceiverPlanes_IsSignBitSet_m115EC872F6B26CBF654D849659242E76E7850A09(L_33, NULL);
 		if (!L_34)
@@ -7468,6 +7809,7 @@ IL_00cc:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:99>
 		int32_t L_35 = V_6;
 		int32_t L_36 = V_7;
 		V_6 = ((int32_t)(L_35|((int32_t)(1<<((int32_t)(L_36&((int32_t)31)))))));
@@ -7476,18 +7818,21 @@ IL_00cc:
 
 IL_0109:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:101>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_37 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&(&V_0)->___planes);
 		NativeList_1_Add_m11D7D9AEF949F5358C251CCA89B1BEAA5C811D49(L_37, (&V_8), NULL);
 	}
 
 IL_0117:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:94>
 		int32_t L_38 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_38, 1));
 	}
 
 IL_011d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:94>
 		int32_t L_39 = V_7;
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_40 = ___0_cc;
 		int32_t L_41 = L_40->___receiverPlaneCount;
@@ -7497,10 +7842,12 @@ IL_011d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:103>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_42 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&(&V_0)->___planes);
 		int32_t L_43;
 		L_43 = NativeList_1_get_Length_m8842BCE2399B0730FC7584F095F1AC006D55886A_inline(L_42, NULL);
 		(&V_0)->___lightFacingPlaneCount = L_43;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:106>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_44 = ___0_cc;
 		int32_t L_45 = L_44->___receiverPlaneCount;
 		if ((!(((uint32_t)L_45) == ((uint32_t)6))))
@@ -7509,12 +7856,14 @@ IL_011d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:108>
 		V_10 = 0;
 		goto IL_0287;
 	}
 
 IL_014e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:110>
 		int32_t L_46 = V_10;
 		V_11 = ((int32_t)il2cpp_codegen_add(L_46, 1));
 		goto IL_0274;
@@ -7522,6 +7871,7 @@ IL_014e:
 
 IL_0159:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:113>
 		int32_t L_47 = V_10;
 		int32_t L_48 = V_11;
 		if ((((int32_t)((int32_t)(L_47/2))) == ((int32_t)((int32_t)(L_48/2)))))
@@ -7530,16 +7880,19 @@ IL_0159:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:117>
 		int32_t L_49 = V_6;
 		int32_t L_50 = V_10;
 		int32_t L_51 = V_6;
 		int32_t L_52 = V_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:118>
 		if (!((int32_t)(((int32_t)(((int32_t)(L_49>>((int32_t)(L_50&((int32_t)31)))))^((int32_t)(L_51>>((int32_t)(L_52&((int32_t)31)))))))&1)))
 		{
 			goto IL_026e;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:122>
 		int32_t L_53 = V_6;
 		int32_t L_54 = V_10;
 		if (!((int32_t)(((int32_t)(L_53>>((int32_t)(L_54&((int32_t)31)))))&1)))
@@ -7571,6 +7924,7 @@ IL_019a:
 
 IL_01a8:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:123>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_63 = ___0_cc;
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_64 = L_63->___cullingPlanes;
 		V_9 = L_64;
@@ -7580,6 +7934,7 @@ IL_01a8:
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_68;
 		L_68 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&V_9))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_66, L_67)));
 		V_14 = L_68;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:124>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_69 = ___0_cc;
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_70 = L_69->___cullingPlanes;
 		V_9 = L_70;
@@ -7589,6 +7944,7 @@ IL_01a8:
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_74;
 		L_74 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&V_9))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_72, L_73)));
 		V_15 = L_74;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:127>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_75;
 		L_75 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_14), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_76;
@@ -7598,6 +7954,7 @@ IL_01a8:
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_78;
 		memset((&L_78), 0, sizeof(L_78));
 		float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline((&L_78), L_76, L_77, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:128>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_79;
 		L_79 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_15), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_80;
@@ -7605,15 +7962,18 @@ IL_01a8:
 		float L_81;
 		L_81 = Plane_get_distance_m2D50D2C23E2D9438272F876878015B38DAF5ED30_inline((&V_15), NULL);
 		float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline((&V_16), L_80, L_81, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:129>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_82 = V_16;
 		Line_t8D244028CB246A8809C238B421BD36B0631DA731 L_83;
 		L_83 = Line_LineOfPlaneIntersectingPlane_mAF1F473D4067F69D2C34BC6FAF8F674DBD610D23(L_78, L_82, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:130>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_84 = V_5;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_85;
 		L_85 = Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline(L_84, NULL);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_86;
 		L_86 = Line_PlaneContainingLineWithNormalPerpendicularToVector_m6DB90944910282EB2263C072D61197F051539EBA(L_83, L_85, NULL);
 		V_17 = L_86;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:133>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_87 = V_17;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_88;
 		L_88 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline((&V_17), NULL);
@@ -7622,6 +7982,7 @@ IL_01a8:
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_90;
 		L_90 = float4_op_Division_m21F8B2D9C70D6FF07AEB1D7C5EB950FF38B9E472_inline(L_87, L_89, NULL);
 		V_17 = L_90;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:134>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_91 = V_17;
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_92;
 		L_92 = math_isnan_m5523E33A46C07C48AC951E13E046DADCA7880654_inline(L_91, NULL);
@@ -7633,6 +7994,7 @@ IL_01a8:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:135>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_94 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&(&V_0)->___planes);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_95;
 		L_95 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline((&V_17), NULL);
@@ -7649,12 +8011,14 @@ IL_01a8:
 
 IL_026e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:110>
 		int32_t L_100 = V_11;
 		V_11 = ((int32_t)il2cpp_codegen_add(L_100, 1));
 	}
 
 IL_0274:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:110>
 		int32_t L_101 = V_11;
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_102 = ___0_cc;
 		int32_t L_103 = L_102->___receiverPlaneCount;
@@ -7664,12 +8028,14 @@ IL_0274:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:108>
 		int32_t L_104 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_104, 1));
 	}
 
 IL_0287:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:108>
 		int32_t L_105 = V_10;
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_106 = ___0_cc;
 		int32_t L_107 = L_106->___receiverPlaneCount;
@@ -7684,18 +8050,22 @@ IL_0287:
 
 IL_0299:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:142>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_108 = ___0_cc;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* L_109 = (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6*)(&L_108->___localToWorldMatrix);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_110;
 		L_110 = Matrix4x4_GetPosition_m9C2F34474967E47C83886A2EC335DFE37B563E80_inline(L_109, NULL);
 		V_20 = L_110;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:145>
 		V_21 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:146>
 		V_22 = 0;
 		goto IL_02fa;
 	}
 
 IL_02ae:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:148>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_111 = ___0_cc;
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_112 = L_111->___cullingPlanes;
 		V_9 = L_112;
@@ -7705,9 +8075,11 @@ IL_02ae:
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_116;
 		L_116 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&V_9))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_114, L_115)));
 		V_23 = L_116;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:149>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_117 = V_20;
 		float L_118;
 		L_118 = Plane_GetDistanceToPoint_m43E27525BB203513B13EF35F8EDB3785CA4AE6DC_inline((&V_23), L_117, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:150>
 		bool L_119;
 		L_119 = ReceiverPlanes_IsSignBitSet_m115EC872F6B26CBF654D849659242E76E7850A09(L_118, NULL);
 		if (!L_119)
@@ -7716,6 +8088,7 @@ IL_02ae:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:151>
 		int32_t L_120 = V_21;
 		int32_t L_121 = V_22;
 		V_21 = ((int32_t)(L_120|((int32_t)(1<<((int32_t)(L_121&((int32_t)31)))))));
@@ -7724,18 +8097,21 @@ IL_02ae:
 
 IL_02e6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:153>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_122 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&(&V_0)->___planes);
 		NativeList_1_Add_m11D7D9AEF949F5358C251CCA89B1BEAA5C811D49(L_122, (&V_23), NULL);
 	}
 
 IL_02f4:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:146>
 		int32_t L_123 = V_22;
 		V_22 = ((int32_t)il2cpp_codegen_add(L_123, 1));
 	}
 
 IL_02fa:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:146>
 		int32_t L_124 = V_22;
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_125 = ___0_cc;
 		int32_t L_126 = L_125->___receiverPlaneCount;
@@ -7745,10 +8121,12 @@ IL_02fa:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:155>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_127 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&(&V_0)->___planes);
 		int32_t L_128;
 		L_128 = NativeList_1_get_Length_m8842BCE2399B0730FC7584F095F1AC006D55886A_inline(L_127, NULL);
 		(&V_0)->___lightFacingPlaneCount = L_128;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:158>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_129 = ___0_cc;
 		int32_t L_130 = L_129->___receiverPlaneCount;
 		if ((!(((uint32_t)L_130) == ((uint32_t)6))))
@@ -7757,12 +8135,14 @@ IL_02fa:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:160>
 		V_24 = 0;
 		goto IL_0464;
 	}
 
 IL_032b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:162>
 		int32_t L_131 = V_24;
 		V_25 = ((int32_t)il2cpp_codegen_add(L_131, 1));
 		goto IL_0451;
@@ -7770,6 +8150,7 @@ IL_032b:
 
 IL_0336:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:165>
 		int32_t L_132 = V_24;
 		int32_t L_133 = V_25;
 		if ((((int32_t)((int32_t)(L_132/2))) == ((int32_t)((int32_t)(L_133/2)))))
@@ -7778,16 +8159,19 @@ IL_0336:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:169>
 		int32_t L_134 = V_21;
 		int32_t L_135 = V_24;
 		int32_t L_136 = V_21;
 		int32_t L_137 = V_25;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:170>
 		if (!((int32_t)(((int32_t)(((int32_t)(L_134>>((int32_t)(L_135&((int32_t)31)))))^((int32_t)(L_136>>((int32_t)(L_137&((int32_t)31)))))))&1)))
 		{
 			goto IL_044b;
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:174>
 		int32_t L_138 = V_21;
 		int32_t L_139 = V_24;
 		if (!((int32_t)(((int32_t)(L_138>>((int32_t)(L_139&((int32_t)31)))))&1)))
@@ -7819,6 +8203,7 @@ IL_0377:
 
 IL_0385:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:175>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_148 = ___0_cc;
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_149 = L_148->___cullingPlanes;
 		V_9 = L_149;
@@ -7828,6 +8213,7 @@ IL_0385:
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_153;
 		L_153 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&V_9))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_151, L_152)));
 		V_28 = L_153;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:176>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_154 = ___0_cc;
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_155 = L_154->___cullingPlanes;
 		V_9 = L_155;
@@ -7837,6 +8223,7 @@ IL_0385:
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_159;
 		L_159 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&V_9))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_157, L_158)));
 		V_29 = L_159;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:179>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_160;
 		L_160 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_28), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_161;
@@ -7846,6 +8233,7 @@ IL_0385:
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_163;
 		memset((&L_163), 0, sizeof(L_163));
 		float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline((&L_163), L_161, L_162, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:180>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_164;
 		L_164 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_29), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_165;
@@ -7853,15 +8241,18 @@ IL_0385:
 		float L_166;
 		L_166 = Plane_get_distance_m2D50D2C23E2D9438272F876878015B38DAF5ED30_inline((&V_29), NULL);
 		float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline((&V_30), L_165, L_166, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:181>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_167 = V_30;
 		Line_t8D244028CB246A8809C238B421BD36B0631DA731 L_168;
 		L_168 = Line_LineOfPlaneIntersectingPlane_mAF1F473D4067F69D2C34BC6FAF8F674DBD610D23(L_163, L_167, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:182>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_169 = V_20;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_170;
 		L_170 = Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline(L_169, NULL);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_171;
 		L_171 = Line_PlaneContainingLineAndPoint_m82E75A20788C2383326256ECB7BFD0A49D0E4880(L_168, L_170, NULL);
 		V_31 = L_171;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:185>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_172 = V_31;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_173;
 		L_173 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline((&V_31), NULL);
@@ -7870,6 +8261,7 @@ IL_0385:
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_175;
 		L_175 = float4_op_Division_m21F8B2D9C70D6FF07AEB1D7C5EB950FF38B9E472_inline(L_172, L_174, NULL);
 		V_31 = L_175;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:186>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_176 = V_31;
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_177;
 		L_177 = math_isnan_m5523E33A46C07C48AC951E13E046DADCA7880654_inline(L_176, NULL);
@@ -7881,6 +8273,7 @@ IL_0385:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:187>
 		NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* L_179 = (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34*)(&(&V_0)->___planes);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_180;
 		L_180 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline((&V_31), NULL);
@@ -7897,12 +8290,14 @@ IL_0385:
 
 IL_044b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:162>
 		int32_t L_185 = V_25;
 		V_25 = ((int32_t)il2cpp_codegen_add(L_185, 1));
 	}
 
 IL_0451:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:162>
 		int32_t L_186 = V_25;
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_187 = ___0_cc;
 		int32_t L_188 = L_187->___receiverPlaneCount;
@@ -7912,12 +8307,14 @@ IL_0451:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:160>
 		int32_t L_189 = V_24;
 		V_24 = ((int32_t)il2cpp_codegen_add(L_189, 1));
 	}
 
 IL_0464:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:160>
 		int32_t L_190 = V_24;
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_191 = ___0_cc;
 		int32_t L_192 = L_191->___receiverPlaneCount;
@@ -7929,6 +8326,7 @@ IL_0464:
 
 IL_0471:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:194>
 		ReceiverPlanes_t9D967C79EE213E2C558D93A943C1FA8516E729A2 L_193 = V_0;
 		return L_193;
 	}
@@ -7941,11 +8339,11 @@ IL_0471:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48026
+// Method Definition Index: 48158
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 FrustumPlaneCuller_Dispose_m0C6AF03C0D1570500C6EE59CC70CB22C70D192AE (FrustumPlaneCuller_t8CD42C335DE2FBB33999860D65217D82FF749EAA* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_job, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:237>
 		NativeList_1_tA78554A4805525762FFDFAC177852313219B5383* L_0 = (NativeList_1_tA78554A4805525762FFDFAC177852313219B5383*)(&__this->___planePackets);
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_1 = ___0_job;
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2;
@@ -7959,10 +8357,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 		return L_6;
 	}
 }
-// Method Definition Index: 48027
+// Method Definition Index: 48159
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FrustumPlaneCuller_t8CD42C335DE2FBB33999860D65217D82FF749EAA FrustumPlaneCuller_Create_m4DD061D5BCFFFDBE074596E2373150D4787331F3 (BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* ___0_cc, NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 ___1_receiverPlanes, ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6* ___2_receiverSphereCuller, int32_t ___3_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	FrustumPlaneCuller_t8CD42C335DE2FBB33999860D65217D82FF749EAA V_2;
@@ -7991,19 +8388,23 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FrustumPlaneCuller_t8CD42C335DE2FBB33999860D6
 	memset((&V_16), 0, sizeof(V_16));
 	int32_t V_17 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:242>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_0 = ___0_cc;
 		NativeArray_1_t73992261AA60020B6BE20D83C50B3F925CC89F31 L_1 = L_0->___cullingSplits;
 		V_5 = L_1;
 		int32_t L_2;
 		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_5))->___m_Length);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:244>
 		V_1 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:245>
 		V_6 = 0;
 		goto IL_0046;
 	}
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:247>
 		int32_t L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_receiverPlanes))->___m_Length);
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_4 = ___0_cc;
@@ -8014,15 +8415,18 @@ IL_0017:
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0, ((&V_5))->___m_Buffer, L_6);
 		int32_t L_8 = L_7.___cullingPlaneCount;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_3, L_8));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:248>
 		int32_t L_9 = V_1;
 		int32_t L_10 = V_7;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, ((int32_t)(((int32_t)il2cpp_codegen_add(L_10, 3))/4))));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:245>
 		int32_t L_11 = V_6;
 		V_6 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_0046:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:245>
 		int32_t L_12 = V_6;
 		int32_t L_13 = V_0;
 		if ((((int32_t)L_12) < ((int32_t)L_13)))
@@ -8031,6 +8435,11 @@ IL_0046:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:251>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:252>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:253>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:254>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:255>
 		il2cpp_codegen_initobj((&V_8), sizeof(FrustumPlaneCuller_t8CD42C335DE2FBB33999860D65217D82FF749EAA));
 		int32_t L_14 = V_1;
 		int32_t L_15 = ___3_allocator;
@@ -8050,22 +8459,28 @@ IL_0046:
 		(&V_8)->___splitInfos = L_21;
 		FrustumPlaneCuller_t8CD42C335DE2FBB33999860D65217D82FF749EAA L_22 = V_8;
 		V_2 = L_22;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:256>
 		NativeList_1_tA78554A4805525762FFDFAC177852313219B5383* L_23 = (NativeList_1_tA78554A4805525762FFDFAC177852313219B5383*)(&(&V_2)->___planePackets);
 		int32_t L_24 = V_1;
 		NativeList_1_ResizeUninitialized_m11C65766590A1E4E6C3E827FB5C86B2BB94F20D9(L_23, L_24, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:257>
 		NativeList_1_t902856D039AB8993F5FC55297B678E063D0372B7* L_25 = (NativeList_1_t902856D039AB8993F5FC55297B678E063D0372B7*)(&(&V_2)->___splitInfos);
 		int32_t L_26 = V_0;
 		NativeList_1_ResizeUninitialized_m60D1E1D5072E1117AE990970AEC0C156D0F76944(L_25, L_26, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:259>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_27;
 		L_27 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(2, NULL);
 		NativeList_1__ctor_m30050AB7384DD6D8F7C0421EAC17109FCE7C1F18((&V_3), L_27, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:260>
 		V_4 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:261>
 		V_9 = 0;
 		goto IL_0191;
 	}
 
 IL_00ae:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:263>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_28 = ___0_cc;
 		NativeArray_1_t73992261AA60020B6BE20D83C50B3F925CC89F31 L_29 = L_28->___cullingSplits;
 		V_5 = L_29;
@@ -8073,13 +8488,16 @@ IL_00ae:
 		CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 L_31;
 		L_31 = IL2CPP_NATIVEARRAY_GET_ITEM(CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0, ((&V_5))->___m_Buffer, L_30);
 		V_10 = L_31;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:265>
 		NativeList_1_Clear_m310A90DA9753E42FCDD8412981439E94F19F0E39((&V_3), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:268>
 		V_12 = 0;
 		goto IL_00f7;
 	}
 
 IL_00cd:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:269>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_32 = ___0_cc;
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_33 = L_32->___cullingPlanes;
 		V_13 = L_33;
@@ -8090,12 +8508,14 @@ IL_00cd:
 		L_37 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&V_13))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_35, L_36)));
 		V_14 = L_37;
 		NativeList_1_Add_m11D7D9AEF949F5358C251CCA89B1BEAA5C811D49((&V_3), (&V_14), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:268>
 		int32_t L_38 = V_12;
 		V_12 = ((int32_t)il2cpp_codegen_add(L_38, 1));
 	}
 
 IL_00f7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:268>
 		int32_t L_39 = V_12;
 		CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 L_40 = V_10;
 		int32_t L_41 = L_40.___cullingPlaneCount;
@@ -8105,6 +8525,7 @@ IL_00f7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:272>
 		ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6* L_42 = ___2_receiverSphereCuller;
 		ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6 L_43 = (*(ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6*)L_42);
 		V_15 = L_43;
@@ -8116,15 +8537,21 @@ IL_00f7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:273>
 		NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 L_45 = ___1_receiverPlanes;
 		NativeList_1_AddRange_mEE6335DEFE249BDE035F4CA1AA0F52D5FE38C88F((&V_3), L_45, NULL);
 	}
 
 IL_011b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:275>
 		int32_t L_46;
 		L_46 = NativeList_1_get_Length_m8842BCE2399B0730FC7584F095F1AC006D55886A_inline((&V_3), NULL);
 		V_11 = ((int32_t)(((int32_t)il2cpp_codegen_add(L_46, 3))/4));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:276>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:277>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:278>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:279>
 		NativeList_1_t902856D039AB8993F5FC55297B678E063D0372B7* L_47 = (NativeList_1_t902856D039AB8993F5FC55297B678E063D0372B7*)(&(&V_2)->___splitInfos);
 		int32_t L_48 = V_9;
 		il2cpp_codegen_initobj((&V_16), sizeof(SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A));
@@ -8132,12 +8559,14 @@ IL_011b:
 		(&V_16)->___packetCount = L_49;
 		SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A L_50 = V_16;
 		NativeList_1_set_Item_m4CCD80C758C69925CA734D1E1402D66E27F4E212_inline(L_47, L_48, L_50, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:281>
 		V_17 = 0;
 		goto IL_017e;
 	}
 
 IL_014e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:282>
 		NativeList_1_tA78554A4805525762FFDFAC177852313219B5383* L_51 = (NativeList_1_tA78554A4805525762FFDFAC177852313219B5383*)(&(&V_2)->___planePackets);
 		int32_t L_52 = V_4;
 		int32_t L_53 = V_17;
@@ -8150,12 +8579,14 @@ IL_014e:
 		memset((&L_57), 0, sizeof(L_57));
 		PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21D76B496DA3531F636CC7((&L_57), L_54, ((int32_t)il2cpp_codegen_multiply(4, L_55)), ((int32_t)il2cpp_codegen_subtract(L_56, 1)), NULL);
 		NativeList_1_set_Item_mD793B5345ECFF5C8752BD84D14D612AB16FC228B_inline(L_51, ((int32_t)il2cpp_codegen_add(L_52, L_53)), L_57, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:281>
 		int32_t L_58 = V_17;
 		V_17 = ((int32_t)il2cpp_codegen_add(L_58, 1));
 	}
 
 IL_017e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:281>
 		int32_t L_59 = V_17;
 		int32_t L_60 = V_11;
 		if ((((int32_t)L_59) < ((int32_t)L_60)))
@@ -8164,15 +8595,18 @@ IL_017e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:283>
 		int32_t L_61 = V_4;
 		int32_t L_62 = V_11;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_61, L_62));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:261>
 		int32_t L_63 = V_9;
 		V_9 = ((int32_t)il2cpp_codegen_add(L_63, 1));
 	}
 
 IL_0191:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:261>
 		int32_t L_64 = V_9;
 		int32_t L_65 = V_0;
 		if ((((int32_t)L_64) < ((int32_t)L_65)))
@@ -8181,15 +8615,16 @@ IL_0191:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:285>
 		NativeList_1_Dispose_m77CC3DBC60106FBEB1B21A01803D1990990BA9DE((&V_3), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:286>
 		FrustumPlaneCuller_t8CD42C335DE2FBB33999860D65217D82FF749EAA L_66 = V_2;
 		return L_66;
 	}
 }
-// Method Definition Index: 48028
+// Method Definition Index: 48160
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t FrustumPlaneCuller_ComputeSplitVisibilityMask_mCFC42DB8BADE15AB4A87F4BC60A3B5D7507745DC (NativeArray_1_t12018DEC83E53274D542435F55D8BED16BD4E78E ___0_planePackets, NativeArray_1_t68166A4F733ADFE89591B8BCE0284E5970D2816A ___1_splitInfos, AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* ___2_bounds, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_1;
@@ -8220,69 +8655,84 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t FrustumPlaneCuller_ComputeSplitVisib
 	float4_t545A994996126766890C1F28B43EA823F2410190 V_16;
 	memset((&V_16), 0, sizeof(V_16));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:291>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_0 = ___2_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0->___center;
 		V_9 = L_1;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2;
 		L_2 = float3_get_xxxx_mD895F9F9850301D4F1A620F7ADF0FE923D3C02DB_inline((&V_9), NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:292>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_3 = ___2_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = L_3->___center;
 		V_9 = L_4;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_5;
 		L_5 = float3_get_yyyy_mD41DEA5AC83127906C81E4BA7841817ABB9E34A2_inline((&V_9), NULL);
 		V_1 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:293>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_6 = ___2_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = L_6->___center;
 		V_9 = L_7;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_8;
 		L_8 = float3_get_zzzz_m730F9FF3450D637A18A1619963C2956A0E2888A8_inline((&V_9), NULL);
 		V_2 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:295>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_9 = ___2_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_10 = L_9->___extents;
 		V_9 = L_10;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_11;
 		L_11 = float3_get_xxxx_mD895F9F9850301D4F1A620F7ADF0FE923D3C02DB_inline((&V_9), NULL);
 		V_3 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:296>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_12 = ___2_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13 = L_12->___extents;
 		V_9 = L_13;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_14;
 		L_14 = float3_get_yyyy_mD41DEA5AC83127906C81E4BA7841817ABB9E34A2_inline((&V_9), NULL);
 		V_4 = L_14;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:297>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_15 = ___2_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_16 = L_15->___extents;
 		V_9 = L_16;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_17;
 		L_17 = float3_get_zzzz_m730F9FF3450D637A18A1619963C2956A0E2888A8_inline((&V_9), NULL);
 		V_5 = L_17;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:299>
 		V_6 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:301>
 		V_7 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:302>
 		int32_t L_18;
 		L_18 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_splitInfos))->___m_Length);
 		V_8 = L_18;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:303>
 		V_10 = 0;
 		goto IL_016d;
 	}
 
 IL_0079:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:305>
 		int32_t L_19 = V_10;
 		SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A L_20;
 		L_20 = IL2CPP_NATIVEARRAY_GET_ITEM(SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A, ((&___1_splitInfos))->___m_Buffer, L_19);
 		V_11 = L_20;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:307>
 		bool4__ctor_m9E4A5DCECD2755F78C1ED276EFA3DC789A18F48E_inline((&V_12), (bool)0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:308>
 		V_13 = 0;
 		goto IL_0138;
 	}
 
 IL_0094:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:310>
 		int32_t L_21 = V_7;
 		int32_t L_22 = V_13;
 		PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B L_23;
 		L_23 = IL2CPP_NATIVEARRAY_GET_ITEM(PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B, ((&___0_planePackets))->___m_Buffer, ((int32_t)il2cpp_codegen_add(L_21, L_22)));
 		V_14 = L_23;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:311>
 		PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B L_24 = V_14;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_25 = L_24.___nx;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_26 = V_0;
@@ -8307,6 +8757,7 @@ IL_0094:
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_40;
 		L_40 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_37, L_39, NULL);
 		V_15 = L_40;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:312>
 		PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B L_41 = V_14;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_42 = L_41.___nxAbs;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_43 = V_3;
@@ -8327,6 +8778,7 @@ IL_0094:
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_54;
 		L_54 = float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline(L_49, L_53, NULL);
 		V_16 = L_54;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:314>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_55 = V_12;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_56 = V_15;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_57 = V_16;
@@ -8338,12 +8790,14 @@ IL_0094:
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_61;
 		L_61 = bool4_op_BitwiseOr_m490D3BEF112D7CA517069DDA24B329FE9394A14F_inline(L_55, L_60, NULL);
 		V_12 = L_61;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:308>
 		int32_t L_62 = V_13;
 		V_13 = ((int32_t)il2cpp_codegen_add(L_62, 1));
 	}
 
 IL_0138:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:308>
 		int32_t L_63 = V_13;
 		SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A L_64 = V_11;
 		int32_t L_65 = L_64.___packetCount;
@@ -8353,6 +8807,7 @@ IL_0138:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:316>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_66 = V_12;
 		bool L_67;
 		L_67 = math_any_mB8E05F748420A29CFA7126C42C93108F520C1A41_inline(L_66, NULL);
@@ -8362,6 +8817,7 @@ IL_0138:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:317>
 		uint32_t L_68 = V_6;
 		int32_t L_69 = V_10;
 		V_6 = ((int32_t)((int32_t)L_68|((int32_t)(1<<((int32_t)(L_69&((int32_t)31)))))));
@@ -8369,16 +8825,19 @@ IL_0138:
 
 IL_015b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:319>
 		int32_t L_70 = V_7;
 		SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A L_71 = V_11;
 		int32_t L_72 = L_71.___packetCount;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_70, L_72));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:303>
 		int32_t L_73 = V_10;
 		V_10 = ((int32_t)il2cpp_codegen_add(L_73, 1));
 	}
 
 IL_016d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:303>
 		int32_t L_74 = V_10;
 		int32_t L_75 = V_8;
 		if ((((int32_t)L_74) < ((int32_t)L_75)))
@@ -8387,6 +8846,7 @@ IL_016d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:322>
 		uint32_t L_76 = V_6;
 		return L_76;
 	}
@@ -8399,10 +8859,9 @@ IL_016d:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48029
+// Method Definition Index: 48161
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21D76B496DA3531F636CC7 (PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B* __this, NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 ___0_planes, int32_t ___1_offset, int32_t ___2_limit, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C V_1;
@@ -8412,6 +8871,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 	Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:213>
 		int32_t L_0 = ___1_offset;
 		int32_t L_1 = ___2_limit;
 		int32_t L_2;
@@ -8419,6 +8879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&___0_planes))->___m_Buffer, L_2);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:214>
 		int32_t L_4 = ___1_offset;
 		int32_t L_5 = ___2_limit;
 		int32_t L_6;
@@ -8426,6 +8887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&___0_planes))->___m_Buffer, L_6);
 		V_1 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:215>
 		int32_t L_8 = ___1_offset;
 		int32_t L_9 = ___2_limit;
 		int32_t L_10;
@@ -8433,6 +8895,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_11;
 		L_11 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&___0_planes))->___m_Buffer, L_10);
 		V_2 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:216>
 		int32_t L_12 = ___1_offset;
 		int32_t L_13 = ___2_limit;
 		int32_t L_14;
@@ -8440,6 +8903,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C L_15;
 		L_15 = IL2CPP_NATIVEARRAY_GET_ITEM(Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C, ((&___0_planes))->___m_Buffer, L_14);
 		V_3 = L_15;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:217>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
 		L_16 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_0), NULL);
 		float L_17 = L_16.___x;
@@ -8456,6 +8920,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		memset((&L_24), 0, sizeof(L_24));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_24), L_17, L_19, L_21, L_23, NULL);
 		__this->___nx = L_24;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:218>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_25;
 		L_25 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_0), NULL);
 		float L_26 = L_25.___y;
@@ -8472,6 +8937,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		memset((&L_33), 0, sizeof(L_33));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_33), L_26, L_28, L_30, L_32, NULL);
 		__this->___ny = L_33;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:219>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
 		L_34 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&V_0), NULL);
 		float L_35 = L_34.___z;
@@ -8488,6 +8954,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		memset((&L_42), 0, sizeof(L_42));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_42), L_35, L_37, L_39, L_41, NULL);
 		__this->___nz = L_42;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:220>
 		float L_43;
 		L_43 = Plane_get_distance_m2D50D2C23E2D9438272F876878015B38DAF5ED30_inline((&V_0), NULL);
 		float L_44;
@@ -8500,18 +8967,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 		memset((&L_47), 0, sizeof(L_47));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_47), L_43, L_44, L_45, L_46, NULL);
 		__this->___d = L_47;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:221>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_48 = __this->___nx;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_49;
 		L_49 = math_abs_mAD68F0BDF8089C8E9831822FA37BC2D38D48A265_inline(L_48, NULL);
 		__this->___nxAbs = L_49;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:222>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_50 = __this->___ny;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_51;
 		L_51 = math_abs_mAD68F0BDF8089C8E9831822FA37BC2D38D48A265_inline(L_50, NULL);
 		__this->___nyAbs = L_51;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:223>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_52 = __this->___nz;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_53;
 		L_53 = math_abs_mAD68F0BDF8089C8E9831822FA37BC2D38D48A265_inline(L_52, NULL);
 		__this->___nzAbs = L_53;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:224>
 		return;
 	}
 }
@@ -8531,13 +9002,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlanePacket4__ctor_m1B67A6C35FB1B6B6BE21
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48030
+// Method Definition Index: 48162
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6 ReceiverSphereCuller_CreateEmptyForTesting_mC63AFF1A7B2CF647E5A605E41125BA5E5533AE0B (int32_t ___0_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:339>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:340>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:341>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:342>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:343>
 		il2cpp_codegen_initobj((&V_0), sizeof(ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6));
 		int32_t L_0 = ___0_allocator;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_1;
@@ -8552,11 +9027,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverSphereCuller_tD4AEB099F4195972A71EFA2
 		return L_4;
 	}
 }
-// Method Definition Index: 48031
+// Method Definition Index: 48163
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ReceiverSphereCuller_Dispose_m090F897186761017FE147DAB9744BBD7EA8AC66D (ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_job, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:348>
 		NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF* L_0 = (NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF*)(&__this->___splitInfos);
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_1 = ___0_job;
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2;
@@ -8564,21 +9039,20 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 		return L_2;
 	}
 }
-// Method Definition Index: 48032
+// Method Definition Index: 48164
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ReceiverSphereCuller_UseReceiverPlanes_mEA2EE8FE32563F3FBE40D6AADA9724719186674E (ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:355>
 		NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF* L_0 = (NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF*)(&__this->___splitInfos);
 		int32_t L_1;
 		L_1 = NativeList_1_get_Length_m125AA2673FEF8244B4ABAAE55ED919FCAFD76D48_inline(L_0, NULL);
 		return (bool)((((int32_t)L_1) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 48033
+// Method Definition Index: 48165
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6 ReceiverSphereCuller_Create_m63514E053CF0DD1CD37702E56C84F4F0408A8B00 (BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* ___0_cc, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	bool V_1 = false;
 	float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 V_2;
@@ -8598,20 +9072,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ReceiverSphereCuller_tD4AEB099F4195972A71EFA2
 	SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A V_10;
 	memset((&V_10), 0, sizeof(V_10));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:360>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_0 = ___0_cc;
 		NativeArray_1_t73992261AA60020B6BE20D83C50B3F925CC89F31 L_1 = L_0->___cullingSplits;
 		V_4 = L_1;
 		int32_t L_2;
 		L_2 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_4))->___m_Length);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:363>
 		int32_t L_3 = V_0;
 		V_1 = (bool)((((int32_t)L_3) > ((int32_t)1))? 1 : 0);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:364>
 		V_5 = 0;
 		goto IL_003f;
 	}
 
 IL_001a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:367>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_4 = ___0_cc;
 		NativeArray_1_t73992261AA60020B6BE20D83C50B3F925CC89F31 L_5 = L_4->___cullingSplits;
 		V_4 = L_5;
@@ -8625,17 +9103,20 @@ IL_001a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:368>
 		V_1 = (bool)0;
 	}
 
 IL_0039:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:364>
 		int32_t L_9 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:364>
 		int32_t L_10 = V_5;
 		int32_t L_11 = V_0;
 		if ((((int32_t)L_10) < ((int32_t)L_11)))
@@ -8644,6 +9125,7 @@ IL_003f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:370>
 		bool L_12 = V_1;
 		if (L_12)
 		{
@@ -8651,11 +9133,13 @@ IL_003f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:371>
 		V_0 = 0;
 	}
 
 IL_0049:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:373>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_13 = ___0_cc;
 		Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 L_14 = L_13->___localToWorldMatrix;
 		float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA L_15;
@@ -8663,6 +9147,11 @@ IL_0049:
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_16;
 		L_16 = float3x3_op_Explicit_mB292DFB5B5FCC0C09BE3C36B57BCA5AABE6DC708(L_15, NULL);
 		V_2 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:374>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:375>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:376>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:377>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:378>
 		il2cpp_codegen_initobj((&V_6), sizeof(ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6));
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___1_allocator;
@@ -8678,15 +9167,18 @@ IL_0049:
 		(&V_6)->___worldToLightSpaceRotation = L_22;
 		ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6 L_23 = V_6;
 		V_3 = L_23;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:379>
 		NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF* L_24 = (NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF*)(&(&V_3)->___splitInfos);
 		int32_t L_25 = V_0;
 		NativeList_1_ResizeUninitialized_m69A8DED1A29D55DDC2E1CBF7ECFDEC27DABA6423(L_24, L_25, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:381>
 		V_7 = 0;
 		goto IL_0104;
 	}
 
 IL_0097:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:383>
 		BatchCullingContext_t6133D8CF3B9A93AED429E017C62DC2F5BD64A659* L_26 = ___0_cc;
 		NativeArray_1_t73992261AA60020B6BE20D83C50B3F925CC89F31 L_27 = L_26->___cullingSplits;
 		V_4 = L_27;
@@ -8694,6 +9186,9 @@ IL_0097:
 		CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 L_29;
 		L_29 = IL2CPP_NATIVEARRAY_GET_ITEM(CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0, ((&V_4))->___m_Buffer, L_28);
 		V_8 = L_29;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:385>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:386>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:387>
 		ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6 L_30 = V_3;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_31 = L_30.___worldToLightSpaceRotation;
 		CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 L_32 = V_8;
@@ -8705,6 +9200,11 @@ IL_0097:
 		CullingSplit_tA645AE6542408220387BA7188513D7FEDBC1CAC0 L_36 = V_8;
 		float L_37 = L_36.___sphereRadius;
 		float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline((&V_9), L_35, L_37, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:389>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:390>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:391>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:392>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:393>
 		NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF* L_38 = (NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF*)(&(&V_3)->___splitInfos);
 		int32_t L_39 = V_7;
 		il2cpp_codegen_initobj((&V_10), sizeof(SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A));
@@ -8715,12 +9215,14 @@ IL_0097:
 		(&V_10)->___cascadeBlendCullingFactor = L_42;
 		SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A L_43 = V_10;
 		NativeList_1_set_Item_m09DA963CC6136F433B32EC13AFF1B1B6DA833993_inline(L_38, L_39, L_43, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:381>
 		int32_t L_44 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_44, 1));
 	}
 
 IL_0104:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:381>
 		int32_t L_45 = V_7;
 		int32_t L_46 = V_0;
 		if ((((int32_t)L_45) < ((int32_t)L_46)))
@@ -8729,20 +9231,22 @@ IL_0104:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:396>
 		ReceiverSphereCuller_tD4AEB099F4195972A71EFA21F4227BA3628D03D6 L_47 = V_3;
 		return L_47;
 	}
 }
-// Method Definition Index: 48034
+// Method Definition Index: 48166
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReceiverSphereCuller_DistanceUntilCylinderFullyCrossesPlane_m4E9512B22879F2D920AE4E78259D724AD15CB8EF (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_cylinderCenter, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_cylinderDirection, float ___2_cylinderRadius, Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C ___3_plane, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	float V_1 = 0.0f;
 	float V_2 = 0.0f;
 	float V_3 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:405>
 		V_0 = (0.00100000005f);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:408>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
 		L_0 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&___3_plane), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
@@ -8756,6 +9260,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReceiverSphereCuller_DistanceUntilCylin
 		float L_6;
 		L_6 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_4, L_5, NULL);
 		V_1 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:409>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
 		L_7 = Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline((&___3_plane), NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_8;
@@ -8765,7 +9270,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReceiverSphereCuller_DistanceUntilCylin
 		L_10 = math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline(L_8, L_9, NULL);
 		float L_11;
 		L_11 = Plane_get_distance_m2D50D2C23E2D9438272F876878015B38DAF5ED30_inline((&___3_plane), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:410>
 		float L_12 = V_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:413>
 		float L_13 = V_1;
 		float L_14 = V_1;
 		float L_15;
@@ -8773,18 +9280,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float ReceiverSphereCuller_DistanceUntilCylin
 		float L_16;
 		L_16 = math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline(L_15, NULL);
 		V_2 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:414>
 		float L_17 = ___2_cylinderRadius;
 		float L_18 = V_2;
 		float L_19 = V_1;
 		V_3 = ((float)(((float)il2cpp_codegen_multiply(L_17, L_18))/L_19));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:416>
 		float L_20 = V_3;
 		return ((float)il2cpp_codegen_add(((float)(((float)il2cpp_codegen_add(L_10, L_11))/L_12)), L_20));
 	}
 }
-// Method Definition Index: 48035
+// Method Definition Index: 48167
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t ReceiverSphereCuller_ComputeSplitVisibilityMask_m5EC003A223451816A982A74C18A4436880B56B5A (NativeArray_1_t4020B6981295FB915DCE82EF368535F680C13A49 ___0_lightFacingFrustumPlanes, NativeArray_1_t933EB4C2ED1CCB3C68D5E2EC18C770C2893C8443 ___1_splitInfos, float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___2_worldToLightSpaceRotation, AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* ___3_bounds, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_1;
@@ -8810,32 +9318,43 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t ReceiverSphereCuller_ComputeSplitVis
 	float V_15 = 0.0f;
 	float V_16 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:425>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_0 = ___3_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0->___center;
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:426>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_2 = ___2_worldToLightSpaceRotation;
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_3 = ___3_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = L_3->___center;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_5;
 		L_5 = math_mul_m256CFD321A807D0A58CA67FB5DF75E8220C78974_inline(L_2, L_4, NULL);
 		V_1 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:427>
 		AABB_tE57BAC64D9F8465BBFCC4A9C66AF4E884166982A* L_6 = ___3_bounds;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_7 = L_6->___extents;
 		float L_8;
 		L_8 = math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline(L_7, NULL);
 		V_2 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:431>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_9 = ___2_worldToLightSpaceRotation;
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_10;
 		L_10 = math_transpose_m7176AD0C141A69160DE22125B5B6E911973BE58A_inline(L_9, NULL);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_11 = L_10.___c2;
 		V_3 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:432>
 		V_4 = (std::numeric_limits<float>::infinity());
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:433>
 		V_7 = 0;
 		goto IL_0058;
 	}
 
 IL_0038:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:435>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:436>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:437>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:438>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:439>
 		float L_12 = V_4;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_13 = V_0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_14 = V_3;
@@ -8848,12 +9367,14 @@ IL_0038:
 		float L_19;
 		L_19 = math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline(L_12, L_18, NULL);
 		V_4 = L_19;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:433>
 		int32_t L_20 = V_7;
 		V_7 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_0058:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:433>
 		int32_t L_21 = V_7;
 		int32_t L_22;
 		L_22 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___0_lightFacingFrustumPlanes))->___m_Length);
@@ -8863,39 +9384,49 @@ IL_0058:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:441>
 		float L_23 = V_4;
 		float L_24;
 		L_24 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_23, (0.0f), NULL);
 		V_4 = L_24;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:443>
 		V_5 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:444>
 		int32_t L_25;
 		L_25 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&___1_splitInfos))->___m_Length);
 		V_6 = L_25;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:445>
 		V_8 = 0;
 		goto IL_0158;
 	}
 
 IL_0085:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:447>
 		int32_t L_26 = V_8;
 		SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A L_27;
 		L_27 = IL2CPP_NATIVEARRAY_GET_ITEM(SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A, ((&___1_splitInfos))->___m_Buffer, L_26);
 		V_9 = L_27;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:448>
 		float4_t545A994996126766890C1F28B43EA823F2410190* L_28 = (float4_t545A994996126766890C1F28B43EA823F2410190*)(&(&V_9)->___receiverSphereLightSpace);
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_29;
 		L_29 = float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline(L_28, NULL);
 		V_10 = L_29;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:449>
 		SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A L_30 = V_9;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_31 = L_30.___receiverSphereLightSpace;
 		float L_32 = L_31.___w;
 		V_11 = L_32;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:450>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_33 = V_1;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_34 = V_10;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_35;
 		L_35 = float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline(L_33, L_34, NULL);
 		V_12 = L_35;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:453>
 		float L_36 = V_2;
 		float L_37 = V_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:454>
 		float L_38;
 		L_38 = math_lengthsq_mA4C5AF493879F5A883677592763C79FBD6DAC460_inline(((float)il2cpp_codegen_add(L_36, L_37)), NULL);
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_39;
@@ -8903,6 +9434,7 @@ IL_0085:
 		float L_40;
 		L_40 = math_lengthsq_mFF230AAFFC0CD00CB153A87955A11F28DE03B94E_inline(L_39, NULL);
 		V_13 = ((float)il2cpp_codegen_subtract(L_38, L_40));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:457>
 		float L_41 = V_13;
 		if ((((float)L_41) < ((float)(0.0f))))
 		{
@@ -8910,6 +9442,7 @@ IL_0085:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:461>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_42 = V_12;
 		float L_43 = L_42.___z;
 		if ((!(((float)L_43) > ((float)(0.0f)))))
@@ -8931,12 +9464,15 @@ IL_0085:
 
 IL_00f5:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:465>
 		uint32_t L_48 = V_5;
 		int32_t L_49 = V_8;
 		V_5 = ((int32_t)((int32_t)L_48|((int32_t)(1<<((int32_t)(L_49&((int32_t)31)))))));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:471>
 		float L_50 = V_11;
 		SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A L_51 = V_9;
 		float L_52 = L_51.___cascadeBlendCullingFactor;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:472>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_53 = V_12;
 		float L_54 = V_4;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_55;
@@ -8945,8 +9481,10 @@ IL_00f5:
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_56;
 		L_56 = float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline(L_53, L_55, NULL);
 		V_14 = L_56;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:473>
 		float L_57 = V_2;
 		V_15 = ((float)il2cpp_codegen_subtract(((float)il2cpp_codegen_multiply(L_50, L_52)), L_57));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:474>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_58 = V_12;
 		float L_59;
 		L_59 = math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93_inline(L_58, NULL);
@@ -8956,6 +9494,7 @@ IL_00f5:
 		float L_62;
 		L_62 = math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline(L_59, L_61, NULL);
 		V_16 = L_62;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:475>
 		float L_63 = V_15;
 		if ((!(((float)L_63) > ((float)(0.0f)))))
 		{
@@ -8975,12 +9514,14 @@ IL_00f5:
 
 IL_0152:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:445>
 		int32_t L_67 = V_8;
 		V_8 = ((int32_t)il2cpp_codegen_add(L_67, 1));
 	}
 
 IL_0158:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:445>
 		int32_t L_68 = V_8;
 		int32_t L_69 = V_6;
 		if ((((int32_t)L_68) < ((int32_t)L_69)))
@@ -8991,6 +9532,7 @@ IL_0158:
 
 IL_0161:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/FrustumPlanes.cs:478>
 		uint32_t L_70 = V_5;
 		return L_70;
 	}
@@ -9011,32 +9553,32 @@ IL_0161:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48046
+// Method Definition Index: 48178
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 GPUResidentUtils_AsUnsafeBitArray_mC88826AB6F8514D1C1EB70C6C8EC0456BE35759F (NativeBitArray_t7D47863D3DFF1D41EE133D5107FFAF0D697BC00E* ___0_section, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:87>
 		NativeBitArray_t7D47863D3DFF1D41EE133D5107FFAF0D697BC00E* L_0 = ___0_section;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_1 = L_0->___m_BitArray;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 L_2 = (*(UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)L_1);
 		return L_2;
 	}
 }
-// Method Definition Index: 48049
+// Method Definition Index: 48181
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GPUResidentUtils_HasAnyBit_m2BCA2DC36923410E79A72FD48D96371E728DC595 (int32_t ___0_mask, int32_t ___1_bits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:92>
 		int32_t L_0 = ___0_mask;
 		int32_t L_1 = ___1_bits;
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) <= ((uint32_t)0)))? 1 : 0);
 	}
 }
-// Method Definition Index: 48050
+// Method Definition Index: 48182
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GPUResidentUtils_HasAnyBit_m052280DCD455356E03B5AEA01800F9179E6C4D9B (int32_t ___0_mask, int32_t ___1_bits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:94>
 		int32_t L_0 = ___0_mask;
 		int32_t L_1 = ___1_bits;
 		return (bool)((!(((uint32_t)((int32_t)((int32_t)L_0&(int32_t)L_1))) <= ((uint32_t)0)))? 1 : 0);
@@ -9050,41 +9592,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GPUResidentUtils_HasAnyBit_m052280DCD455
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48051
+// Method Definition Index: 48183
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LightmapUtils_IsNull_mAAD6069760803A5E93B1A9D61F4623BB9B3BEDFC (int32_t ___0_lightmapIndex, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:110>
 		int32_t L_0 = ___0_lightmapIndex;
 		int16_t L_1 = (il2cpp_codegen_conv<int16_t,int32_t,int32_t,false,false>(L_0,NULL));
 		return (bool)((((int32_t)L_1) == ((int32_t)(-1)))? 1 : 0);
 	}
 }
-// Method Definition Index: 48052
+// Method Definition Index: 48184
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LightmapUtils_IsInfluenceOnly_m8C206C8400ABB7492F26FE457A6926750DB5E158 (int32_t ___0_lightmapIndex, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:112>
 		int32_t L_0 = ___0_lightmapIndex;
 		int16_t L_1 = (il2cpp_codegen_conv<int16_t,int32_t,int32_t,false,false>(L_0,NULL));
 		return (bool)((((int32_t)L_1) == ((int32_t)((int32_t)-2)))? 1 : 0);
 	}
 }
-// Method Definition Index: 48053
+// Method Definition Index: 48185
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LightmapUtils_UsesLightmaps_mE8ACC5D086F9E2968DCE2CB7388399105FB42E51 (int32_t ___0_lightmapIndex, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:114>
 		int32_t L_0 = ___0_lightmapIndex;
 		int16_t L_1 = (il2cpp_codegen_conv<int16_t,int32_t,int32_t,false,false>(L_0,NULL));
 		return (bool)((((int32_t)((((int32_t)L_1) < ((int32_t)0))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 48054
+// Method Definition Index: 48186
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool LightmapUtils_AffectsLightmaps_m78DF7C38BC36DDD00FB82B46399DD7DCFEB7E97D (int32_t ___0_lightmapIndex, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:117>
 		int32_t L_0 = ___0_lightmapIndex;
 		int16_t L_1 = (il2cpp_codegen_conv<int16_t,int32_t,int32_t,false,false>(L_0,NULL));
 		if ((((int32_t)L_1) >= ((int32_t)0)))
@@ -9103,7 +9645,7 @@ IL_000c:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 48055
+// Method Definition Index: 48187
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapUtils__cctor_m40AC4182CE09B755B619BCCAC357914335E666EF (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9112,8 +9654,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapUtils__cctor_m40AC4182CE09B755B6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LightmapUtils_tC9C3BAA44E170DE18A4FF6723D303538BD4D5FF0_il2cpp_TypeInfo_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/GPUResidentUtils.cs:108>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0;
 		memset((&L_0), 0, sizeof(L_0));
 		float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline((&L_0), (1.0f), (1.0f), (0.0f), (0.0f), NULL);
@@ -9129,21 +9671,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LightmapUtils__cctor_m40AC4182CE09B755B6
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48056
+// Method Definition Index: 48188
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JaggedJobRange_get_localEnd_mE859B108E7CC3DF69AEE5F6AB1049A6A988ECE9B (JaggedJobRange_t14B7B106E1CFD55073F23D500070B41E27EE3CA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRange.cs:20>
 		int32_t L_0 = __this->___localStart;
 		int32_t L_1 = __this->___length;
 		return ((int32_t)il2cpp_codegen_add(L_0, L_1));
 	}
 }
-// Method Definition Index: 48057
+// Method Definition Index: 48189
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JaggedJobRange_get_absoluteEnd_m1A15AC33B114B03EE72CC1BDB0B3281F05B526F9 (JaggedJobRange_t14B7B106E1CFD55073F23D500070B41E27EE3CA0* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRange.cs:21>
 		int32_t L_0 = __this->___absoluteStart;
 		int32_t L_1 = __this->___length;
 		return ((int32_t)il2cpp_codegen_add(L_0, L_1));
@@ -9179,7 +9721,7 @@ extern "C" void CDECL ReversePInvokeWrapper_JaggedJobRangeBurst_ComputeRangesU24
 	JaggedJobRangeBurst_ComputeRangesU24BurstManaged_mE51301C7F6E9F83F1BC07719BC4CD20366DED17D_inline(___0_workerThreadCount, ___1_batchSizeHint, ___2_totalLength, static_cast<bool>(___3_canExceedBatchSizeHint), ___4_sections, ___5_jobRanges, NULL);
 
 }
-// Method Definition Index: 48064
+// Method Definition Index: 48196
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JaggedJobRangeBurst_ComputeIdealJobCount_mDFE7A8A96D62084CCF9AA6BD0A037FF823B83AAC (int32_t ___0_totalLength, int32_t ___1_batchSizeHint, int32_t ___2_workerThreadCount, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9189,9 +9731,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JaggedJobRangeBurst_ComputeIdealJobCo
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:19>
 		int32_t L_0 = ___2_workerThreadCount;
 		if (L_0)
 		{
@@ -9199,25 +9741,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JaggedJobRangeBurst_ComputeIdealJobCo
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:20>
 		return 1;
 	}
 
 IL_0005:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:22>
 		int32_t L_1 = ___0_totalLength;
 		int32_t L_2 = ___1_batchSizeHint;
 		CHECKED_LOCAL_INIT(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit,(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_3;
 		L_3 = CoreUtils_DivRoundUp_mB2416E8A7B80E5FEFE6BC71F793370ED786F09E0(L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:27>
 		int32_t L_4 = ___2_workerThreadCount;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(((int32_t)il2cpp_codegen_add(L_4, 1)), 2));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:29>
 		int32_t L_5 = V_0;
 		int32_t L_6;
 		L_6 = math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline(L_3, L_5, NULL);
 		return L_6;
 	}
 }
-// Method Definition Index: 48065
+// Method Definition Index: 48197
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeRanges_mB4258F4FA53D12F9258D100850AAFC45375DA794 (int32_t ___0_workerThreadCount, int32_t ___1_batchSizeHint, int32_t ___2_totalLength, bool ___3_canExceedBatchSizeHint, NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* ___4_sections, NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* ___5_jobRanges, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9232,7 +9778,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeRanges_mB4258
 		return;
 	}
 }
-// Method Definition Index: 48066
+// Method Definition Index: 48198
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeRangesU24BurstManaged_mE51301C7F6E9F83F1BC07719BC4CD20366DED17D (int32_t ___0_workerThreadCount, int32_t ___1_batchSizeHint, int32_t ___2_totalLength, bool ___3_canExceedBatchSizeHint, NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* ___4_sections, NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* ___5_jobRanges, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9242,7 +9788,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeRangesU24Burs
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -9257,31 +9802,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeRangesU24Burs
 	memset((&V_9), 0, sizeof(V_9));
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:36>
 		int32_t L_0 = ___2_totalLength;
 		int32_t L_1 = ___1_batchSizeHint;
 		int32_t L_2 = ___0_workerThreadCount;
 		int32_t L_3;
 		L_3 = JaggedJobRangeBurst_ComputeIdealJobCount_mDFE7A8A96D62084CCF9AA6BD0A037FF823B83AAC(L_0, L_1, L_2, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:39>
 		int32_t L_4 = ___2_totalLength;
 		int32_t L_5 = V_0;
 		CHECKED_LOCAL_INIT(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit,(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_6;
 		L_6 = CoreUtils_DivRoundUp_mB2416E8A7B80E5FEFE6BC71F793370ED786F09E0(L_4, L_5, NULL);
 		V_1 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:43>
 		int32_t L_7 = V_0;
 		V_2 = ((int32_t)il2cpp_codegen_multiply(L_7, 2));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:44>
 		NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* L_8 = ___5_jobRanges;
 		int32_t L_9 = V_2;
 		NativeList_1_SetCapacity_m63B7E1782BDBC7CED0220FA8573A0A8F38B72DE2(L_8, L_9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:46>
 		V_3 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:47>
 		V_4 = 0;
 		goto IL_00b6;
 	}
 
 IL_0027:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:49>
 		V_5 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:50>
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* L_10 = ___4_sections;
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085 L_11 = (*(NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085*)L_10);
 		int32_t L_12 = V_4;
@@ -9294,6 +9847,7 @@ IL_0027:
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:54>
 		int32_t L_15 = V_6;
 		int32_t L_16 = V_1;
 		double L_17 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_16,NULL));
@@ -9317,7 +9871,9 @@ IL_0056:
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:56>
 		V_7 = G_B5_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:57>
 		bool L_21 = ___3_canExceedBatchSizeHint;
 		if (L_21)
 		{
@@ -9333,29 +9889,39 @@ IL_0057:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:58>
 		int32_t L_24 = ___1_batchSizeHint;
 		V_7 = L_24;
 	}
 
 IL_0064:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:60>
 		il2cpp_codegen_initobj((&V_8), sizeof(JaggedJobRange_t14B7B106E1CFD55073F23D500070B41E27EE3CA0));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:61>
 		int32_t L_25 = V_4;
 		(&V_8)->___sectionIndex = L_25;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:62>
 		int32_t L_26 = V_3;
 		(&V_8)->___absoluteStart = L_26;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:63>
 		int32_t L_27 = V_5;
 		(&V_8)->___localStart = L_27;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:64>
 		int32_t L_28 = V_7;
 		(&V_8)->___length = L_28;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:65>
 		NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* L_29 = ___5_jobRanges;
 		NativeList_1_Add_m49B7E856F6102073E1E194C33342519BF5F05C0D(L_29, (&V_8), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:67>
 		int32_t L_30 = V_5;
 		int32_t L_31 = V_7;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_30, L_31));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:68>
 		int32_t L_32 = V_3;
 		int32_t L_33 = V_7;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_32, L_33));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:69>
 		int32_t L_34 = V_6;
 		int32_t L_35 = V_7;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
@@ -9363,6 +9929,7 @@ IL_0064:
 
 IL_00ab:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:51>
 		int32_t L_36 = V_6;
 		if ((((int32_t)L_36) > ((int32_t)0)))
 		{
@@ -9370,12 +9937,14 @@ IL_00ab:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:47>
 		int32_t L_37 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_37, 1));
 	}
 
 IL_00b6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:47>
 		int32_t L_38 = V_4;
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* L_39 = ___4_sections;
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085 L_40 = (*(NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085*)L_39);
@@ -9388,6 +9957,7 @@ IL_00b6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:74>
 		return;
 	}
 }
@@ -9422,7 +9992,7 @@ IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_ComputeRanges_000003BCU24PostfixBur
 	il2cppPInvokeFunc(___0_workerThreadCount, ___1_batchSizeHint, ___2_totalLength, static_cast<int32_t>(___3_canExceedBatchSizeHint), ___4_sections, ___5_jobRanges);
 
 }
-// Method Definition Index: 48067
+// Method Definition Index: 48199
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24PostfixBurstDelegate__ctor_m8876CCF77478045A8B6A5E7FF9D72A264A775308 (ComputeRanges_000003BCU24PostfixBurstDelegate_t732CAB02C407D48EE370B6C837F7A0893D97C34C* __this, RuntimeObject* ___0_p, intptr_t ___1_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9457,14 +10027,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24PostfixBurstDel
 	}
 	__this->___extra_arg = (intptr_t)ComputeRanges_000003BCU24PostfixBurstDelegate_Invoke_mF7AE2691B72845D6EF95B1813AF85910043CB0EC_Multicast;
 }
-// Method Definition Index: 48068
+// Method Definition Index: 48200
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24PostfixBurstDelegate_Invoke_mF7AE2691B72845D6EF95B1813AF85910043CB0EC (ComputeRanges_000003BCU24PostfixBurstDelegate_t732CAB02C407D48EE370B6C837F7A0893D97C34C* __this, int32_t ___0_workerThreadCount, int32_t ___1_batchSizeHint, int32_t ___2_totalLength, bool ___3_canExceedBatchSizeHint, NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* ___4_sections, NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* ___5_jobRanges, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
 	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, int32_t, int32_t, bool, NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085*, NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384*, const RuntimeMethod*);
 	((FunctionPointerType)__this->___invoke_impl)((Il2CppObject*)__this->___method_code, ___0_workerThreadCount, ___1_batchSizeHint, ___2_totalLength, ___3_canExceedBatchSizeHint, ___4_sections, ___5_jobRanges, reinterpret_cast<RuntimeMethod*>(__this->___method));
 }
-// Method Definition Index: 48069
+// Method Definition Index: 48201
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ComputeRanges_000003BCU24PostfixBurstDelegate_BeginInvoke_m155ED39F0C9AD74D38D4DAD12435A9E948423642 (ComputeRanges_000003BCU24PostfixBurstDelegate_t732CAB02C407D48EE370B6C837F7A0893D97C34C* __this, int32_t ___0_workerThreadCount, int32_t ___1_batchSizeHint, int32_t ___2_totalLength, bool ___3_canExceedBatchSizeHint, NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* ___4_sections, NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* ___5_jobRanges, AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___6_p, RuntimeObject* ___7_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9484,7 +10054,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ComputeRanges_000003BCU24Postf
 	__d_args[5] = Box(NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384_il2cpp_TypeInfo_var, &*___5_jobRanges);
 	return (RuntimeObject*)il2cpp_codegen_delegate_begin_invoke((RuntimeDelegate*)__this, __d_args, (RuntimeDelegate*)___6_p, (RuntimeObject*)___7_p);
 }
-// Method Definition Index: 48070
+// Method Definition Index: 48202
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24PostfixBurstDelegate_EndInvoke_m7D59831234B941497E5DB9FE886E942D109BCEC1 (ComputeRanges_000003BCU24PostfixBurstDelegate_t732CAB02C407D48EE370B6C837F7A0893D97C34C* __this, RuntimeObject* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9498,7 +10068,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24PostfixBurstDel
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48071
+// Method Definition Index: 48203
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24BurstDirectCall_ClearFunctionPointer_m59D2EBFC7CAC17DE845F5A54D599EB477A593DF5 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9513,7 +10083,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24BurstDirectCall
 		return;
 	}
 }
-// Method Definition Index: 48072
+// Method Definition Index: 48204
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24BurstDirectCall_GetFunctionPointerDiscard_mECA43C78A57386998E4E86BD8903FA7D35117213 (intptr_t* ___0_p, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9556,7 +10126,7 @@ IL_002a:
 		return;
 	}
 }
-// Method Definition Index: 48073
+// Method Definition Index: 48205
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t ComputeRanges_000003BCU24BurstDirectCall_GetFunctionPointer_mE8B842217AFF8ABE455035F0A91F85911E846622 (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -9570,7 +10140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t ComputeRanges_000003BCU24BurstDirect
 		return L_1;
 	}
 }
-// Method Definition Index: 48074
+// Method Definition Index: 48206
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ComputeRanges_000003BCU24BurstDirectCall_Invoke_mDB198920E178124FD43A083FA330272FFBF5905B (int32_t ___0_workerThreadCount, int32_t ___1_batchSizeHint, int32_t ___2_totalLength, bool ___3_canExceedBatchSizeHint, NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* ___4_sections, NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* ___5_jobRanges, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9635,22 +10205,22 @@ IL_0025:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48090
+// Method Definition Index: 48222
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JaggedBitSpan_get_isCreated_mDCBC578E4B22DA22D2F154A75D39911B2337BB2B (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:83>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		bool L_1;
 		L_1 = UnsafeList_1_get_IsCreated_m38E145533A1C3B745DFBA6EACD4D9F01C946C105_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 48091
+// Method Definition Index: 48223
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JaggedBitSpan_get_sectionCount_mFCF5850791F8289498BA8F04FE25CB3CE6AAC654 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:84>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		bool L_1;
 		L_1 = UnsafeList_1_get_IsCreated_m38E145533A1C3B745DFBA6EACD4D9F01C946C105_inline(L_0, NULL);
@@ -9671,32 +10241,32 @@ IL_000f:
 		return L_3;
 	}
 }
-// Method Definition Index: 48092
+// Method Definition Index: 48224
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t JaggedBitSpan_get_totalLength_m47FE0ADD44038447E70FBF8997D1DDE7FA92C0DC (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:85>
 		int32_t L_0 = __this->___m_TotalLength;
 		return L_0;
 	}
 }
-// Method Definition Index: 48093
+// Method Definition Index: 48225
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JaggedBitSpan_get_isEmpty_mE12A9177A62A4BF46DF59F38A242241D86B439E8 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:86>
 		int32_t L_0;
 		L_0 = JaggedBitSpan_get_totalLength_m47FE0ADD44038447E70FBF8997D1DDE7FA92C0DC_inline(__this, NULL);
 		return (bool)((((int32_t)L_0) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 48094
+// Method Definition Index: 48226
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tFDF3003B9F0EA90D9C5C0EA54446332F9D19C56B JaggedBitSpan_get_sections_m3D75722DA6EF5A6CC57EFADF1ACADDA2F9BC07D7 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeArray_1_tFDF3003B9F0EA90D9C5C0EA54446332F9D19C56B V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:87>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		bool L_1;
 		L_1 = UnsafeList_1_get_IsCreated_m38E145533A1C3B745DFBA6EACD4D9F01C946C105_inline(L_0, NULL);
@@ -9719,11 +10289,11 @@ IL_0017:
 		return L_4;
 	}
 }
-// Method Definition Index: 48095
+// Method Definition Index: 48227
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedBitSpan__ctor_m0ABD8B43D7DBE09852E34A893045395192FB3157 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, int32_t ___0_initialCapacity, int32_t ___1_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:91>
 		int32_t L_0 = ___0_initialCapacity;
 		int32_t L_1 = ___1_allocator;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_2;
@@ -9732,25 +10302,28 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedBitSpan__ctor_m0ABD8B43D7DBE09852E
 		memset((&L_3), 0, sizeof(L_3));
 		UnsafeList_1__ctor_m5F2D170E5B8C1CA6E43BAA94E6D3D27894F16379((&L_3), L_0, L_2, 0, NULL);
 		__this->___m_Sections = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:92>
 		__this->___m_TotalLength = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:93>
 		return;
 	}
 }
-// Method Definition Index: 48096
+// Method Definition Index: 48228
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedBitSpan_Dispose_m575B171FB1772FCDC309F6B7FB2E602EA76621AD (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:97>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		UnsafeList_1_Dispose_mCBEFCD32060A7CDD794BE61BF7F3C36DB9BA245D(L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:98>
 		return;
 	}
 }
-// Method Definition Index: 48097
+// Method Definition Index: 48229
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 JaggedBitSpan_Dispose_m8D39D74FB406A81191B8FE492E1E18AA02937CF8 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_jobHandle, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:102>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_1 = ___0_jobHandle;
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2;
@@ -9758,32 +10331,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE0
 		return L_2;
 	}
 }
-// Method Definition Index: 48098
+// Method Definition Index: 48230
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedBitSpan_Add_m36A2E549E4A36BD87D50E22CAFBBE1C8BC5D1078 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, NativeBitArray_t7D47863D3DFF1D41EE133D5107FFAF0D697BC00E* ___0_section, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:107>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		NativeBitArray_t7D47863D3DFF1D41EE133D5107FFAF0D697BC00E* L_1 = ___0_section;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 L_2;
 		L_2 = GPUResidentUtils_AsUnsafeBitArray_mC88826AB6F8514D1C1EB70C6C8EC0456BE35759F(L_1, NULL);
 		V_0 = L_2;
 		UnsafeList_1_Add_m4BC831F59FF6E5680DC5AEE351BB26287B45F09A_inline(L_0, (&V_0), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:108>
 		int32_t L_3 = __this->___m_TotalLength;
 		NativeBitArray_t7D47863D3DFF1D41EE133D5107FFAF0D697BC00E* L_4 = ___0_section;
 		int32_t L_5;
 		L_5 = NativeBitArray_get_Length_mB5180A2EBE04EB44BA61A02948591D6B1F074DC9_inline(L_4, NULL);
 		__this->___m_TotalLength = ((int32_t)il2cpp_codegen_add(L_3, L_5));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:109>
 		return;
 	}
 }
-// Method Definition Index: 48100
+// Method Definition Index: 48232
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 JaggedBitSpan_get_Item_mA9801785430DD6B7E72883B49DF062CA1C581D34 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:128>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		int32_t L_1 = ___0_index;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 L_2;
@@ -9791,29 +10366,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UnsafeBitArray_t74DFECCCA980372B6F29B9AA508AC
 		return L_2;
 	}
 }
-// Method Definition Index: 48101
+// Method Definition Index: 48233
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedBitSpan_set_Item_mF9299E755CB371D17378629790DF6AB4423ED136 (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, int32_t ___0_index, UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:131>
 		UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* L_0 = (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E*)(&__this->___m_Sections);
 		int32_t L_1 = ___0_index;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_2;
 		L_2 = UnsafeList_1_ElementAt_mDAF966E8D00DCDEEA3682A48C50DA5703E8E9CFD_inline(L_0, L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:132>
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 L_3 = ___1_value;
 		int32_t L_4 = L_3.___Length;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_5 = V_0;
 		int32_t L_6 = L_5->___Length;
 		V_1 = ((int32_t)il2cpp_codegen_subtract(L_4, L_6));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:134>
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_7 = V_0;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 L_8 = ___1_value;
 		*(UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)L_7 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:135>
 		int32_t L_9 = __this->___m_TotalLength;
 		int32_t L_10 = V_1;
 		__this->___m_TotalLength = ((int32_t)il2cpp_codegen_add(L_9, L_10));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:136>
 		return;
 	}
 }
@@ -9825,7 +10404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JaggedBitSpan_set_Item_mF9299E755CB371D1
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48103
+// Method Definition Index: 48235
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JaggedSpanExtensions_HasDuplicates_mA5C6FA73E0B466525C66221662FBB9A603589FF7 (JaggedSpan_1_tACDB14720FBAD8F1CA16EB5DF282E5F80B7EB9D0 ___0_jaggedSpan, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -9834,7 +10413,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JaggedSpanExtensions_HasDuplicates_mA5C6
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeHashSet_1_Add_mB166ABE54ACBD8FA5E16CE4C09FB7FCCBB5657A0_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	NativeHashSet_1_t764CF264AE254DF1D610EBCDB2FDBCE429E8FDF3 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	int32_t V_1 = 0;
@@ -9842,27 +10420,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool JaggedSpanExtensions_HasDuplicates_mA5C6
 	memset((&V_2), 0, sizeof(V_2));
 	int32_t V_3 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:151>
 		int32_t L_0;
 		L_0 = JaggedSpan_1_get_totalLength_mB40C1BC05784FB55F4261FEE9DFD50C250C94994_inline((&___0_jaggedSpan), NULL);
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_1;
 		L_1 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(2, NULL);
 		NativeHashSet_1__ctor_m2A05017907EADD3E08951FC26F887ECA3749F514((&V_0), L_0, L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:153>
 		V_1 = 0;
 		goto IL_004a;
 	}
 
 IL_0018:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:155>
 		int32_t L_2 = V_1;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_3;
 		L_3 = JaggedSpan_1_get_Item_m0D9916A63E4DB7A5ED7688E9BEF3623AED288C58((&___0_jaggedSpan), L_2, NULL);
 		V_2 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:157>
 		V_3 = 0;
 		goto IL_003c;
 	}
 
 IL_0025:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:159>
 		int32_t L_4 = V_3;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_5;
 		L_5 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&V_2))->___m_Buffer, L_4);
@@ -9874,17 +10457,20 @@ IL_0025:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:160>
 		return (bool)1;
 	}
 
 IL_0038:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:157>
 		int32_t L_7 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_7, 1));
 	}
 
 IL_003c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:157>
 		int32_t L_8 = V_3;
 		int32_t L_9;
 		L_9 = IL2CPP_NATIVEARRAY_GET_LENGTH(((&V_2))->___m_Length);
@@ -9894,12 +10480,14 @@ IL_003c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:153>
 		int32_t L_10 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_004a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:153>
 		int32_t L_11 = V_1;
 		int32_t L_12;
 		L_12 = JaggedSpan_1_get_sectionCount_m30E23BC0F8F4D2365568C2848BFE50786E8B30DC((&___0_jaggedSpan), NULL);
@@ -9909,6 +10497,7 @@ IL_004a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:164>
 		return (bool)0;
 	}
 }
@@ -9920,23 +10509,23 @@ IL_004a:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48104
+// Method Definition Index: 48236
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateFOVHalfAngle_mC898C822144EDD265331807564B08A69B0C83477 (float ___0_fieldOfView, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:10>
 		float L_0 = ___0_fieldOfView;
 		float L_1;
 		L_1 = tanf(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply((0.0174532924f), L_0)), (0.5f))));
 		return L_1;
 	}
 }
-// Method Definition Index: 48105
+// Method Definition Index: 48237
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateScreenRelativeMetricNoBias_m7B4E475A8D3B2DB91FC59D008FF21754EFF91CD9 (LODParameters_t54D2AA0FD8E53BCF51D7A42BC1A72FCA8C78A08A ___0_lodParams, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:15>
 		bool L_0;
 		L_0 = LODParameters_get_isOrthographic_mFF3B1AA8358A47BF1C39580E330440D5F07FD09C((&___0_lodParams), NULL);
 		if (!L_0)
@@ -9945,6 +10534,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateScreenRelati
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:17>
 		float L_1;
 		L_1 = LODParameters_get_orthoSize_m2A70701A6682F2B6BD70999BFA039C2857A2CDF8_inline((&___0_lodParams), NULL);
 		return ((float)il2cpp_codegen_multiply((2.0f), L_1));
@@ -9952,20 +10542,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateScreenRelati
 
 IL_0017:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:21>
 		float L_2;
 		L_2 = LODParameters_get_fieldOfView_mA9A4E1BBF2CD9ECA63A433EFC6A3D36EDE76CC9F_inline((&___0_lodParams), NULL);
 		float L_3;
 		L_3 = LODRenderingUtils_CalculateFOVHalfAngle_mC898C822144EDD265331807564B08A69B0C83477(L_2, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:22>
 		float L_4 = V_0;
 		return ((float)il2cpp_codegen_multiply((2.0f), L_4));
 	}
 }
-// Method Definition Index: 48106
+// Method Definition Index: 48238
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateMeshLodConstant_m2E8D806679F80D578D1B49C0A004D742B83B0042 (LODParameters_t54D2AA0FD8E53BCF51D7A42BC1A72FCA8C78A08A ___0_lodParams, float ___1_screenRelativeMetric, float ___2_meshLodThreshold, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:27>
 		float L_0 = ___2_meshLodThreshold;
 		float L_1 = ___1_screenRelativeMetric;
 		int32_t L_2;
@@ -9974,11 +10566,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateMeshLodConst
 		return ((float)(((float)il2cpp_codegen_multiply(L_0, L_1))/L_3));
 	}
 }
-// Method Definition Index: 48107
+// Method Definition Index: 48239
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculatePerspectiveDistance_mCF2D6802B8867080934633B981CC9749B48B147E (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_objPosition, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_camPosition, float ___2_sqrScreenRelativeMetric, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:32>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_objPosition;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_camPosition;
 		float L_2 = ___2_sqrScreenRelativeMetric;
@@ -9989,13 +10581,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculatePerspectiveD
 		return L_4;
 	}
 }
-// Method Definition Index: 48108
+// Method Definition Index: 48240
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateSqrPerspectiveDistance_mF050ADA4BADB90CC903419FDA4124CF1C4749CA8 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_objPosition, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_camPosition, float ___2_sqrScreenRelativeMetric, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:37>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_objPosition;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_camPosition;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
@@ -10007,11 +10599,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateSqrPerspecti
 		return ((float)il2cpp_codegen_multiply(L_3, L_4));
 	}
 }
-// Method Definition Index: 48109
+// Method Definition Index: 48241
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 LODRenderingUtils_GetWorldReferencePoint_mB73DE0BD3DF41D4594CB01CC090594C7057F2121 (LODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A* ___0_lodGroup, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:42>
 		LODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A* L_0 = ___0_lodGroup;
 		NullCheck(L_0);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
@@ -10026,13 +10618,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A
 		return L_4;
 	}
 }
-// Method Definition Index: 48110
+// Method Definition Index: 48242
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_GetWorldSpaceScale_mEB5418524BEA8374FABEAFE0392B3F6728DD1A39 (LODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A* ___0_lodGroup, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:47>
 		LODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A* L_0 = ___0_lodGroup;
 		NullCheck(L_0);
 		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1;
@@ -10041,30 +10633,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_GetWorldSpaceScale_mE
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
 		L_2 = Transform_get_lossyScale_mFF740DA4BE1489C6882CD2F3A37B7321176E5D07(L_1, NULL);
 		V_0 = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:48>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = V_0;
 		float L_4 = L_3.___x;
 		float L_5;
 		L_5 = fabsf(L_4);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:49>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
 		float L_7 = L_6.___y;
 		float L_8;
 		L_8 = fabsf(L_7);
 		float L_9;
 		L_9 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_5, L_8, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:50>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
 		float L_11 = L_10.___z;
 		float L_12;
 		L_12 = fabsf(L_11);
 		float L_13;
 		L_13 = Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline(L_9, L_12, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:51>
 		return L_13;
 	}
 }
-// Method Definition Index: 48111
+// Method Definition Index: 48243
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_GetWorldSpaceSize_m9D47A644A41926B6325DA1D690038561E6119017 (LODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A* ___0_lodGroup, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:56>
 		LODGroup_tA4C4F98D3F698143BC7529146AB31A3D2EF24D9A* L_0 = ___0_lodGroup;
 		float L_1;
 		L_1 = LODRenderingUtils_GetWorldSpaceScale_mEB5418524BEA8374FABEAFE0392B3F6728DD1A39(L_0, NULL);
@@ -10075,11 +10671,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_GetWorldSpaceSize_m9D
 		return ((float)il2cpp_codegen_multiply(L_1, L_3));
 	}
 }
-// Method Definition Index: 48112
+// Method Definition Index: 48244
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateLODDistance_m37BB5F6DED42AD36FF3AD3C214164C4CA43AE33E (float ___0_relativeScreenHeight, float ___1_size, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/LODRenderingUtils.cs:61>
 		float L_0 = ___1_size;
 		float L_1 = ___0_relativeScreenHeight;
 		return ((float)(L_0/L_1));
@@ -10101,55 +10697,55 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float LODRenderingUtils_CalculateLODDistance_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48115
+// Method Definition Index: 48247
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeHandleAllocator_get_length_m1E25F36559B87C273966B63600529D3C64DE342D (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:22>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_0 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_StructData);
 		int32_t L_1;
 		L_1 = UnsafeList_1_get_Item_mBC4A2DE7600592D19C522E98636E3EBA5BD43195_inline(L_0, 0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 48116
+// Method Definition Index: 48248
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_set_length_mB4213B26DA72BA413604BAE6CFAE46E3BCDB1078 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:22>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_0 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_StructData);
 		int32_t L_1 = ___0_value;
 		UnsafeList_1_set_Item_mC977C810FA45B1034C2E40F302183686DA163488_inline(L_0, 0, L_1, NULL);
 		return;
 	}
 }
-// Method Definition Index: 48117
+// Method Definition Index: 48249
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeHandleAllocator_get_freeCount_m2F17A9B310E51125B4D68D3BA2B73F1D6E6E679B (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:24>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_0 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_StructData);
 		int32_t L_1;
 		L_1 = UnsafeList_1_get_Item_mBC4A2DE7600592D19C522E98636E3EBA5BD43195_inline(L_0, 1, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 48118
+// Method Definition Index: 48250
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_set_freeCount_m33B746C980A84642CACD6A574005ECBDDFFA6C56 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:24>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_0 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_StructData);
 		int32_t L_1 = ___0_value;
 		UnsafeList_1_set_Item_mC977C810FA45B1034C2E40F302183686DA163488_inline(L_0, 1, L_1, NULL);
 		return;
 	}
 }
-// Method Definition Index: 48119
+// Method Definition Index: 48251
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeHandleAllocator_get_allocatedCount_mF904A260DA3208ECDB89DA423C228B8677779024 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:26>
 		bool L_0;
 		L_0 = NativeHandleAllocator_get_isValid_mBD2B6BF991598F49E25DEB5B4983F3EEB7FCF96C(__this, NULL);
 		if (L_0)
@@ -10170,18 +10766,18 @@ IL_000a:
 		return ((int32_t)il2cpp_codegen_subtract(L_1, L_2));
 	}
 }
-// Method Definition Index: 48120
+// Method Definition Index: 48252
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NativeHandleAllocator_get_isValid_mBD2B6BF991598F49E25DEB5B4983F3EEB7FCF96C (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:28>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_0 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_StructData);
 		bool L_1;
 		L_1 = UnsafeList_1_get_IsCreated_mC0641F39853C4C2F64D0DC2ED1AF36705EDF84D3_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 48121
+// Method Definition Index: 48253
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Initialize_m1079C477F61563CFD1A61BDA239F97D1A000CDF6 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, int32_t ___0_initialCapacity, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10191,18 +10787,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Initialize_m1079C4
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	int32_t V_2 = 0;
 	int32_t V_3 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:34>
 		int32_t L_0 = ___0_initialCapacity;
 		CHECKED_LOCAL_INIT(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit,(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_1;
 		L_1 = CoreUtils_DivRoundUp_mB2416E8A7B80E5FEFE6BC71F793370ED786F09E0(L_0, ((int32_t)32), NULL);
 		V_0 = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:36>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_2;
 		L_2 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(4, NULL);
 		UnsafeList_1__ctor_mD42CDE11A127D75EBF469CD294C47FBDAFB2A8E1((&V_1), 2, L_2, 0, NULL);
@@ -10212,6 +10809,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Initialize_m1079C4
 		UnsafeList_1_Add_m85A576BEF7AA86782D991B94FD9166080A9B4EAD_inline((&V_1), (&V_3), NULL);
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718 L_3 = V_1;
 		__this->___m_StructData = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:37>
 		int32_t L_4 = V_0;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_5;
 		L_5 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(4, NULL);
@@ -10219,6 +10817,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Initialize_m1079C4
 		memset((&L_6), 0, sizeof(L_6));
 		UnsafeList_1__ctor_m343116B4AB75174BD2660A8B46477B42C899F021((&L_6), L_4, L_5, 0, NULL);
 		__this->___m_FreeBitChunksDense = L_6;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:38>
 		int32_t L_7 = V_0;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_8;
 		L_8 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(4, NULL);
@@ -10226,14 +10825,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Initialize_m1079C4
 		memset((&L_9), 0, sizeof(L_9));
 		UnsafeList_1__ctor_mD42CDE11A127D75EBF469CD294C47FBDAFB2A8E1((&L_9), L_7, L_8, 0, NULL);
 		__this->___m_FreeChunkIndicesSparse = L_9;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:39>
 		return;
 	}
 }
-// Method Definition Index: 48122
+// Method Definition Index: 48254
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Dispose_mEAC63B15F2D1CCBE49ED7AFF23D905A32DA7C580 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:43>
 		bool L_0;
 		L_0 = NativeHandleAllocator_get_isValid_mBD2B6BF991598F49E25DEB5B4983F3EEB7FCF96C(__this, NULL);
 		if (!L_0)
@@ -10242,23 +10842,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Dispose_mEAC63B15F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:45>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_1 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_StructData);
 		UnsafeList_1_Dispose_m2ED0840C85ED637B40A51F16967EB8ADDE3905E0(L_1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:46>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_2 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		UnsafeList_1_Dispose_mC4B3F7FEEC732ED8A2C15FDC1E45566747755DDD(L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:47>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_3 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		UnsafeList_1_Dispose_m2ED0840C85ED637B40A51F16967EB8ADDE3905E0(L_3, NULL);
 	}
 
 IL_0029:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 48123
+// Method Definition Index: 48255
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeHandleAllocator_Allocate_m075B5C20B1A3CE80E3EE461AF810ADF47795A932 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -10267,6 +10870,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeHandleAllocator_Allocate_m075B5
 	int32_t G_B4_0 = 0;
 	int32_t G_B3_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:55>
 		int32_t L_0;
 		L_0 = NativeHandleAllocator_get_freeCount_m2F17A9B310E51125B4D68D3BA2B73F1D6E6E679B(__this, NULL);
 		if (L_0)
@@ -10275,6 +10879,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeHandleAllocator_Allocate_m075B5
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:58>
 		int32_t L_1;
 		L_1 = NativeHandleAllocator_get_length_m1E25F36559B87C273966B63600529D3C64DE342D(__this, NULL);
 		V_3 = L_1;
@@ -10286,32 +10891,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NativeHandleAllocator_Allocate_m075B5
 
 IL_001a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:63>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_4 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_5;
 		L_5 = UnsafeList_1_get_Length_m21A12CBF7AEDD7715DE76B206A59F1E7243587A1_inline(L_4, NULL);
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_5, 1));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:64>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_6 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_7 = V_0;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_8;
 		L_8 = UnsafeList_1_get_Item_m2C21651FC990BA680F41730798D407DC1BE04456_inline(L_6, L_7, NULL);
 		V_1 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:67>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_9 = V_1;
 		uint32_t L_10 = L_9.___freeBits;
 		int32_t L_11;
 		L_11 = math_tzcnt_m9318C63D3F5FC4DE0F7ACB372307134237D52DA9_inline(L_10, NULL);
 		V_2 = L_11;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:68>
 		uint32_t* L_12 = (uint32_t*)(&(&V_1)->___freeBits);
 		uint32_t* L_13 = L_12;
 		int32_t L_14 = ((int32_t)*(L_13));
 		int32_t L_15 = V_2;
 		*(((int32_t*)L_13)) = ((int32_t)(L_14&((~((int32_t)(1<<((int32_t)(L_15&((int32_t)31)))))))));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:69>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_16 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_17 = V_0;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_18 = V_1;
 		UnsafeList_1_set_Item_mDEC0A358FE020EEBA8715A69EFE38BC83F6AF933_inline(L_16, L_17, L_18, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:71>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_19 = V_1;
 		int32_t L_20 = L_19.___chunk;
 		int32_t L_21 = V_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:74>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_22 = V_1;
 		uint32_t L_23 = L_22.___freeBits;
 		if (L_23)
@@ -10322,10 +10934,12 @@ IL_001a:
 		G_B3_0 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_20, ((int32_t)32))), L_21));
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:76>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_24 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_25 = V_1;
 		int32_t L_26 = L_25.___chunk;
 		UnsafeList_1_set_Item_mC977C810FA45B1034C2E40F302183686DA163488_inline(L_24, L_26, (-1), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:77>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_27 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_28 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_29;
@@ -10336,16 +10950,17 @@ IL_001a:
 
 IL_009e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:80>
 		int32_t L_30;
 		L_30 = NativeHandleAllocator_get_freeCount_m2F17A9B310E51125B4D68D3BA2B73F1D6E6E679B(__this, NULL);
 		NativeHandleAllocator_set_freeCount_m33B746C980A84642CACD6A574005ECBDDFFA6C56(__this, ((int32_t)il2cpp_codegen_subtract(L_30, 1)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:82>
 		return G_B4_0;
 	}
 }
-// Method Definition Index: 48124
+// Method Definition Index: 48256
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Free_m4B62B96F82B1E2ED91BF360A63FA751A1087A069 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, int32_t ___0_handle, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	uint32_t V_2 = 0;
@@ -10356,12 +10971,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Free_m4B62B96F82B1
 	FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:91>
 		int32_t L_0 = ___0_handle;
 		V_0 = ((int32_t)(L_0/((int32_t)32)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:92>
 		int32_t L_1 = ___0_handle;
 		V_1 = ((int32_t)(L_1&((int32_t)31)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:93>
 		int32_t L_2 = V_1;
 		V_2 = ((int32_t)(1<<((int32_t)(L_2&((int32_t)31)))));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:97>
 		int32_t L_3 = V_0;
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_4 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		int32_t L_5;
@@ -10372,6 +10991,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Free_m4B62B96F82B1
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:99>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_6 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		V_4 = (-1);
 		int32_t L_7 = V_0;
@@ -10379,12 +10999,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_Free_m4B62B96F82B1
 		int32_t L_9;
 		L_9 = UnsafeList_1_get_Length_mEA927D1405F8410976953A49C12817C90D673A4B_inline(L_8, NULL);
 		UnsafeList_1_AddReplicate_mC8BDF1D2036FF4EC356B18D2FA3657623BDC8104(L_6, (&V_4), ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_subtract(L_7, L_9)), 1)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:100>
 		V_3 = (-1);
 		goto IL_004f;
 	}
 
 IL_0042:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:104>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_10 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		int32_t L_11 = V_0;
 		int32_t L_12;
@@ -10394,6 +11016,7 @@ IL_0042:
 
 IL_004f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:107>
 		int32_t L_13 = V_3;
 		if ((((int32_t)L_13) == ((int32_t)(-1))))
 		{
@@ -10401,16 +11024,19 @@ IL_004f:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:109>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_14 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_15 = V_3;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_16;
 		L_16 = UnsafeList_1_get_Item_m2C21651FC990BA680F41730798D407DC1BE04456_inline(L_14, L_15, NULL);
 		V_5 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:112>
 		uint32_t* L_17 = (uint32_t*)(&(&V_5)->___freeBits);
 		uint32_t* L_18 = L_17;
 		int32_t L_19 = ((int32_t)*(L_18));
 		uint32_t L_20 = V_2;
 		*(((int32_t*)L_18)) = ((int32_t)(L_19|(int32_t)L_20));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:113>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_21 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_22 = V_3;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_23 = V_5;
@@ -10420,12 +11046,14 @@ IL_004f:
 
 IL_007d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:117>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_24 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		int32_t L_25 = V_0;
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_26 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_27;
 		L_27 = UnsafeList_1_get_Length_m21A12CBF7AEDD7715DE76B206A59F1E7243587A1_inline(L_26, NULL);
 		UnsafeList_1_set_Item_mC977C810FA45B1034C2E40F302183686DA163488_inline(L_24, L_25, L_27, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:118>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_28 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_29 = V_0;
 		uint32_t L_30 = V_2;
@@ -10438,13 +11066,15 @@ IL_007d:
 
 IL_00aa:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:121>
 		int32_t L_32;
 		L_32 = NativeHandleAllocator_get_freeCount_m2F17A9B310E51125B4D68D3BA2B73F1D6E6E679B(__this, NULL);
 		NativeHandleAllocator_set_freeCount_m33B746C980A84642CACD6A574005ECBDDFFA6C56(__this, ((int32_t)il2cpp_codegen_add(L_32, 1)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:122>
 		return;
 	}
 }
-// Method Definition Index: 48125
+// Method Definition Index: 48257
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_TrimLengthImpl_m94B8FA7917012282C21961F302F1B1CC54867207 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10454,7 +11084,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_TrimLengthImpl_m94
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -10465,6 +11094,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_TrimLengthImpl_m94
 	int32_t V_6 = 0;
 	int32_t V_7 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:126>
 		bool L_0;
 		L_0 = NativeHandleAllocator_get_isValid_mBD2B6BF991598F49E25DEB5B4983F3EEB7FCF96C(__this, NULL);
 		if (!L_0)
@@ -10483,14 +11113,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_TrimLengthImpl_m94
 
 IL_0010:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:127>
 		return;
 	}
 
 IL_0011:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:129>
 		int32_t L_2;
 		L_2 = NativeHandleAllocator_get_length_m1E25F36559B87C273966B63600529D3C64DE342D(__this, NULL);
 		V_0 = ((int32_t)(((int32_t)il2cpp_codegen_subtract(L_2, 1))/((int32_t)32)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:131>
 		int32_t L_3 = V_0;
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_4 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		int32_t L_5;
@@ -10501,11 +11134,13 @@ IL_0011:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:132>
 		return;
 	}
 
 IL_002e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:134>
 		int32_t L_6;
 		L_6 = NativeHandleAllocator_get_length_m1E25F36559B87C273966B63600529D3C64DE342D(__this, NULL);
 		int32_t L_7 = V_0;
@@ -10513,8 +11148,10 @@ IL_002e:
 		int32_t L_8;
 		L_8 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(((int32_t)il2cpp_codegen_subtract(L_6, ((int32_t)il2cpp_codegen_multiply(((int32_t)32), L_7)))), 0, NULL);
 		V_1 = L_8;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:135>
 		int32_t L_9 = V_1;
 		V_2 = ((int32_t)il2cpp_codegen_subtract(((int32_t)32), L_9));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:136>
 		int32_t L_10 = V_2;
 		V_3 = ((int32_t)((uint32_t)(-1)>>((int32_t)(L_10&((int32_t)31)))));
 		goto IL_013d;
@@ -10522,11 +11159,13 @@ IL_002e:
 
 IL_0051:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:140>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_11 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		int32_t L_12 = V_0;
 		int32_t L_13;
 		L_13 = UnsafeList_1_get_Item_mBC4A2DE7600592D19C522E98636E3EBA5BD43195_inline(L_11, L_12, NULL);
 		V_4 = L_13;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:142>
 		int32_t L_14 = V_4;
 		if ((!(((uint32_t)L_14) == ((uint32_t)(-1)))))
 		{
@@ -10534,16 +11173,19 @@ IL_0051:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:143>
 		return;
 	}
 
 IL_0065:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:145>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_15 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_16 = V_4;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_17;
 		L_17 = UnsafeList_1_get_Item_m2C21651FC990BA680F41730798D407DC1BE04456_inline(L_15, L_16, NULL);
 		V_5 = L_17;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:148>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_18 = V_5;
 		uint32_t L_19 = L_18.___freeBits;
 		uint32_t L_20 = V_3;
@@ -10551,6 +11193,7 @@ IL_0065:
 		L_21 = math_lzcnt_mCD77943688E8533316BC0238E5B9344B6433E3C0_inline(((int32_t)(((~((int32_t)L_19)))&(int32_t)L_20)), NULL);
 		int32_t L_22 = V_2;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_21, L_22));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:149>
 		uint32_t* L_23 = (uint32_t*)(&(&V_5)->___freeBits);
 		uint32_t* L_24 = L_23;
 		int32_t L_25 = ((int32_t)*(L_24));
@@ -10559,6 +11202,7 @@ IL_0065:
 		int32_t L_28 = V_6;
 		uint32_t L_29 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((int64_t)((uint64_t)L_27>>((int32_t)(L_28&((int32_t)63))))),NULL));
 		*(((int32_t*)L_24)) = ((int32_t)(L_25&(int32_t)L_29));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:151>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_30 = V_5;
 		uint32_t L_31 = L_30.___freeBits;
 		if (L_31)
@@ -10567,6 +11211,7 @@ IL_0065:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:153>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_32 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_33 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_34;
@@ -10575,13 +11220,16 @@ IL_0065:
 		L_35 = UnsafeList_1_get_Item_m2C21651FC990BA680F41730798D407DC1BE04456_inline(L_32, ((int32_t)il2cpp_codegen_subtract(L_34, 1)), NULL);
 		int32_t L_36 = L_35.___chunk;
 		V_7 = L_36;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:154>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_37 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_38 = V_4;
 		UnsafeList_1_RemoveAtSwapBack_mF237696756AEA9DC21A82FD1CB687B7DF2F2DA41(L_37, L_38, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:155>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_39 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		int32_t L_40 = V_7;
 		int32_t L_41 = V_4;
 		UnsafeList_1_set_Item_mC977C810FA45B1034C2E40F302183686DA163488_inline(L_39, L_40, L_41, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:156>
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_42 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* L_43 = (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718*)(&__this->___m_FreeChunkIndicesSparse);
 		int32_t L_44;
@@ -10592,6 +11240,7 @@ IL_0065:
 
 IL_00fa:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:160>
 		UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* L_45 = (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600*)(&__this->___m_FreeBitChunksDense);
 		int32_t L_46 = V_4;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_47 = V_5;
@@ -10600,14 +11249,17 @@ IL_00fa:
 
 IL_0109:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:163>
 		int32_t L_48;
 		L_48 = NativeHandleAllocator_get_length_m1E25F36559B87C273966B63600529D3C64DE342D(__this, NULL);
 		int32_t L_49 = V_6;
 		NativeHandleAllocator_set_length_mB4213B26DA72BA413604BAE6CFAE46E3BCDB1078(__this, ((int32_t)il2cpp_codegen_subtract(L_48, L_49)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:164>
 		int32_t L_50;
 		L_50 = NativeHandleAllocator_get_freeCount_m2F17A9B310E51125B4D68D3BA2B73F1D6E6E679B(__this, NULL);
 		int32_t L_51 = V_6;
 		NativeHandleAllocator_set_freeCount_m33B746C980A84642CACD6A574005ECBDDFFA6C56(__this, ((int32_t)il2cpp_codegen_subtract(L_50, L_51)), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:167>
 		int32_t L_52 = V_6;
 		int32_t L_53 = V_1;
 		if ((((int32_t)L_52) >= ((int32_t)L_53)))
@@ -10616,11 +11268,13 @@ IL_0109:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:168>
 		return;
 	}
 
 IL_012d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:170>
 		int32_t L_54 = V_1;
 		if ((((int32_t)L_54) >= ((int32_t)((int32_t)32))))
 		{
@@ -10628,19 +11282,24 @@ IL_012d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:172>
 		V_1 = ((int32_t)32);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:173>
 		V_2 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:174>
 		V_3 = (-1);
 	}
 
 IL_0139:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:177>
 		int32_t L_55 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_subtract(L_55, 1));
 	}
 
 IL_013d:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:138>
 		int32_t L_56 = V_0;
 		if ((((int32_t)L_56) >= ((int32_t)0)))
 		{
@@ -10648,21 +11307,25 @@ IL_013d:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:179>
 		return;
 	}
 }
-// Method Definition Index: 48126
+// Method Definition Index: 48258
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_TrimLength_m703EADA90FB996706896530574B4555E40C4CD20 (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:182>
 		V_0 = __this;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:183>
 		NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* L_0 = V_0;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B*,intptr_t,false,false>(L_0,NULL));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:185>
 		NativeHandleAllocatorBurst_TrimLength_m9D454FC81AAE9FBCAC0DD2536AEA48755B530ACE((NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B*)L_1, NULL);
 		uintptr_t L_2 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		V_0 = (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:187>
 		return;
 	}
 }
@@ -10674,15 +11337,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocator_TrimLength_m703EAD
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48127
+// Method Definition Index: 48259
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FreeBitsChunk__ctor_m5F5766BC0C0ABC7DC50EBF9D99BB60A5F27CA273 (FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* __this, int32_t ___0_chunk, uint32_t ___1_freeBits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:196>
 		int32_t L_0 = ___0_chunk;
 		__this->___chunk = L_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:197>
 		uint32_t L_1 = ___1_freeBits;
 		__this->___freeBits = L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:198>
 		return;
 	}
 }
@@ -10694,11 +11359,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FreeBitsChunk__ctor_m5F5766BC0C0ABC7DC50
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48128
+// Method Definition Index: 48260
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocatorBurst_TrimLength_m9D454FC81AAE9FBCAC0DD2536AEA48755B530ACE (NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* ___0_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/NativeHandleAllocator.cs:205>
 		NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B* L_0 = ___0_allocator;
 		NativeHandleAllocator_TrimLengthImpl_m94B8FA7917012282C21961F302F1B1CC54867207((NativeHandleAllocator_t47E1DB0A5AB93147ABE2C4AE681132799EE2022B*)L_0, NULL);
 		return;
@@ -10712,33 +11377,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeHandleAllocatorBurst_TrimLength_m9
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48129
+// Method Definition Index: 48261
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParallelBitArray_get_Length_m82FE0E2AC9FAB29DA67E28FFAEA04EB642955B08 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:17>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
 }
-// Method Definition Index: 48130
+// Method Definition Index: 48262
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParallelBitArray_get_IsCreated_m31B6CFD3C95548F523C3D074463B827B7CD7A535 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:21>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_0 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		bool L_1;
 		L_1 = NativeArray_1_get_IsCreated_m515E3293906739ED5CE99626F8DCCE21A479CAD9_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 48131
+// Method Definition Index: 48263
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray__ctor_m7BB9EA31D2DF48FD4BE5D8773C539A76C5D4E6E4 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_length, int32_t ___1_allocator, int32_t ___2_options, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:26>
 		int32_t L_0 = ___1_allocator;
 		__this->___m_Allocator = L_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:27>
 		int32_t L_1 = ___0_length;
 		int32_t L_2 = ___1_allocator;
 		int32_t L_3 = ___2_options;
@@ -10746,12 +11412,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray__ctor_m7BB9EA31D2DF48FD
 		memset((&L_4), 0, sizeof(L_4));
 		NativeArray_1__ctor_mA4F6CB5955011F4319940C36A0CE4CAB8975AAFB((&L_4), ((int32_t)(((int32_t)il2cpp_codegen_add(L_1, ((int32_t)63)))/((int32_t)64))), L_2, L_3, NULL);
 		__this->___m_Bits = L_4;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:28>
 		int32_t L_5 = ___0_length;
 		__this->___m_Length = L_5;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:29>
 		return;
 	}
 }
-// Method Definition Index: 48132
+// Method Definition Index: 48264
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Dispose_m24CBECA125F3D0090E9786E6AF56CB2E6DE452C6 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10760,11 +11428,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Dispose_m24CBECA125F3D0
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_mD66AB1D64109774FDAE0802A3D9333942CAA6E86_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:33>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_0 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		NativeArray_1_Dispose_mD66AB1D64109774FDAE0802A3D9333942CAA6E86(L_0, NativeArray_1_Dispose_mD66AB1D64109774FDAE0802A3D9333942CAA6E86_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:34>
 		__this->___m_Length = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:35>
 		return;
 	}
 }
@@ -10774,7 +11444,7 @@ IL2CPP_EXTERN_C  void ParallelBitArray_Dispose_m24CBECA125F3D0090E9786E6AF56CB2E
 	_thisAdjusted = il2cpp_codegen_get_raw_data<ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317>(__this);
 	ParallelBitArray_Dispose_m24CBECA125F3D0090E9786E6AF56CB2E6DE452C6(_thisAdjusted, method);
 }
-// Method Definition Index: 48133
+// Method Definition Index: 48265
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Dispose_m3806D56E9788D3C69BD6C6985C6E2F949A89F9B7 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 ___0_inputDeps, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10783,17 +11453,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Dispose_m3806D56E9788D3
 		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NativeArray_1_Dispose_mB18965992CDB10BD25CFE8799C531C4FC075EE0B_RuntimeMethod_var);
 		s_Il2CppMethodInitialized = true;
 	}
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:39>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_0 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_1 = ___0_inputDeps;
 		JobHandle_t5DF5F99902FED3C801A81C05205CEA6CE039EF08 L_2;
 		L_2 = NativeArray_1_Dispose_mB18965992CDB10BD25CFE8799C531C4FC075EE0B(L_0, L_1, NativeArray_1_Dispose_mB18965992CDB10BD25CFE8799C531C4FC075EE0B_RuntimeMethod_var);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:40>
 		__this->___m_Length = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:41>
 		return;
 	}
 }
-// Method Definition Index: 48134
+// Method Definition Index: 48266
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Resize_mA268182EEF9B41198BFC3780A74CF12D9B232011 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_newLength, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -10804,7 +11476,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Resize_mA268182EEF9B411
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -10817,8 +11488,10 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Resize_mA268182EEF9B411
 	NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* V_8 = NULL;
 	int32_t V_9 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:45>
 		int32_t L_0 = __this->___m_Length;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:46>
 		int32_t L_1 = ___0_newLength;
 		int32_t L_2 = V_0;
 		if ((!(((uint32_t)L_1) == ((uint32_t)L_2))))
@@ -10827,17 +11500,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Resize_mA268182EEF9B411
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:47>
 		return;
 	}
 
 IL_000c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:49>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_3 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int32_t L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_3)->___m_Length);
 		V_1 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:50>
 		int32_t L_5 = ___0_newLength;
 		V_2 = ((int32_t)(((int32_t)il2cpp_codegen_add(L_5, ((int32_t)63)))/((int32_t)64)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:51>
 		int32_t L_6 = V_2;
 		int32_t L_7 = V_1;
 		if ((((int32_t)L_6) == ((int32_t)L_7)))
@@ -10846,9 +11523,11 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:53>
 		int32_t L_8 = V_2;
 		int32_t L_9 = __this->___m_Allocator;
 		NativeArray_1__ctor_mA4F6CB5955011F4319940C36A0CE4CAB8975AAFB((&V_4), L_8, L_9, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:54>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_10 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		bool L_11;
 		L_11 = NativeArray_1_get_IsCreated_m515E3293906739ED5CE99626F8DCCE21A479CAD9_inline(L_10, NULL);
@@ -10858,46 +11537,54 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:56>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_12 = __this->___m_Bits;
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_13 = V_4;
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_14 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int32_t L_15;
 		L_15 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_14)->___m_Length);
 		NativeArray_1_Copy_mC516499825EDF1C479F5BF04C5AD2F16E2C43E8D(L_12, L_13, L_15, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:57>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_16 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		NativeArray_1_Dispose_mD66AB1D64109774FDAE0802A3D9333942CAA6E86(L_16, NativeArray_1_Dispose_mD66AB1D64109774FDAE0802A3D9333942CAA6E86_RuntimeMethod_var);
 	}
 
 IL_0063:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:59>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_17 = V_4;
 		__this->___m_Bits = L_17;
 	}
 
 IL_006b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:63>
 		int32_t L_18 = V_0;
 		int32_t L_19 = ___0_newLength;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_20;
 		L_20 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_18, L_19, NULL);
 		V_3 = L_20;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:64>
 		int32_t L_21 = V_1;
 		int32_t L_22 = V_2;
 		int32_t L_23;
 		L_23 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_21, L_22, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:65>
 		V_5 = L_23;
 		goto IL_00c7;
 	}
 
 IL_007e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:67>
 		int32_t L_24 = V_3;
 		int32_t L_25 = V_5;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_26;
 		L_26 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(((int32_t)il2cpp_codegen_subtract(L_24, ((int32_t)il2cpp_codegen_multiply(((int32_t)64), L_25)))), 0, NULL);
 		V_6 = L_26;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:68>
 		int32_t L_27 = V_6;
 		if ((((int32_t)L_27) >= ((int32_t)((int32_t)64))))
 		{
@@ -10905,10 +11592,12 @@ IL_007e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:70>
 		int64_t L_28 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		int32_t L_29 = V_6;
 		int64_t L_30 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		V_7 = ((int64_t)il2cpp_codegen_subtract(((int64_t)(L_28<<((int32_t)(L_29&((int32_t)63))))), L_30));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:71>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_31 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		V_8 = L_31;
 		int32_t L_32 = V_5;
@@ -10925,12 +11614,14 @@ IL_007e:
 
 IL_00c1:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:65>
 		int32_t L_39 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_39, 1));
 	}
 
 IL_00c7:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:65>
 		int32_t L_40 = V_5;
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_41 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int32_t L_42;
@@ -10941,15 +11632,16 @@ IL_00c7:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:74>
 		int32_t L_43 = ___0_newLength;
 		__this->___m_Length = L_43;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:75>
 		return;
 	}
 }
-// Method Definition Index: 48135
+// Method Definition Index: 48267
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Set_mEDB30931801E1F71F11F62CCB23F3537EEE0F1EA (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_index, bool ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int64_t* V_1 = NULL;
 	uint64_t V_2 = 0;
@@ -10959,17 +11651,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_Set_mEDB30931801E1F71F1
 	int64_t V_6 = 0;
 	uint64_t G_B3_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:83>
 		int32_t L_0 = ___0_index;
 		V_0 = ((int32_t)(L_0>>6));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:84>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_1 = __this->___m_Bits;
 		void* L_2;
 		L_2 = NativeArrayUnsafeUtility_GetUnsafePtr_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mA00A801E46239C4AF570A95998D1304800BB4493_inline(L_1, NULL);
 		V_1 = (int64_t*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:86>
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		int32_t L_4 = ___0_index;
 		V_2 = ((int64_t)(L_3<<((int32_t)(((int32_t)(L_4&((int32_t)63)))&((int32_t)63)))));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:87>
 		uint64_t L_5 = V_2;
 		V_3 = ((~((int64_t)L_5)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:88>
 		bool L_6 = ___1_value;
 		if (L_6)
 		{
@@ -10995,16 +11692,19 @@ IL_0026:
 
 IL_0028:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:93>
 		int64_t* L_9 = V_1;
 		int32_t L_10 = V_0;
 		intptr_t L_11 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_10,NULL));
 		int64_t L_12;
 		L_12 = Interlocked_Read_m5AE4A3AB140FB3DFDEA62768428A26C4062DEACF((int64_t*)((int64_t*)il2cpp_codegen_add((intptr_t)L_9, ((intptr_t)il2cpp_codegen_multiply(L_11, 8)))), NULL);
 		V_5 = L_12;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:94>
 		int64_t L_13 = V_5;
 		int64_t L_14 = V_3;
 		int64_t L_15 = V_4;
 		V_6 = ((int64_t)(((int64_t)(L_13&L_14))|L_15));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:95>
 		int64_t* L_16 = V_1;
 		int32_t L_17 = V_0;
 		intptr_t L_18 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_17,NULL));
@@ -11019,26 +11719,31 @@ IL_0028:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:97>
 		return;
 	}
 }
-// Method Definition Index: 48136
+// Method Definition Index: 48268
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParallelBitArray_Get_m250C22A6191BAF4C5B314EFAF451E391D251F2B0 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int64_t* V_1 = NULL;
 	int64_t V_2 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:105>
 		int32_t L_0 = ___0_index;
 		V_0 = ((int32_t)(L_0>>6));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:106>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_1 = __this->___m_Bits;
 		void* L_2;
 		L_2 = NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m83D60DC24F744BAE654BA72391E71FC4119E5D0C_inline(L_1, NULL);
 		V_1 = (int64_t*)L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:108>
 		int64_t L_3 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		int32_t L_4 = ___0_index;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:109>
 		V_2 = ((int64_t)(L_3<<((int32_t)(((int32_t)(L_4&((int32_t)63)))&((int32_t)63)))));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:110>
 		int64_t* L_5 = V_1;
 		int32_t L_6 = V_0;
 		intptr_t L_7 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_6,NULL));
@@ -11048,11 +11753,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParallelBitArray_Get_m250C22A6191BAF4C5B
 		return (bool)((!(((uint64_t)((int64_t)(L_8&L_9))) <= ((uint64_t)L_10)))? 1 : 0);
 	}
 }
-// Method Definition Index: 48137
+// Method Definition Index: 48269
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t ParallelBitArray_GetChunk_m7303392F0138448DF74E7A709F38B500B9461ED2 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_chunk_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:116>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_0 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int32_t L_1 = ___0_chunk_index;
 		int64_t L_2;
@@ -11060,28 +11765,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t ParallelBitArray_GetChunk_m7303392F0
 		return L_2;
 	}
 }
-// Method Definition Index: 48138
+// Method Definition Index: 48270
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_SetChunk_m48943193199714BCF0925DD8E14C8EB651885629 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_chunk_index, uint64_t ___1_chunk_bits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:121>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_0 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int32_t L_1 = ___0_chunk_index;
 		uint64_t L_2 = ___1_chunk_bits;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int64_t, (L_0)->___m_Buffer, L_1, ((int64_t)L_2));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:122>
 		return;
 	}
 }
-// Method Definition Index: 48139
+// Method Definition Index: 48271
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t ParallelBitArray_InterlockedReadChunk_m19B068CDEB9686FE2DD8A42BF99D2011EEAFA84F (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_chunk_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t* V_0 = NULL;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:126>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_0 = __this->___m_Bits;
 		void* L_1;
 		L_1 = NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m83D60DC24F744BAE654BA72391E71FC4119E5D0C_inline(L_0, NULL);
 		V_0 = (int64_t*)L_1;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:127>
 		int64_t* L_2 = V_0;
 		int32_t L_3 = ___0_chunk_index;
 		intptr_t L_4 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_3,NULL));
@@ -11090,14 +11797,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t ParallelBitArray_InterlockedReadChun
 		return L_5;
 	}
 }
-// Method Definition Index: 48140
+// Method Definition Index: 48272
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_InterlockedOrChunk_m51A85AD8A6A6FFD317303DEABA6B9797B79CE658 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_chunk_index, uint64_t ___1_chunk_bits, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int64_t* V_0 = NULL;
 	int64_t V_1 = 0;
 	int64_t V_2 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:132>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_0 = __this->___m_Bits;
 		void* L_1;
 		L_1 = NativeArrayUnsafeUtility_GetUnsafePtr_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_mA00A801E46239C4AF570A95998D1304800BB4493_inline(L_0, NULL);
@@ -11106,15 +11813,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_InterlockedOrChunk_m51A
 
 IL_000c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:137>
 		int64_t* L_2 = V_0;
 		int32_t L_3 = ___0_chunk_index;
 		intptr_t L_4 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_3,NULL));
 		int64_t L_5;
 		L_5 = Interlocked_Read_m5AE4A3AB140FB3DFDEA62768428A26C4062DEACF((int64_t*)((int64_t*)il2cpp_codegen_add((intptr_t)L_2, ((intptr_t)il2cpp_codegen_multiply(L_4, 8)))), NULL);
 		V_1 = L_5;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:138>
 		int64_t L_6 = V_1;
 		uint64_t L_7 = ___1_chunk_bits;
 		V_2 = ((int64_t)(L_6|(int64_t)L_7));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:139>
 		int64_t* L_8 = V_0;
 		int32_t L_9 = ___0_chunk_index;
 		intptr_t L_10 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_9,NULL));
@@ -11129,49 +11839,53 @@ IL_000c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:140>
 		return;
 	}
 }
-// Method Definition Index: 48141
+// Method Definition Index: 48273
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParallelBitArray_ChunkCount_mE27E6F3D861AF09C5B31BD7F3964796B26A9C3B5 (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:144>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_0 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_0)->___m_Length);
 		return L_1;
 	}
 }
-// Method Definition Index: 48142
+// Method Definition Index: 48274
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317 ParallelBitArray_GetSubArray_m45E14868BB90EC98D0467ABDA3DAD1BD4BFC49DD (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_length, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:149>
 		il2cpp_codegen_initobj((&V_0), sizeof(ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:150>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_0 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int32_t L_1 = ___0_length;
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_2;
 		L_2 = NativeArray_1_GetSubArray_m5CF5B4B8D01930DCE8D9BA85EAF496202827B945(L_0, 0, ((int32_t)(((int32_t)il2cpp_codegen_add(L_1, ((int32_t)63)))/((int32_t)64))), NULL);
 		(&V_0)->___m_Bits = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:151>
 		int32_t L_3 = ___0_length;
 		(&V_0)->___m_Length = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:152>
 		ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317 L_4 = V_0;
 		return L_4;
 	}
 }
-// Method Definition Index: 48143
+// Method Definition Index: 48275
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 ParallelBitArray_GetBitsArray_m31F100FDDB1EA0FE4E1592768ED14B843D0DD73D (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:157>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3 L_0 = __this->___m_Bits;
 		return L_0;
 	}
 }
-// Method Definition Index: 48144
+// Method Definition Index: 48276
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_FillZeroes_mDAE3DE6ACB91DE00B5DC5D50415B7A0F938A08BB (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, int32_t ___0_length, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11181,7 +11895,6 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_FillZeroes_mDAE3DE6ACB9
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int64_t V_2 = 0;
@@ -11189,21 +11902,26 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_FillZeroes_mDAE3DE6ACB9
 	NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* V_4 = NULL;
 	int32_t V_5 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:162>
 		int32_t L_0 = ___0_length;
 		int32_t L_1 = __this->___m_Length;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_2;
 		L_2 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_0, L_1, NULL);
 		___0_length = L_2;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:163>
 		int32_t L_3 = ___0_length;
 		V_0 = ((int32_t)(L_3/((int32_t)64)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:164>
 		int32_t L_4 = ___0_length;
 		V_1 = ((int32_t)(L_4&((int32_t)63)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:166>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_5 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		int64_t L_6 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(0,NULL));
 		V_2 = L_6;
 		int32_t L_7 = V_0;
 		ArrayExtensions_FillArray_TisInt64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3_m72A7C554A4C751E902F08D4CB99FD9D06CAAF9E2(L_5, (&V_2), 0, L_7, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:168>
 		int32_t L_8 = V_1;
 		if ((((int32_t)L_8) <= ((int32_t)0)))
 		{
@@ -11211,10 +11929,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_FillZeroes_mDAE3DE6ACB9
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:170>
 		int64_t L_9 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		int32_t L_10 = V_1;
 		int64_t L_11 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(1,NULL));
 		V_3 = ((int64_t)il2cpp_codegen_subtract(((int64_t)(L_9<<((int32_t)(L_10&((int32_t)63))))), L_11));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:171>
 		NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3* L_12 = (NativeArray_1_t25F6CEC65DB0532CB91E2B2890FF6C2D52A210A3*)(&__this->___m_Bits);
 		V_4 = L_12;
 		int32_t L_13 = V_0;
@@ -11231,6 +11951,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParallelBitArray_FillZeroes_mDAE3DE6ACB9
 
 IL_0059:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:173>
 		return;
 	}
 }
@@ -11242,21 +11963,21 @@ IL_0059:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48145
+// Method Definition Index: 48277
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParallelSortExtensions_GetBucketIndex_m59A772ACE45802E9CB4E3F3779CE15335FDF1725 (int32_t ___0_value, int32_t ___1_radix, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:41>
 		int32_t L_0 = ___0_value;
 		int32_t L_1 = ___1_radix;
 		return ((int32_t)(((int32_t)(L_0>>((int32_t)(((int32_t)il2cpp_codegen_multiply(L_1, 8))&((int32_t)31)))))&((int32_t)255)));
 	}
 }
-// Method Definition Index: 48146
+// Method Definition Index: 48278
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParallelSortExtensions_GetBucketIndex_mE4EAA948DCD4F163066FAA8A5B2B1D0F09775E01 (uint64_t ___0_value, int32_t ___1_radix, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:46>
 		uint64_t L_0 = ___0_value;
 		int32_t L_1 = ___1_radix;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)255),NULL));
@@ -11280,10 +12001,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ParallelSortExtensions_GetBucketIndex
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48153
+// Method Definition Index: 48285
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void RadixSortPrefixSumJob_Execute_mF1969BD6160F81BA429AF74A8944935FC83BC551 (RadixSortPrefixSumJob_tB66E0848187F3DC6F5EB22FABD8D1E92852B5E90* IL2CPP_PARAMETER_RESTRICT __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -11292,21 +12012,26 @@ IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void RadixSortPrefixSumJob_E
 	NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* V_5 = NULL;
 	int32_t V_6 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:293>
 		int32_t L_0 = ___0_index;
 		V_0 = ((int32_t)il2cpp_codegen_multiply(L_0, ((int32_t)16)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:294>
 		int32_t L_1 = V_0;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_1, ((int32_t)16)));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:296>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_2 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___indicesSum);
 		int32_t L_3 = ___0_index;
 		int32_t L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_2)->___m_Buffer, L_3);
 		V_2 = L_4;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:298>
 		V_3 = 0;
 		goto IL_0057;
 	}
 
 IL_001b:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:300>
 		int32_t L_5 = V_0;
 		V_4 = L_5;
 		goto IL_004e;
@@ -11314,8 +12039,10 @@ IL_001b:
 
 IL_0020:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:302>
 		int32_t L_6 = V_3;
 		int32_t L_7 = V_4;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:303>
 		NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C* L_8 = (NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C*)(&__this->___indices);
 		V_5 = L_8;
 		V_6 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_multiply(L_6, ((int32_t)256))), L_7));
@@ -11327,12 +12054,14 @@ IL_0020:
 		L_13 = IL2CPP_NATIVEARRAY_GET_ITEM(int32_t, (L_11)->___m_Buffer, L_12);
 		int32_t L_14 = V_2;
 		IL2CPP_NATIVEARRAY_SET_ITEM(int32_t, (L_9)->___m_Buffer, L_10, (((int32_t)il2cpp_codegen_add(L_13, L_14))));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:300>
 		int32_t L_15 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_004e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:300>
 		int32_t L_16 = V_4;
 		int32_t L_17 = V_1;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -11341,12 +12070,14 @@ IL_004e:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:298>
 		int32_t L_18 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:298>
 		int32_t L_19 = V_3;
 		int32_t L_20 = __this->___jobsCount;
 		if ((((int32_t)L_19) < ((int32_t)L_20)))
@@ -11355,6 +12086,7 @@ IL_0057:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelSortExtensions.cs:306>
 		return;
 	}
 }
@@ -11372,7 +12104,7 @@ IL2CPP_EXTERN_C  void RadixSortPrefixSumJob_Execute_mF1969BD6160F81BA429AF74A894
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48155
+// Method Definition Index: 48287
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__15867191014387474753_CreateJobReflectionData_m61B92F5EF70DF366B7640CA4487293699C2E2A18 (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11483,7 +12215,7 @@ IL_00c5:
 		return;
 	}
 }
-// Method Definition Index: 48156
+// Method Definition Index: 48288
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__15867191014387474753_EarlyInit_mCAFBD6F04F7737F01B0CA94B81910948BEB121CB (const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11500,7 +12232,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void __JobReflectionRegistrationOutput__15867
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48157
+// Method Definition Index: 48289
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoresAccessChecksToAttribute__ctor_m238DEC22DE35E5B6DC9348F96A89C1CE29E6C185 (IgnoresAccessChecksToAttribute_tD3327D97F7B3E0BD34BC746CD5978F7C3EBB27C6* __this, String_t* ___0_p, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11512,7 +12244,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IgnoresAccessChecksToAttribute__ctor_m23
 		return;
 	}
 }
-// Method Definition Index: 48158
+// Method Definition Index: 48290
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoresAccessChecksToAttribute_get_AssemblyName_m731F2545358793AD98C1EC304F56A0F535544B28 (IgnoresAccessChecksToAttribute_tD3327D97F7B3E0BD34BC746CD5978F7C3EBB27C6* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -11529,7 +12261,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* IgnoresAccessChecksToAttribute_get_
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 48159
+// Method Definition Index: 48291
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U24BurstDirectCallInitializer_Initialize_mDEDEEFEB21BD345F172B9A16BF0A65DDCCCC4A4F (const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -11551,11 +12283,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U24BurstDirectCallInitializer_Initialize
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-// Method Definition Index: 31569
+// Method Definition Index: 31602
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 ProfilerMarker_Auto_m133FA724EB95D16187B37D2C8A501D7E989B1F8D_inline (ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:162>
 		intptr_t L_0 = __this->___m_Ptr;
 		AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139 L_1;
 		memset((&L_1), 0, sizeof(L_1));
@@ -11563,11 +12295,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR AutoScope_tFB983697E28885CB10FFDB
 		return L_1;
 	}
 }
-// Method Definition Index: 31573
+// Method Definition Index: 31606
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope_Dispose_mED763F3F51261EF8FB79DB32CD06E0A3F6C40481_inline (AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:153>
 		intptr_t L_0 = __this->___m_Ptr;
 		bool L_1;
 		L_1 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_0, 0, NULL);
@@ -11577,38 +12309,40 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope_Dispose_mED763F3F5
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:154>
 		intptr_t L_2 = __this->___m_Ptr;
 		ProfilerUnsafeUtility_EndSample_mFDB4EFB160A9CB817D2F8ED21B88693616B27409(L_2, NULL);
 	}
 
 IL_001d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:155>
 		return;
 	}
 }
-// Method Definition Index: 48129
+// Method Definition Index: 48261
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ParallelBitArray_get_Length_m82FE0E2AC9FAB29DA67E28FFAEA04EB642955B08_inline (ParallelBitArray_t6A6C5FD3CF042F579F506A60067805B45B280317* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/ParallelBitArray.cs:17>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
 }
-// Method Definition Index: 47167
+// Method Definition Index: 47299
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t GPUInstanceUploadData_get_uploadDataUIntSize_m78F1C15C46186B0616E010B8ABE4B00D5780CB95_inline (GPUInstanceUploadData_t85D9703A5D569631949FB6F6815934B14265701B* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/CoreDataSystems/GPUInstanceDataBuffer.cs:659>
 		int32_t L_0 = __this->___m_UploadDataUIntSize;
 		return L_0;
 	}
 }
-// Method Definition Index: 57272
+// Method Definition Index: 57441
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_max_m5EE58D9462EC2A39BDE97B0C27BB14CF4A0DB651_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:988>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) > ((int32_t)L_1)))
@@ -11627,11 +12361,11 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 31568
+// Method Definition Index: 31601
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_m1ABCD93A91921BC399578CA41D6DA7FEF664EA15_inline (ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD* __this, ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC ___0_category, String_t* ___1_name, uint16_t ___2_flags, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:66>
 		String_t* L_0 = ___1_name;
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_1 = ___0_category;
 		uint16_t L_2;
@@ -11640,50 +12374,51 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_m1ABCD9
 		intptr_t L_4;
 		L_4 = ProfilerUnsafeUtility_CreateMarker_mC5E1AAB8CC1F0342065DF85BA3334445ED754E64(L_0, L_2, L_3, 0, NULL);
 		__this->___m_Ptr = L_4;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 47726
+// Method Definition Index: 47858
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* GPUResidentContext_get_instanceDataSystem_m66C3AD633C02AB0D90EE1D22DFA2ACD539D23C84_inline (GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/GPUResidentContext.cs:21>
 		InstanceDataSystem_tC6D72AB1BF62EAE1F6A83946CD2949D74EAC6F8F* L_0 = __this->___m_InstanceDataSystem;
 		return L_0;
 	}
 }
-// Method Definition Index: 47730
+// Method Definition Index: 47862
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* GPUResidentContext_get_batcher_mF4E4C965396F7699F15CE0ADD331CB9C0A5214CE_inline (GPUResidentContext_t3AE45FC9DB139395A9F8A54B02ADBF2ED6CF0309* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/GPUResidentContext.cs:25>
 		InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* L_0 = __this->___m_InstanceCullingBatcher;
 		return L_0;
 	}
 }
-// Method Definition Index: 47003
+// Method Definition Index: 47135
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A InstanceCullingBatcher_get_materialMap_m0D0C4900C2E6868C26963CB26BB5115AA9458E39_inline (InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Batching/InstanceCullingBatcher.cs:126>
 		NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A L_0 = __this->___m_MaterialMap;
 		return L_0;
 	}
 }
-// Method Definition Index: 47004
+// Method Definition Index: 47136
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F InstanceCullingBatcher_get_meshMap_mA9386418C72C57388831009D7482405BA6EF9E78_inline (InstanceCullingBatcher_tF7D6B377AB7FA3912737949C058C08068D1E1A16* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Batching/InstanceCullingBatcher.cs:127>
 		NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F L_0 = __this->___m_MeshMap;
 		return L_0;
 	}
 }
-// Method Definition Index: 31567
+// Method Definition Index: 31600
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_m5958260A54C3A7F358A71AACDF47BA28178A5AB7_inline (ProfilerMarker_tA256E18DA86EDBC5528CE066FC91C96EE86501AD* __this, ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC ___0_category, String_t* ___1_name, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:42>
 		String_t* L_0 = ___1_name;
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_1 = ___0_category;
 		uint16_t L_2;
@@ -11691,13 +12426,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ProfilerMarker__ctor_m595826
 		intptr_t L_3;
 		L_3 = ProfilerUnsafeUtility_CreateMarker_mC5E1AAB8CC1F0342065DF85BA3334445ED754E64(L_0, L_2, 0, 0, NULL);
 		__this->___m_Ptr = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:43>
 		return;
 	}
 }
-// Method Definition Index: 47975
+// Method Definition Index: 48107
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WorldProcessorBurst_ClassifyMaterialsU24BurstManaged_mBDAF4375C60EB10EAC16A0D4499F3B85F5E68764_inline (NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* ___0_materialMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_allChangedMaterials, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_allDestroyedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_supportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___4_unsupportedChangedMaterials, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___5_destroyedMaterials, NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* ___6_supportedChangedMaterialDatas, int32_t ___7_allocator, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	Enumerator_tBDECD9E8DE672E33BAA72A6CB665098B9A80D7D2 V_1;
@@ -11718,9 +12453,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WorldProcessorBurst_Classify
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_9;
 	memset((&V_9), 0, sizeof(V_9));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:20>
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_0;
 		L_0 = AllocatorHandle_op_Implicit_mDCF4431F31BB4A09438AE644785C4273F86B2B8D(2, NULL);
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&V_0), ((int32_t)16), L_0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:22>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_1 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_2 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_1);
 		V_2 = L_2;
@@ -11746,9 +12483,11 @@ FINALLY_004e:
 
 IL_0020_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:22>
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_4;
 				L_4 = Enumerator_get_Current_m082904A72B094229815F426574539DC310D61BB0_inline((&V_1), NULL);
 				V_3 = L_4;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:24>
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* L_5 = ___0_materialMap;
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A L_6 = (*(NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A*)L_5);
 				V_4 = L_6;
@@ -11761,11 +12500,13 @@ IL_0020_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:25>
 				NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391((&V_0), (&V_3), NULL);
 			}
 
 IL_0043_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:22>
 				bool L_9;
 				L_9 = Enumerator_MoveNext_m19B83B8A8391A6A1F2D8EAC3F6778052BAFE745B_inline((&V_1), NULL);
 				if (L_9)
@@ -11789,6 +12530,7 @@ IL_0043_1:
 
 IL_005c:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:28>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_10 = ___3_supportedChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_11 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_12 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_11);
@@ -11802,6 +12544,7 @@ IL_005c:
 		memset((&L_16), 0, sizeof(L_16));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_16), L_13, L_15, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_10 = L_16;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:29>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_17 = ___4_unsupportedChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_18 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_19 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_18);
@@ -11815,6 +12558,7 @@ IL_005c:
 		memset((&L_23), 0, sizeof(L_23));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_23), L_20, L_22, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_17 = L_23;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:30>
 		NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* L_24 = ___6_supportedChangedMaterialDatas;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_25 = ___1_allChangedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_26 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_25);
@@ -11828,6 +12572,7 @@ IL_005c:
 		memset((&L_30), 0, sizeof(L_30));
 		NativeList_1__ctor_mE77E89042ED54480729B0116E86CA944E314BC07((&L_30), L_27, L_29, NULL);
 		*(NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6*)L_24 = L_30;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:32>
 		bool L_31;
 		L_31 = NativeList_1_get_IsEmpty_m1C4854E5EB1E7D90F0DAB822D99E675670F89265_inline((&V_0), NULL);
 		if (L_31)
@@ -11836,18 +12581,25 @@ IL_005c:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:34>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_32 = ___4_unsupportedChangedMaterials;
 		int32_t L_33;
 		L_33 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_32, L_33, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:35>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_34 = ___3_supportedChangedMaterials;
 		int32_t L_35;
 		L_35 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_34, L_35, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:36>
 		NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* L_36 = ___6_supportedChangedMaterialDatas;
 		int32_t L_37;
 		L_37 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		NativeList_1_Resize_mCAB947FFC59061090D4F328DAE3C962E749D6C10(L_36, L_37, 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:39>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:40>
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:41>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_38;
 		L_38 = NativeList_1_AsArray_mA7540549A871EB4546D28C2F5C316AE221776953((&V_0), NULL);
 		V_2 = L_38;
@@ -11874,14 +12626,17 @@ IL_005c:
 		int32_t L_49;
 		L_49 = GPUDrivenProcessor_ClassifyMaterials_m1962D8042347DF1EA4B87F0533B81041A8CC1BB3(L_39, L_42, L_45, L_48, NULL);
 		V_5 = L_49;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:43>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_50 = ___4_unsupportedChangedMaterials;
 		int32_t L_51 = V_5;
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_50, L_51, 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:44>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_52 = ___3_supportedChangedMaterials;
 		int32_t L_53;
 		L_53 = NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline((&V_0), NULL);
 		int32_t L_54 = V_5;
 		NativeList_1_Resize_mAB840565B43A44BC172A02CBCE4BF426E5F155E4(L_52, ((int32_t)il2cpp_codegen_subtract(L_53, L_54)), 1, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:45>
 		NativeList_1_tBF5BF0202FBD62AB9236DF4A855D5F325FEB70B6* L_55 = ___6_supportedChangedMaterialDatas;
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_56 = ___3_supportedChangedMaterials;
 		int32_t L_57;
@@ -11891,6 +12646,7 @@ IL_005c:
 
 IL_0164:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:48>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_58 = ___5_destroyedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_59 = ___2_allDestroyedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_60 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_59);
@@ -11904,6 +12660,7 @@ IL_0164:
 		memset((&L_64), 0, sizeof(L_64));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_64), L_61, L_63, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_58 = L_64;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:50>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_65 = ___2_allDestroyedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_66 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_65);
 		V_2 = L_66;
@@ -11929,9 +12686,11 @@ FINALLY_01e5:
 
 IL_0196_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:50>
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_68;
 				L_68 = Enumerator_get_Current_m082904A72B094229815F426574539DC310D61BB0_inline((&V_1), NULL);
 				V_9 = L_68;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:53>
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A* L_69 = ___0_materialMap;
 				NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A L_70 = (*(NativeParallelHashMap_2_t58C72D076FED97638113E10AF6E193C9DCBD0B9A*)L_69);
 				V_4 = L_70;
@@ -11944,6 +12703,7 @@ IL_0196_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:59>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_73 = ___3_supportedChangedMaterials;
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_74 = (*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_73);
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_75 = V_9;
@@ -11955,6 +12715,7 @@ IL_0196_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:63>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_77 = ___4_unsupportedChangedMaterials;
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53 L_78 = (*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_77);
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_79 = V_9;
@@ -11966,12 +12727,14 @@ IL_0196_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:66>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_81 = ___5_destroyedMaterials;
 				NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391(L_81, (&V_9), NULL);
 			}
 
 IL_01da_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:50>
 				bool L_82;
 				L_82 = Enumerator_MoveNext_m19B83B8A8391A6A1F2D8EAC3F6778052BAFE745B_inline((&V_1), NULL);
 				if (L_82)
@@ -11995,13 +12758,13 @@ IL_01da_1:
 
 IL_01f3:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:68>
 		return;
 	}
 }
-// Method Definition Index: 47976
+// Method Definition Index: 48108
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnlyUsedMeshesU24BurstManaged_mCDDEAB4AD50E4BE8A48362EF67C6D841FCBFE1B0_inline (NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* ___0_meshMap, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___1_changedMeshes, int32_t ___2_allocator, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_usedMeshes, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Enumerator_tBDECD9E8DE672E33BAA72A6CB665098B9A80D7D2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 V_1;
@@ -12011,6 +12774,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnly
 	NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F V_3;
 	memset((&V_3), 0, sizeof(V_3));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:76>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_0 = ___3_usedMeshes;
 		int32_t L_1 = ___2_allocator;
 		AllocatorHandle_t3CA09720B1F89F91A8DDBA95E74C28A1EC3E3148 L_2;
@@ -12019,6 +12783,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindOnly
 		memset((&L_3), 0, sizeof(L_3));
 		NativeList_1__ctor_m7A55DB517EA1184085D15B8C40F247DC918A77C5((&L_3), ((int32_t)16), L_2, NULL);
 		*(NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53*)L_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:78>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_4 = ___1_changedMeshes;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_5 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_4);
 		V_1 = L_5;
@@ -12044,9 +12809,11 @@ FINALLY_0050:
 
 IL_0024_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:78>
 				EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_7;
 				L_7 = Enumerator_get_Current_m082904A72B094229815F426574539DC310D61BB0_inline((&V_0), NULL);
 				V_2 = L_7;
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:80>
 				NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F* L_8 = ___0_meshMap;
 				NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F L_9 = (*(NativeParallelHashMap_2_t27FECE1C9E432CC2F1C7DDE6E3CB5D2B56A08B2F*)L_8);
 				V_3 = L_9;
@@ -12059,12 +12826,14 @@ IL_0024_1:
 				}
 			}
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:81>
 				NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_12 = ___3_usedMeshes;
 				NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391(L_12, (&V_2), NULL);
 			}
 
 IL_0045_1:
 			{
+				//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:78>
 				bool L_13;
 				L_13 = Enumerator_MoveNext_m19B83B8A8391A6A1F2D8EAC3F6778052BAFE745B_inline((&V_0), NULL);
 				if (L_13)
@@ -12088,13 +12857,13 @@ IL_0045_1:
 
 IL_005e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:83>
 		return;
 	}
 }
-// Method Definition Index: 47977
+// Method Definition Index: 48109
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindUnsupportedRenderersU24BurstManaged_mA6856FB22898B27C2F980DB8ED44623CD4803B1F_inline (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___0_unsupportedMaterials, NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* ___1_materialArrays, NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* ___2_renderers, NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* ___3_unsupportedRenderers, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	EmbeddedArray32_1_tB435A10C3DB5E0B01F53C5CF569FEF40BB061A96 V_1;
 	memset((&V_1), 0, sizeof(V_1));
@@ -12108,12 +12877,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void WorldProcessorBurst_FindUnsu
 	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 V_6;
 	memset((&V_6), 0, sizeof(V_6));
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:91>
 		V_0 = 0;
 		goto IL_0063;
 	}
 
 IL_0004:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:93>
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* L_0 = ___1_materialArrays;
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0 L_1 = (*(NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0*)L_0);
 		V_3 = L_1;
@@ -12121,6 +12892,7 @@ IL_0004:
 		EmbeddedArray32_1_tB435A10C3DB5E0B01F53C5CF569FEF40BB061A96 L_3;
 		L_3 = IL2CPP_NATIVEARRAY_GET_ITEM(EmbeddedArray32_1_tB435A10C3DB5E0B01F53C5CF569FEF40BB061A96, ((&V_3))->___m_Buffer, L_2);
 		V_1 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:94>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_4 = ___2_renderers;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_5 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_4);
 		V_4 = L_5;
@@ -12128,16 +12900,19 @@ IL_0004:
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_7;
 		L_7 = IL2CPP_NATIVEARRAY_GET_ITEM(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8, ((&V_4))->___m_Buffer, L_6);
 		V_2 = L_7;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:96>
 		V_5 = 0;
 		goto IL_0054;
 	}
 
 IL_002a:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:98>
 		int32_t L_8 = V_5;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_9;
 		L_9 = EmbeddedArray32_1_get_Item_m49A247D2C6DB1034041300109FC4C9F1EEA08A6F((&V_1), L_8, NULL);
 		V_6 = L_9;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:100>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_10 = ___0_unsupportedMaterials;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_11 = (*(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)L_10);
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_12 = V_6;
@@ -12149,19 +12924,23 @@ IL_002a:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:102>
 		NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* L_14 = ___3_unsupportedRenderers;
 		NativeList_1_Add_m68BF3D984FBD889D22B85B576BBFCAF634299391(L_14, (&V_2), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:103>
 		goto IL_005f;
 	}
 
 IL_004e:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:96>
 		int32_t L_15 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0054:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:96>
 		int32_t L_16 = V_5;
 		int32_t L_17;
 		L_17 = EmbeddedArray32_1_get_Length_m9BDCC734C8518E08B89B31C3A9609B2A9553C342_inline((&V_1), NULL);
@@ -12173,12 +12952,14 @@ IL_0054:
 
 IL_005f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:91>
 		int32_t L_18 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_18, 1));
 	}
 
 IL_0063:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:91>
 		int32_t L_19 = V_0;
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0* L_20 = ___1_materialArrays;
 		NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0 L_21 = (*(NativeArray_1_tE06046CB21C61D0B22B1DF474FEA5E94B0A6C3E0*)L_20);
@@ -12191,14 +12972,15 @@ IL_0063:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/SceneProcessors/WorldProcessorBurst.cs:107>
 		return;
 	}
 }
-// Method Definition Index: 57476
+// Method Definition Index: 57646
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Subtraction_m02B9CF36A91E85EAE65E50FF659D757EDEA69BBB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:305>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -12217,11 +12999,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 57475
+// Method Definition Index: 57645
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Addition_mC349C0195C3FFECEBF0230C47E918FE081BD52D5_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:283>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -12240,20 +13022,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 32248
+// Method Definition Index: 32285
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_center_m5B05F81CB835EB6DD8628FDA24B638F477984DC3_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:71>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Center;
 		return L_0;
 	}
 }
-// Method Definition Index: 33888
+// Method Definition Index: 33924
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E Vector3_op_Implicit_m84B84B836A61183ACDFDAB332DABD979B96A07D2_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/math_unity_conversion.cs:62>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_v;
@@ -12266,20 +13048,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_6;
 	}
 }
-// Method Definition Index: 32252
+// Method Definition Index: 32289
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Bounds_get_extents_mFE6DC407FCE2341BE2C750CB554055D211281D25_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:85>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Extents;
 		return L_0;
 	}
 }
-// Method Definition Index: 33887
+// Method Definition Index: 33923
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Implicit_m67D7F2AD018B7F0B44E10CF164D63A4FB32E6B7D_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/math_unity_conversion.cs:54>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_v;
@@ -12292,31 +13074,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 32249
+// Method Definition Index: 32286
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_center_m891869DD5B1BEEE2D17907BBFB7EB79AAE44884B_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:72>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
 		__this->___m_Center = L_0;
 		return;
 	}
 }
-// Method Definition Index: 32253
+// Method Definition Index: 32290
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Bounds_set_extents_m09496358547B86A93EFE7BE6371E7A6FE937C46F_inline (Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Bounds.cs:86>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_value;
 		__this->___m_Extents = L_0;
 		return;
 	}
 }
-// Method Definition Index: 57542
+// Method Definition Index: 57711
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float4_get_xyz_m6848FE61F00E22FC4D7B715B5FF376A2C0E4A17C_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:3008>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float L_2 = __this->___z;
@@ -12326,11 +13108,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 57474
+// Method Definition Index: 57644
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mC79BD4297F69F575AD02670E1D6C35F08D08E3D3_inline (float ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:275>
 		float L_0 = ___0_lhs;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___1_rhs;
 		float L_2 = L_1.___x;
@@ -12346,13 +13128,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_9;
 	}
 }
-// Method Definition Index: 57335
+// Method Definition Index: 57503
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_cross_m02964A6197D7839679A32B9F049F0F629A98D448_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float3_t7600B73F092B37F484B12910A5269F30C778D31E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3824>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1;
 		L_1 = float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline((&___1_y), NULL);
@@ -12371,11 +13153,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_7;
 	}
 }
-// Method Definition Index: 57296
+// Method Definition Index: 57466
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E647712ED6733601C6C50B64CB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1968>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_y;
@@ -12391,39 +13173,42 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_mE75259AAF8C3A9E64
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 57523
+// Method Definition Index: 57692
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_mC309050955FBC7C245F81FE18CDB8010BBA2ECFA_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_xyz, float ___1_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:119>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_xyz;
 		float L_1 = L_0.___x;
 		__this->___x = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:120>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___0_xyz;
 		float L_3 = L_2.___y;
 		__this->___y = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:121>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_4 = ___0_xyz;
 		float L_5 = L_4.___z;
 		__this->___z = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:122>
 		float L_6 = ___1_w;
 		__this->___w = L_6;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:123>
 		return;
 	}
 }
-// Method Definition Index: 57252
+// Method Definition Index: 57419
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint32_t math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:351>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float*,intptr_t,false,false>((&___0_x),NULL));
 		int32_t L_1 = ((int32_t)*(((uint32_t*)L_0)));
 		return L_1;
 	}
 }
-// Method Definition Index: 33800
+// Method Definition Index: 33836
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Matrix4x4_get_Item_m771C2EE3A3BFFBAC9F2AD07FFCAAF6146C1BE92A_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
 		int32_t L_0 = ___0_index;
 		switch (L_0)
@@ -12500,111 +13285,127 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Matrix4x4_get_Item_m771C2EE
 
 IL_0048:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:116>
 		float L_1 = __this->___m00;
 		return L_1;
 	}
 
 IL_004f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:117>
 		float L_2 = __this->___m10;
 		return L_2;
 	}
 
 IL_0056:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:118>
 		float L_3 = __this->___m20;
 		return L_3;
 	}
 
 IL_005d:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:119>
 		float L_4 = __this->___m30;
 		return L_4;
 	}
 
 IL_0064:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:120>
 		float L_5 = __this->___m01;
 		return L_5;
 	}
 
 IL_006b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:121>
 		float L_6 = __this->___m11;
 		return L_6;
 	}
 
 IL_0072:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:122>
 		float L_7 = __this->___m21;
 		return L_7;
 	}
 
 IL_0079:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:123>
 		float L_8 = __this->___m31;
 		return L_8;
 	}
 
 IL_0080:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:124>
 		float L_9 = __this->___m02;
 		return L_9;
 	}
 
 IL_0087:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:125>
 		float L_10 = __this->___m12;
 		return L_10;
 	}
 
 IL_008e:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:126>
 		float L_11 = __this->___m22;
 		return L_11;
 	}
 
 IL_0095:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:127>
 		float L_12 = __this->___m32;
 		return L_12;
 	}
 
 IL_009c:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:128>
 		float L_13 = __this->___m03;
 		return L_13;
 	}
 
 IL_00a3:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:129>
 		float L_14 = __this->___m13;
 		return L_14;
 	}
 
 IL_00aa:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:130>
 		float L_15 = __this->___m23;
 		return L_15;
 	}
 
 IL_00b1:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:131>
 		float L_16 = __this->___m33;
 		return L_16;
 	}
 
 IL_00b8:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:133>
 		IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82* L_17 = (IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var)));
 		IndexOutOfRangeException__ctor_mFD06819F05B815BE2D6E826D4E04F4C449D0A425(L_17, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralB83E1A510F8DAB47223281C434CB405EC6E6D9B8)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix4x4_get_Item_m771C2EE3A3BFFBAC9F2AD07FFCAAF6146C1BE92A_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 33810
+// Method Definition Index: 33846
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
@@ -12635,6 +13436,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 
 IL_001b:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:299>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
 		float L_1 = __this->___m00;
 		(&V_0)->___x = L_1;
@@ -12650,6 +13452,7 @@ IL_001b:
 
 IL_0059:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:300>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
 		float L_6 = __this->___m01;
 		(&V_0)->___x = L_6;
@@ -12665,6 +13468,7 @@ IL_0059:
 
 IL_0097:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:301>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
 		float L_11 = __this->___m02;
 		(&V_0)->___x = L_11;
@@ -12680,6 +13484,7 @@ IL_0097:
 
 IL_00d5:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:302>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
 		float L_16 = __this->___m03;
 		(&V_0)->___x = L_16;
@@ -12695,18 +13500,19 @@ IL_00d5:
 
 IL_0113:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:304>
 		IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82* L_21 = (IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var)));
 		IndexOutOfRangeException__ctor_mFD06819F05B815BE2D6E826D4E04F4C449D0A425(L_21, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6FC8A3409851599FCC995B0B63300CE4AA4839CD)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_21, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118_RuntimeMethod_var)));
 	}
 }
-// Method Definition Index: 34093
+// Method Definition Index: 34129
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 Vector4_op_UnaryNegation_mE451F7AD9633EB555659025C54DE0A15AE436283_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_a, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:367>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3));
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -12724,13 +13530,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector4_t58B63D32F48C0DBF50DE2C60
 		return L_8;
 	}
 }
-// Method Definition Index: 34100
+// Method Definition Index: 34136
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector4_op_Implicit_m0217ADDC8CADDB93ACBABB17A50207698DAB0071_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector4.cs:457>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_0 = ___0_v;
 		float L_1 = L_0.___x;
@@ -12745,20 +13551,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_6;
 	}
 }
-// Method Definition Index: 32283
+// Method Definition Index: 32320
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Plane_get_normal_mA161D94E6F7327BC111007C880B76E1731729EFB_inline (Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:23>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Normal;
 		return L_0;
 	}
 }
-// Method Definition Index: 33855
+// Method Definition Index: 33891
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A32FA7D3C02AC42E5BC7095A5D52_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:461>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_rhs;
@@ -12774,20 +13580,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_mBB86BB940AA0A3
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 32284
+// Method Definition Index: 32321
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Plane_get_distance_m2D50D2C23E2D9438272F876878015B38DAF5ED30_inline (Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:29>
 		float L_0 = __this->___m_Distance;
 		return L_0;
 	}
 }
-// Method Definition Index: 57323
+// Method Definition Index: 57491
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7799280C2D6D1C9AACAFED6E1FA_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3619>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -12797,11 +13603,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_length_m9ECDA4F2A6E3F7
 		return L_3;
 	}
 }
-// Method Definition Index: 57533
+// Method Definition Index: 57702
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Division_m21F8B2D9C70D6FF07AEB1D7C5EB950FF38B9E472_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:403>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -12820,11 +13626,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_12;
 	}
 }
-// Method Definition Index: 57262
+// Method Definition Index: 57431
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A math_isnan_m5523E33A46C07C48AC951E13E046DADCA7880654_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:701>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_0, NULL);
@@ -12835,11 +13641,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28
 		return L_3;
 	}
 }
-// Method Definition Index: 57338
+// Method Definition Index: 57506
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool math_any_mB8E05F748420A29CFA7126C42C93108F520C1A41_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3948>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = ___0_x;
 		bool L_1 = L_0.___x;
 		if (L_1)
@@ -12874,37 +13680,42 @@ IL_001f:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 32286
+// Method Definition Index: 32323
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Plane__ctor_mACA7F957A13DD97953808B8E0CF95EAD7D39463E_inline (Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_inNormal, float ___1_d, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:61>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Normal);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___0_inNormal;
 		float L_2 = L_1.___x;
 		L_0->___x = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:62>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_3 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Normal);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_inNormal;
 		float L_5 = L_4.___y;
 		L_3->___y = L_5;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:63>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_6 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Normal);
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7 = ___0_inNormal;
 		float L_8 = L_7.___z;
 		L_6->___z = L_8;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:64>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_9 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Normal);
 		Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline(L_9, NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:66>
 		float L_10 = ___1_d;
 		__this->___m_Distance = L_10;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:67>
 		return;
 	}
 }
-// Method Definition Index: 33812
+// Method Definition Index: 33848
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Matrix4x4_GetPosition_m9C2F34474967E47C83886A2EC335DFE37B563E80_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Matrix4x4.cs:324>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		float L_0 = __this->___m03;
 		(&V_0)->___x = L_0;
@@ -12916,11 +13727,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_3;
 	}
 }
-// Method Definition Index: 32288
+// Method Definition Index: 32325
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Plane_GetDistanceToPoint_m43E27525BB203513B13EF35F8EDB3785CA4AE6DC_inline (Plane_tB7D8CC6F7AACF5F3AA483AF005C1102A8577BC0C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_point, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Geometry/Plane.cs:260>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Normal);
 		float L_1;
 		L_1 = Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline(L_0, (&___0_point), NULL);
@@ -12928,11 +13739,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Plane_GetDistanceToPoint_m4
 		return ((float)il2cpp_codegen_add(L_1, L_2));
 	}
 }
-// Method Definition Index: 57482
+// Method Definition Index: 57651
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_xxxx_mD895F9F9850301D4F1A620F7ADF0FE923D3C02DB_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:533>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___x;
@@ -12943,11 +13754,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 57484
+// Method Definition Index: 57653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_yyyy_mD41DEA5AC83127906C81E4BA7841817ABB9E34A2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:893>
 		float L_0 = __this->___y;
 		float L_1 = __this->___y;
 		float L_2 = __this->___y;
@@ -12958,11 +13769,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 57486
+// Method Definition Index: 57655
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float3_get_zzzz_m730F9FF3450D637A18A1619963C2956A0E2888A8_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1253>
 		float L_0 = __this->___z;
 		float L_1 = __this->___z;
 		float L_2 = __this->___z;
@@ -12973,27 +13784,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_4;
 	}
 }
-// Method Definition Index: 57408
+// Method Definition Index: 57578
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void bool4__ctor_m9E4A5DCECD2755F78C1ED276EFA3DC789A18F48E_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, bool ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:144>
 		bool L_0 = ___0_v;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:145>
 		bool L_1 = ___0_v;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:146>
 		bool L_2 = ___0_v;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:147>
 		bool L_3 = ___0_v;
 		__this->___w = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:148>
 		return;
 	}
 }
-// Method Definition Index: 57528
+// Method Definition Index: 57697
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Multiply_m824CB1BBCAF5C1C7158A03DDA9118A4EA04DCC27_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:330>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -13016,11 +13831,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_16;
 	}
 }
-// Method Definition Index: 57530
+// Method Definition Index: 57699
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 float4_op_Addition_m6E1D9C18172DADB93CB2934BDF4DBE8F380AF9A0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:352>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -13043,11 +13858,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_16;
 	}
 }
-// Method Definition Index: 57534
+// Method Definition Index: 57703
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A float4_op_LessThan_m24E43553F8AF3A7A11765352A578405D14D9BB79_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_lhs, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:454>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___1_rhs;
@@ -13070,11 +13885,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28
 		return L_16;
 	}
 }
-// Method Definition Index: 57409
+// Method Definition Index: 57579
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A bool4_op_BitwiseOr_m490D3BEF112D7CA517069DDA24B329FE9394A14F_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___0_lhs, bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:236>
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_0 = ___0_lhs;
 		bool L_1 = L_0.___x;
 		bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A L_2 = ___1_rhs;
@@ -13097,11 +13912,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28
 		return L_16;
 	}
 }
-// Method Definition Index: 33948
+// Method Definition Index: 33984
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Mathf_Min_m888083F74FF5655778F0403BB5E9608BEFDEA8CB_inline (int32_t ___0_a, int32_t ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:125>
 		int32_t L_0 = ___0_a;
 		int32_t L_1 = ___1_b;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -13120,27 +13935,31 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 57520
+// Method Definition Index: 57689
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4__ctor_m5FF7F6C007A95E28F0A8FBEB8C3BBCEDD0E83022_inline (float4_t545A994996126766890C1F28B43EA823F2410190* __this, float ___0_x, float ___1_y, float ___2_z, float ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:44>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:45>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:46>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:47>
 		float L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 57293
+// Method Definition Index: 57463
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_abs_mAD68F0BDF8089C8E9831822FA37BC2D38D48A265_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1863>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_x;
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1;
 		L_1 = math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline(L_0, NULL);
@@ -13151,11 +13970,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_3;
 	}
 }
-// Method Definition Index: 33825
+// Method Definition Index: 33861
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA Matrix4x4_op_Implicit_m41E7815D6DDA800D6DEF3EA0006EB78A10C1F329_inline (Matrix4x4_tDB70CF134A14BA38190C59AA700BCE10E2AED3E6 ___0_m, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/math_unity_conversion.cs:130>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_0;
 		L_0 = Matrix4x4_GetColumn_m5CE079D7A69DE70E3144BADD20A1651C73A8D118_inline((&___0_m), 0, NULL);
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1;
@@ -13178,11 +13997,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4x4_t2F0C8ED1AD9B4E39295F0A2
 		return L_8;
 	}
 }
-// Method Definition Index: 57228
+// Method Definition Index: 57395
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_transpose_m7176AD0C141A69160DE22125B5B6E911973BE58A_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:626>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_v;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		float L_2 = L_1.___x;
@@ -13215,11 +14034,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F5
 		return L_27;
 	}
 }
-// Method Definition Index: 57383
+// Method Definition Index: 57551
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E math_mul_m256CFD321A807D0A58CA67FB5DF75E8220C78974_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 ___0_a, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/matrix.gen.cs:376>
 		float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 L_0 = ___0_a;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = L_0.___c0;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_b;
@@ -13245,11 +14064,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_16;
 	}
 }
-// Method Definition Index: 57291
+// Method Definition Index: 57461
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5ABD5408B8A005D72435D2C51C_inline (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1845>
 		float L_0 = ___0_x;
 		uint32_t L_1;
 		L_1 = math_asuint_mF26E6B0D25FD1C079FB93E913E339218F2D3B971_inline(L_0, NULL);
@@ -13258,11 +14077,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_abs_m3D34AACC3E00CB5AB
 		return L_2;
 	}
 }
-// Method Definition Index: 57277
+// Method Definition Index: 57446
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_max_mC2D5D2F0EB91D3A908AE964BE8BF5EA443C3BF64_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1062>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -13290,7 +14109,7 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 57316
+// Method Definition Index: 57484
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522FBDEDBA53582401F8581D217_inline (float ___0_x, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13300,8 +14119,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3383>
 		float L_0 = ___0_x;
 		float L_1 = (il2cpp_codegen_conv<float,float,float,false,false>(L_0,NULL));
 		double L_2 = (il2cpp_codegen_conv<double,float,float,false,false>(L_1,NULL));
@@ -13312,11 +14131,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_sqrt_m66E0D66B26D3A522
 		return L_4;
 	}
 }
-// Method Definition Index: 57266
+// Method Definition Index: 57435
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_min_m6AF1FAD0C7D0231E06EB29D9CDB7B19AB11E7C21_inline (float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:930>
 		float L_0 = ___1_y;
 		bool L_1;
 		L_1 = Single_IsNaN_mFE637F6ECA9F7697CE8EFF56427858F4C5EDF75D_inline(L_0, NULL);
@@ -13344,21 +14163,21 @@ IL_000e:
 		return L_5;
 	}
 }
-// Method Definition Index: 57326
+// Method Definition Index: 57494
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_mA4C5AF493879F5A883677592763C79FBD6DAC460_inline (float ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3657>
 		float L_0 = ___0_x;
 		float L_1 = ___0_x;
 		return ((float)il2cpp_codegen_multiply(L_0, L_1));
 	}
 }
-// Method Definition Index: 57490
+// Method Definition Index: 57659
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 float3_get_xy_m7CA762E4D0DDBD1E1B95DD701DAAFDE04DC4A905_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1526>
 		float L_0 = __this->___x;
 		float L_1 = __this->___y;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2;
@@ -13367,11 +14186,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float2_t3398D7209CB6D09FEA5C49AC5
 		return L_2;
 	}
 }
-// Method Definition Index: 57327
+// Method Definition Index: 57495
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_mFF230AAFFC0CD00CB153A87955A11F28DE03B94E_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3663>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_1 = ___0_x;
 		float L_2;
@@ -13379,25 +14198,28 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_mFF230AAFFC0C
 		return L_2;
 	}
 }
-// Method Definition Index: 57464
+// Method Definition Index: 57634
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:41>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:42>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:43>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:44>
 		return;
 	}
 }
-// Method Definition Index: 57328
+// Method Definition Index: 57496
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79C7F2BD774C0008FF7A98A285AA93_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:3669>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_1 = ___0_x;
 		float L_2;
@@ -13405,7 +14227,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_lengthsq_m61261C7DDD79
 		return L_2;
 	}
 }
-// Method Definition Index: 48066
+// Method Definition Index: 48198
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeRangesU24BurstManaged_mE51301C7F6E9F83F1BC07719BC4CD20366DED17D_inline (int32_t ___0_workerThreadCount, int32_t ___1_batchSizeHint, int32_t ___2_totalLength, bool ___3_canExceedBatchSizeHint, NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* ___4_sections, NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* ___5_jobRanges, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -13415,7 +14237,6 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeR
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit);
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	int32_t V_2 = 0;
@@ -13430,31 +14251,39 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void JaggedJobRangeBurst_ComputeR
 	memset((&V_9), 0, sizeof(V_9));
 	int32_t G_B5_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:36>
 		int32_t L_0 = ___2_totalLength;
 		int32_t L_1 = ___1_batchSizeHint;
 		int32_t L_2 = ___0_workerThreadCount;
 		int32_t L_3;
 		L_3 = JaggedJobRangeBurst_ComputeIdealJobCount_mDFE7A8A96D62084CCF9AA6BD0A037FF823B83AAC(L_0, L_1, L_2, NULL);
 		V_0 = L_3;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:39>
 		int32_t L_4 = ___2_totalLength;
 		int32_t L_5 = V_0;
 		CHECKED_LOCAL_INIT(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_StaticInit,(CoreUtils_tEE57AB2B0DAE9561F4954B08800A8F957850B038_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_6;
 		L_6 = CoreUtils_DivRoundUp_mB2416E8A7B80E5FEFE6BC71F793370ED786F09E0(L_4, L_5, NULL);
 		V_1 = L_6;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:43>
 		int32_t L_7 = V_0;
 		V_2 = ((int32_t)il2cpp_codegen_multiply(L_7, 2));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:44>
 		NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* L_8 = ___5_jobRanges;
 		int32_t L_9 = V_2;
 		NativeList_1_SetCapacity_m63B7E1782BDBC7CED0220FA8573A0A8F38B72DE2(L_8, L_9, NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:46>
 		V_3 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:47>
 		V_4 = 0;
 		goto IL_00b6;
 	}
 
 IL_0027:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:49>
 		V_5 = 0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:50>
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* L_10 = ___4_sections;
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085 L_11 = (*(NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085*)L_10);
 		int32_t L_12 = V_4;
@@ -13467,6 +14296,7 @@ IL_0027:
 
 IL_0041:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:54>
 		int32_t L_15 = V_6;
 		int32_t L_16 = V_1;
 		double L_17 = (il2cpp_codegen_conv<double,int32_t,int32_t,false,false>(L_16,NULL));
@@ -13490,7 +14320,9 @@ IL_0056:
 
 IL_0057:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:56>
 		V_7 = G_B5_0;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:57>
 		bool L_21 = ___3_canExceedBatchSizeHint;
 		if (L_21)
 		{
@@ -13506,29 +14338,39 @@ IL_0057:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:58>
 		int32_t L_24 = ___1_batchSizeHint;
 		V_7 = L_24;
 	}
 
 IL_0064:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:60>
 		il2cpp_codegen_initobj((&V_8), sizeof(JaggedJobRange_t14B7B106E1CFD55073F23D500070B41E27EE3CA0));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:61>
 		int32_t L_25 = V_4;
 		(&V_8)->___sectionIndex = L_25;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:62>
 		int32_t L_26 = V_3;
 		(&V_8)->___absoluteStart = L_26;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:63>
 		int32_t L_27 = V_5;
 		(&V_8)->___localStart = L_27;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:64>
 		int32_t L_28 = V_7;
 		(&V_8)->___length = L_28;
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:65>
 		NativeList_1_tE0461A22B650C47E69A716F7213643ECE8393384* L_29 = ___5_jobRanges;
 		NativeList_1_Add_m49B7E856F6102073E1E194C33342519BF5F05C0D(L_29, (&V_8), NULL);
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:67>
 		int32_t L_30 = V_5;
 		int32_t L_31 = V_7;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_30, L_31));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:68>
 		int32_t L_32 = V_3;
 		int32_t L_33 = V_7;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_32, L_33));
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:69>
 		int32_t L_34 = V_6;
 		int32_t L_35 = V_7;
 		V_6 = ((int32_t)il2cpp_codegen_subtract(L_34, L_35));
@@ -13536,6 +14378,7 @@ IL_0064:
 
 IL_00ab:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:51>
 		int32_t L_36 = V_6;
 		if ((((int32_t)L_36) > ((int32_t)0)))
 		{
@@ -13543,12 +14386,14 @@ IL_00ab:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:47>
 		int32_t L_37 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_37, 1));
 	}
 
 IL_00b6:
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:47>
 		int32_t L_38 = V_4;
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085* L_39 = ___4_sections;
 		NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085 L_40 = (*(NativeArray_1_tA11A829854BCAB6D94D2AEF0E5CBA3AFF2949085*)L_39);
@@ -13561,14 +14406,15 @@ IL_00b6:
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedJobRangeBurst.cs:74>
 		return;
 	}
 }
-// Method Definition Index: 57263
+// Method Definition Index: 57432
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_min_m0D183243301588F5000801E35B451374CD10DFC1_inline (int32_t ___0_x, int32_t ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:856>
 		int32_t L_0 = ___0_x;
 		int32_t L_1 = ___1_y;
 		if ((((int32_t)L_0) < ((int32_t)L_1)))
@@ -13587,20 +14433,20 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 48092
+// Method Definition Index: 48224
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t JaggedBitSpan_get_totalLength_m47FE0ADD44038447E70FBF8997D1DDE7FA92C0DC_inline (JaggedBitSpan_t63FCCB84ABFE6FCD2C4EA4C81803C801F5BB6657* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:85>
 		int32_t L_0 = __this->___m_TotalLength;
 		return L_0;
 	}
 }
-// Method Definition Index: 42287
+// Method Definition Index: 42417
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeBitArray_get_Length_mB5180A2EBE04EB44BA61A02948591D6B1F074DC9_inline (NativeBitArray_t7D47863D3DFF1D41EE133D5107FFAF0D697BC00E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeBitArray.cs:164>
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_0 = __this->___m_BitArray;
 		NullCheck(L_0);
 		int32_t L_1 = L_0->___Length;
@@ -13609,40 +14455,40 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeBitArray_get_Length
 		return L_2;
 	}
 }
-// Method Definition Index: 36619
+// Method Definition Index: 36706
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float LODParameters_get_orthoSize_m2A70701A6682F2B6BD70999BFA039C2857A2CDF8_inline (LODParameters_t54D2AA0FD8E53BCF51D7A42BC1A72FCA8C78A08A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/RenderPipeline/LODParameters.cs:36>
 		float L_0 = __this->___m_OrthoSize;
 		return L_0;
 	}
 }
-// Method Definition Index: 36617
+// Method Definition Index: 36704
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float LODParameters_get_fieldOfView_mA9A4E1BBF2CD9ECA63A433EFC6A3D36EDE76CC9F_inline (LODParameters_t54D2AA0FD8E53BCF51D7A42BC1A72FCA8C78A08A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/RenderPipeline/LODParameters.cs:30>
 		float L_0 = __this->___m_FieldOfView;
 		return L_0;
 	}
 }
-// Method Definition Index: 36620
+// Method Definition Index: 36707
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LODParameters_get_cameraPixelHeight_m30F633C702CD6EB3739B8ADA9EFB85DA4BC09C7E_inline (LODParameters_t54D2AA0FD8E53BCF51D7A42BC1A72FCA8C78A08A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/RenderPipeline/LODParameters.cs:42>
 		int32_t L_0 = __this->___m_CameraPixelHeight;
 		return L_0;
 	}
 }
-// Method Definition Index: 33878
+// Method Definition Index: 33914
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Subtraction_mE42023FF80067CB44A1D4A27EB7CF2B24CABB828_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:781>
 		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
 		float L_1 = L_0.___x;
@@ -13663,11 +14509,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D
 		return L_12;
 	}
 }
-// Method Definition Index: 33864
+// Method Definition Index: 33900
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m43C27DEC47C4811FB30AB474FF2131A963B66FC8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:688>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -13677,11 +14523,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_sqrMagnitude_m4
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))));
 	}
 }
-// Method Definition Index: 33949
+// Method Definition Index: 33985
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Max_mF5379E63D2BBAC76D090748695D833934F8AD051_inline (float ___0_a, float ___1_b, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Mathf.cs:148>
 		float L_0 = ___0_a;
 		float L_1 = ___1_b;
 		if ((((float)L_0) > ((float)L_1)))
@@ -13700,13 +14546,13 @@ IL_0006:
 		return L_3;
 	}
 }
-// Method Definition Index: 57355
+// Method Definition Index: 57523
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_tzcnt_m9318C63D3F5FC4DE0F7ACB372307134237D52DA9_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5176>
 		uint32_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -13714,37 +14560,43 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_tzcnt_m9318C63D3F5FC
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5177>
 		return ((int32_t)32);
 	}
 
 IL_0006:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5179>
 		uint32_t L_1 = ___0_x;
 		uint32_t L_2 = ___0_x;
 		uint64_t L_3 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_2,NULL));
 		uint32_t L_4 = (il2cpp_codegen_conv<uint32_t,int64_t,int64_t,false,false>(((-((int64_t)L_3))),NULL));
 		___0_x = ((int32_t)((int32_t)L_1&(int32_t)L_4));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5181>
 		(&V_0)->___doubleValue = (0.0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5182>
 		uint32_t L_5 = ___0_x;
 		uint64_t L_6 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_5,NULL));
 		(&V_0)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5183>
 		double* L_7 = (double*)(&(&V_0)->___doubleValue);
 		double* L_8 = L_7;
 		double L_9 = *(L_8);
 		*(L_8) = ((double)il2cpp_codegen_subtract(L_9, (4503599627370496.0)));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5184>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_10 = V_0;
 		int64_t L_11 = L_10.___longValue;
 		int32_t L_12 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_11>>((int32_t)52))),NULL));
 		return ((int32_t)il2cpp_codegen_subtract(L_12, ((int32_t)1023)));
 	}
 }
-// Method Definition Index: 57352
+// Method Definition Index: 57520
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_lzcnt_mCD77943688E8533316BC0238E5B9344B6433E3C0_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5055>
 		uint32_t L_0 = ___0_x;
 		if (L_0)
 		{
@@ -13752,30 +14604,35 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t math_lzcnt_mCD77943688E85
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5056>
 		return ((int32_t)32);
 	}
 
 IL_0006:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5058>
 		(&V_0)->___doubleValue = (0.0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5059>
 		uint32_t L_1 = ___0_x;
 		uint64_t L_2 = (il2cpp_codegen_conv<uint64_t,uint32_t,int32_t,false,false>(L_1,NULL));
 		(&V_0)->___longValue = ((int64_t)il2cpp_codegen_add(((int64_t)4841369599423283200LL), (int64_t)L_2));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5060>
 		double* L_3 = (double*)(&(&V_0)->___doubleValue);
 		double* L_4 = L_3;
 		double L_5 = *(L_4);
 		*(L_4) = ((double)il2cpp_codegen_subtract(L_5, (4503599627370496.0)));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:5061>
 		LongDoubleUnion_t17011746129284B81F310F56E20D549A6F6710D0 L_6 = V_0;
 		int64_t L_7 = L_6.___longValue;
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>(((int64_t)(L_7>>((int32_t)52))),NULL));
 		return ((int32_t)il2cpp_codegen_subtract(((int32_t)1054), L_8));
 	}
 }
-// Method Definition Index: 42443
+// Method Definition Index: 42573
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_mD0E8B366A23F5B598DFD5DF628A5FFD96001762D_inline (NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:265>
 		UnsafeList_1_t239C74D869DA59B0CA5E63716E71208DEC68A70B* L_0 = __this->___m_ListData;
 		int32_t L_1;
 		L_1 = UnsafeList_1_get_Length_m84B9E6898A7B3FB606D3249491555B8443BEFC17_inline((UnsafeList_1_t239C74D869DA59B0CA5E63716E71208DEC68A70B*)L_0, NULL);
@@ -13784,62 +14641,63 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m
 		return L_2;
 	}
 }
-// Method Definition Index: 31769
+// Method Definition Index: 31802
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisIl2CppFullySharedGenericStruct_m4AB802D5B1B296D0F976C1E7631699B0C4A4D00F_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1204>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 31816
+// Method Definition Index: 31849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m2842DB279BEAD40C9CB39EC85BDE2241798CFFF7_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
 		int32_t L_0;
 		L_0 = UnsafeUtilityInternal_SizeOf_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m567C299D0E9EA26E8A3ADC4158D175D9F101BC1E_inline(NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 31816
+// Method Definition Index: 31849
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mD5B3C428BB4E25A820C242BF663DC5471EFFA654_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:61>
 		int32_t L_0;
 		L_0 = UnsafeUtilityInternal_SizeOf_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_m483305F08D432A8FC41A6E11289383D1E2C3E8AE_inline(NULL);
 		return L_0;
 	}
 }
-// Method Definition Index: 31663
+// Method Definition Index: 31696
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m527A2C3B75C25BFF29D1D9EA88C81172FF4F5A5A_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:241>
 		void* L_0 = __this->___m_Buffer;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 31702
+// Method Definition Index: 31735
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 Enumerator_get_Current_m4C065C6331BA4D1643F1AEDFB3623E814EA23D17_inline (Enumerator_t1741439B5CBF77106028B457C5C1EF63D374CDBF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:431>
 		MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 L_0 = __this->___value;
 		return L_0;
 	}
 }
-// Method Definition Index: 31700
+// Method Definition Index: 31733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m24C93DE73E0241E068D0CB189EB03559C44177D9_inline (Enumerator_t1741439B5CBF77106028B457C5C1EF63D374CDBF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:407>
 		int32_t L_0 = __this->___m_Index;
 		__this->___m_Index = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:408>
 		int32_t L_1 = __this->___m_Index;
 		NativeArray_1_tB387B92856E0D7853921BD6F5CC35E0435111992* L_2 = (NativeArray_1_tB387B92856E0D7853921BD6F5CC35E0435111992*)(&__this->___m_Array);
 		int32_t L_3 = L_2->___m_Length;
@@ -13849,38 +14707,43 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m24C93DE
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:413>
 		NativeArray_1_tB387B92856E0D7853921BD6F5CC35E0435111992* L_4 = (NativeArray_1_tB387B92856E0D7853921BD6F5CC35E0435111992*)(&__this->___m_Array);
 		void* L_5 = L_4->___m_Buffer;
 		int32_t L_6 = __this->___m_Index;
 		MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 L_7;
 		L_7 = UnsafeUtility_ReadArrayElement_TisMeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2_m87976D61F632F289A89593DB252F35D8A840DD29_inline(L_5, L_6, NULL);
 		__this->___value = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:414>
 		return (bool)1;
 	}
 
 IL_003f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:416>
 		MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2* L_8 = (MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2*)(&__this->___value);
 		il2cpp_codegen_initobj(L_8, sizeof(MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:417>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 31702
+// Method Definition Index: 31735
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 Enumerator_get_Current_m41B4C9EEE53428D153BF06187BCA6D49E21FCD7F_inline (Enumerator_tABBEA01484A5579D92232865E2ABC500B5FC9524* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:431>
 		LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 L_0 = __this->___value;
 		return L_0;
 	}
 }
-// Method Definition Index: 31700
+// Method Definition Index: 31733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m667E0F04205B98BFD54ECF2FFEDF4F533C6A7A3B_inline (Enumerator_tABBEA01484A5579D92232865E2ABC500B5FC9524* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:407>
 		int32_t L_0 = __this->___m_Index;
 		__this->___m_Index = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:408>
 		int32_t L_1 = __this->___m_Index;
 		NativeArray_1_t3AF93AFF0EEEABCE487DD58142263C36EB5A1E34* L_2 = (NativeArray_1_t3AF93AFF0EEEABCE487DD58142263C36EB5A1E34*)(&__this->___m_Array);
 		int32_t L_3 = L_2->___m_Length;
@@ -13890,38 +14753,43 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m667E0F0
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:413>
 		NativeArray_1_t3AF93AFF0EEEABCE487DD58142263C36EB5A1E34* L_4 = (NativeArray_1_t3AF93AFF0EEEABCE487DD58142263C36EB5A1E34*)(&__this->___m_Array);
 		void* L_5 = L_4->___m_Buffer;
 		int32_t L_6 = __this->___m_Index;
 		LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 L_7;
 		L_7 = UnsafeUtility_ReadArrayElement_TisLODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60_mF7A2D7CAD3F7E2D530605EEC583A019D5179DEDF_inline(L_5, L_6, NULL);
 		__this->___value = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:414>
 		return (bool)1;
 	}
 
 IL_003f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:416>
 		LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60* L_8 = (LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60*)(&__this->___value);
 		il2cpp_codegen_initobj(L_8, sizeof(LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:417>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 31702
+// Method Definition Index: 31735
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 Enumerator_get_Current_m2F4A5A3C7633EB2F6EEEA3E49A4F96B42D08A2D1_inline (Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:431>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_0 = __this->___value;
 		return L_0;
 	}
 }
-// Method Definition Index: 31700
+// Method Definition Index: 31733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m1F30926545324417C5786B8D90ED4142214FD4FC_inline (Enumerator_t7DA9D6E01F7BB6184134B5297AA1586509CAEDA5* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:407>
 		int32_t L_0 = __this->___m_Index;
 		__this->___m_Index = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:408>
 		int32_t L_1 = __this->___m_Index;
 		NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064* L_2 = (NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064*)(&__this->___m_Array);
 		int32_t L_3 = L_2->___m_Length;
@@ -13931,27 +14799,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m1F30926
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:413>
 		NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064* L_4 = (NativeArray_1_t2676CC36FBC01E84CA50D54E04780F7663DAA064*)(&__this->___m_Array);
 		void* L_5 = L_4->___m_Buffer;
 		int32_t L_6 = __this->___m_Index;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_7;
 		L_7 = UnsafeUtility_ReadArrayElement_TisNativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62_m720F581823253EB0096D98EFD58895FE0BB22ADC_inline(L_5, L_6, NULL);
 		__this->___value = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:414>
 		return (bool)1;
 	}
 
 IL_003f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:416>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_8 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&__this->___value);
 		il2cpp_codegen_initobj(L_8, sizeof(NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:417>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 42443
+// Method Definition Index: 42573
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m5B88052C90BA441C0A83BBEB60BECC8136B16AE4_inline (NativeList_1_t07D09231D73860A17CD597BAF18863CCD93E31C4* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:265>
 		UnsafeList_1_t407C7B819ABFE984E7FA92D7A80D33ABA458945F* L_0 = __this->___m_ListData;
 		int32_t L_1;
 		L_1 = UnsafeList_1_get_Length_m4671943BF2C711A6F0D503CFB033F11AD7E041FA_inline((UnsafeList_1_t407C7B819ABFE984E7FA92D7A80D33ABA458945F*)L_0, NULL);
@@ -13960,11 +14832,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m
 		return L_2;
 	}
 }
-// Method Definition Index: 42443
+// Method Definition Index: 42573
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_mA042F4240DF9B14823FB83EBF608F9034D558992_inline (NativeList_1_t2C689E1E15FFF7BEE8821D268900A250AF025813* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:265>
 		UnsafeList_1_tC2916424EF056D5D176AA5AE4D06D223D678A684* L_0 = __this->___m_ListData;
 		int32_t L_1;
 		L_1 = UnsafeList_1_get_Length_mD3B20C1DD045E10E152A3F389E86C479FA10300F_inline((UnsafeList_1_tC2916424EF056D5D176AA5AE4D06D223D678A684*)L_0, NULL);
@@ -13973,22 +14845,23 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m
 		return L_2;
 	}
 }
-// Method Definition Index: 31702
+// Method Definition Index: 31735
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 Enumerator_get_Current_m082904A72B094229815F426574539DC310D61BB0_inline (Enumerator_tBDECD9E8DE672E33BAA72A6CB665098B9A80D7D2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:431>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_0 = __this->___value;
 		return L_0;
 	}
 }
-// Method Definition Index: 31700
+// Method Definition Index: 31733
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m19B83B8A8391A6A1F2D8EAC3F6778052BAFE745B_inline (Enumerator_tBDECD9E8DE672E33BAA72A6CB665098B9A80D7D2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:407>
 		int32_t L_0 = __this->___m_Index;
 		__this->___m_Index = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:408>
 		int32_t L_1 = __this->___m_Index;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_2 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&__this->___m_Array);
 		int32_t L_3 = L_2->___m_Length;
@@ -13998,27 +14871,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m19B83B8
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:413>
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62* L_4 = (NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62*)(&__this->___m_Array);
 		void* L_5 = L_4->___m_Buffer;
 		int32_t L_6 = __this->___m_Index;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_7;
 		L_7 = UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_mCA80AB19D82B40C3B0B1BC9A4BE2F87BAFD9BE64_inline(L_5, L_6, NULL);
 		__this->___value = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:414>
 		return (bool)1;
 	}
 
 IL_003f:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:416>
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8* L_8 = (EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8*)(&__this->___value);
 		il2cpp_codegen_initobj(L_8, sizeof(EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:417>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 42466
+// Method Definition Index: 42596
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeList_1_get_IsEmpty_m1C4854E5EB1E7D90F0DAB822D99E675670F89265_inline (NativeList_1_t9823396F5F6C10E21D3D7F9029C9EB52F74F7F53* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:596>
 		UnsafeList_1_t239C74D869DA59B0CA5E63716E71208DEC68A70B* L_0 = __this->___m_ListData;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		if ((((intptr_t)L_0) == ((intptr_t)L_1)))
@@ -14038,29 +14915,29 @@ IL_0019:
 		return (bool)1;
 	}
 }
-// Method Definition Index: 48007
+// Method Definition Index: 48139
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t EmbeddedArray32_1_get_Length_m81F81CDC04331AC4802EF5A6F8055B591058ADB2_fshared_inline (EmbeddedArray32_1_tE805353116A8F83E100076AF421A81BC52FB5766* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/EmbeddedArray.cs:17>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
 }
-// Method Definition Index: 57052
+// Method Definition Index: 57217
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t FunctionPointer_1_get_Value_mCA7B606EE025B3DD396B15DCB1C19A92CCC192C1_fshared_inline (FunctionPointer_1_t8F9F55036C9757966AA570D1DB1FADC59D4C7547* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Burst/Managed/FunctionPointer.cs:45>
 		intptr_t L_0 = __this->____ptr;
 		return L_0;
 	}
 }
-// Method Definition Index: 42443
+// Method Definition Index: 42573
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m8842BCE2399B0730FC7584F095F1AC006D55886A_inline (NativeList_1_t63E603CC13098D57EE39281831362F9D13564D34* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:265>
 		UnsafeList_1_t96307A04898BD0C49DFF733D301684A2628959F2* L_0 = __this->___m_ListData;
 		int32_t L_1;
 		L_1 = UnsafeList_1_get_Length_mB2C372F0020D014252A727D64471BAF8A605A996_inline((UnsafeList_1_t96307A04898BD0C49DFF733D301684A2628959F2*)L_0, NULL);
@@ -14069,35 +14946,37 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m
 		return L_2;
 	}
 }
-// Method Definition Index: 42441
+// Method Definition Index: 42571
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NativeList_1_set_Item_m4CCD80C758C69925CA734D1E1402D66E27F4E212_inline (NativeList_1_t902856D039AB8993F5FC55297B678E063D0372B7* __this, int32_t ___0_index, SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:232>
 		UnsafeList_1_t176765C8600ACA8C102D843301B50E7ED070AF98* L_0 = __this->___m_ListData;
 		int32_t L_1 = ___0_index;
 		SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A L_2 = ___1_value;
 		UnsafeList_1_set_Item_m43016576D60385E78F4D6D0F222C60B81C8B8A74_inline((UnsafeList_1_t176765C8600ACA8C102D843301B50E7ED070AF98*)L_0, L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:233>
 		return;
 	}
 }
-// Method Definition Index: 42441
+// Method Definition Index: 42571
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NativeList_1_set_Item_mD793B5345ECFF5C8752BD84D14D612AB16FC228B_inline (NativeList_1_tA78554A4805525762FFDFAC177852313219B5383* __this, int32_t ___0_index, PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:232>
 		UnsafeList_1_t3C558FC5C2688389AF4264830148C53464D01E23* L_0 = __this->___m_ListData;
 		int32_t L_1 = ___0_index;
 		PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B L_2 = ___1_value;
 		UnsafeList_1_set_Item_mA63347741A338E379F1145765BF2B695ADB21638_inline((UnsafeList_1_t3C558FC5C2688389AF4264830148C53464D01E23*)L_0, L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:233>
 		return;
 	}
 }
-// Method Definition Index: 42443
+// Method Definition Index: 42573
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m125AA2673FEF8244B4ABAAE55ED919FCAFD76D48_inline (NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:265>
 		UnsafeList_1_tB27AD3CB321614AC6FA21D53846794B77943121C* L_0 = __this->___m_ListData;
 		int32_t L_1;
 		L_1 = UnsafeList_1_get_Length_m30C8B237736009EBD4E69E7D215B9650233D037C_inline((UnsafeList_1_tB27AD3CB321614AC6FA21D53846794B77943121C*)L_0, NULL);
@@ -14106,47 +14985,49 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t NativeList_1_get_Length_m
 		return L_2;
 	}
 }
-// Method Definition Index: 42441
+// Method Definition Index: 42571
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void NativeList_1_set_Item_m09DA963CC6136F433B32EC13AFF1B1B6DA833993_inline (NativeList_1_tA7B42EBA39EBB7D9E8E5B82AFBF542894517C9CF* __this, int32_t ___0_index, SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:232>
 		UnsafeList_1_tB27AD3CB321614AC6FA21D53846794B77943121C* L_0 = __this->___m_ListData;
 		int32_t L_1 = ___0_index;
 		SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A L_2 = ___1_value;
 		UnsafeList_1_set_Item_m2D938DC73BF3B2D244FB9468EBECDFA52B986B7B_inline((UnsafeList_1_tB27AD3CB321614AC6FA21D53846794B77943121C*)L_0, L_1, L_2, NULL);
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/NativeList.cs:233>
 		return;
 	}
 }
-// Method Definition Index: 43539
+// Method Definition Index: 43669
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool UnsafeList_1_get_IsCreated_mAE8AA411D9B1BD097C854F0657BAC04053C27B7F_fshared_inline (UnsafeList_1_t3A26A222433F7993EC942046A500D6EA3DCB97E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:314>
 		Il2CppFullySharedGenericStruct* L_0 = __this->___Ptr;
 		uintptr_t L_1 = (il2cpp_codegen_conv<uintptr_t,int32_t,int32_t,false,false>(0,NULL));
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 43519
+// Method Definition Index: 43649
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeList_1_get_Length_m35C71DFABA31811E9ABCD2FF56F066B449E3C84A_fshared_inline (UnsafeList_1_t3A26A222433F7993EC942046A500D6EA3DCB97E6* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:92>
 		int32_t L_0 = __this->___m_length;
 		int32_t L_1;
 		L_1 = CollectionHelper_AssumePositive_mD1EC1F05F50F605141D9BA5D70C4332AC902B4B1_inline(L_0, NULL);
 		return L_1;
 	}
 }
-// Method Definition Index: 43554
+// Method Definition Index: 43684
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m4BC831F59FF6E5680DC5AEE351BB26287B45F09A_inline (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* __this, UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:554>
 		int32_t L_0 = __this->___m_length;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:555>
 		int32_t L_1 = __this->___m_length;
 		int32_t L_2 = __this->___m_capacity;
 		if ((((int32_t)L_1) >= ((int32_t)L_2)))
@@ -14155,6 +15036,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m4BC831F59F
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:557>
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_3 = __this->___Ptr;
 		int32_t L_4 = V_0;
 		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_4,NULL));
@@ -14162,15 +15044,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m4BC831F59F
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_7 = ___0_value;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 L_8 = (*(UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)L_7);
 		*(UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)((UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)il2cpp_codegen_add((intptr_t)L_3, ((intptr_t)il2cpp_codegen_multiply(L_5, (int32_t)L_6)))) = L_8;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:558>
 		int32_t L_9 = __this->___m_length;
 		__this->___m_length = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:559>
 		return;
 	}
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:563>
 		int32_t L_10 = V_0;
 		UnsafeList_1_Resize_mD5F1E2265560AF0C93ADB4D0206F5DDB675934D9(__this, ((int32_t)il2cpp_codegen_add(L_10, 1)), 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:564>
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_11 = __this->___Ptr;
 		int32_t L_12 = V_0;
 		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
@@ -14178,14 +15064,15 @@ IL_003f:
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_15 = ___0_value;
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 L_16 = (*(UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)L_15);
 		*(UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)((UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, (int32_t)L_14)))) = L_16;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:565>
 		return;
 	}
 }
-// Method Definition Index: 43523
+// Method Definition Index: 43653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4 UnsafeList_1_get_Item_m9752E3290E93D0702C1C5227B5C7F6BC079A87E9_inline (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:134>
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14196,11 +15083,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafeBitArray_t74DFECCCA980372B6
 		return L_5;
 	}
 }
-// Method Definition Index: 43525
+// Method Definition Index: 43655
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* UnsafeList_1_ElementAt_mDAF966E8D00DCDEEA3682A48C50DA5703E8E9CFD_inline (UnsafeList_1_tEECA348F0E34147530D222AB9E0B420D6190B22E* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:154>
 		UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14210,20 +15097,20 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UnsafeBitArray_t74DFECCCA980372B6
 		return (UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)(((UnsafeBitArray_t74DFECCCA980372B6F29B9AA508ACC77A3D6B8D4*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)il2cpp_codegen_multiply(L_3, (int32_t)L_4)))));
 	}
 }
-// Method Definition Index: 48077
+// Method Definition Index: 48209
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t JaggedSpan_1_get_totalLength_mD7B7435600465CF958CFF86009A70AF2B279CD43_fshared_inline (JaggedSpan_1_t5475961F6CB0A4DA335CC6353957B44A21E82D9A* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.render-pipelines.core@8e1845564a47/Runtime/GPUDriven/Utilities/JaggedSpan.cs:18>
 		int32_t L_0 = __this->___m_TotalLength;
 		return L_0;
 	}
 }
-// Method Definition Index: 43523
+// Method Definition Index: 43653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeList_1_get_Item_mBC4A2DE7600592D19C522E98636E3EBA5BD43195_inline (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:134>
 		int32_t* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14234,11 +15121,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeList_1_get_Item_mBC
 		return L_5;
 	}
 }
-// Method Definition Index: 43524
+// Method Definition Index: 43654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_mC977C810FA45B1034C2E40F302183686DA163488_inline (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* __this, int32_t ___0_index, int32_t ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:141>
 		int32_t* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14247,17 +15134,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_mC977C
 		uint32_t L_4 = sizeof(int32_t);
 		int32_t L_5 = ___1_value;
 		*(int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)il2cpp_codegen_multiply(L_3, (int32_t)L_4)))) = L_5;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 43554
+// Method Definition Index: 43684
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m85A576BEF7AA86782D991B94FD9166080A9B4EAD_inline (UnsafeList_1_t6C5E84D303190B625F3759C244502E1735453718* __this, int32_t* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:554>
 		int32_t L_0 = __this->___m_length;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:555>
 		int32_t L_1 = __this->___m_length;
 		int32_t L_2 = __this->___m_capacity;
 		if ((((int32_t)L_1) >= ((int32_t)L_2)))
@@ -14266,6 +15155,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m85A576BEF7
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:557>
 		int32_t* L_3 = __this->___Ptr;
 		int32_t L_4 = V_0;
 		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_4,NULL));
@@ -14273,15 +15163,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m85A576BEF7
 		int32_t* L_7 = ___0_value;
 		int32_t L_8 = (*(int32_t*)L_7);
 		*(int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_3, ((intptr_t)il2cpp_codegen_multiply(L_5, (int32_t)L_6)))) = L_8;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:558>
 		int32_t L_9 = __this->___m_length;
 		__this->___m_length = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:559>
 		return;
 	}
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:563>
 		int32_t L_10 = V_0;
 		UnsafeList_1_Resize_m87054446A14609ACA4352AC1B01635DA2FC59D2E(__this, ((int32_t)il2cpp_codegen_add(L_10, 1)), 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:564>
 		int32_t* L_11 = __this->___Ptr;
 		int32_t L_12 = V_0;
 		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
@@ -14289,14 +15183,15 @@ IL_003f:
 		int32_t* L_15 = ___0_value;
 		int32_t L_16 = (*(int32_t*)L_15);
 		*(int32_t*)((int32_t*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, (int32_t)L_14)))) = L_16;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:565>
 		return;
 	}
 }
-// Method Definition Index: 43523
+// Method Definition Index: 43653
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 UnsafeList_1_get_Item_m2C21651FC990BA680F41730798D407DC1BE04456_inline (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* __this, int32_t ___0_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:134>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14307,11 +15202,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR FreeBitsChunk_tEA687BD905633D23A1
 		return L_5;
 	}
 }
-// Method Definition Index: 43524
+// Method Definition Index: 43654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_mDEC0A358FE020EEBA8715A69EFE38BC83F6AF933_inline (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* __this, int32_t ___0_index, FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:141>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14320,17 +15215,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_mDEC0A
 		uint32_t L_4 = sizeof(FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5);
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_5 = ___1_value;
 		*(FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)((FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)il2cpp_codegen_multiply(L_3, (int32_t)L_4)))) = L_5;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 43554
+// Method Definition Index: 43684
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m45455AB4F44A7B740124EBD071D4CDDDC2DEAB4F_inline (UnsafeList_1_t48F05227A71C57D26477CA087FE73B2908CEF600* __this, FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	int32_t V_0 = 0;
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:554>
 		int32_t L_0 = __this->___m_length;
 		V_0 = L_0;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:555>
 		int32_t L_1 = __this->___m_length;
 		int32_t L_2 = __this->___m_capacity;
 		if ((((int32_t)L_1) >= ((int32_t)L_2)))
@@ -14339,6 +15236,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m45455AB4F4
 		}
 	}
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:557>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* L_3 = __this->___Ptr;
 		int32_t L_4 = V_0;
 		intptr_t L_5 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_4,NULL));
@@ -14346,15 +15244,19 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_Add_m45455AB4F4
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* L_7 = ___0_value;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_8 = (*(FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)L_7);
 		*(FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)((FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)il2cpp_codegen_add((intptr_t)L_3, ((intptr_t)il2cpp_codegen_multiply(L_5, (int32_t)L_6)))) = L_8;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:558>
 		int32_t L_9 = __this->___m_length;
 		__this->___m_length = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:559>
 		return;
 	}
 
 IL_003f:
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:563>
 		int32_t L_10 = V_0;
 		UnsafeList_1_Resize_mEF1898B275379587CC1EBD4905788D333A56EC3B(__this, ((int32_t)il2cpp_codegen_add(L_10, 1)), 0, NULL);
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:564>
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* L_11 = __this->___Ptr;
 		int32_t L_12 = V_0;
 		intptr_t L_13 = (il2cpp_codegen_conv<intptr_t,int32_t,int32_t,false,false>(L_12,NULL));
@@ -14362,26 +15264,28 @@ IL_003f:
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5* L_15 = ___0_value;
 		FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5 L_16 = (*(FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)L_15);
 		*(FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)((FreeBitsChunk_tEA687BD905633D23A1F0C2DA3CE892F9A90FE1A5*)il2cpp_codegen_add((intptr_t)L_11, ((intptr_t)il2cpp_codegen_multiply(L_13, (int32_t)L_14)))) = L_16;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:565>
 		return;
 	}
 }
-// Method Definition Index: 31770
+// Method Definition Index: 31803
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisIl2CppFullySharedGenericStruct_m13C618FD69BBAB7D8C77632BF8A9116FCD17D234_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/NativeArray/NativeArray.cs:1212>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_0 = ___0_nativeArray;
 		void* L_1 = L_0.___m_Buffer;
 		return L_1;
 	}
 }
-// Method Definition Index: 31571
+// Method Definition Index: 31604
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope__ctor_m7F63A273E382CB6328736B6E7F321DDFA40EA9E3_inline (AutoScope_tFB983697E28885CB10FFDB92D7EFD0615AEF3139* __this, intptr_t ___0_markerPtr, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:114>
 		intptr_t L_0 = ___0_markerPtr;
 		__this->___m_Ptr = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:115>
 		intptr_t L_1 = ___0_markerPtr;
 		bool L_2;
 		L_2 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B_inline(L_1, 0, NULL);
@@ -14391,12 +15295,14 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void AutoScope__ctor_m7F63A273E38
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:116>
 		intptr_t L_3 = ___0_markerPtr;
 		ProfilerUnsafeUtility_BeginSample_mB5106F4E7ECEF54906545665ED23928D14F5FCA7(L_3, NULL);
 	}
 
 IL_001a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerMarker.bindings.cs:117>
 		return;
 	}
 }
@@ -14410,35 +15316,38 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9
 		return (bool)((((int32_t)((((intptr_t)L_0) == ((intptr_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 31564
+// Method Definition Index: 31597
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint16_t ProfilerCategory_op_Implicit_m441AE38B56781EE2D3F0865F65C81A77BEC6D76B_inline (ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC ___0_category, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Profiler/ScriptBindings/ProfilerCategory.cs:150>
 		ProfilerCategory_tA55212CD512C618AF6D2147791F20319896592AC L_0 = ___0_category;
 		uint16_t L_1 = L_0.___m_CategoryId;
 		return L_1;
 	}
 }
-// Method Definition Index: 33842
+// Method Definition Index: 33878
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		float L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:331>
 		return;
 	}
 }
-// Method Definition Index: 57488
+// Method Definition Index: 57657
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_get_yzx_mF6B9D70D0C1CFDDDEEF0550213EC0994505307B2_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:1403>
 		float L_0 = __this->___y;
 		float L_1 = __this->___z;
 		float L_2 = __this->___x;
@@ -14448,11 +15357,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_3;
 	}
 }
-// Method Definition Index: 57472
+// Method Definition Index: 57642
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_m2ABF860746CAD257499EAE2285FA9FBCF2E2332C_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float3_t7600B73F092B37F484B12910A5269F30C778D31E ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:261>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_2 = ___1_rhs;
@@ -14471,21 +15380,21 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_12;
 	}
 }
-// Method Definition Index: 57255
+// Method Definition Index: 57422
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E math_asuint_mB29A6DBBC5400E66A0A93FD517B309BFEE24B0C0_inline (float4_t545A994996126766890C1F28B43EA823F2410190 ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:387>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,float4_t545A994996126766890C1F28B43EA823F2410190*,intptr_t,false,false>((&___0_x),NULL));
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_1 = (*(uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 57658
+// Method Definition Index: 57831
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E uint4_op_BitwiseAnd_m13405D90074B9FAB0E20CF1150C15562084B4FFF_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:594>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -14504,11 +15413,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint4_tB6BF4BE7E92EFB510DFCB18F2E
 		return L_12;
 	}
 }
-// Method Definition Index: 57655
+// Method Definition Index: 57828
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A uint4_op_GreaterThan_m84EAF20D202EC67215BE93846B92F410FF65E60C_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_lhs, uint32_t ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:471>
 		uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E L_0 = ___0_lhs;
 		uint32_t L_1 = L_0.___x;
 		uint32_t L_2 = ___1_rhs;
@@ -14527,15 +15436,16 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool4_t745EC22F1A34406CF5F009FD28
 		return L_12;
 	}
 }
-// Method Definition Index: 33853
+// Method Definition Index: 33889
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	float V_0 = 0.0f;
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:437>
 		float L_0;
 		L_0 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(__this, NULL);
 		V_0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:438>
 		float L_1 = V_0;
 		if ((!(((float)L_1) > ((float)(9.99999975E-06f)))))
 		{
@@ -14543,12 +15453,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A
 		}
 	}
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:440>
 		float L_2 = __this->___x;
 		float L_3 = V_0;
 		__this->___x = ((float)(L_2/L_3));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:441>
 		float L_4 = __this->___y;
 		float L_5 = V_0;
 		__this->___y = ((float)(L_4/L_5));
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:442>
 		float L_6 = __this->___z;
 		float L_7 = V_0;
 		__this->___z = ((float)(L_6/L_7));
@@ -14557,17 +15470,21 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A
 
 IL_003a:
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:446>
 		__this->___x = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:447>
 		__this->___y = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:448>
 		__this->___z = (0.0f);
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:450>
 		return;
 	}
 }
-// Method Definition Index: 33856
+// Method Definition Index: 33892
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126708DB3F444C59C11FA30803DBB_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___0_lhs, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:465>
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_0 = ___0_lhs;
 		float L_1 = L_0->___x;
 		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = ___1_rhs;
@@ -14583,37 +15500,41 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_Dot_m9B5EBE36643126
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7)))), ((float)il2cpp_codegen_multiply(L_9, L_11))));
 	}
 }
-// Method Definition Index: 57407
+// Method Definition Index: 57577
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void bool4__ctor_m5C3922AD2310B4F00173DD9C03865AB14A3C81BE_inline (bool4_t745EC22F1A34406CF5F009FD28D0FCF17193710A* __this, bool ___0_x, bool ___1_y, bool ___2_z, bool ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:47>
 		bool L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:48>
 		bool L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:49>
 		bool L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:50>
 		bool L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/bool4.gen.cs:51>
 		return;
 	}
 }
-// Method Definition Index: 57259
+// Method Definition Index: 57426
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 math_asfloat_m65A8720A69935E39C377CA66853DB03CBCE99BF5_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:519>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E*,intptr_t,false,false>((&___0_x),NULL));
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = (*(float4_t545A994996126766890C1F28B43EA823F2410190*)L_0);
 		return L_1;
 	}
 }
-// Method Definition Index: 34105
+// Method Definition Index: 34141
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B43EA823F2410190 Vector4_op_Implicit_m52F8C1D12D5B3446F09702AC372F4FDCD2E4BB8E_inline (Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___0_v, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/math_unity_conversion.cs:92>
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_0 = ___0_v;
 		float L_1 = L_0.___x;
 		Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 L_2 = ___0_v;
@@ -14628,27 +15549,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float4_t545A994996126766890C1F28B
 		return L_8;
 	}
 }
-// Method Definition Index: 57561
+// Method Definition Index: 57730
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float4x4__ctor_mAF0F440319ED9DFB1A95CC6277C7923594EEF1A5_inline (float4x4_t2F0C8ED1AD9B4E39295F0A2D7418771B5F05CECA* __this, float4_t545A994996126766890C1F28B43EA823F2410190 ___0_c0, float4_t545A994996126766890C1F28B43EA823F2410190 ___1_c1, float4_t545A994996126766890C1F28B43EA823F2410190 ___2_c2, float4_t545A994996126766890C1F28B43EA823F2410190 ___3_c3, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:45>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_0 = ___0_c0;
 		__this->___c0 = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:46>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_1 = ___1_c1;
 		__this->___c1 = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:47>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_2 = ___2_c2;
 		__this->___c2 = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:48>
 		float4_t545A994996126766890C1F28B43EA823F2410190 L_3 = ___3_c3;
 		__this->___c3 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float4x4.gen.cs:49>
 		return;
 	}
 }
-// Method Definition Index: 57227
+// Method Definition Index: 57394
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0 math_float3x3_m46671D27F28E322280720CA2A14E6D871F810060_inline (float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m10, float ___4_m11, float ___5_m12, float ___6_m20, float ___7_m21, float ___8_m22, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:561>
 		float L_0 = ___0_m00;
 		float L_1 = ___1_m01;
 		float L_2 = ___2_m02;
@@ -14664,11 +15589,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3x3_tD884F9A0EA354018F99E8F5
 		return L_9;
 	}
 }
-// Method Definition Index: 57473
+// Method Definition Index: 57643
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A5269F30C778D31E float3_op_Multiply_mA47A381C48327C59F3E8F700E09CF628A438EB62_inline (float3_t7600B73F092B37F484B12910A5269F30C778D31E ___0_lhs, float ___1_rhs, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3.gen.cs:268>
 		float3_t7600B73F092B37F484B12910A5269F30C778D31E L_0 = ___0_lhs;
 		float L_1 = L_0.___x;
 		float L_2 = ___1_rhs;
@@ -14684,11 +15609,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float3_t7600B73F092B37F484B12910A
 		return L_9;
 	}
 }
-// Method Definition Index: 57257
+// Method Definition Index: 57424
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_asfloat_mE332F9C6D56AA099930259ECE729FC5EC8FD2ED8_inline (uint32_t ___0_x, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:483>
 		uintptr_t L_0 = (il2cpp_codegen_conv<uintptr_t,uint32_t*,intptr_t,false,false>((&___0_x),NULL));
 		float L_1 = *(((float*)L_0));
 		return L_1;
@@ -14705,23 +15630,25 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Single_IsNaN_mFE637F6ECA9F76
 		return (bool)((((int32_t)((int32_t)(L_1&((int32_t)2147483647LL)))) > ((int32_t)((int32_t)2139095040)))? 1 : 0);
 	}
 }
-// Method Definition Index: 57430
+// Method Definition Index: 57600
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float2__ctor_m3A8A51D3FF25A41CD5D30117E502D4960F1ECA70_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:38>
 		float L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:39>
 		float L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float2.gen.cs:40>
 		return;
 	}
 }
-// Method Definition Index: 57295
+// Method Definition Index: 57465
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF552341051B0AAC024BBFAF6_inline (float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___0_x, float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 ___1_y, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/math.cs:1961>
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_0 = ___0_x;
 		float L_1 = L_0.___x;
 		float2_t3398D7209CB6D09FEA5C49AC55070C5E7BE0B2A5 L_2 = ___1_y;
@@ -14733,38 +15660,38 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float math_dot_m42BA5F15FE1CD73AF
 		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7))));
 	}
 }
-// Method Definition Index: 40740
+// Method Definition Index: 40870
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t CollectionHelper_AssumePositive_mD1EC1F05F50F605141D9BA5D70C4332AC902B4B1_inline (int32_t ___0_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/CollectionHelper.cs:252>
 		int32_t L_0 = ___0_value;
 		return L_0;
 	}
 }
-// Method Definition Index: 58773
+// Method Definition Index: 58947
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisVector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3_m567C299D0E9EA26E8A3ADC4158D175D9F101BC1E_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:89>
 		uint32_t L_0 = sizeof(Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3);
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 58773
+// Method Definition Index: 58947
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_m483305F08D432A8FC41A6E11289383D1E2C3E8AE_inline (const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:89>
 		uint32_t L_0 = sizeof(uint32_t);
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 31811
+// Method Definition Index: 31844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 UnsafeUtility_ReadArrayElement_TisMeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2_m87976D61F632F289A89593DB252F35D8A840DD29_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:29>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 L_2;
@@ -14772,11 +15699,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshRendererUpdateBatch_t386C6151
 		return L_2;
 	}
 }
-// Method Definition Index: 31811
+// Method Definition Index: 31844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 UnsafeUtility_ReadArrayElement_TisLODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60_mF7A2D7CAD3F7E2D530605EEC583A019D5179DEDF_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:29>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 L_2;
@@ -14784,11 +15711,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LODGroupUpdateBatch_t253F93D95D3E
 		return L_2;
 	}
 }
-// Method Definition Index: 31811
+// Method Definition Index: 31844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 UnsafeUtility_ReadArrayElement_TisNativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62_m720F581823253EB0096D98EFD58895FE0BB22ADC_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:29>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 L_2;
@@ -14796,11 +15723,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t3C666A50D3E0F5803B
 		return L_2;
 	}
 }
-// Method Definition Index: 31811
+// Method Definition Index: 31844
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtility_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_mCA80AB19D82B40C3B0B1BC9A4BE2F87BAFD9BE64_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Unsafe/UnsafeUtilityPatchedForwarder.cs:29>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 L_2;
@@ -14808,11 +15735,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602
 		return L_2;
 	}
 }
-// Method Definition Index: 43524
+// Method Definition Index: 43654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_m43016576D60385E78F4D6D0F222C60B81C8B8A74_inline (UnsafeList_1_t176765C8600ACA8C102D843301B50E7ED070AF98* __this, int32_t ___0_index, SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:141>
 		SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14821,14 +15748,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_m43016
 		uint32_t L_4 = sizeof(SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A);
 		SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A L_5 = ___1_value;
 		*(SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A*)((SplitInfo_t708E0734C9BC407BA5882105A9721756605C913A*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)il2cpp_codegen_multiply(L_3, (int32_t)L_4)))) = L_5;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 43524
+// Method Definition Index: 43654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_mA63347741A338E379F1145765BF2B695ADB21638_inline (UnsafeList_1_t3C558FC5C2688389AF4264830148C53464D01E23* __this, int32_t ___0_index, PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:141>
 		PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14837,14 +15765,15 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_mA6334
 		uint32_t L_4 = sizeof(PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B);
 		PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B L_5 = ___1_value;
 		*(PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B*)((PlanePacket4_t2954005DBF78AC180CF45B652536CC2F5158D54B*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)il2cpp_codegen_multiply(L_3, (int32_t)L_4)))) = L_5;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 43524
+// Method Definition Index: 43654
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_m2D938DC73BF3B2D244FB9468EBECDFA52B986B7B_inline (UnsafeList_1_tB27AD3CB321614AC6FA21D53846794B77943121C* __this, int32_t ___0_index, SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A ___1_value, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:141>
 		SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A* L_0 = __this->___Ptr;
 		int32_t L_1 = ___0_index;
 		int32_t L_2;
@@ -14853,26 +15782,31 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UnsafeList_1_set_Item_m2D938
 		uint32_t L_4 = sizeof(SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A);
 		SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A L_5 = ___1_value;
 		*(SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A*)((SplitInfo_tBD1436BC99CBBC9658FA9219EB22657F757C4A1A*)il2cpp_codegen_add((intptr_t)L_0, ((intptr_t)il2cpp_codegen_multiply(L_3, (int32_t)L_4)))) = L_5;
+		//<source_info:./Library/PackageCache/com.unity.collections@c70d71c1212e/Unity.Collections/UnsafeList.cs:142>
 		return;
 	}
 }
-// Method Definition Index: 57648
+// Method Definition Index: 57821
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void uint4__ctor_mAE07004AD1BF4E7DF5FFA14268BE473D1357E70B_inline (uint4_tB6BF4BE7E92EFB510DFCB18F2E217DAD1CD8FC1E* __this, uint32_t ___0_x, uint32_t ___1_y, uint32_t ___2_z, uint32_t ___3_w, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:44>
 		uint32_t L_0 = ___0_x;
 		__this->___x = L_0;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:45>
 		uint32_t L_1 = ___1_y;
 		__this->___y = L_1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:46>
 		uint32_t L_2 = ___2_z;
 		__this->___z = L_2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:47>
 		uint32_t L_3 = ___3_w;
 		__this->___w = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/uint4.gen.cs:48>
 		return;
 	}
 }
-// Method Definition Index: 33862
+// Method Definition Index: 33898
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -14882,8 +15816,8 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		s_Il2CppMethodInitialized = true;
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Runtime/Export/Math/Vector3.cs:673>
 		float L_0 = __this->___x;
 		float L_1 = __this->___x;
 		float L_2 = __this->___y;
@@ -14898,11 +15832,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6
 		return L_8;
 	}
 }
-// Method Definition Index: 57501
+// Method Definition Index: 57670
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCEE92BDDCCCDDB3CC7FC2F995420E8_inline (float3x3_tD884F9A0EA354018F99E8F50E8CDDBC19B66E6D0* __this, float ___0_m00, float ___1_m01, float ___2_m02, float ___3_m10, float ___4_m11, float ___5_m12, float ___6_m20, float ___7_m21, float ___8_m22, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:62>
 		float L_0 = ___0_m00;
 		float L_1 = ___3_m10;
 		float L_2 = ___6_m20;
@@ -14910,6 +15844,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCE
 		memset((&L_3), 0, sizeof(L_3));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_3), L_0, L_1, L_2, NULL);
 		__this->___c0 = L_3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:63>
 		float L_4 = ___1_m01;
 		float L_5 = ___4_m11;
 		float L_6 = ___7_m21;
@@ -14917,6 +15852,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCE
 		memset((&L_7), 0, sizeof(L_7));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_7), L_4, L_5, L_6, NULL);
 		__this->___c1 = L_7;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:64>
 		float L_8 = ___2_m02;
 		float L_9 = ___5_m12;
 		float L_10 = ___8_m22;
@@ -14924,6 +15860,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void float3x3__ctor_mDF5519FA2FCE
 		memset((&L_11), 0, sizeof(L_11));
 		float3__ctor_m226C74B198FB80C0537FCF7E51FC395A60EDE4D6_inline((&L_11), L_8, L_9, L_10, NULL);
 		__this->___c2 = L_11;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Mathematics/Managed/float3x3.gen.cs:65>
 		return;
 	}
 }
@@ -14937,11 +15874,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t BitConverter_SingleToInt3
 		return L_1;
 	}
 }
-// Method Definition Index: 58768
+// Method Definition Index: 58942
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2 UnsafeUtilityInternal_ReadArrayElement_TisMeshRendererUpdateBatch_t386C6151480A8A39F3A9703B56B8A87AAD5EEED2_mB1B19965837942B0FCA2FDB585AD7DB072F08DAD_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
@@ -14952,11 +15889,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR MeshRendererUpdateBatch_t386C6151
 		return L_6;
 	}
 }
-// Method Definition Index: 58768
+// Method Definition Index: 58942
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60 UnsafeUtilityInternal_ReadArrayElement_TisLODGroupUpdateBatch_t253F93D95D3EB9EF4AC7EEC55302715D6486AA60_m95DC77F47A600796E457A2A0640BD0582CF64A50_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
@@ -14967,11 +15904,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR LODGroupUpdateBatch_t253F93D95D3E
 		return L_6;
 	}
 }
-// Method Definition Index: 58768
+// Method Definition Index: 58942
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62 UnsafeUtilityInternal_ReadArrayElement_TisNativeArray_1_t3C666A50D3E0F5803B63036EC771A974D48FFF62_m75B3FAF2E30DFD3256DD7F68C14C58B209BDD96E_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
@@ -14982,11 +15919,11 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR NativeArray_1_t3C666A50D3E0F5803B
 		return L_6;
 	}
 }
-// Method Definition Index: 58768
+// Method Definition Index: 58942
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 UnsafeUtilityInternal_ReadArrayElement_TisEntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8_mDC8A7125EE74C940B9F940440D412BA4B3A42575_inline (void* ___0_source, int32_t ___1_index, const RuntimeMethod* method) 
 {
-	//<source_info:<no-source>:1>
 	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Scripting/Scripting/Unsafe/UnsafeUtilityPatched.cs:52>
 		void* L_0 = ___0_source;
 		int32_t L_1 = ___1_index;
 		int64_t L_2 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_1,NULL));
