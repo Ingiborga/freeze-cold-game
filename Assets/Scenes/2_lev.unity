@@ -119,9 +119,9 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!4 &403759706 stripped
+--- !u!4 &40903271 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 5125101502210537825, guid: 29409493cbf459149b5b3d87f0f5728c, type: 3}
+  m_CorrespondingSourceObject: {fileID: 7235842821645101430, guid: 29409493cbf459149b5b3d87f0f5728c, type: 3}
   m_PrefabInstance: {fileID: 2116337988}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &439118565
@@ -168,14 +168,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 677bbaea6740aa548bac78ef8a8a0dc7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelGenerator
+  spawnPoint: {fileID: 40903271}
+  activeSegments: []
+  allSkins:
+  - {fileID: 7671646130623518126, guid: d2b63f6c28be15d4781b84b9c8a243f8, type: 3}
+  - {fileID: 5925568465545312541, guid: 082dc37b0a643eb4abf12a9d06e158a0, type: 3}
+  - {fileID: 1898463735387993105, guid: e889f060d25bc4641ae40a6d532c1ee1, type: 3}
   segmentPrefabs:
-  - {fileID: 5109463296205210262, guid: c9fe1e8af208dc643a6c9153e168efab, type: 3}
   - {fileID: 1585697761134245916, guid: 1741a2da027e21b44ac449a3342e2781, type: 3}
-  - {fileID: 8802112882970828004, guid: 3d139a3da9d34944bae725a5bceafa3a, type: 3}
   - {fileID: 3076388537086124156, guid: 9c8ad857856272546be9c5075ed2141f, type: 3}
+  - {fileID: 5109463296205210262, guid: c9fe1e8af208dc643a6c9153e168efab, type: 3}
+  - {fileID: 8802112882970828004, guid: 3d139a3da9d34944bae725a5bceafa3a, type: 3}
   - {fileID: 4487091114467689010, guid: b74514ff1ff09814eaeb45828d4a58d3, type: 3}
-  player: {fileID: 403759706}
+  starPrefab: {fileID: 2697951548331111369, guid: 3751d10a251b16f449a46e77778b5e9d, type: 3}
+  player: {fileID: 40903271}
   bar: {fileID: 649278929}
+  currSkin: 
   spawnDistance: 20
 --- !u!4 &475275840 stripped
 Transform:
@@ -427,18 +435,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1169168634675507440, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
-      propertyPath: m_Antialiasing
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1169168634675507440, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
-      propertyPath: m_RendererIndex
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1169168634675507440, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
-      propertyPath: m_VolumeLayerMask.m_Bits
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1902754887811376711, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.16
@@ -488,10 +484,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
-      propertyPath: m_Resource
-      value: 
-      objectReference: {fileID: 8300000, guid: 3d098feb3f3f39a408e6b4538dc34b77, type: 3}
-    - target: {fileID: 5239747261158355095, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: m_PlayOnAwake
       value: 0
       objectReference: {fileID: 0}
@@ -507,10 +499,6 @@ PrefabInstance:
       propertyPath: near clip plane
       value: 0.01
       objectReference: {fileID: 0}
-    - target: {fileID: 7596009792293734261, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
-      propertyPath: m_CullingMask.m_Bits
-      value: 4294967295
-      objectReference: {fileID: 0}
     - target: {fileID: 8797128337830149598, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
       propertyPath: ball
       value: 
@@ -520,7 +508,8 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 475275840}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 7945009309194957271, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 59bc4a7680c699f4aa8fbbc44047bfdb, type: 3}

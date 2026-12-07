@@ -67,7 +67,7 @@ public class LevelGenerator : MonoBehaviour
         currSkin = PlayerPrefs.GetString("CurrSkin", "BlueBall");
         GameObject modelToSpawn = FindCurrSkinModel(currSkin);
         GameObject PlayerModel = Instantiate(modelToSpawn, spawnPoint.position, Quaternion.identity, spawnPoint);
-        PlayerModel.transform.localScale = new Vector3(8f, 8f, 8f);
+        PlayerModel.transform.localScale = new Vector3(6f, 6f, 6f);
         PlayerModel.tag = "Player";
         player = PlayerModel.transform;
         for (int i = 0; i < 3; i++)

@@ -8,7 +8,7 @@ PhysicsMaterial2D:
   m_PrefabAsset: {fileID: 0}
   m_Name: 2DBallMaterial
   serializedVersion: 2
-  friction: 0.05
-  bounciness: 0.5
+  friction: 0.72
+  bounciness: 0.2
   m_FrictionCombine: 3
   m_BounceCombine: 4
