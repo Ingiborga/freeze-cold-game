@@ -74,6 +74,8 @@ public class shopInit : MonoBehaviour
             currentSkinInstance = Instantiate(skinPrefab, new Vector3(-0.062f, 1.042f, 0.053f), Quaternion.identity);
         }
         currentSkinInstance.transform.localScale = Vector3.one;
+        Rigidbody2D rb = currentSkinInstance.GetComponent<Rigidbody2D>();
+        rb.simulated = false;
         SetLayerRecursive(currentSkinInstance, layer);
     }
 }

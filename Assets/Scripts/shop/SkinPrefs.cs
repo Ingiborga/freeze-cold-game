@@ -32,9 +32,8 @@ public class SkinPrefs : MonoBehaviour
     }
     public static int GetScore() => PlayerPrefs.GetInt(ScoreKey, 0);
     public static void SetScore(int v) { PlayerPrefs.SetInt(ScoreKey, v); PlayerPrefs.Save(); }
-
+    
     public static bool isSkinEnAnlock(string skinName, int price) => price <= 0 || IsSkinPurchased(skinName);
-
     public static bool TryUnlock(string skinName, int price)
     {
         if (isSkinEnAnlock(skinName, price)) return true;
