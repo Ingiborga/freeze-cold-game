@@ -118,9 +118,21 @@
             "icon": null
           },
           {
+            "name": "AudioMixer",
+            "scenes": [],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
             "name": "AudioResource",
             "scenes": [],
             "dependencyType": 1,
+            "icon": null
+          },
+          {
+            "name": "AudioSource",
+            "scenes": [],
+            "dependencyType": 0,
             "icon": null
           },
           {
@@ -325,6 +337,12 @@
               "Assets/Scenes/MainMenu.unity",
               "Assets/Scenes/Shop.unity"
             ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "LineRenderer",
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },
@@ -609,6 +627,12 @@
             "name": "TimeManager",
             "scenes": [],
             "dependencyType": 1,
+            "icon": null
+          },
+          {
+            "name": "TrailRenderer",
+            "scenes": [],
+            "dependencyType": 0,
             "icon": null
           },
           {
@@ -1275,6 +1299,12 @@
               "Assets/Scenes/MainMenu.unity",
               "Assets/Scenes/Shop.unity"
             ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "Rigidbody",
+            "scenes": [],
             "dependencyType": 0,
             "icon": null
           },

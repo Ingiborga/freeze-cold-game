@@ -124,6 +124,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7235842821645101430, guid: 29409493cbf459149b5b3d87f0f5728c, type: 3}
   m_PrefabInstance: {fileID: 2116337988}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &346943934 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1609811338146279911, guid: 19baed0cabfe67b4ba4f8c46c48e298b, type: 3}
+  m_PrefabInstance: {fileID: 5142239311627736292}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &439118565
 GameObject:
   m_ObjectHideFlags: 0
@@ -521,6 +526,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 194277270721232302, guid: 19baed0cabfe67b4ba4f8c46c48e298b, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 194277270721232302, guid: 19baed0cabfe67b4ba4f8c46c48e298b, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 194277270721232302, guid: 19baed0cabfe67b4ba4f8c46c48e298b, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 346943934}
+    - target: {fileID: 194277270721232302, guid: 19baed0cabfe67b4ba4f8c46c48e298b, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 194277270721232302, guid: 19baed0cabfe67b4ba4f8c46c48e298b, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: PauseMenuScr, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 1721317800268764807, guid: 19baed0cabfe67b4ba4f8c46c48e298b, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

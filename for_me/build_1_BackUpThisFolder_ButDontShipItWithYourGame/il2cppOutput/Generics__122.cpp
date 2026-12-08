@@ -50,6 +50,11 @@ struct InvokerFuncInvoker0
 };
 
 struct Dictionary_2_t29FB78C9E5DF443E2A5880E4E9B7C86E516670E0;
+struct IEnumerable_1_tC8BB998C853E6913D9118C2ADDE3DE469F863B0C;
+struct IEnumerable_1_t60CEFE8E26ABFEFB5A44944880E1F67D4D267981;
+struct IEnumerable_1_t96B2D91413D0276C08606C935F1D896FBE18896E;
+struct IEnumerable_1_t02D3EB1AB773A5606FA89C5B21280D91B91818A8;
+struct IEnumerable_1_tB09DF5563D64AACA7DA00AC89CB3739072E87D4D;
 struct IEnumerable_1_tC441BBB20897EB7ADDDFD4641C94A81D2B01ED72;
 struct IEnumerable_1_t40CA45351D546B41411118D84FB727A7C43A7136;
 struct IEnumerable_1_t492762818E3E6FBA525941388827754C2EB62EFF;
@@ -64,6 +69,8 @@ struct IEnumerable_1_t9E4B303CC9E1C2616B271D9F4F8A0E1C5059ECAE;
 struct IEnumerable_1_t832D2CFD282EC39695E3B29382469CBBDAC20A4C;
 struct IEnumerable_1_tDA3DB14A8C53E0EFBEA9554E60CD303E733E672C;
 struct IEnumerable_1_t0294EED28C76FA461E6197D0BB44B91805294316;
+struct IEnumerator_1_t16368E06670538D9BFF4BF3C6A12257B0CF38C6A;
+struct IEnumerator_1_t1DDA0A1BD5AC62FB748701D33D0D5EED5A08E448;
 struct IEnumerator_1_tE32D215C8E04448EFE7E87B1460D5757193BD6F4;
 struct IEnumerator_1_tC1CC2010A1804F83A824AC9218686EA2BDCD3B28;
 struct IEnumerator_1_t8AF9D34B66B0174F6DAAD1074D90D1C23E8C6A05;
@@ -74,6 +81,11 @@ struct IEnumerator_1_t26CB5FB2524860C4E1B690A2259BA8EC992C94FB;
 struct IEnumerator_1_tDDDBB7ABA430F82E4DFAE7DA7F371E6C1BCD880D;
 struct IEnumerator_1_t45F3F7FD63BD81FEABDE4F646B59715C819D84FC;
 struct IEnumerator_1_t47A73FC662EC376B28C32148025A16C3E4E21DC0;
+struct IIndexedCollectionPropertyBagEnumerator_1_t7DF8415A31574C312A8234B49F899EDC03A36C5F;
+struct IIndexedCollectionPropertyBagEnumerator_1_tCFA6FCE827E3C156C50CC27C2AA4FC94B03BB1D0;
+struct IIndexedCollectionPropertyBagEnumerator_1_t4C691DE20165789FA69BE03F47266C2F49D9EF00;
+struct IIndexedCollectionPropertyBagEnumerator_1_tD60347080F2E9D8C4773831D411D3FD2ADC6C8D8;
+struct IIndexedCollectionPropertyBagEnumerator_1_t1BB9F06DDA3C6C675F7EB5D07172E512E657BECF;
 struct IIndexedCollectionPropertyBagEnumerator_1_t37E4A6E941E360DD9D92A5F3D33ED3FA34F909DF;
 struct IIndexedCollectionPropertyBagEnumerator_1_t2875B1D12D3B6572723D95BBBD1B9448ED55FFC6;
 struct IIndexedCollectionPropertyBagEnumerator_1_tE7BE3337FF46501B4C53164F9332FBB8E2C95146;
@@ -88,6 +100,8 @@ struct IIndexedCollectionPropertyBagEnumerator_1_t0C35254A79F9DD920D54665C0F0FCA
 struct IIndexedCollectionPropertyBagEnumerator_1_tA368F0DEE5E66BBDE4BD9BB25B9EBBC13B4DE29E;
 struct IIndexedCollectionPropertyBagEnumerator_1_t10A3FE79120150E0A39D2649E6366925E3E7977A;
 struct IIndexedCollectionPropertyBagEnumerator_1_tBAAE7A22307DDB2899CA9924038CDC8393EE863B;
+struct IProperty_1_t8A9879FB1F0190B5CC47F7000F0B7142216A439C;
+struct IProperty_1_t0E317E01E6618E11E9F06771E5DB46F5CC25B22A;
 struct IProperty_1_tA5E463FB3AF5B8F812635E7D7D8C1124890E39F8;
 struct IProperty_1_t62CD11377E18F32D95E3CDAA42637012900C3DB3;
 struct IProperty_1_tD5B55B2B653E1DBADDE8E494F6B9568FCCFB815A;
@@ -98,6 +112,11 @@ struct IProperty_1_t2F93486C4F1EF31204AB9C24EB17075238B881D5;
 struct IProperty_1_t6AA278E9A50B043976B850FE4B27820B8629D4FD;
 struct IProperty_1_t47DF8E7CFAFA47596FCFDA6775C02B5B3C05AAE5;
 struct IProperty_1_tCD33AD4FDDD2DE7D60322EEBA11E4139EEFF3171;
+struct List_1_tEB60C6EBE87C61FC4BF6E0564CFA0941837DA1CF;
+struct List_1_t8A6169F17863C268AD351F4D05961215D2EF9F15;
+struct List_1_t9129231FCE28A962FDCF7DB35600411199C2841D;
+struct List_1_t2046B50BAF2177840685BDF92D1F2B10116CA10A;
+struct List_1_t1584037063F727A76376A58F0C13C86A2B1266EA;
 struct List_1_t7DA16ED55ECE5C2E22D117843321AD6D6B020899;
 struct List_1_tE0F03D3AA85A49B41737730B792A8D68B8A16CB2;
 struct List_1_tA5B249C5F6F4F2F3C06C487783D6D47DBF194C70;
@@ -152,7 +171,8 @@ struct Property_2_t1134817A3608C7C2DC0DE8DC557395DED9ADD6A3;
 struct Property_2_t3DA674B043186FDB1A4350800B731156CD025A88;
 struct Property_2_t4C5C3E9EAC4336236F78CEF408D65F2B08EC6194;
 struct Property_2_t4395571972396AEE0D2671461D1603BB8D296451;
-struct Property_2_tE0D61821CEE6E9C49C6C1BCAD5F62D78A24F7A56;
+struct IProperty_1U5BU5D_t7B34A6C24A64F418C43C39984CE8A393EAB7BB5D;
+struct IProperty_1U5BU5D_tF2B966D29987CD9BE86C8904D5215626A1EA52C5;
 struct IProperty_1U5BU5D_t820DD71C7A6FE873DDB85334B0FC89894650D6AA;
 struct IProperty_1U5BU5D_t63C5AF4E345B79A6700EEEB6ACAE0467F5BB48A2;
 struct IProperty_1U5BU5D_tDD2A8F80EA98F403B802C0D82CA5A21AB6E7140E;
@@ -212,6 +232,20 @@ IL2CPP_EXTERN_C_END
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
+struct List_1_t9129231FCE28A962FDCF7DB35600411199C2841D  : public RuntimeObject
+{
+	IProperty_1U5BU5D_t7B34A6C24A64F418C43C39984CE8A393EAB7BB5D* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_t1584037063F727A76376A58F0C13C86A2B1266EA  : public RuntimeObject
+{
+	IProperty_1U5BU5D_tF2B966D29987CD9BE86C8904D5215626A1EA52C5* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
 struct List_1_t7DA16ED55ECE5C2E22D117843321AD6D6B020899  : public RuntimeObject
 {
 	IProperty_1U5BU5D_t820DD71C7A6FE873DDB85334B0FC89894650D6AA* ____items;
@@ -716,26 +750,6 @@ struct Property_2_t4395571972396AEE0D2671461D1603BB8D296451  : public RuntimeObj
 {
 	List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* ___m_Attributes;
 };
-struct Property_2_tE0D61821CEE6E9C49C6C1BCAD5F62D78A24F7A56  : public RuntimeObject
-{
-	List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* ___m_Attributes;
-};
-struct Property_2_tADAAA45A19D135AC7BF27E7E3B68BB7ED79F587B  : public RuntimeObject
-{
-	List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* ___m_Attributes;
-};
-struct Property_2_tD4880AED021B97DC6FFE484133BA82F9D4CE76A3  : public RuntimeObject
-{
-	List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* ___m_Attributes;
-};
-struct Property_2_tC29B1D4C6EE75548317D971FB1B608BA0DAAA701  : public RuntimeObject
-{
-	List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* ___m_Attributes;
-};
-struct Property_2_t4B70540565104FD011B434110AE4644AD80C7F1D  : public RuntimeObject
-{
-	List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* ___m_Attributes;
-};
 struct Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA  : public RuntimeObject
 {
 };
@@ -750,6 +764,20 @@ struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
 };
 struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
 {
+};
+struct Enumerator_tBA978DF87B7F7087D61AD6B0C2EA053DA083E0B0 
+{
+	List_1_t9129231FCE28A962FDCF7DB35600411199C2841D* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	RuntimeObject* ____current;
+};
+struct Enumerator_t7A59ECC4A1DE33AC882D0C2E0B25848AEA92596C 
+{
+	List_1_t1584037063F727A76376A58F0C13C86A2B1266EA* ____list;
+	int32_t ____index;
+	int32_t ____version;
+	RuntimeObject* ____current;
 };
 struct Enumerator_t4A3792D87676B6F2940B7607793162EC3B803BF4 
 {
@@ -955,13 +983,6 @@ struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D
 	float ___m_Width;
 	float ___m_Height;
 };
-struct RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 
-{
-	int32_t ___m_XMin;
-	int32_t ___m_YMin;
-	int32_t ___m_Width;
-	int32_t ___m_Height;
-};
 struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
 {
 	float ___x;
@@ -1000,6 +1021,26 @@ struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915
 		};
 		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
 	};
+};
+struct EnumeratorType_t471F1DEFE03C5ADB0F462CDA5E3038F2EA99CB2F 
+{
+	int32_t ___value__;
+};
+struct EnumeratorType_t6A778CC5A48D9C5E13700C32B0F6006D30075C95 
+{
+	int32_t ___value__;
+};
+struct EnumeratorType_t59238A3F1A3558097956DFCD308283A154887F2E 
+{
+	int32_t ___value__;
+};
+struct EnumeratorType_t2998C26C34BC459FAB26D4B9F6936ABCA4FE2E57 
+{
+	int32_t ___value__;
+};
+struct EnumeratorType_tAA106FF23A4F394FA441C1C8C63EF8B3C1ACB6E9 
+{
+	int32_t ___value__;
 };
 struct EnumeratorType_t17FFAA26D237694D89C830CE42FE933049FA644E 
 {
@@ -1289,6 +1330,24 @@ struct StyleKeyword_t2812E72266C15CBA8927586972DC2FD27B10E705
 {
 	int32_t ___value__;
 };
+struct TextOverflow_tF5F972A9B8C1DF48FD3E878216CE6B4F94B94ADA 
+{
+	int32_t ___value__;
+};
+struct TextOverflowPosition_tB30616AE6E61CCEF425E41C8CD5110EC2547DF02 
+{
+	int32_t ___value__;
+};
+struct TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 
+{
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___color;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___offset;
+	float ___blurRadius;
+};
+struct TimeUnit_t56A79CDB672E98A4EE28002BD23B6D5E0BAA2649 
+{
+	int32_t ___value__;
+};
 struct TransformOriginOffset_t026F521F682175D23489076487A5C3E088AE03DA 
 {
 	int32_t ___value__;
@@ -1366,6 +1425,26 @@ struct Enumerator_t454195FA5A72B1A8F9B45249F84074174F1560FC
 	IndexedCollectionPropertyBagEnumerator_1_t6ED05F9D14C24476842BE6C5697F1FFF5DD5012E ___m_IndexedCollectionPropertyBag;
 	RuntimeObject* ___U3CCurrentU3Ek__BackingField;
 };
+struct IndexedCollectionPropertyBagEnumerable_1_t07C065AF486373305A0D6AE9403C165C77AAC414 
+{
+	RuntimeObject* ___m_Impl;
+	int32_t ___m_Container;
+};
+struct IndexedCollectionPropertyBagEnumerable_1_t551D2C8A81B46BFC517BADF728A1618703F9DC36 
+{
+	RuntimeObject* ___m_Impl;
+	int32_t ___m_Container;
+};
+struct IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA 
+{
+	RuntimeObject* ___m_Impl;
+	TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 ___m_Container;
+};
+struct IndexedCollectionPropertyBagEnumerable_1_tB72A343E14F9C28A46B7D55760E73EC04747343F 
+{
+	RuntimeObject* ___m_Impl;
+	int32_t ___m_Container;
+};
 struct IndexedCollectionPropertyBagEnumerable_1_tE086AB0EB743DC682FFB8229FE29EF05A6EC7C63 
 {
 	RuntimeObject* ___m_Impl;
@@ -1385,6 +1464,13 @@ struct IndexedCollectionPropertyBagEnumerable_1_t9AE7C12CA8811DD768D19476FE9C68F
 {
 	RuntimeObject* ___m_Impl;
 	int32_t ___m_Container;
+};
+struct IndexedCollectionPropertyBagEnumerator_1_t45AC94C50B5D595ACB1DF67257D1D1F0F4DF0E3E 
+{
+	RuntimeObject* ___m_Impl;
+	IndexedCollectionSharedPropertyState_t1E4ED168A72271A87F5FCFCBBF19BBB63F95FC79 ___m_Previous;
+	TextShadow_t6BADF37AB90ABCB63859A225B58AC5A580950A05 ___m_Container;
+	int32_t ___m_Position;
 };
 struct PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442 
 {
@@ -1495,9 +1581,62 @@ struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
 struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
 {
 };
+struct TimeValue_t45AE43B219493F9459363F32C79E8986B5F82E0E 
+{
+	float ___m_Value;
+	int32_t ___m_Unit;
+};
 struct Type_t  : public MemberInfo_t
 {
 	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl;
+};
+struct Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 
+{
+	int32_t ___m_Type;
+	RuntimeObject* ___m_Enumerator;
+	Enumerator_tBA978DF87B7F7087D61AD6B0C2EA053DA083E0B0 ___m_Properties;
+	IndexedCollectionPropertyBagEnumerator_1_t45AC94C50B5D595ACB1DF67257D1D1F0F4DF0E3E ___m_IndexedCollectionPropertyBag;
+	RuntimeObject* ___U3CCurrentU3Ek__BackingField;
+};
+struct IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6 
+{
+	RuntimeObject* ___m_Impl;
+	TimeValue_t45AE43B219493F9459363F32C79E8986B5F82E0E ___m_Container;
+};
+struct IndexedCollectionPropertyBagEnumerator_1_tA72147596C23CE3C245E0DA53FFF9A7913D4A1B2 
+{
+	RuntimeObject* ___m_Impl;
+	IndexedCollectionSharedPropertyState_t1E4ED168A72271A87F5FCFCBBF19BBB63F95FC79 ___m_Previous;
+	TimeValue_t45AE43B219493F9459363F32C79E8986B5F82E0E ___m_Container;
+	int32_t ___m_Position;
+};
+struct PropertyCollection_1_t046B933486A0AC98457A87E8859EFCC4EF6C27C0 
+{
+	int32_t ___m_Type;
+	RuntimeObject* ___m_Enumerable;
+	List_1_tEB60C6EBE87C61FC4BF6E0564CFA0941837DA1CF* ___m_Properties;
+	IndexedCollectionPropertyBagEnumerable_1_t07C065AF486373305A0D6AE9403C165C77AAC414 ___m_IndexedCollectionPropertyBag;
+};
+struct PropertyCollection_1_tB11C1D642CE37A8497386712E84CD863A8029E16 
+{
+	int32_t ___m_Type;
+	RuntimeObject* ___m_Enumerable;
+	List_1_t8A6169F17863C268AD351F4D05961215D2EF9F15* ___m_Properties;
+	IndexedCollectionPropertyBagEnumerable_1_t551D2C8A81B46BFC517BADF728A1618703F9DC36 ___m_IndexedCollectionPropertyBag;
+};
+struct PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597 
+{
+	int32_t ___m_Type;
+	RuntimeObject* ___m_Enumerable;
+	List_1_t9129231FCE28A962FDCF7DB35600411199C2841D* ___m_Properties;
+	IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA ___m_IndexedCollectionPropertyBag;
+};
+struct PropertyCollection_1_t317D25FE3F1167333F8AAD09E922B091F471F0BB 
+{
+	int32_t ___m_Type;
+	RuntimeObject* ___m_Enumerable;
+	List_1_t2046B50BAF2177840685BDF92D1F2B10116CA10A* ___m_Properties;
+	IndexedCollectionPropertyBagEnumerable_1_tB72A343E14F9C28A46B7D55760E73EC04747343F ___m_IndexedCollectionPropertyBag;
 };
 struct PropertyCollection_1_t406CB814667FF9391D8A947EFCF68BC7204BF64A 
 {
@@ -1575,6 +1714,14 @@ struct Translate_t494F6E802F8A640D67819C9D26BE62DED1218A8E_marshaled_com
 	float ___m_Z;
 	int32_t ___m_isNone;
 };
+struct Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 
+{
+	int32_t ___m_Type;
+	RuntimeObject* ___m_Enumerator;
+	Enumerator_t7A59ECC4A1DE33AC882D0C2E0B25848AEA92596C ___m_Properties;
+	IndexedCollectionPropertyBagEnumerator_1_tA72147596C23CE3C245E0DA53FFF9A7913D4A1B2 ___m_IndexedCollectionPropertyBag;
+	RuntimeObject* ___U3CCurrentU3Ek__BackingField;
+};
 struct IndexedCollectionPropertyBagEnumerable_1_tE52638BF5E5EB832C90073DAE99BB052C7AB9A3F 
 {
 	RuntimeObject* ___m_Impl;
@@ -1598,6 +1745,13 @@ struct IndexedCollectionPropertyBagEnumerator_1_t104F009C727EB7899780D193B7177AA
 	IndexedCollectionSharedPropertyState_t1E4ED168A72271A87F5FCFCBBF19BBB63F95FC79 ___m_Previous;
 	Translate_t494F6E802F8A640D67819C9D26BE62DED1218A8E ___m_Container;
 	int32_t ___m_Position;
+};
+struct PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5 
+{
+	int32_t ___m_Type;
+	RuntimeObject* ___m_Enumerable;
+	List_1_t1584037063F727A76376A58F0C13C86A2B1266EA* ___m_Properties;
+	IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6 ___m_IndexedCollectionPropertyBag;
 };
 struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F  : public ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263
 {
@@ -1632,6 +1786,14 @@ struct PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47
 	RuntimeObject* ___m_Enumerable;
 	List_1_tA5B249C5F6F4F2F3C06C487783D6D47DBF194C70* ___m_Properties;
 	IndexedCollectionPropertyBagEnumerable_1_t999F05D743B88F0E802AF35A82E685A2AE075030 ___m_IndexedCollectionPropertyBag;
+};
+struct List_1_t9129231FCE28A962FDCF7DB35600411199C2841D_StaticFields
+{
+	IProperty_1U5BU5D_t7B34A6C24A64F418C43C39984CE8A393EAB7BB5D* ___s_emptyArray;
+};
+struct List_1_t1584037063F727A76376A58F0C13C86A2B1266EA_StaticFields
+{
+	IProperty_1U5BU5D_tF2B966D29987CD9BE86C8904D5215626A1EA52C5* ___s_emptyArray;
 };
 struct List_1_t7DA16ED55ECE5C2E22D117843321AD6D6B020899_StaticFields
 {
@@ -1694,10 +1856,6 @@ struct Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D_StaticFields
 {
 	Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D ___kZero;
 };
-struct RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8_StaticFields
-{
-	RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8 ___kZero;
-};
 struct PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442_StaticFields
 {
 	PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442 ___U3CEmptyU3Ek__BackingField;
@@ -1740,6 +1898,22 @@ struct Type_t_StaticFields
 	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName;
 	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase;
 };
+struct PropertyCollection_1_t046B933486A0AC98457A87E8859EFCC4EF6C27C0_StaticFields
+{
+	PropertyCollection_1_t046B933486A0AC98457A87E8859EFCC4EF6C27C0 ___U3CEmptyU3Ek__BackingField;
+};
+struct PropertyCollection_1_tB11C1D642CE37A8497386712E84CD863A8029E16_StaticFields
+{
+	PropertyCollection_1_tB11C1D642CE37A8497386712E84CD863A8029E16 ___U3CEmptyU3Ek__BackingField;
+};
+struct PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597_StaticFields
+{
+	PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597 ___U3CEmptyU3Ek__BackingField;
+};
+struct PropertyCollection_1_t317D25FE3F1167333F8AAD09E922B091F471F0BB_StaticFields
+{
+	PropertyCollection_1_t317D25FE3F1167333F8AAD09E922B091F471F0BB ___U3CEmptyU3Ek__BackingField;
+};
 struct PropertyCollection_1_t406CB814667FF9391D8A947EFCF68BC7204BF64A_StaticFields
 {
 	PropertyCollection_1_t406CB814667FF9391D8A947EFCF68BC7204BF64A ___U3CEmptyU3Ek__BackingField;
@@ -1755,6 +1929,10 @@ struct PropertyCollection_1_tB48B6E9137F70395BAE2245BB05CCAA8EEE57FEE_StaticFiel
 struct PropertyCollection_1_t00E64F71586658023F5A103C1B704109E6724FD4_StaticFields
 {
 	PropertyCollection_1_t00E64F71586658023F5A103C1B704109E6724FD4 ___U3CEmptyU3Ek__BackingField;
+};
+struct PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5_StaticFields
+{
+	PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5 ___U3CEmptyU3Ek__BackingField;
 };
 struct PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68_StaticFields
 {
@@ -1803,8 +1981,22 @@ struct __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979  : public Runtime
 };
 
 
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mA004B5257D8B21C0535618021A008C813F766DFC (Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2* __this, RuntimeObject* ___0_enumerator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mC399DBE1F039402CCF3BB2C75B4FAEC890477791 (Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3* __this, RuntimeObject* ___0_enumerator, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC367FBE981D257FF6A6357382526F6EC9FF3B2F9 List_1_GetEnumerator_mD48177D95D4B5D6A9D8E84E2477668C2850DD5D9_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m63A0E024B813910F4CC4143E5AADBCDCB0782DA6 (Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3* __this, Enumerator_tBA978DF87B7F7087D61AD6B0C2EA053DA083E0B0 ___0_properties, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IndexedCollectionPropertyBagEnumerator_1_t45AC94C50B5D595ACB1DF67257D1D1F0F4DF0E3E IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m7ACC370FEE67BEBA02DC0FC90B892FA366401E0B (IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m46DB8BE2065D5CCE94F70AB69B05DAEAB824D70F (Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3* __this, IndexedCollectionPropertyBagEnumerator_1_t45AC94C50B5D595ACB1DF67257D1D1F0F4DF0E3E ___0_enumerator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 PropertyCollection_1_GetEnumerator_mA2E95ED0C5D9CAD8445DD7BBD49600A5198E2E85 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mEB14F14868C80663C4A85EFE46C2F3CB87633C3F (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m47B1F22FB74513CC9BC2726AD231B8C7F92A30A1 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mB7A8C2A3F884E8333639B9219BCB8FB04BB6FBB8 (Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2* __this, RuntimeObject* ___0_enumerator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m889016154F64B205DA8371162C98A0D2AC534BF2 (Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2* __this, Enumerator_t7A59ECC4A1DE33AC882D0C2E0B25848AEA92596C ___0_properties, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IndexedCollectionPropertyBagEnumerator_1_tA72147596C23CE3C245E0DA53FFF9A7913D4A1B2 IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m9C77218220BB06635BAFE9DE5407E37FACE8EE32 (IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mA1F0BCB4F9F86206500FFA0DB01F3BBA88AF23AA (Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2* __this, IndexedCollectionPropertyBagEnumerator_1_tA72147596C23CE3C245E0DA53FFF9A7913D4A1B2 ___0_enumerator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 PropertyCollection_1_GetEnumerator_m8467337D6D42F32AB041A045FCA29700EDE871B7 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mD2E34BCF221C9F46AC252F11B17ACFD054D573EE (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_mAFC1FCA5833AE7AC8400197E88CAC5878AD38505 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mA004B5257D8B21C0535618021A008C813F766DFC (Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2* __this, RuntimeObject* ___0_enumerator, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m5AEE9A18DAA0999C13E5A1C4DB1DD0A7B2AB33DE (Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2* __this, Enumerator_t4A3792D87676B6F2940B7607793162EC3B803BF4 ___0_properties, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IndexedCollectionPropertyBagEnumerator_1_tEE66DC03E46BB613DEA24004AE6922BCB4D5F8A5 IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m500EB35C2E7578383A6933F54AE9C77B3DA69920 (IndexedCollectionPropertyBagEnumerable_1_tE52638BF5E5EB832C90073DAE99BB052C7AB9A3F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m79904514F23CB69FC48821FB7302841069A0122E (Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2* __this, IndexedCollectionPropertyBagEnumerator_1_tEE66DC03E46BB613DEA24004AE6922BCB4D5F8A5 ___0_enumerator, const RuntimeMethod* method) ;
@@ -1876,6 +2068,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7378BA5FBCA1E88080985FB810
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81_gshared (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) ;
 
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mC399DBE1F039402CCF3BB2C75B4FAEC890477791 (Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3* __this, RuntimeObject* ___0_enumerator, const RuntimeMethod* method) ;
+inline Enumerator_tBA978DF87B7F7087D61AD6B0C2EA053DA083E0B0 List_1_GetEnumerator_m6A5AE58FEFA0500514483787527BF33B2907E49E (List_1_t9129231FCE28A962FDCF7DB35600411199C2841D* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_tBA978DF87B7F7087D61AD6B0C2EA053DA083E0B0 (*) (List_1_t9129231FCE28A962FDCF7DB35600411199C2841D*, const RuntimeMethod*))List_1_GetEnumerator_mD48177D95D4B5D6A9D8E84E2477668C2850DD5D9_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m63A0E024B813910F4CC4143E5AADBCDCB0782DA6 (Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3* __this, Enumerator_tBA978DF87B7F7087D61AD6B0C2EA053DA083E0B0 ___0_properties, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IndexedCollectionPropertyBagEnumerator_1_t45AC94C50B5D595ACB1DF67257D1D1F0F4DF0E3E IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m7ACC370FEE67BEBA02DC0FC90B892FA366401E0B (IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m46DB8BE2065D5CCE94F70AB69B05DAEAB824D70F (Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3* __this, IndexedCollectionPropertyBagEnumerator_1_t45AC94C50B5D595ACB1DF67257D1D1F0F4DF0E3E ___0_enumerator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9 (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 PropertyCollection_1_GetEnumerator_mA2E95ED0C5D9CAD8445DD7BBD49600A5198E2E85 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mEB14F14868C80663C4A85EFE46C2F3CB87633C3F (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m47B1F22FB74513CC9BC2726AD231B8C7F92A30A1 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mB7A8C2A3F884E8333639B9219BCB8FB04BB6FBB8 (Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2* __this, RuntimeObject* ___0_enumerator, const RuntimeMethod* method) ;
+inline Enumerator_t7A59ECC4A1DE33AC882D0C2E0B25848AEA92596C List_1_GetEnumerator_mA7F25F206F173DD0B9CF62DC0C10F929833A3812 (List_1_t1584037063F727A76376A58F0C13C86A2B1266EA* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t7A59ECC4A1DE33AC882D0C2E0B25848AEA92596C (*) (List_1_t1584037063F727A76376A58F0C13C86A2B1266EA*, const RuntimeMethod*))List_1_GetEnumerator_mD48177D95D4B5D6A9D8E84E2477668C2850DD5D9_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m889016154F64B205DA8371162C98A0D2AC534BF2 (Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2* __this, Enumerator_t7A59ECC4A1DE33AC882D0C2E0B25848AEA92596C ___0_properties, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IndexedCollectionPropertyBagEnumerator_1_tA72147596C23CE3C245E0DA53FFF9A7913D4A1B2 IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m9C77218220BB06635BAFE9DE5407E37FACE8EE32 (IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mA1F0BCB4F9F86206500FFA0DB01F3BBA88AF23AA (Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2* __this, IndexedCollectionPropertyBagEnumerator_1_tA72147596C23CE3C245E0DA53FFF9A7913D4A1B2 ___0_enumerator, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 PropertyCollection_1_GetEnumerator_m8467337D6D42F32AB041A045FCA29700EDE871B7 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mD2E34BCF221C9F46AC252F11B17ACFD054D573EE (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_mAFC1FCA5833AE7AC8400197E88CAC5878AD38505 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_mA004B5257D8B21C0535618021A008C813F766DFC (Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2* __this, RuntimeObject* ___0_enumerator, const RuntimeMethod* method) ;
 inline Enumerator_t4A3792D87676B6F2940B7607793162EC3B803BF4 List_1_GetEnumerator_m525D9D498B45792D56D8119C156BE67E815B2310 (List_1_t7DA16ED55ECE5C2E22D117843321AD6D6B020899* __this, const RuntimeMethod* method)
 {
@@ -1884,7 +2099,6 @@ inline Enumerator_t4A3792D87676B6F2940B7607793162EC3B803BF4 List_1_GetEnumerator
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m5AEE9A18DAA0999C13E5A1C4DB1DD0A7B2AB33DE (Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2* __this, Enumerator_t4A3792D87676B6F2940B7607793162EC3B803BF4 ___0_properties, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR IndexedCollectionPropertyBagEnumerator_1_tEE66DC03E46BB613DEA24004AE6922BCB4D5F8A5 IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m500EB35C2E7578383A6933F54AE9C77B3DA69920 (IndexedCollectionPropertyBagEnumerable_1_tE52638BF5E5EB832C90073DAE99BB052C7AB9A3F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator__ctor_m79904514F23CB69FC48821FB7302841069A0122E (Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2* __this, IndexedCollectionPropertyBagEnumerator_1_tEE66DC03E46BB613DEA24004AE6922BCB4D5F8A5 ___0_enumerator, const RuntimeMethod* method) ;
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9 (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2 PropertyCollection_1_GetEnumerator_m8A7DA021846DB7C5F97C5DCD676FE0187CE9672F (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m5255D4F30AB22BBECA3220C471A8258C51001825 (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, const RuntimeMethod* method) ;
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m4CEE4FC8974232A1D4D2A7579F15C6D94342BD5D (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, const RuntimeMethod* method) ;
@@ -2056,7 +2270,472 @@ inline void List_1_AddWithResize_mCC24A812DFC30C3DE2230E3C8EE705871C1DFF81 (List
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
+// Method Definition Index: 55956
+// Method Definition Index: 55957
+// Method Definition Index: 55958
+// Method Definition Index: 55959
+// Method Definition Index: 55960
+// Method Definition Index: 55961
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 55955
+// Method Definition Index: 55956
+// Method Definition Index: 55957
+// Method Definition Index: 55958
+// Method Definition Index: 55959
+// Method Definition Index: 55960
+// Method Definition Index: 55961
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 55955
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597 PropertyCollection_1_get_Empty_mAB46FCA1BFA915A85CCF7F225F1DE283848CDD1D (const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:162>
+		PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597 L_0 = ((PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 0)))->___U3CEmptyU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 55956
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mE54B10B37187166B6A7B60DA24B76AB0AF9F7864 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:170>
+		__this->___m_Type = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:171>
+		RuntimeObject* L_0 = ___0_enumerable;
+		__this->___m_Enumerable = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Enumerable), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:172>
+		__this->___m_Properties = (List_1_t9129231FCE28A962FDCF7DB35600411199C2841D*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Properties), (void*)(List_1_t9129231FCE28A962FDCF7DB35600411199C2841D*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:173>
+		IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA* L_1 = (IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA*)(&__this->___m_IndexedCollectionPropertyBag);
+		il2cpp_codegen_initobj(L_1, sizeof(IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:174>
+		return;
+	}
+}
+// Method Definition Index: 55957
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m5D1E73E7C7553A09E71BBA2C032908522DDEE7D3 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, List_1_t9129231FCE28A962FDCF7DB35600411199C2841D* ___0_properties, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:182>
+		__this->___m_Type = 2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:183>
+		__this->___m_Enumerable = (RuntimeObject*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Enumerable), (void*)(RuntimeObject*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:184>
+		List_1_t9129231FCE28A962FDCF7DB35600411199C2841D* L_0 = ___0_properties;
+		__this->___m_Properties = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Properties), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:185>
+		IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA* L_1 = (IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA*)(&__this->___m_IndexedCollectionPropertyBag);
+		il2cpp_codegen_initobj(L_1, sizeof(IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:186>
+		return;
+	}
+}
+// Method Definition Index: 55958
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mD0B42B8D68FF2A7233070CD4A99C427154CAE54B (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA ___0_enumerable, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:190>
+		__this->___m_Type = 3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:191>
+		__this->___m_Enumerable = (RuntimeObject*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Enumerable), (void*)(RuntimeObject*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:192>
+		__this->___m_Properties = (List_1_t9129231FCE28A962FDCF7DB35600411199C2841D*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Properties), (void*)(List_1_t9129231FCE28A962FDCF7DB35600411199C2841D*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:193>
+		IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA L_0 = ___0_enumerable;
+		__this->___m_IndexedCollectionPropertyBag = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_IndexedCollectionPropertyBag))->___m_Impl), (void*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:194>
+		return;
+	}
+}
+// Method Definition Index: 55959
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 PropertyCollection_1_GetEnumerator_mA2E95ED0C5D9CAD8445DD7BBD49600A5198E2E85 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	int32_t V_0 = 0;
+	Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:202>
+		int32_t L_0 = __this->___m_Type;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_001f;
+			}
+			case 1:
+			{
+				goto IL_0029;
+			}
+			case 2:
+			{
+				goto IL_003a;
+			}
+			case 3:
+			{
+				goto IL_004b;
+			}
+		}
+	}
+	{
+		goto IL_005c;
+	}
+
+IL_001f:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:205>
+		il2cpp_codegen_initobj((&V_1), sizeof(Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3));
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_2 = V_1;
+		return L_2;
+	}
+
+IL_0029:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:207>
+		RuntimeObject* L_3 = __this->___m_Enumerable;
+		NullCheck(L_3);
+		RuntimeObject* L_4;
+		L_4 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, il2cpp_rgctx_data_init(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 8), L_3);
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		Enumerator__ctor_mC399DBE1F039402CCF3BB2C75B4FAEC890477791((&L_5), L_4, NULL);
+		return L_5;
+	}
+
+IL_003a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:209>
+		List_1_t9129231FCE28A962FDCF7DB35600411199C2841D* L_6 = __this->___m_Properties;
+		NullCheck(L_6);
+		Enumerator_tBA978DF87B7F7087D61AD6B0C2EA053DA083E0B0 L_7;
+		L_7 = List_1_GetEnumerator_m6A5AE58FEFA0500514483787527BF33B2907E49E(L_6, NULL);
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Enumerator__ctor_m63A0E024B813910F4CC4143E5AADBCDCB0782DA6((&L_8), L_7, NULL);
+		return L_8;
+	}
+
+IL_004b:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:211>
+		IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA* L_9 = (IndexedCollectionPropertyBagEnumerable_1_t68BDE7E26F148BC093FCEBF051FFA11592501FBA*)(&__this->___m_IndexedCollectionPropertyBag);
+		IndexedCollectionPropertyBagEnumerator_1_t45AC94C50B5D595ACB1DF67257D1D1F0F4DF0E3E L_10;
+		L_10 = IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m7ACC370FEE67BEBA02DC0FC90B892FA366401E0B(L_9, il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 13));
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_11;
+		memset((&L_11), 0, sizeof(L_11));
+		Enumerator__ctor_m46DB8BE2065D5CCE94F70AB69B05DAEAB824D70F((&L_11), L_10, NULL);
+		return L_11;
+	}
+
+IL_005c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:213>
+		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_12 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
+		ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9(L_12, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
+	}
+}
+// Method Definition Index: 55960
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mEB14F14868C80663C4A85EFE46C2F3CB87633C3F (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:219>
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_0;
+		L_0 = PropertyCollection_1_GetEnumerator_mA2E95ED0C5D9CAD8445DD7BBD49600A5198E2E85(__this, il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 16));
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 7), &L_1);
+		return (RuntimeObject*)L_2;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mEB14F14868C80663C4A85EFE46C2F3CB87633C3F_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597>(__this);
+	RuntimeObject* _returnValue;
+	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mEB14F14868C80663C4A85EFE46C2F3CB87633C3F(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 55961
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m47B1F22FB74513CC9BC2726AD231B8C7F92A30A1 (PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* __this, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:223>
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_0;
+		L_0 = PropertyCollection_1_GetEnumerator_mA2E95ED0C5D9CAD8445DD7BBD49600A5198E2E85(__this, il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 16));
+		Enumerator_tA33A75F831D4E4427B20B69C4CF2F293C2D9EDA3 L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 7), &L_1);
+		return (RuntimeObject*)L_2;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m47B1F22FB74513CC9BC2726AD231B8C7F92A30A1_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<PropertyCollection_1_tBF4B211327D1257E5486891BD82F55D5C7778597>(__this);
+	RuntimeObject* _returnValue;
+	_returnValue = PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m47B1F22FB74513CC9BC2726AD231B8C7F92A30A1(_thisAdjusted, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 55955
+// Method Definition Index: 55956
+// Method Definition Index: 55957
+// Method Definition Index: 55958
+// Method Definition Index: 55959
+// Method Definition Index: 55960
+// Method Definition Index: 55961
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 55955
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5 PropertyCollection_1_get_Empty_mE5CA6727685D6F3F3C00201509095ACA3BBF58FC (const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:162>
+		PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5 L_0 = ((PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5_StaticFields*)il2cpp_codegen_static_fields_for(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 0)))->___U3CEmptyU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 55956
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m349F53E38122698938BDE3BE4ADA39DD40D853AC (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:170>
+		__this->___m_Type = 1;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:171>
+		RuntimeObject* L_0 = ___0_enumerable;
+		__this->___m_Enumerable = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Enumerable), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:172>
+		__this->___m_Properties = (List_1_t1584037063F727A76376A58F0C13C86A2B1266EA*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Properties), (void*)(List_1_t1584037063F727A76376A58F0C13C86A2B1266EA*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:173>
+		IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6* L_1 = (IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6*)(&__this->___m_IndexedCollectionPropertyBag);
+		il2cpp_codegen_initobj(L_1, sizeof(IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:174>
+		return;
+	}
+}
+// Method Definition Index: 55957
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mFC9BF19A10571B452F0DEBA806C06864B2F32BB8 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, List_1_t1584037063F727A76376A58F0C13C86A2B1266EA* ___0_properties, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:182>
+		__this->___m_Type = 2;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:183>
+		__this->___m_Enumerable = (RuntimeObject*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Enumerable), (void*)(RuntimeObject*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:184>
+		List_1_t1584037063F727A76376A58F0C13C86A2B1266EA* L_0 = ___0_properties;
+		__this->___m_Properties = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Properties), (void*)L_0);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:185>
+		IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6* L_1 = (IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6*)(&__this->___m_IndexedCollectionPropertyBag);
+		il2cpp_codegen_initobj(L_1, sizeof(IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6));
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:186>
+		return;
+	}
+}
+// Method Definition Index: 55958
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mC5E67657EB5907790148CDB2C35DF2F424B997E0 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6 ___0_enumerable, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:190>
+		__this->___m_Type = 3;
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:191>
+		__this->___m_Enumerable = (RuntimeObject*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Enumerable), (void*)(RuntimeObject*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:192>
+		__this->___m_Properties = (List_1_t1584037063F727A76376A58F0C13C86A2B1266EA*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Properties), (void*)(List_1_t1584037063F727A76376A58F0C13C86A2B1266EA*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:193>
+		IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6 L_0 = ___0_enumerable;
+		__this->___m_IndexedCollectionPropertyBag = L_0;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___m_IndexedCollectionPropertyBag))->___m_Impl), (void*)NULL);
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:194>
+		return;
+	}
+}
+// Method Definition Index: 55959
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 PropertyCollection_1_GetEnumerator_m8467337D6D42F32AB041A045FCA29700EDE871B7 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	int32_t V_0 = 0;
+	Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:202>
+		int32_t L_0 = __this->___m_Type;
+		V_0 = L_0;
+		int32_t L_1 = V_0;
+		switch (L_1)
+		{
+			case 0:
+			{
+				goto IL_001f;
+			}
+			case 1:
+			{
+				goto IL_0029;
+			}
+			case 2:
+			{
+				goto IL_003a;
+			}
+			case 3:
+			{
+				goto IL_004b;
+			}
+		}
+	}
+	{
+		goto IL_005c;
+	}
+
+IL_001f:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:205>
+		il2cpp_codegen_initobj((&V_1), sizeof(Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2));
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_2 = V_1;
+		return L_2;
+	}
+
+IL_0029:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:207>
+		RuntimeObject* L_3 = __this->___m_Enumerable;
+		NullCheck(L_3);
+		RuntimeObject* L_4;
+		L_4 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, il2cpp_rgctx_data_init(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 8), L_3);
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		Enumerator__ctor_mB7A8C2A3F884E8333639B9219BCB8FB04BB6FBB8((&L_5), L_4, NULL);
+		return L_5;
+	}
+
+IL_003a:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:209>
+		List_1_t1584037063F727A76376A58F0C13C86A2B1266EA* L_6 = __this->___m_Properties;
+		NullCheck(L_6);
+		Enumerator_t7A59ECC4A1DE33AC882D0C2E0B25848AEA92596C L_7;
+		L_7 = List_1_GetEnumerator_mA7F25F206F173DD0B9CF62DC0C10F929833A3812(L_6, NULL);
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Enumerator__ctor_m889016154F64B205DA8371162C98A0D2AC534BF2((&L_8), L_7, NULL);
+		return L_8;
+	}
+
+IL_004b:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:211>
+		IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6* L_9 = (IndexedCollectionPropertyBagEnumerable_1_tF05CDB95E1A1FDD067141050ECCE65BD8A2CB1F6*)(&__this->___m_IndexedCollectionPropertyBag);
+		IndexedCollectionPropertyBagEnumerator_1_tA72147596C23CE3C245E0DA53FFF9A7913D4A1B2 L_10;
+		L_10 = IndexedCollectionPropertyBagEnumerable_1_GetEnumerator_m9C77218220BB06635BAFE9DE5407E37FACE8EE32(L_9, il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 13));
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_11;
+		memset((&L_11), 0, sizeof(L_11));
+		Enumerator__ctor_mA1F0BCB4F9F86206500FFA0DB01F3BBA88AF23AA((&L_11), L_10, NULL);
+		return L_11;
+	}
+
+IL_005c:
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:213>
+		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_12 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
+		ArgumentOutOfRangeException__ctor_mB596C51BFA864B65C2CED275458FAE90F7CD29C9(L_12, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
+	}
+}
+// Method Definition Index: 55960
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mD2E34BCF221C9F46AC252F11B17ACFD054D573EE (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:219>
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_0;
+		L_0 = PropertyCollection_1_GetEnumerator_m8467337D6D42F32AB041A045FCA29700EDE871B7(__this, il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 16));
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 7), &L_1);
+		return (RuntimeObject*)L_2;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mD2E34BCF221C9F46AC252F11B17ACFD054D573EE_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5>(__this);
+	RuntimeObject* _returnValue;
+	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mD2E34BCF221C9F46AC252F11B17ACFD054D573EE(_thisAdjusted, method);
+	return _returnValue;
+}
+// Method Definition Index: 55961
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_mAFC1FCA5833AE7AC8400197E88CAC5878AD38505 (PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* __this, const RuntimeMethod* method) 
+{
+	CHECKED_LOCAL(classRgctxInit);
+	{
+		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/PropertyBags/PropertyCollection.cs:223>
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_0;
+		L_0 = PropertyCollection_1_GetEnumerator_m8467337D6D42F32AB041A045FCA29700EDE871B7(__this, il2cpp_rgctx_method(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 16));
+		Enumerator_t96B15E97C02A640DE958307564E2F15A624C59E2 L_1 = L_0;
+		RuntimeObject* L_2 = Box(il2cpp_rgctx_data(CHECKED_LOCAL_INIT_PARAM(classRgctxInit,(il2cpp_codegen_method_rgctx(method)),il2cpp_codegen_initialized_method_rgctx,(method)), 7), &L_1);
+		return (RuntimeObject*)L_2;
+	}
+}
+IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_mAFC1FCA5833AE7AC8400197E88CAC5878AD38505_AdjustorThunk (RuntimeObject* __this, const RuntimeMethod* method)
+{
+	PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5* _thisAdjusted;
+	_thisAdjusted = il2cpp_codegen_get_raw_data<PropertyCollection_1_t77DB31EC16B60AE4B4A323F3F421220D1ABD75B5>(__this);
+	RuntimeObject* _returnValue;
+	_returnValue = PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_mAFC1FCA5833AE7AC8400197E88CAC5878AD38505(_thisAdjusted, method);
+	return _returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68 PropertyCollection_1_get_Empty_m96931CE1D70105E89D97CC01AC51A694BAE8C6BA (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2066,7 +2745,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tCEEB8AFBF9BE6C12464A585
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mBFA4F560A6AF64CE11B3159BB0C5558C94CF77E3 (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2086,7 +2765,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mBFA4F560A6AF
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mC7EEC47DEEA4F01587D2268BA5A1BE64DBCAA7A3 (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, List_1_t7DA16ED55ECE5C2E22D117843321AD6D6B020899* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -2106,7 +2785,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mC7EEC47DEEA4
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m849D43234AAE8BBC6F60A4883F947932E901FB61 (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, IndexedCollectionPropertyBagEnumerable_1_tE52638BF5E5EB832C90073DAE99BB052C7AB9A3F ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2126,7 +2805,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m849D43234AAE
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tC012AD9FD5E29BF36934AAA44264628D2E722DF2 PropertyCollection_1_GetEnumerator_m8A7DA021846DB7C5F97C5DCD676FE0187CE9672F (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2216,7 +2895,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m5255D4F30AB22BBECA3220C471A8258C51001825 (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2237,7 +2916,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m5255D4F30AB22BBECA3220C471A8258C51001825(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m4CEE4FC8974232A1D4D2A7579F15C6D94342BD5D (PropertyCollection_1_tCEEB8AFBF9BE6C12464A58547220A01AF0F7CC68* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2266,13 +2945,13 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
-// Method Definition Index: 54663
-// Method Definition Index: 54664
-// Method Definition Index: 54665
-// Method Definition Index: 54666
-// Method Definition Index: 54667
-// Method Definition Index: 54668
+// Method Definition Index: 55955
+// Method Definition Index: 55956
+// Method Definition Index: 55957
+// Method Definition Index: 55958
+// Method Definition Index: 55959
+// Method Definition Index: 55960
+// Method Definition Index: 55961
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -2281,7 +2960,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47 PropertyCollection_1_get_Empty_m43A862A5F5BBAC628E940B547A6F42D2EB134813 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2291,7 +2970,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t6A360C9463846302ED07701
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mE45BF7DE731C569D55FAF7F9F8F02415579130D9 (PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2311,7 +2990,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mE45BF7DE731C
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mF3CC16A941D1BBF4B4E62F4EF232E328B05D74C0 (PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47* __this, List_1_tA5B249C5F6F4F2F3C06C487783D6D47DBF194C70* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -2331,7 +3010,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mF3CC16A941D1
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mE66E57AA614DC8E5F9104721F0E72443A1C58692 (PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47* __this, IndexedCollectionPropertyBagEnumerable_1_t999F05D743B88F0E802AF35A82E685A2AE075030 ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2351,7 +3030,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mE66E57AA614D
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t303C25B74BBC54D05C274839C09688DA8D865EE5 PropertyCollection_1_GetEnumerator_mE9346F0FA65154D660273EC633FEE8FBA9A8F438 (PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2441,7 +3120,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m023712BA0EE08C677962F3758E8B29CB5CA8D33D (PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2462,7 +3141,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m023712BA0EE08C677962F3758E8B29CB5CA8D33D(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m815D584D6464E68F3403E6DB2DD7965DBEA8F65A (PropertyCollection_1_t6A360C9463846302ED07701FD1F586BD2A9C4C47* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2491,7 +3170,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442 PropertyCollection_1_get_Empty_mDCED4BE557ADE7683B9708FFA69068356285A818 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2501,7 +3180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t75FF629576882F73A187846
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m2AE0C460EDA27A5E754A24556D7D75162EA6088E (PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2521,7 +3200,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m2AE0C460EDA2
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA8790D6A4D1A3E7C5D78BF114C80E0528F123338 (PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442* __this, List_1_t5D909E7F131356377BE392FFE312172FA301EB67* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -2541,7 +3220,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA8790D6A4D1A
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m370B68B49B15F78A8835348F7500A9FAAD8D5C1E (PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442* __this, IndexedCollectionPropertyBagEnumerable_1_t913A9D2A06895C282765FD180DD63BFB1E390643 ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2561,7 +3240,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m370B68B49B15
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tAC9DA573F18CCF467840CF67ED916C1DC9AFE9E7 PropertyCollection_1_GetEnumerator_mF83B4A59D6B261F1F7B04B8F013125799CC6F093 (PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2651,7 +3330,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mDA27A1223E5116623917F2C4EE3AE5FDC3F5E11E (PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2672,7 +3351,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mDA27A1223E5116623917F2C4EE3AE5FDC3F5E11E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m7BAFD6D01909CC3423FA58FA6D3A9869D3F551EC (PropertyCollection_1_t75FF629576882F73A18784605B6D8229542B8442* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2701,7 +3380,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t4EFD2A11911C52E79F4955C0E0BE104916167E4C PropertyCollection_1_get_Empty_m4A5E8075A83B30FCE981BDC44A42798EB5448A1E (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2711,7 +3390,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t4EFD2A11911C52E79F4955C
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA1BF4EB2A50DD8EECCF894A9A8B0B99D86FBA167 (PropertyCollection_1_t4EFD2A11911C52E79F4955C0E0BE104916167E4C* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2731,7 +3410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA1BF4EB2A50D
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m5B8A037F5B74B9ACBCF4892288253CFF00B0D191 (PropertyCollection_1_t4EFD2A11911C52E79F4955C0E0BE104916167E4C* __this, List_1_tF7ED81D8CAE526E27D4579AA1E0D00A211BAE4FE* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -2751,7 +3430,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m5B8A037F5B74
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA10EFF5C8A8DA060532133EAB00319E4156554BB (PropertyCollection_1_t4EFD2A11911C52E79F4955C0E0BE104916167E4C* __this, IndexedCollectionPropertyBagEnumerable_1_t5C96A250FF6957E65A84F5BC3EE727BAEF3D7089 ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2771,7 +3450,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA10EFF5C8A8D
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t2316CEF8BBC3E5916AA310DDFDDD05C6D1A47622 PropertyCollection_1_GetEnumerator_m98DBD27EDA88463B86C32B4E84EB8F80ABF196DF (PropertyCollection_1_t4EFD2A11911C52E79F4955C0E0BE104916167E4C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2861,7 +3540,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m605788A1FF7633B56894557E3D79C22E9F4CE0C7 (PropertyCollection_1_t4EFD2A11911C52E79F4955C0E0BE104916167E4C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2882,7 +3561,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m605788A1FF7633B56894557E3D79C22E9F4CE0C7(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m5870E8B5D4BEA3B4178D67A9F2C4B759CC0F25BD (PropertyCollection_1_t4EFD2A11911C52E79F4955C0E0BE104916167E4C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2911,7 +3590,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E1B8082668FCB92483 PropertyCollection_1_get_Empty_m0CBCF552E900EE826FED4316A6BE5009AEC3E4F4 (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -2921,7 +3600,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m6401C45B86CD05110D37C10DAD77259102E9CDE5 (PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E1B8082668FCB92483* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2941,7 +3620,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m6401C45B86CD
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA5E08890D1F45CA366750ADD2382F0C6C32DCEDD (PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E1B8082668FCB92483* __this, List_1_t097837D1E5E15D037E5CC2958A380C5BB39F6B54* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -2961,7 +3640,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA5E08890D1F4
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m7487A2B9BEBA82E36DDA0CDF047D9CFAFC6B16BC (PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E1B8082668FCB92483* __this, IndexedCollectionPropertyBagEnumerable_1_t36D7206BE2E239CF59546DA6D280593252709EAC ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -2981,7 +3660,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m7487A2B9BEBA
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t69ECEEF0D05322EAE9A970B8BF0CECCD9150507E PropertyCollection_1_GetEnumerator_m0E49AD01A372A32B786841B0C1B830F70D0A7BFF (PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E1B8082668FCB92483* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3071,7 +3750,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mAC94C0858281F6EFB2AF564575F5D260407E21F9 (PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E1B8082668FCB92483* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3092,7 +3771,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mAC94C0858281F6EFB2AF564575F5D260407E21F9(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_mF50016B7DA122F555E3FB902D96A50F8400FD0CC (PropertyCollection_1_tAD9CF9E5C8994D5B9DB545E1B8082668FCB92483* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3121,7 +3800,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t68E20B1EDA858804B04D0D4FD5215769DD773D92 PropertyCollection_1_get_Empty_m2F7C236A8985DF709AC444156C51B17C584B15DB (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3131,7 +3810,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t68E20B1EDA858804B04D0D4
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m07F6268C65576D574DBF867C50B4AC7741D59751 (PropertyCollection_1_t68E20B1EDA858804B04D0D4FD5215769DD773D92* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -3151,7 +3830,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m07F6268C6557
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m9B46753948D21049B921B1A677B079D837FF5B6A (PropertyCollection_1_t68E20B1EDA858804B04D0D4FD5215769DD773D92* __this, List_1_t061B25A9A84AEF321FDDB1F001818B7F63981724* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -3171,7 +3850,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m9B46753948D2
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m1F9DE1AE2AB1EFDD65B91AF7962F56D0BF855E34 (PropertyCollection_1_t68E20B1EDA858804B04D0D4FD5215769DD773D92* __this, IndexedCollectionPropertyBagEnumerable_1_t8493CE312899563B07C22115D1C0718BD5D11E91 ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -3191,7 +3870,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m1F9DE1AE2AB1
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t301DFE2836515D00CF5BBD0364F6C0547EAC0EC1 PropertyCollection_1_GetEnumerator_mB1BE3E0B14FF375F01917399E36C0B276E92423E (PropertyCollection_1_t68E20B1EDA858804B04D0D4FD5215769DD773D92* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3281,7 +3960,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m0F1C121810A51A1DDDF039854AED6282BA06D632 (PropertyCollection_1_t68E20B1EDA858804B04D0D4FD5215769DD773D92* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3302,7 +3981,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m0F1C121810A51A1DDDF039854AED6282BA06D632(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m9B16A4632A968B94B88EBFD20D2CDB7B05A98383 (PropertyCollection_1_t68E20B1EDA858804B04D0D4FD5215769DD773D92* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3331,7 +4010,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tCCD224CB2FA7AEE1578863AEF9EE6CA24F894F20 PropertyCollection_1_get_Empty_m19E2394A516F7B7C8D7B5B879A75D1945EB5030A (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3341,7 +4020,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tCCD224CB2FA7AEE1578863A
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA75B660F832F538BDBC2A69DC478D33636204DE3 (PropertyCollection_1_tCCD224CB2FA7AEE1578863AEF9EE6CA24F894F20* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -3361,7 +4040,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mA75B660F832F
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mD5EF6558E89D67737A648C6202296B1DB37492E9 (PropertyCollection_1_tCCD224CB2FA7AEE1578863AEF9EE6CA24F894F20* __this, List_1_t9F62F67493B4FDE523DD405881E159817B80CAC2* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -3381,7 +4060,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mD5EF6558E89D
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mFE3667CFA2FEC470822DB7111FA65B67230B8089 (PropertyCollection_1_tCCD224CB2FA7AEE1578863AEF9EE6CA24F894F20* __this, IndexedCollectionPropertyBagEnumerable_1_t8E724CFD8BF9A4AF4DA75FA9F42A0D5F3BC1333C ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -3401,7 +4080,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mFE3667CFA2FE
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tCC8BC508765EA26FEF9D9087511CB8197DB839D0 PropertyCollection_1_GetEnumerator_m1991588F934EF6C64436AFC6A941924C8BD4B0F3 (PropertyCollection_1_tCCD224CB2FA7AEE1578863AEF9EE6CA24F894F20* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3491,7 +4170,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mACC1085C56EB5468684CF9772DA1896E175F9280 (PropertyCollection_1_tCCD224CB2FA7AEE1578863AEF9EE6CA24F894F20* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3512,7 +4191,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mACC1085C56EB5468684CF9772DA1896E175F9280(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m70932D0C296BFB191690F0B88B538E50EB8C5050 (PropertyCollection_1_tCCD224CB2FA7AEE1578863AEF9EE6CA24F894F20* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3541,13 +4220,13 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
-// Method Definition Index: 54663
-// Method Definition Index: 54664
-// Method Definition Index: 54665
-// Method Definition Index: 54666
-// Method Definition Index: 54667
-// Method Definition Index: 54668
+// Method Definition Index: 55955
+// Method Definition Index: 55956
+// Method Definition Index: 55957
+// Method Definition Index: 55958
+// Method Definition Index: 55959
+// Method Definition Index: 55960
+// Method Definition Index: 55961
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -3556,13 +4235,13 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
-// Method Definition Index: 54663
-// Method Definition Index: 54664
-// Method Definition Index: 54665
-// Method Definition Index: 54666
-// Method Definition Index: 54667
-// Method Definition Index: 54668
+// Method Definition Index: 55955
+// Method Definition Index: 55956
+// Method Definition Index: 55957
+// Method Definition Index: 55958
+// Method Definition Index: 55959
+// Method Definition Index: 55960
+// Method Definition Index: 55961
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -3571,13 +4250,13 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
-// Method Definition Index: 54663
-// Method Definition Index: 54664
-// Method Definition Index: 54665
-// Method Definition Index: 54666
-// Method Definition Index: 54667
-// Method Definition Index: 54668
+// Method Definition Index: 55955
+// Method Definition Index: 55956
+// Method Definition Index: 55957
+// Method Definition Index: 55958
+// Method Definition Index: 55959
+// Method Definition Index: 55960
+// Method Definition Index: 55961
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -3586,7 +4265,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t23DE48FAF5C5689D19497BA2E5686CD09C942EB0 PropertyCollection_1_get_Empty_mD294F8348EADB3D7868A55D557FBDE78BFD1FEA6_gshared (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3596,7 +4275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_t23DE48FAF5C5689D19497BA
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mB43B0450D6ADD6E31E4A5B1AB9815681750BABAA_gshared (PropertyCollection_1_t23DE48FAF5C5689D19497BA2E5686CD09C942EB0* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -3616,7 +4295,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mB43B0450D6AD
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m3EC1F50E0EDE8C76035088D9909793844E3B1E46_gshared (PropertyCollection_1_t23DE48FAF5C5689D19497BA2E5686CD09C942EB0* __this, List_1_tE4889F8AF825806887F4988C7FF6C96EEB166916* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -3636,7 +4315,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m3EC1F50E0EDE
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m92702B0E2DC414E8B1C14641BC28657456A84AE3_gshared (PropertyCollection_1_t23DE48FAF5C5689D19497BA2E5686CD09C942EB0* __this, IndexedCollectionPropertyBagEnumerable_1_t1BD56226604D3B1BFF3B0204345FF7CD24927B29 ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -3659,7 +4338,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m92702B0E2DC4
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t3CA9C8C0330C78E7A20184D8002CD7B7A9354E5F PropertyCollection_1_GetEnumerator_mD110577846A15E927B81678F5AC469DCD48BBD15_gshared (PropertyCollection_1_t23DE48FAF5C5689D19497BA2E5686CD09C942EB0* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3749,7 +4428,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m1390C64BBF67D81F71AEBAE007A43DA99E32986E_gshared (PropertyCollection_1_t23DE48FAF5C5689D19497BA2E5686CD09C942EB0* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3770,7 +4449,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m1390C64BBF67D81F71AEBAE007A43DA99E32986E(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m45D34AE3A9FE26BCD03E6E1C7F7D252FF6BC3E04_gshared (PropertyCollection_1_t23DE48FAF5C5689D19497BA2E5686CD09C942EB0* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3799,7 +4478,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1_get_Empty_mBDB0A9966BECD6790C4490416D03BF4102A8BFEF_fshared (PropertyCollection_1_t5813F70F52FEC5B64A85FE040869894365CCF94D* il2cppRetVal, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3812,7 +4491,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1_get_Empty_mBDB0A996
 		return;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m0E8538F1E11CB09AB1E8846DB44D0B6806838688_fshared (PropertyCollection_1_t5813F70F52FEC5B64A85FE040869894365CCF94D* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3831,7 +4510,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m0E8538F1E11C
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m9E9AD7E25A9F865F9C290CD6A8E6A6DED56B358B_fshared (PropertyCollection_1_t5813F70F52FEC5B64A85FE040869894365CCF94D* __this, List_1_t8C03D59AE9CBDEDECDE563570171B47DCB063CF4* ___0_properties, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3850,7 +4529,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m9E9AD7E25A9F
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m0A7C407D8B67A170E2EFD9899B52ABFDE4BCB886_fshared (PropertyCollection_1_t5813F70F52FEC5B64A85FE040869894365CCF94D* __this, IndexedCollectionPropertyBagEnumerable_1_t2B3DE6D978823100869CD2618FBDF5807E3B997E ___0_enumerable, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3870,7 +4549,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m0A7C407D8B67
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1_GetEnumerator_mD933057B218712B4B2DAFBF6E423497F0D578261_fshared (PropertyCollection_1_t5813F70F52FEC5B64A85FE040869894365CCF94D* __this, Enumerator_t4DEB327DC99C2F4A070D514E9186C87B10047DCE* il2cppRetVal, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3967,7 +4646,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m64C5ED91B740D237B110478C30C15996C06199F4_fshared (PropertyCollection_1_t5813F70F52FEC5B64A85FE040869894365CCF94D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -3988,7 +4667,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_m64C5ED91B740D237B110478C30C15996C06199F4(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m91E0BFAF4178B55606E909C44EDAEA3A543AD5B5_fshared (PropertyCollection_1_t5813F70F52FEC5B64A85FE040869894365CCF94D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4017,7 +4696,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54662
+// Method Definition Index: 55955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tA793F5BA22A74188A312CB81DCF258C7CFF508A7 PropertyCollection_1_get_Empty_m2D513EED819CC6ED02FD9AEF023372EC239B9B78_gshared (const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4027,7 +4706,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PropertyCollection_1_tA793F5BA22A74188A312CB8
 		return L_0;
 	}
 }
-// Method Definition Index: 54663
+// Method Definition Index: 55956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mDCCFE638561B5FBB565E03F0D9A89BC46D583AD7_gshared (PropertyCollection_1_tA793F5BA22A74188A312CB81DCF258C7CFF508A7* __this, RuntimeObject* ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -4047,7 +4726,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mDCCFE638561B
 		return;
 	}
 }
-// Method Definition Index: 54664
+// Method Definition Index: 55957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m6F9DED23E0ADCDA03A5DA85371EDFDDC8264ADEC_gshared (PropertyCollection_1_tA793F5BA22A74188A312CB81DCF258C7CFF508A7* __this, List_1_t82A930AA0DD2413FE7051B34A036C53C11E650AA* ___0_properties, const RuntimeMethod* method) 
 {
 	{
@@ -4067,7 +4746,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_m6F9DED23E0AD
 		return;
 	}
 }
-// Method Definition Index: 54665
+// Method Definition Index: 55958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mD000CF593BAE0E222BF60A1CAF04F66509553597_gshared (PropertyCollection_1_tA793F5BA22A74188A312CB81DCF258C7CFF508A7* __this, IndexedCollectionPropertyBagEnumerable_1_t412B3D909CBE259A4BD683710EE2794EB63CC643 ___0_enumerable, const RuntimeMethod* method) 
 {
 	{
@@ -4087,7 +4766,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyCollection_1__ctor_mD000CF593BAE
 		return;
 	}
 }
-// Method Definition Index: 54666
+// Method Definition Index: 55959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t454195FA5A72B1A8F9B45249F84074174F1560FC PropertyCollection_1_GetEnumerator_m3FB3926A643E03A63533D61222731EF77035D88D_gshared (PropertyCollection_1_tA793F5BA22A74188A312CB81DCF258C7CFF508A7* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4177,7 +4856,7 @@ IL_005c:
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_12, method);
 	}
 }
-// Method Definition Index: 54667
+// Method Definition Index: 55960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mBC39EE8CCADBFA71E316A990DA17FE754CC1DCF4_gshared (PropertyCollection_1_tA793F5BA22A74188A312CB81DCF258C7CFF508A7* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4198,7 +4877,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_Generic_
 	_returnValue = PropertyCollection_1_System_Collections_Generic_IEnumerableU3CUnity_Properties_IPropertyU3CTContainerU3EU3E_GetEnumerator_mBC39EE8CCADBFA71E316A990DA17FE754CC1DCF4(_thisAdjusted, method);
 	return _returnValue;
 }
-// Method Definition Index: 54668
+// Method Definition Index: 55961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* PropertyCollection_1_System_Collections_IEnumerable_GetEnumerator_m36478111FD512B4095EC9083519681A8D8E1267D_gshared (PropertyCollection_1_tA793F5BA22A74188A312CB81DCF258C7CFF508A7* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(classRgctxInit);
@@ -4227,7 +4906,7 @@ IL2CPP_EXTERN_C  RuntimeObject* PropertyCollection_1_System_Collections_IEnumera
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54439
+// Method Definition Index: 55732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyGetter_2__ctor_m3AA8F13AEB7368CF6AF57CA2D8F429F95D2DB765_fshared (PropertyGetter_2_tD8230F45A3604AE20647869510A7F5AB8FD35963* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4270,7 +4949,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyGetter_2__ctor_m3AA8F13AEB7368CF
 	}
 	__this->___extra_arg = (intptr_t)il2cpp_codegen_delegate_invoke_multicast;
 }
-// Method Definition Index: 54440
+// Method Definition Index: 55733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyGetter_2_Invoke_mA2DF6F1F8E7DF2AC8C5BFD7384AD0F1548DDA94C_fshared (PropertyGetter_2_tD8230F45A3604AE20647869510A7F5AB8FD35963* __this, Il2CppFullySharedGenericAny* ___0_container, Il2CppFullySharedGenericAny* il2cppRetVal, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4286,7 +4965,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertyGetter_2_Invoke_mA2DF6F1F8E7DF2A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54441
+// Method Definition Index: 55734
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2__ctor_m869A0AE0095C563945302012D5189CD7C774B6BC_fshared (PropertySetter_2_t797AB5E970C439127F7C26A99ECABAEB82F8DDDA* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4329,7 +5008,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2__ctor_m869A0AE0095C5639
 	}
 	__this->___extra_arg = (intptr_t)il2cpp_codegen_delegate_invoke_multicast;
 }
-// Method Definition Index: 54442
+// Method Definition Index: 55735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110AB1BE6A4E2F9448507587CE314_fshared (PropertySetter_2_t797AB5E970C439127F7C26A99ECABAEB82F8DDDA* __this, Il2CppFullySharedGenericAny* ___0_container, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -4346,16 +5025,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4364,16 +5043,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4382,16 +5061,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4400,16 +5079,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4418,16 +5097,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4436,16 +5115,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4454,16 +5133,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4472,16 +5151,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4490,16 +5169,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4508,16 +5187,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4526,16 +5205,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4544,16 +5223,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4562,16 +5241,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4580,16 +5259,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4598,16 +5277,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4616,16 +5295,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4634,16 +5313,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4652,16 +5331,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4670,16 +5349,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4688,16 +5367,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4706,16 +5385,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4724,16 +5403,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4742,16 +5421,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4760,16 +5439,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4778,16 +5457,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4796,16 +5475,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4814,16 +5493,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4832,16 +5511,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4850,16 +5529,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4868,16 +5547,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4886,16 +5565,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4904,16 +5583,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4922,16 +5601,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4940,16 +5619,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4958,16 +5637,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4976,16 +5655,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -4994,16 +5673,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5012,16 +5691,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5030,16 +5709,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5048,16 +5727,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5066,16 +5745,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5084,16 +5763,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5102,16 +5781,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5120,16 +5799,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5138,16 +5817,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5156,9 +5835,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PropertySetter_2_Invoke_m4C2974B5500110A
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m67358C399AFEA8E404AF6BB4C967E0764E3E3BC0_gshared (Property_2_t69171215722700F35E6B723807D132B7E8BF2A30* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5171,7 +5850,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m67358C3
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m320F62AF2EDD67BCFED49CFAE579DB4439FACADC_gshared (Property_2_t69171215722700F35E6B723807D132B7E8BF2A30* __this, RuntimeObject* ___0_visitor, StyleEnum_1_tAFD4AA79F79D19DE23805D46DA67778A70EBBF26* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5183,9 +5862,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m320F62AF2EDD67BCFED49
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m4D505238A9885324CDCF23572E6F9F2D5880C15A_gshared (Property_2_t69171215722700F35E6B723807D132B7E8BF2A30* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5249,9 +5928,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5260,16 +5939,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5278,9 +5957,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mBD79B21150049EF759EB9BECEBC0CC06911626F3_gshared (Property_2_tB33594414AF6E5E198B02D798880F9B40E4BE0BF* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5293,7 +5972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mBD79B21
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m93284EF839E12D189252B9D890E00ED52A859DF6_gshared (Property_2_tB33594414AF6E5E198B02D798880F9B40E4BE0BF* __this, RuntimeObject* ___0_visitor, StyleList_1_t5D2FA4535A553635ADCE6E1E3758E1FA02160E6F* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5305,9 +5984,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m93284EF839E12D189252B
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m603BE31D0692561CB2CCB4E8E2CAB6C07124CD37_gshared (Property_2_tB33594414AF6E5E198B02D798880F9B40E4BE0BF* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5371,9 +6050,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5382,9 +6061,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0695F992211FEF52381AC3CB8887AA5DF1B01608_gshared (Property_2_t171499FBA27EB339D67EA02FB974A8D36ED5BA4C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5397,7 +6076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0695F99
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m523E8C39B48B7F43CE4F6E450E6B6FCF88742941_gshared (Property_2_t171499FBA27EB339D67EA02FB974A8D36ED5BA4C* __this, RuntimeObject* ___0_visitor, StyleList_1_t5D2FA4535A553635ADCE6E1E3758E1FA02160E6F* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5409,9 +6088,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m523E8C39B48B7F43CE4F6
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mDA6A389E81B4C2E0020CD85621875869A1620DAB_gshared (Property_2_t171499FBA27EB339D67EA02FB974A8D36ED5BA4C* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5475,9 +6154,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5486,16 +6165,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5504,9 +6183,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m012696213FD75542F48F1EB643B93CD39DF3D1B6_gshared (Property_2_t4F5650AC6C4422B684B35D06EE14BD4D887C8E9B* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5519,7 +6198,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0126962
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m9F6D47755A80998E1DE8493861C682CDB78372B5_gshared (Property_2_t4F5650AC6C4422B684B35D06EE14BD4D887C8E9B* __this, RuntimeObject* ___0_visitor, StyleList_1_t8C83D4A5BF11A124E8127624CA6DC7ED436CA356* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5531,9 +6210,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m9F6D47755A80998E1DE84
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m5D55E601BF8164D4CA14F7B38925D5A2CCCE8CB3_gshared (Property_2_t4F5650AC6C4422B684B35D06EE14BD4D887C8E9B* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5597,9 +6276,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5608,9 +6287,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m693BC5DF9E8271A5FA9B466E24E6A1DC7DA495D8_gshared (Property_2_t9D1E80B0E96DE67A090327527B82B2DC60E60093* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5623,7 +6302,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m693BC5D
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m1247EAC3A01C4B217F1CD098ACD1E71E2C0564C6_gshared (Property_2_t9D1E80B0E96DE67A090327527B82B2DC60E60093* __this, RuntimeObject* ___0_visitor, StyleList_1_t8C83D4A5BF11A124E8127624CA6DC7ED436CA356* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5635,9 +6314,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m1247EAC3A01C4B217F1CD
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mE4F6B9854622E8541201454ADD6FDD522D56649D_gshared (Property_2_t9D1E80B0E96DE67A090327527B82B2DC60E60093* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5701,9 +6380,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5712,16 +6391,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5730,9 +6409,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m3D0D245C4DAFCE51EFBB3C8E0C576C860C0DF07D_gshared (Property_2_t45994D146CDA8BB036443258B8C8E089711D3DC8* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5745,7 +6424,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m3D0D245
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mB84246870456786B9E36D4800099574A0209CDCA_gshared (Property_2_t45994D146CDA8BB036443258B8C8E089711D3DC8* __this, RuntimeObject* ___0_visitor, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5757,9 +6436,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mB84246870456786B9E36D
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m331AA46DEBED055C3D3E54FA3414615E438F8410_gshared (Property_2_t45994D146CDA8BB036443258B8C8E089711D3DC8* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5823,9 +6502,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5834,9 +6513,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m3B0BD26F74AAED09BC89DE3E1A5CB050AFFBE372_gshared (Property_2_t3E9AA5340455FBC3D8D744EF54C946709BE21106* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5849,7 +6528,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m3B0BD26
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mF6147933CE031A76543E126E0CC7B1BEE288229E_gshared (Property_2_t3E9AA5340455FBC3D8D744EF54C946709BE21106* __this, RuntimeObject* ___0_visitor, StyleList_1_tABF3DD9EB70CDF59829924CBA26ACDD1FBDD4C3C* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5861,9 +6540,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mF6147933CE031A76543E1
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m924246041F90C401035B612F2CC6EB703C92451E_gshared (Property_2_t3E9AA5340455FBC3D8D744EF54C946709BE21106* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -5927,9 +6606,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5938,16 +6617,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -5956,9 +6635,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m88218F1423D4A99C1EB1521066D7C18AAA9BFD0B_gshared (Property_2_t01A62ED76EEBCF208BF2C91DA7DD199F779D3ECA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -5971,7 +6650,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m88218F1
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m472199E679C505BC1A13DCD19CBA0005C13E02B7_gshared (Property_2_t01A62ED76EEBCF208BF2C91DA7DD199F779D3ECA* __this, RuntimeObject* ___0_visitor, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -5983,9 +6662,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m472199E679C505BC1A13D
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mB45BF5DD58BF486809BCFC448F2812D440697B84_gshared (Property_2_t01A62ED76EEBCF208BF2C91DA7DD199F779D3ECA* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6049,9 +6728,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6060,9 +6739,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mA04C514273A86924651578DF4A71B0E61C7F4FB6_gshared (Property_2_t953FD647E480AC24025478B4609E53E112611C7F* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6075,7 +6754,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mA04C514
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mFFE34D113D1A20BEB50F03EB2A88FCC6C45F71FE_gshared (Property_2_t953FD647E480AC24025478B4609E53E112611C7F* __this, RuntimeObject* ___0_visitor, StyleList_1_t15E0FB58274532956EB643D58F1F7B95BED5B7C4* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6087,9 +6766,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mFFE34D113D1A20BEB50F0
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m043AD8361811B1BCBEB37F32CB3D37F9AF9FC2F1_gshared (Property_2_t953FD647E480AC24025478B4609E53E112611C7F* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6153,9 +6832,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6164,16 +6843,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6182,9 +6861,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m91B47A33650E24DE3EC63EB9885ECED2EE2D5BC2 (Property_2_tF274BD13981F14C9234EED2454BA5879F339129A* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6197,7 +6876,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m91B47A3
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mE087154E026CF651187F3A47973D92BEA2309CF4 (Property_2_tF274BD13981F14C9234EED2454BA5879F339129A* __this, RuntimeObject* ___0_visitor, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6209,9 +6888,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mE087154E026CF651187F3
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mACEE7F0AC1467915AC25E4345F211A88BD6FDF7C (Property_2_tF274BD13981F14C9234EED2454BA5879F339129A* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6275,9 +6954,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6286,9 +6965,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mE47973DDF19C048E51CB6361F753BAC333193421_gshared (Property_2_tF64195A2A3AD65B870E8402110CC8A4A64F7D554* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6301,7 +6980,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mE47973D
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m6D7F254E7E7E372446FFC3027EFF7DD3E0F8B7C1_gshared (Property_2_tF64195A2A3AD65B870E8402110CC8A4A64F7D554* __this, RuntimeObject* ___0_visitor, Angle_t0229F612898D65B3CC646C40A32D93D8A33C1DFC* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6313,9 +6992,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m6D7F254E7E7E372446FFC
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mC928880E852E8A2DE49C79550C58CF0E6E32BC82_gshared (Property_2_tF64195A2A3AD65B870E8402110CC8A4A64F7D554* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6379,9 +7058,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6390,9 +7069,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m02119031D90AB5C5FD20CEF1023C45F6F78A7658_gshared (Property_2_t677693A413FE6C4EE49CBFEDC92B3FC1B9DB203D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6405,7 +7084,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0211903
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m075A78AA901E41704258A3D259E74A7747C317C9_gshared (Property_2_t677693A413FE6C4EE49CBFEDC92B3FC1B9DB203D* __this, RuntimeObject* ___0_visitor, Background_t3C720DED4FAF016332D29FB86C9BE8D5D0D8F0C8* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6417,9 +7096,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m075A78AA901E41704258A
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m26609507A8D4E7BE2A6DCAAAD4951546895DF794_gshared (Property_2_t677693A413FE6C4EE49CBFEDC92B3FC1B9DB203D* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6483,9 +7162,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6494,16 +7173,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6512,9 +7191,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m6ED6DF3A1354C73D6D0B6DFEE22E47BBE6D1ADD9 (Property_2_tA37B381C421869CA10862B372913EA34498BC042* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6527,7 +7206,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m6ED6DF3
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mA78FAEF12B78A70508334ED20ECB7F10B128EDAD (Property_2_tA37B381C421869CA10862B372913EA34498BC042* __this, RuntimeObject* ___0_visitor, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6539,9 +7218,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mA78FAEF12B78A70508334
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m7BCAE38014008CDD50E1017A099C69AAF74F0AEE (Property_2_tA37B381C421869CA10862B372913EA34498BC042* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6605,9 +7284,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6616,9 +7295,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m005A7AD0DCCC675D4F2EEF046EB70FB275EFC1E7_gshared (Property_2_t576E8E1F1383F8823825E55D4742327C20891855* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6631,7 +7310,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m005A7AD
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m8413157E46EA9C92836726AAF08379421DE42641_gshared (Property_2_t576E8E1F1383F8823825E55D4742327C20891855* __this, RuntimeObject* ___0_visitor, BackgroundPosition_tF0822B29FC27A67205A9893EBE03D03B799B8B56* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6643,9 +7322,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m8413157E46EA9C9283672
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m20BC607E8ABD1711A6D5554CCF8E4BE6F739B45D_gshared (Property_2_t576E8E1F1383F8823825E55D4742327C20891855* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6709,9 +7388,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6720,16 +7399,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6738,9 +7417,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0C0889F1309135C7B47C39369808BD696825AA7E_gshared (Property_2_t59839B138A946130D2623BE3AD4B368120741016* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6753,7 +7432,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0C0889F
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mECE68CFE4341D211A5D8B5C86D7F5113A434DB8B_gshared (Property_2_t59839B138A946130D2623BE3AD4B368120741016* __this, RuntimeObject* ___0_visitor, BackgroundRepeat_t446EC7315DED2C6822F1047B7587C3018BFB277F* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6765,9 +7444,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mECE68CFE4341D211A5D8B
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m5713ACEA383E5F396FE535253F50042678026A0B_gshared (Property_2_t59839B138A946130D2623BE3AD4B368120741016* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6831,9 +7510,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6842,16 +7521,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6860,9 +7539,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m7E491000290581078811E6362156BE09E9E2560C (Property_2_tDB15A9759A50AC5BCE430DC9B5027503FC0061F3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6875,7 +7554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m7E49100
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m15C85F86FDEE36ABEB080082BFD9A547CA1F0F93 (Property_2_tDB15A9759A50AC5BCE430DC9B5027503FC0061F3* __this, RuntimeObject* ___0_visitor, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6887,9 +7566,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m15C85F86FDEE36ABEB080
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m221A6985624F1DA053D1250E9843912A846ABCB7 (Property_2_tDB15A9759A50AC5BCE430DC9B5027503FC0061F3* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -6953,9 +7632,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -6964,9 +7643,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m3B2BE0E432267ED39255C0F842A8694C1421A469_gshared (Property_2_t50ECADE55B86198C842ACB7BD4F2B4EAAA254388* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -6979,7 +7658,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m3B2BE0E
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m3BEFBE0B74F9B74EAC5DBD8156EEF18130EDF19D_gshared (Property_2_t50ECADE55B86198C842ACB7BD4F2B4EAAA254388* __this, RuntimeObject* ___0_visitor, BackgroundSize_t809883E2D7BB1D8D85B4C3E1DBE189F187DB25E7* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -6991,9 +7670,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m3BEFBE0B74F9B74EAC5DB
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m886448D53CCE3C573298EF71EF649011B2CFC174_gshared (Property_2_t50ECADE55B86198C842ACB7BD4F2B4EAAA254388* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7057,9 +7736,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7068,9 +7747,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0E06B95AFD3BFB6407F535ADA0C5A0B76748CBE4 (Property_2_tC4748332B44E20FE7C498E90E74A718F89F44471* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7083,7 +7762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m0E06B95
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m30D94F24007A9470BC4E5293CE78AFF8BAC8F8AE (Property_2_tC4748332B44E20FE7C498E90E74A718F89F44471* __this, RuntimeObject* ___0_visitor, Bounds_t367E830C64BBF235ED8C3B2F8CF6254FDCAD39C3* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7095,9 +7774,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m30D94F24007A9470BC4E5
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m269A7A54BAE146A1DE03EB54B68201AA66FFA4EC (Property_2_tC4748332B44E20FE7C498E90E74A718F89F44471* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7161,9 +7840,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7172,9 +7851,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m952FA1152B004F3B2BE8C76BE3716E5514090240 (Property_2_tAB010676E84B6005B47BB524D152BA4859373D2D* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7187,7 +7866,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m952FA11
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m780F3C8946D18E24ED65AA60F5B6F73331EAD01E (Property_2_tAB010676E84B6005B47BB524D152BA4859373D2D* __this, RuntimeObject* ___0_visitor, BoundsInt_t4E757DE5EFF9FCB42000F173360DDC63B5585485* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7199,9 +7878,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m780F3C8946D18E24ED65A
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m252115A8DB29A80FE01E2F40F6478D522B0F72E1 (Property_2_tAB010676E84B6005B47BB524D152BA4859373D2D* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7265,9 +7944,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7276,9 +7955,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mD93FC21A0D7134E235380B4B10EF986E636E930B (Property_2_tBEC632CE0FBA6F323B365C780F1F4C4C62A850ED* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7291,7 +7970,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mD93FC21
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m9E184FAF1ECA20E71215EE0D43700291C03B70DE (Property_2_tBEC632CE0FBA6F323B365C780F1F4C4C62A850ED* __this, RuntimeObject* ___0_visitor, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7303,9 +7982,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m9E184FAF1ECA20E71215E
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m71997087D28ECDDACD6019ED56CE72BA0CA9F1D6 (Property_2_tBEC632CE0FBA6F323B365C780F1F4C4C62A850ED* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7369,9 +8048,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7380,9 +8059,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m722127C8ABF72F63D80F5529A13E24041B92F842 (Property_2_tD35F4FABA65142FD5DEAE8767695321F16F52FBE* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7395,7 +8074,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m722127C
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m5C9E8D4F61135D37E5989A0E418AD2CC1A3E858B (Property_2_tD35F4FABA65142FD5DEAE8767695321F16F52FBE* __this, RuntimeObject* ___0_visitor, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7407,9 +8086,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m5C9E8D4F61135D37E5989
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mA218F06C71E8CA6918F524B06EBD34AA45487C46 (Property_2_tD35F4FABA65142FD5DEAE8767695321F16F52FBE* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7473,9 +8152,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7484,9 +8163,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mDBA62FF5BEEF4D5945E610AB4CD62BA2D21E416C (Property_2_t6CA80A54CF944EBC91765ECEA6106931E3683119* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7499,7 +8178,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mDBA62FF
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m06E769C06907F68B93BA1F278D1E5E70297AD4F0 (Property_2_t6CA80A54CF944EBC91765ECEA6106931E3683119* __this, RuntimeObject* ___0_visitor, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7511,9 +8190,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m06E769C06907F68B93BA1
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m56B8624364DDBD7FB39D1F86E2C57856FC429E6C (Property_2_t6CA80A54CF944EBC91765ECEA6106931E3683119* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7577,9 +8256,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7588,9 +8267,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m8128A36D06B12542E4E545AAABA1DCA3CCC8F693_gshared (Property_2_tF6B0D4ED4DA7DBD5343027EECAFDF03BD11CA6D4* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7603,7 +8282,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m8128A36
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m9C5BF911A7121F8B131BA3BCFAC29821195461ED_gshared (Property_2_tF6B0D4ED4DA7DBD5343027EECAFDF03BD11CA6D4* __this, RuntimeObject* ___0_visitor, Cursor_t24C3B5095F65B86794C4F7EA168E324DFDA9EE82* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7615,9 +8294,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m9C5BF911A7121F8B131BA
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m22CF90DAD1B9D65FEE33E676E04BDEC3D4ADE5A4_gshared (Property_2_tF6B0D4ED4DA7DBD5343027EECAFDF03BD11CA6D4* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7681,9 +8360,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7692,16 +8371,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7710,9 +8389,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m8D41E097067A03A44B30B561DFDD5CF77A53BECF_gshared (Property_2_tE67E681F8422EDDADFE8FE4F81E78263884114AE* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7725,7 +8404,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m8D41E09
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mC944D94EE12DF8F6CA2658AEE07713B799B4FEBC_gshared (Property_2_tE67E681F8422EDDADFE8FE4F81E78263884114AE* __this, RuntimeObject* ___0_visitor, EasingFunction_t5197D3B06056326A8B5C96032CDEBD5D3BDCA7A4* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7737,9 +8416,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mC944D94EE12DF8F6CA265
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m55FC167CA7FDD89A4D8652D0D937B713902EFBDC_gshared (Property_2_tE67E681F8422EDDADFE8FE4F81E78263884114AE* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7803,9 +8482,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7814,9 +8493,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mBCDFABD46A07A073B5CA0BF555ADBC6C4689E3C3_gshared (Property_2_tF47575E2909FB501C657E628B70797EBB6D3F6AA* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -7829,7 +8508,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mBCDFABD
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mA37D73C860DE8382FF29BE8A4B359F5C5514172C_gshared (Property_2_tF47575E2909FB501C657E628B70797EBB6D3F6AA* __this, RuntimeObject* ___0_visitor, FontDefinition_t65281B0E106365C28AD3F2525DE148719AEEA30C* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -7841,9 +8520,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mA37D73C860DE8382FF29B
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m6C9F219B4DAAB42C3AB955B51A375877F8D18752_gshared (Property_2_tF47575E2909FB501C657E628B70797EBB6D3F6AA* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -7907,9 +8586,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7918,16 +8597,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7936,16 +8615,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7954,16 +8633,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7972,16 +8651,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -7990,16 +8669,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8008,16 +8687,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8026,16 +8705,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8044,16 +8723,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8062,16 +8741,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8080,16 +8759,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8098,16 +8777,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8116,16 +8795,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8134,16 +8813,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8152,16 +8831,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8170,16 +8849,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8188,16 +8867,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8206,16 +8885,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8224,16 +8903,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8242,16 +8921,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8260,16 +8939,16 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
+// Method Definition Index: 55751
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8278,9 +8957,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m9D00CE0B01B48EDAB9C541BF1DF9EFFA30A44FD4 (Property_2_t796E3BCB1C9BD4B9BF60CED9E6225504AF7C1535* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -8293,7 +8972,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m9D00CE0
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m2A7CEFDF14231A91542BB70ADB2EE4915145533D (Property_2_t796E3BCB1C9BD4B9BF60CED9E6225504AF7C1535* __this, RuntimeObject* ___0_visitor, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -8305,9 +8984,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m2A7CEFDF14231A91542BB
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m71B4FC3BF8869F33EEDED2E1141EDC81BCB2E74F (Property_2_t796E3BCB1C9BD4B9BF60CED9E6225504AF7C1535* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8371,9 +9050,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8382,9 +9061,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m84E92D19EB86C71E328DCB0A72904ACEF148F28A_gshared (Property_2_t431E14F67C8B45CA2CD27EBFF356F7904A7ACB0C* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -8397,7 +9076,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m84E92D1
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m1449F455C251199A1417F9397C562E8BDFBDCC09_gshared (Property_2_t431E14F67C8B45CA2CD27EBFF356F7904A7ACB0C* __this, RuntimeObject* ___0_visitor, Length_t90BB06D47DD6DB461ED21BD3E3241FAB6C824256* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -8409,9 +9088,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m1449F455C251199A1417F
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mC439B36C972EE5550254E3FE45A206BA83D015F6_gshared (Property_2_t431E14F67C8B45CA2CD27EBFF356F7904A7ACB0C* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8475,9 +9154,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8486,9 +9165,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mC795CFC250035295406305618F41A9266D38D808_gshared (Property_2_t1134817A3608C7C2DC0DE8DC557395DED9ADD6A3* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -8501,7 +9180,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mC795CFC
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m85676449148A91F40046AE0B2624253D1A79347D_gshared (Property_2_t1134817A3608C7C2DC0DE8DC557395DED9ADD6A3* __this, RuntimeObject* ___0_visitor, MaterialDefinition_t25B84AF58B1F4D1990933E5EBCD2DE6989ECB8CD* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -8513,9 +9192,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m85676449148A91F40046A
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mA7BC9FF014AC0BAD17A25B180910DBD91F952EBF_gshared (Property_2_t1134817A3608C7C2DC0DE8DC557395DED9ADD6A3* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8579,9 +9258,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8590,9 +9269,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m786DE8093E1104B9E88CB2C562BEA1A01A9FAB1B (Property_2_t3DA674B043186FDB1A4350800B731156CD025A88* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -8605,7 +9284,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m786DE80
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m0DEFD35E75174753292C13B03226004DE36731AC (Property_2_t3DA674B043186FDB1A4350800B731156CD025A88* __this, RuntimeObject* ___0_visitor, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -8617,9 +9296,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m0DEFD35E75174753292C1
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mD9E7426C94E459DDF4A898369478FFB00B847834 (Property_2_t3DA674B043186FDB1A4350800B731156CD025A88* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8683,9 +9362,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8694,9 +9373,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m98C55B8E566878BE4DB05436C22A25D742863F37 (Property_2_t4C5C3E9EAC4336236F78CEF408D65F2B08EC6194* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -8709,7 +9388,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m98C55B8
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m19FBD2EC9B3987983676A389B9F3F412A86F02F6 (Property_2_t4C5C3E9EAC4336236F78CEF408D65F2B08EC6194* __this, RuntimeObject* ___0_visitor, Ratio_t66C366BD5A2636748B25C00FD6A63F40A09712B3* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -8721,9 +9400,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m19FBD2EC9B3987983676A
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mCC84D84F0DFAAEE364B287169E388FBD77C4EA6B (Property_2_t4C5C3E9EAC4336236F78CEF408D65F2B08EC6194* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8787,9 +9466,9 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
@@ -8798,9 +9477,9 @@ IL_002e:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
+// Method Definition Index: 55746
+// Method Definition Index: 55747
+// Method Definition Index: 55750
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m9837C29A8649CFB5A5CBD7592F84F61C215D7657 (Property_2_t4395571972396AEE0D2671461D1603BB8D296451* __this, const RuntimeMethod* method) 
 {
 	CHECKED_LOCAL(Type_t_StaticInit);
@@ -8813,7 +9492,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_m9837C29
 		return L_1;
 	}
 }
-// Method Definition Index: 54458
+// Method Definition Index: 55751
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mBD7E0F00EDFC1010FF527FCB41E36F4FD5923664 (Property_2_t4395571972396AEE0D2671461D1603BB8D296451* __this, RuntimeObject* ___0_visitor, Rect_tA04E0F8A1830E767F40FB27ECD8D309303571F0D* ___1_container, const RuntimeMethod* method) 
 {
 	{
@@ -8825,9 +9504,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_mBD7E0F00EDFC1010FF527
 		return;
 	}
 }
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
+// Method Definition Index: 55754
+// Method Definition Index: 55755
+// Method Definition Index: 55756
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_mF1228649AC75A47102FCF1982FEC2EC8E94A25C0 (Property_2_t4395571972396AEE0D2671461D1603BB8D296451* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -8891,189 +9570,13 @@ IL_002e:
 		return;
 	}
 }
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
+// Method Definition Index: 55757
+// Method Definition Index: 55760
+// Method Definition Index: 55761
 #ifdef __clang__
 #pragma clang diagnostic pop
 #endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Property_2_DeclaredValueType_mC26036EF975DB6194706EB4411FC0716BEF15214 (Property_2_tE0D61821CEE6E9C49C6C1BCAD5F62D78A24F7A56* __this, const RuntimeMethod* method) 
-{
-	CHECKED_LOCAL(Type_t_StaticInit);
-	{
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:125>
-		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_0 = { reinterpret_cast<intptr_t> (il2cpp_rgctx_type(il2cpp_codegen_method_rgctx(method), 0)) };
-		CHECKED_LOCAL_INIT(Type_t_StaticInit,(Type_t_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
-		Type_t* L_1;
-		L_1 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_0, NULL);
-		return L_1;
-	}
-}
-// Method Definition Index: 54458
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Accept_m9B9C9FA2FDB631C7ACB3B5DF6F19CD93C38D9530 (Property_2_tE0D61821CEE6E9C49C6C1BCAD5F62D78A24F7A56* __this, RuntimeObject* ___0_visitor, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* ___1_container, const RuntimeMethod* method) 
-{
-	{
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:132>
-		RuntimeObject* L_0 = ___0_visitor;
-		RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* L_1 = ___1_container;
-		NullCheck(L_0);
-		GenericInterfaceActionInvoker2< Property_2_tE0D61821CEE6E9C49C6C1BCAD5F62D78A24F7A56*, RectInt_t1744D10E1063135DA9D574F95205B98DAC600CB8* >::Invoke(il2cpp_rgctx_method(il2cpp_codegen_method_rgctx(method), 2), L_0, __this, L_1);
-		return;
-	}
-}
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Property_2_Unity_Properties_Internal_IAttributes_AddAttribute_m670C119823F5BB0686D7CC65FF23C33D358A576E (Property_2_tE0D61821CEE6E9C49C6C1BCAD5F62D78A24F7A56* __this, Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* ___0_attribute, const RuntimeMethod* method) 
-{
-	static bool s_Il2CppMethodInitialized;
-	if (!s_Il2CppMethodInitialized)
-	{
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CreatePropertyAttribute_t481619BD84F5E29767718DE127DD1E781A3B6F92_il2cpp_TypeInfo_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mB0CF48862666913FBBF40D44568593A6D82F7EA2_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m8735FFC7B95F1AA11A04DC5F5E6AA77BAAD94D66_RuntimeMethod_var);
-		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715_il2cpp_TypeInfo_var);
-		s_Il2CppMethodInitialized = true;
-	}
-	{
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:178>
-		Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* L_0 = ___0_attribute;
-		if (!L_0)
-		{
-			goto IL_001a;
-		}
-	}
-	{
-		Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* L_1 = ___0_attribute;
-		void* L_2 = il2cpp_codegen_object_get_class(L_1);
-		bool L_3 = (CreatePropertyAttribute_t481619BD84F5E29767718DE127DD1E781A3B6F92_il2cpp_TypeInfo_var) == (L_2);
-		if (!L_3)
-		{
-			goto IL_001b;
-		}
-	}
-
-IL_001a:
-	{
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:178>
-		return;
-	}
-
-IL_001b:
-	{
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:179>
-		List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* L_4 = __this->___m_Attributes;
-		if (L_4)
-		{
-			goto IL_002e;
-		}
-	}
-	{
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:179>
-		List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* L_5 = (List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715*)il2cpp_codegen_object_new(List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715_il2cpp_TypeInfo_var);
-		List_1__ctor_m8735FFC7B95F1AA11A04DC5F5E6AA77BAAD94D66(L_5, List_1__ctor_m8735FFC7B95F1AA11A04DC5F5E6AA77BAAD94D66_RuntimeMethod_var);
-		__this->___m_Attributes = L_5;
-		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_Attributes), (void*)L_5);
-	}
-
-IL_002e:
-	{
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:180>
-		List_1_t4A27DCC9A4080D8DA642DEA4EFFEBA72D6471715* L_6 = __this->___m_Attributes;
-		Attribute_tFDA8EFEFB0711976D22474794576DAF28F7440AA* L_7 = ___0_attribute;
-		NullCheck(L_6);
-		List_1_Add_mB0CF48862666913FBBF40D44568593A6D82F7EA2_inline(L_6, L_7, List_1_Add_mB0CF48862666913FBBF40D44568593A6D82F7EA2_RuntimeMethod_var);
-		//<source_info:/home/bokken/build/output/unity/unity/Modules/Properties/Runtime/Properties/Property.cs:181>
-		return;
-	}
-}
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-#ifdef __clang__
-#pragma clang diagnostic push
-#pragma clang diagnostic ignored "-Winvalid-offsetof"
-#pragma clang diagnostic ignored "-Wunused-variable"
-#endif
-// Method Definition Index: 54453
-// Method Definition Index: 54454
-// Method Definition Index: 54457
-// Method Definition Index: 54458
-// Method Definition Index: 54461
-// Method Definition Index: 54462
-// Method Definition Index: 54463
-// Method Definition Index: 54464
-// Method Definition Index: 54467
-// Method Definition Index: 54468
-#ifdef __clang__
-#pragma clang diagnostic pop
-#endif
-// Method Definition Index: 8929
+// Method Definition Index: 8954
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_m0CE6E39234ED33F5195AABC8029D06D4756C75C1_gshared_inline (List_1_t6959D78D53022948E65A4FDA6291D7F38FEFA02E* __this, Il2CppSharedGenericObject* ___0_item, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
